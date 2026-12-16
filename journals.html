@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <style>
 /* قسم الجورنالز: نفس لغة التصميم، من غير أي تغيير في style.css */
 .jhero{position:relative;display:flex;align-items:center;gap:14px;padding:0 0 16px}
@@ -77,6 +77,15 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
   background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
 }
 .jrow:active{transform:translateY(0)}
+/* لينك ملخصات العدد: صف تاني تحت الدورية، منفصل عن لينك موقع الدورية */
+.jsum{
+ display:flex;align-items:center;gap:7px;margin:6px 0 0;padding:8px 13px;
+ border-radius:10px;font-size:11.5px;color:var(--gold-lt);
+ border:1px dashed rgba(201,168,106,.30);background:rgba(201,168,106,.05);
+ transition:border-color .22s ease,background .22s ease;
+}
+.jsum:hover{text-decoration:none;border-style:solid;border-color:var(--line-hi);background:rgba(201,168,106,.11)}
+.jsum-n{margin-inline-start:auto;color:var(--muted);font-size:10.5px;white-space:nowrap}
 .jbody{flex:1;min-width:0}
 .jname{display:block;font-size:14.5px;font-weight:500;line-height:1.5;color:var(--text);letter-spacing:.005em}
 .jpub{display:block;margin-top:1px;font-size:11.5px;color:var(--muted);letter-spacing:.01em}
@@ -145,13 +154,13 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
   </div>
 </noscript>
 
-<script src="shared.js?v=9"></script>
+<script src="shared.js?v=10"></script>
 
 <script id="jdata" type="application/json">
 {"updated":"2026-12-17","quartiles":"SCImago 2025","specialties":{
 "cardiac":[
 {"n":"The Journal of Thoracic and Cardiovascular Surgery","p":"Elsevier","q":"Q1","u":"https://www.jtcvs.org/"},
-{"n":"The Annals of Thoracic Surgery","p":"Elsevier","q":"Q1","u":"https://www.annalsthoracicsurgery.org/"},
+{"n":"The Annals of Thoracic Surgery","p":"Elsevier","q":"Q1","u":"https://www.annalsthoracicsurgery.org/","s":"journal/annals-of-thoracic-surgery.html","c":"23"},
 {"n":"European Journal of Cardio-Thoracic Surgery","p":"EACTS","q":"Q1","u":"https://academic.oup.com/ejcts"},
 {"n":"The Journal of Heart and Lung Transplantation","p":"Elsevier","q":"Q1","u":"https://www.jhltonline.org/"},
 {"n":"Journal of the American College of Cardiology","p":"Elsevier","q":"Q1","u":"https://www.jacc.org/"},
@@ -160,7 +169,7 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
 {"n":"Interdisciplinary CardioVascular and Thoracic Surgery","p":"Oxford University Press","q":"Q2","u":"https://academic.oup.com/icvts"}
 ],
 "ortho":[
-{"n":"The Journal of Bone & Joint Surgery","p":"Wolters Kluwer","q":"Q1","u":"https://jbjs.org/"},
+{"n":"The Journal of Bone & Joint Surgery","p":"Wolters Kluwer","q":"Q1","u":"https://jbjs.org/","s":"journal/jbjs.html","c":"8"},
 {"n":"The Bone & Joint Journal","p":"Bone & Joint","q":"Q1","u":"https://online.boneandjoint.org.uk/journal/bjj"},
 {"n":"Clinical Orthopaedics and Related Research","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/corr/"},
 {"n":"Acta Orthopaedica","p":"Medical Journals Sweden","q":"Q1","u":"https://actaorthop.org/"},
@@ -320,6 +329,13 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
       ext.setAttribute('aria-hidden', 'true');
       a.appendChild(ext);
       li.appendChild(a);
+      if (j.s) {
+        var sa = MD.el('a', 'jsum');
+        sa.href = j.s;
+        sa.appendChild(MD.el('span', '', MD.lang() === 'en' ? 'Issue summaries' : 'ملخصات العدد'));
+        sa.appendChild(MD.el('span', 'jsum-n', MD.lang() === 'en' ? j.c + ' papers' : MD.num(j.c) + ' بحث'));
+        li.appendChild(sa);
+      }
       ul.appendChild(li);
     });
     box.appendChild(ul);
