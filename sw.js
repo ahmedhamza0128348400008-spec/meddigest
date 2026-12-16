@@ -9,12 +9,13 @@
  *   زوّد CACHE_VERSION هنا، وزوّد ?v= في ملفات HTML (دلوقتي v=6).
  *   كده الكاش القديم بيتمسح والجديد بيتحمّل. ملفات الأيام مش محتاجة أي حاجة.
  */
-const CACHE_VERSION = 'v6';
+const CACHE_VERSION = 'v7';
 const CACHE = 'meddigest-' + CACHE_VERSION;
 const CACHE_PREFIX = 'meddigest-';
 
 /* الملفات اللي بتتحفظ أول مرة (بدون ?v=، والمطابقة بتتجاهل الـ query) */
 const SHELL = [
+
   './',
   'index.html',
   'specialty.html',
@@ -36,7 +37,8 @@ const SHELL = [
   'specialty/internal-medicine.html',
   'specialty/pediatrics.html',
   'specialty/obgyn.html',
-  'specialty/urology.html'
+  'specialty/urology.html',
+  'specialty/psychiatry.html'
 ];
 
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
