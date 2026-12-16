@@ -6,10 +6,10 @@
  *   - الملفات الثابتة (HTML و CSS و JS والأيقونات): الكاش الأول، عشان الصفحة تفتح على طول وبدون نت.
  *
  * لو غيّرت style.css أو app.js أو specialty.js أو أي HTML:
- *   زوّد CACHE_VERSION هنا، وزوّد ?v= في ملفات HTML (دلوقتي v=9).
+ *   زوّد CACHE_VERSION هنا، وزوّد ?v= في ملفات HTML (دلوقتي v=10).
  *   كده الكاش القديم بيتمسح والجديد بيتحمّل. ملفات الأيام مش محتاجة أي حاجة.
  */
-const CACHE_VERSION = 'v9';
+const CACHE_VERSION = 'v10';
 const CACHE = 'meddigest-' + CACHE_VERSION;
 const CACHE_PREFIX = 'meddigest-';
 
@@ -20,6 +20,8 @@ const SHELL = [
   'index.html',
   'specialty.html',
   'journals.html',
+  'journal/annals-of-thoracic-surgery.html',
+  'journal/jbjs.html',
   'style.css',
   'shared.js',
   'app.js',
