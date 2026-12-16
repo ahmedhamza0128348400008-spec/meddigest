@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>The Journal of Bone &amp; Joint Surgery · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=11">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+</style>
+</head>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">The Journal of Bone &amp; Joint Surgery</h2>
+      <p class="jhero-sub"><span class="l ar">العظام · Wolters Kluwer · Q1 · أقدم وأعرق دورية عظام عامة في القايمة</span><span class="l en">Orthopaedics · Wolters Kluwer · Q1 · the flagship general orthopaedic journal</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٠٨، العدد ٢٤ — ١٦ ديسمبر ٢٠٢٦</b> (آخر عدد صادر)</span><span class="l en"><b>Volume 108, Issue 24 — December 16, 2026</b> (the latest issue)</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar"><b>٨ أبحاث بملخص كامل</b> من ١٥ بند في العدد. الـ٧ الباقيين تعليقات ومقالات رأي من غير abstract، وملفوفين تحت.</span><span class="l en"><b>8 papers summarised in full</b> out of 15 items in the issue. The other 7 are commentaries and opinion pieces with no abstract, listed below.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">الـabstract المنشور في PubMed لكل ورقة. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">The PubMed abstract of each paper. Nothing comes from outside the paper; the full text was not read.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦ — العدد كما هو مفهرس في PubMed في التاريخ ده</span><span class="l en">17 December 2026 — the issue as indexed in PubMed on that date</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">كل ملخص هنا مبني على الـabstract بس. لو خانة زي المحددات أو الميكانيزم مش موجودة في الـabstract، مكتوب كده صريح ومفيش أي تخمين. الملخص العلمي بالإنجليزي عشان دقة المصطلحات، وفوق كل ورقة سطر بالعربي.</span><span class="l en">Every summary here is built from the abstract alone. Where the abstract does not carry a section (limitations, mechanism), the summary says so explicitly rather than guessing. The structured summary stays in English for terminology precision; each paper carries an Arabic one-line gist.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">المقالات</span><span class="l en">Articles</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">
+      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">The Surgeon-Jurist: Reclaiming Judgment in an Era of Defensive Medicine</span></a></li>
+      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Reverse and Frugal Innovations in Orthopaedics: Potential Applications in…</span></a></li>
+      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Robotic Arthroplasty in Context: Balancing Evidence and Innovation in…</span></a></li>
+      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">A Randomized Controlled Trial of Primary Arthrodesis Versus Temporary…</span></a></li>
+      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Minimal and Substantial Improvement Thresholds for Oxford Scores Following…</span></a></li>
+      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Transforming Orthopaedic Trauma Care: Forecasting Operating Room Demand by…</span></a></li>
+      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">The Effect of Bariatric Surgery on Complication Risk Following Total Hip…</span></a></li>
+      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Stacked-Cone Constructs for Extensive Tibial and/or Femoral Bone Loss in…</span></a></li>
+  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">The Surgeon-Jurist: Reclaiming Judgment in an Era of Defensive Medicine</h3></div>
+      <p class="ameta" dir="ltr"><span>Salphale YS</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):1965-1967</span><span class="abadge">Viewpoint</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00506" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00506</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42607112/" target="_blank" rel="noopener">PubMed 42607112</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>مقال رأي: الإرشادات والمقاييس والتوثيق ضيّقت مساحة الحكم السريري الفردي، والحل إن معيار الرعاية يبقى تفكير شفاف وموثّق ومراعي للسياق وقرار مشترك مع المريض، مش اتباع البروتوكول الأكثر أمانًا قانونيًا.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Orthopaedic judgment should be understood as the professional capacity to integrate evidence, clinical context and patient preferences through shared decision-making, and the standard of care is best conceptualized as transparent, well-documented, context-sensitive reasoning rather than rigid protocol adherence.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested. The argument is that guidelines, quality metrics, documentation requirements, insurer authorization pathways and medicolegal scrutiny improve care but narrow the space for individualized reasoning when applied too rigidly.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Viewpoint (author opinion), illustrated with examples from osteoarthritis, distal radial fracture care, and complex trauma; no systematic review or data analysis is reported.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">The abstract reports no numerical results. Its claims: judgment is neither a licence to depart casually from evidence-based care nor a defence of paternalism; when several reasonable options exist, the surgeon's task is to help patients navigate uncertainty, tradeoffs and real-world constraints rather than default to the most defensible-looking protocol; the conceptual figure of the surgeon-jurist is offered to emphasize deliberation, communication and discretion alongside evidence and accountability.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The author reads defensive practice as a distortion of care quality, and proposes explicit, documented reasoning as the defensible alternative to both protocol-worship and paternalism.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; this is an opinion piece with selected examples and no empirical data, so it establishes no association between guideline rigidity and patient outcomes. The full text is the source for the author's own qualifications.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">The abstract supports documenting the reasoning behind a decision, including the alternatives discussed and the patient's preferences, as the practical expression of judgment; it offers no measurable standard or legal precedent.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Reverse and Frugal Innovations in Orthopaedics: Potential Applications in High-Resource Settings</h3></div>
+      <p class="ameta" dir="ltr"><span>Yeramosu T, Sabharwal S</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):1969-1978</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00002" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00002</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832597/" target="_blank" rel="noopener">PubMed 42832597</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>مراجعة عن الابتكار العكسي: حلول اتولدت في بيئات محدودة الموارد (إليزاروف، قدم جايبور، أنظمة شفط جرح محلية) وبتثبت إنها أنفع وأرخص، وقابلة للنقل لبلاد الموارد العالية خطوة بخطوة.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Reverse innovation, meaning solutions developed in low- and middle-income countries under resource constraint and then adopted in high-income countries, offers orthopaedics simple, affordable and durable answers to common musculoskeletal problems.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested; the review's argument is economic and organisational: solutions designed for scarcity force simplicity and durability, and processes such as focused-factory systems and high-volume standardized care lower cost while raising access, with volume itself building expertise, efficiency and value.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Narrative review; the abstract states no search strategy, inclusion criteria or evidence grading.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">The abstract reports no numerical results. Named examples of breakthroughs from limited-resource environments: the Ilizarov circular fixator and distraction osteogenesis; the Jaipur Foot prosthesis; locally manufactured negative-pressure wound therapy systems. Named process models: focused factory systems and high-volume standardized care. The review's conclusion is that selected reverse innovations can be adapted by high-income countries to improve value-based care, control costs, strengthen operations and widen access, using a step-by-step approach of pilot programmes, quality improvement methods, and close monitoring of safety, outcomes and costs.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read the examples as evidence that resource constraint produces effective and affordable alternatives to expensive, complex technology, and that adoption in high-resource settings should be staged and measured rather than wholesale.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; the review is narrative with selected examples, and the abstract gives no cost, outcome or safety data for any of them in a high-resource setting. The full paper is the source for the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">For a high-resource orthopaedic service, the abstract supports piloting low-cost reverse innovations (external fixation and distraction strategies, low-cost prosthetics, locally produced negative-pressure systems) with quality-improvement methods and monitored safety, cost and outcomes.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Robotic Arthroplasty in Context: Balancing Evidence and Innovation in Joint Replacement</h3></div>
+      <p class="ameta" dir="ltr"><span>Fraval A, Rajgopal A, Bozic KJ, Bhandari M</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):1979-1984</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00706" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00706</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42743254/" target="_blank" rel="noopener">PubMed 42743254</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>الروبوت في استبدال المفاصل بيحسّن دقة تركيب المكونات بشكل متسق، لكن مفيش دليل على تحسّن النتايج اللي بيحسها المريض ولا المضاعفات ولا بقاء الزرعة، والأدبيات فيها fragility وعدم تجانس بين المنصات.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Robotic-assisted arthroplasty consistently improves the precision and reproducibility of component positioning, but the evidence does not show consistent improvement in patient-reported outcomes, complication rates, or implant survivorship.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested beyond the technical one: improved positional accuracy is the proposed pathway to better outcomes, and the review's point is that this pathway has not been shown to translate into clinical benefit.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Review of the contemporary evidence on robotic-assisted joint replacement, covering systematic reviews, meta-analyses, randomized trials and national registry data, with attention to statistical fragility, heterogeneity between robotic platforms, and the gap between evidence and public enthusiasm.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">The abstract reports no numerical results. Its findings: precision and reproducibility of component positioning improve consistently; systematic reviews, meta-analyses, randomized trials and registry data have not demonstrated consistent improvements in patient-reported outcomes, complication rates or implant survivorship; the literature is limited by statistical fragility, heterogeneity among robotic platforms, and a disconnect between scientific evidence and public enthusiasm; future value may lie in combining robotics with large-scale data acquisition and data-driven personalization, which the authors describe as largely unproven.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read the field as a case study in innovation outpacing evidence, and argue that adoption should be guided by demonstrable improvement in patient outcomes and health-care value rather than by technical precision alone.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; the review is narrative, and the abstract gives no effect sizes, no platform-specific analysis and no cost analysis. The full paper is the source for the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">A surgeon or unit considering robotic arthroplasty should treat positioning accuracy as established and clinical superiority as unproven, and should require outcome and value data before adoption; the abstract gives no basis for claiming better survivorship or fewer complications.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">A Randomized Controlled Trial of Primary Arthrodesis Versus Temporary Bridge Plating in Unstable Lisfranc Injuries: A Concise Follow-up, at 10 Years, of a Previous Report</h3></div>
+      <p class="ameta" dir="ltr"><span>Grun W, Poulsen M, Riiser MO, Hvaal K, et al.</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):1985-1991</span><span class="abadge">Randomized controlled trial, 10-year follow-up</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00020" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00020</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42424434/" target="_blank" rel="noopener">PubMed 42424434</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>بعد ١٠ سنين من تجربة عشوائية في إصابات ليزفرانك: الربط الأولي والشرائح المؤقتة نتايجهم السريرية والشعاعية متساوية، بس الشرائح بتحتاج عملية تانية لشيلها.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">At a mean of 10.8 years, primary arthrodesis (PA) and temporary dorsal bridge plating (BP) of the first tarsometatarsal joint in unstable Lisfranc injuries produce comparable clinical and radiographic outcomes, but BP requires routine hardware removal, an additional procedure.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested; the trial compares two strategies for the same joint (fusion versus temporary stabilization with preservation of the joint), and the abstract reports no biological or biomechanical intermediate.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Randomized controlled trial; all patients underwent PA of TMT 2 and TMT 3, and were randomized to PA or temporary dorsal bridge plating of TMT 1. Follow-up: 41 of 48 patients (85%; 16 men, 25 women; mean age 33.4 years at injury) completed clinical and CT-based assessment at a mean of 10.8 years. Outcomes: AOFAS midfoot score, MOxFQ, VAS pain, SF-36, presence of osteoarthritis, complications.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">No significant differences between PA and BP in AOFAS (89.3 vs 92.6, p=0.66), MOxFQ, VAS pain, SF-36, return to activity, or orthotic use. Adjacent-joint osteoarthritis rates were comparable. TMT 1 osteoarthritis was frequent after BP, and 1 patient required secondary arthrodesis. Both strategies yielded comparable long-term clinical and radiographic outcomes; BP required routine hardware removal, an additional procedure not needed after PA. Level of evidence: Therapeutic Level I.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read equivalence of outcomes plus the extra operation after BP as tilting the practical balance toward PA, while conceding that joint preservation did not translate into measurable long-term harm or benefit.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; 7 of 48 randomized patients (15%) were lost to the 10-year assessment, and the abstract reports p-values without effect sizes or confidence intervals. The full paper carries the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">In an unstable Lisfranc injury, either primary arthrodesis of TMT 1 or temporary bridge plating is defensible on 10-year outcomes; choosing plating commits the patient to a planned hardware removal, and plating leaves frequent TMT 1 osteoarthritis.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Minimal and Substantial Improvement Thresholds for Oxford Scores Following Primary Hip and Knee Replacement Based on Patient Satisfaction</h3></div>
+      <p class="ameta" dir="ltr"><span>Valsamis EM, Dufresne M, Chambers K, Lapner P, et al.</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):1992-1999</span><span class="abadge">Retrospective cohort, prognostic (Level II)</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00175" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00175</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42308495/" target="_blank" rel="noopener">PubMed 42308495</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>حدود جديدة للـOxford Hip/Knee Score مرتبطة برضا المريض: بعد الجراحة OHS ٣٥.٥ للـMCID و٣٦.٥ للـSCB، وOKS ٣٠.٥ و٣٨.٥، والتغيير ١٩.٥/٢٠.٥ و١٣.٥/١٤.٥ على الترتيب.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Postoperative Oxford Hip Score (OHS) and Oxford Knee Score (OKS) values, and the change in each, predict patient satisfaction with thresholds that can be used in value-based policy: postoperative OHS 35.5 (MCID) and 36.5 (SCB); postoperative OKS 30.5 (MCID) and 38.5 (SCB).</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested. The methodological premise is that satisfaction is a patient-anchored criterion against which score thresholds can be derived by logistic regression.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">All primary total hip replacements (THRs) and total knee replacements (TKRs) for osteoarthritis at one tertiary academic institution over 6 years. Logistic regression models evaluated preoperative and postoperative OHS/OKS values and their change as predictors of patient satisfaction; optimal thresholds were identified for the minimal clinically important difference (MCID) and substantial clinical benefit (SCB).</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">1,429 THRs (mean age 66.1 years, SD 11.1; 819 [57.3%] female) and 1,079 TKRs (mean age 68.3 years, SD 8.4; 635 [58.9%] female). Postoperative OHS: 35.5 (95% CI 29.1-41.9) for MCID and 36.5 (95% CI 33.0-40.0) for SCB. Postoperative OKS: 30.5 (95% CI 24.2-36.8) for MCID and 38.5 (95% CI 36.7-40.3) for SCB. Change in OHS: 19.5 (95% CI 13.4-25.6) for MCID and 20.5 (95% CI 16.0-25.0) for SCB. Change in OKS: 13.5 (95% CI 8.3-18.7) for MCID and 14.5 (95% CI 11.7-17.3) for SCB. Patients with worse preoperative function had higher thresholds. Preoperative Oxford scores were poor predictors of satisfaction. Level of evidence: Prognostic Level II.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read the derived thresholds as usable for value-based decision-making with the Oxford scores, and they flag that preoperative scores cannot be used to predict who will be satisfied.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; single-institution retrospective cohort, satisfaction is a single anchor rather than a composite, and thresholds derived in one population may not transfer. The full paper carries the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">For audit or commissioning, a THR patient reaching a postoperative OHS of about 35.5 (or a 19.5-point gain) and a TKR patient reaching an OKS of about 30.5 (or a 13.5-point gain) can be counted as minimally improved, with 36.5 and 38.5 marking substantial benefit; preoperative scores should not be used to predict satisfaction.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Transforming Orthopaedic Trauma Care: Forecasting Operating Room Demand by Harnessing Time-Series Analysis and Machine Learning</h3></div>
+      <p class="ameta" dir="ltr"><span>Abbas A, Ravindran D, Simone M, Lex JR, et al.</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):2000-2007</span><span class="abadge">Retrospective predictive-modelling study</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00014" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00014</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42520102/" target="_blank" rel="noopener">PubMed 42520102</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>موديل تنبؤ بحجم عمليات العظام الطارئة اليومي: MAE ١.٨٠ ساعة مقابل ٤.١٥–٤.٣٧ للـrolling averages، ودقة أعلى من ٨٥٪ في توقع تجاوز بلوك ٨ ساعات، وده بيساعد في جدولة غرف العمليات.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Integrating exogenous environmental, temporal and system-level factors with historical trauma patterns forecasts daily orthopaedic trauma operative caseload far more accurately than rolling averages, with a test mean absolute error of 1.80 hours versus 4.15-4.37 hours for 7-, 14- and 30-day averages.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested. The modelling premise is that trauma volume is driven by predictable exogenous inputs (regional population and environmental data) plus temporal patterns, so those features improve on naive history-based averages.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Data on patients undergoing operative management for orthopaedic trauma, January 2012-December 2023. Models predicted daily caseload in hours using hospital-record features plus regional population and environmental data. Chronological split: training 70%, validation 15%, test 15%. Time-series and machine-learning models were trained to minimize mean absolute error; accuracy was evaluated for predicting 7-hour and 8-hour clinical volume thresholds with 95% predictive intervals, against rolling averages and an intuitive model.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">9,637 procedures; mean daily caseload 8.17 +/- 5.38 hours. PMD-SARIMA (pattern mining and discovery seasonal autoregressive integrated moving average) with manually selected features achieved the lowest test MAE of 1.80 hours, versus rolling averages of 4.37 hours (7-day), 4.23 hours (14-day) and 4.15 hours (30-day), and 4.73 hours for intuitive modelling. Most machine-learning and time-series models correctly predicted whether the daily caseload would exceed an 8-hour operating room block &gt;/=85% of the time (95% PI 77%-96%), versus 49%-57% for rolling-average baselines.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read the error reduction and the threshold-classification accuracy as enough to support proactive scheduling of operating room time and staff, and they present the framework as a template each centre can calibrate locally.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; single-centre retrospective data with a chronological but not external validation split, and the abstract reports no prospective deployment or measured effect on delays or utilization. The full paper carries the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">A trauma centre can use this class of model to anticipate daily caseload and pre-allocate operating room blocks and staff, with the expectation of forecasting within about 2 hours; the abstract does not show that acting on the forecast reduces surgical delay.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">The Effect of Bariatric Surgery on Complication Risk Following Total Hip Arthroplasty in Patients with Morbid Obesity</h3></div>
+      <p class="ameta" dir="ltr"><span>Lex JR, Ekhtiari S, Entezari B, Koucheki R, et al.</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):2008-2015</span><span class="abadge">Population-based retrospective cohort</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.25.01658" target="_blank" rel="noopener">DOI 10.2106/JBJS.25.01658</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42300223/" target="_blank" rel="noopener">PubMed 42300223</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>في أونتاريو، مرضى السمنة المفرطة اللي عملوا جراحة تكميم/باي باس قبل THA كانوا أعلى خطر مضاعفات وعدوى، حتى لو BMI نزل تحت ٤٠؛ يعني تأخير THA عشان جراحة السمنة مش استراتيجية مثبتة.</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Prior bariatric surgery does not reduce major surgical complications or periprosthetic joint infection (PJI) after total hip arthroplasty (THA) in patients with morbid obesity, even when body mass index (BMI) falls below 40 kg/m2, so THA should not be routinely delayed for bariatric surgery.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested. The tested premise is that weight loss after bariatric surgery reduces the obesity-related complication risk of THA; the data did not support it, and the authors note that alternative strategies for obesity management and perioperative risk mitigation need investigation.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Population-based retrospective cohort using Ontario, Canada administrative data; all adults undergoing primary elective THA 2002-2023, subclassified by morbid obesity (BMI &gt;/=40 kg/m2) and by prior bariatric surgery. Primary outcome: composite of major surgical complications within 1 year (revision arthroplasty, periprosthetic fracture, PJI, dislocation). Secondary: 30-day readmission and length of stay. Multivariable logistic regression adjusted for demographic, medical and surgical factors.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">148,977 THA patients; 10,287 (6.9%) with morbid obesity and 637 (0.4%) with prior bariatric surgery. Patients who had undergone bariatric surgery had the highest risk of major surgical complications, particularly PJI. Even among patients who achieved a BMI &lt;40 kg/m2 after bariatric surgery, risk remained higher than in patients with a similar BMI without prior bariatric surgery: major complications OR 1.84 (95% CI 1.16-2.94), PJI OR 3.36 (95% CI 1.48-7.63). Prior bariatric surgery did not reduce revision risk, including in those reaching BMI &lt;40 kg/m2 (p=0.077). All bariatric and morbidly obese cohorts had higher 30-day readmission rates. Level of evidence: Therapeutic Level III.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read the persistent excess risk after weight loss as evidence that the bariatric-surgery pathway does not deliver the assumed risk reduction, and they argue against making it a precondition for THA.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; administrative-data cohort with its coding limits, retrospective, and the bariatric subgroup is small (637 patients, 0.4%). The full paper carries the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">A morbidly obese patient being considered for THA should not be told that bariatric surgery will lower the complication risk of the arthroplasty; the abstract supports proceeding on individualized perioperative risk mitigation instead of mandating weight-loss surgery first.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Stacked-Cone Constructs for Extensive Tibial and/or Femoral Bone Loss in Complex Primary and Revision TKA: A Multicenter Analysis of 84 Cases</h3></div>
+      <p class="ameta" dir="ltr"><span>Kumaran P, Telang SS, Culler M, Palmer RC, et al.</span><span class="dot">·</span><span>J Bone Joint Surg Am 2026;108(24):2016-2023</span><span class="abadge">Multicenter retrospective cohort</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2106/JBJS.26.00165" target="_blank" rel="noopener">DOI 10.2106/JBJS.26.00165</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42340321/" target="_blank" rel="noopener">PubMed 42340321</a></div>
+      <p class="agist"><span class="glabel"><span class="l ar">الخلاصة في سطر</span><span class="l en">One-line gist (Arabic)</span></span>٨٤ حالة TKA بفقد عظمي كبير اتعالجت بـstacked cones: بقاء ٩١.٧٪ من إعادة تعديل الكونات لسبب ارتخاء أسيبطي بعد ٥ سنين، لكن إعادة العمليات لأي سبب كانت شائعة (بقاء ٥٦.٥٪).</p>
+      <dl class="secs">
+      <div class="sec s-thesis">
+        <dt><span class="l ar">الفكرة الأساسية</span><span class="l en">Core thesis</span></dt>
+        <dd dir="ltr">Stacked metaphyseal cone constructs for extensive tibial and/or femoral bone loss in complex primary or revision total knee arthroplasty (TKA) give excellent 5-year survivorship free from aseptic loosening of the construct (91.7%), while all-cause reoperation and revision remain common.</dd>
+      </div>
+      <div class="sec s-mech">
+        <dt><span class="l ar">الميكانيزم / الأساس المنطقي</span><span class="l en">Key mechanisms / rationale</span></dt>
+        <dd dir="ltr">No mechanism is tested. The implied rationale is that stacked metaphyseal cones distribute load and reconstruct the metaphyseal envelope when bone loss extends beyond what a single cone covers.</dd>
+      </div>
+      <div class="sec s-methods">
+        <dt><span class="l ar">الطرق</span><span class="l en">Methods</span></dt>
+        <dd dir="ltr">Retrospective review of patients undergoing primary or revision TKA with tibial and/or femoral stacked-cone constructs, July 2016-September 2025, at 4 tertiary academic institutions. Five-year survivorship free from all-cause reoperation, all-cause revision, and stacked-cone construct revision for aseptic loosening was estimated by Kaplan-Meier.</dd>
+      </div>
+      <div class="sec s-results">
+        <dt><span class="l ar">النتايج</span><span class="l en">Results</span></dt>
+        <dd dir="ltr">84 cases; mean age 67.3 years; mean follow-up 20.85 months. Five-year survivorship: 56.5% (95% CI 22.7%-78.3%) free from all-cause reoperation; 65.2% (95% CI 25.8%-87.1%) free from all-cause revision; 91.7% (95% CI 52.5%-99.8%) free from stacked-cone construct revision for aseptic loosening. One tibial stacked-cone revision for aseptic loosening (1.2%) occurred at 3.6 years. Five other stacked cones were revised: periprosthetic joint infection in 4 cases (all femoral stacked cones) and tibial implant fracture in 1 tibial case.</dd>
+      </div>
+      <div class="sec s-interp">
+        <dt><span class="l ar">التفسير</span><span class="l en">Interpretation</span></dt>
+        <dd dir="ltr">The authors read the construct-specific survivorship as durable fixation, and the high all-cause revision rate as a marker of the complexity of this patient population rather than of the cones themselves.</dd>
+      </div>
+      <div class="sec s-limits">
+        <dt><span class="l ar">المحددات</span><span class="l en">Limitations</span></dt>
+        <dd dir="ltr">Not reported in the published abstract; retrospective multicentre design, only 84 cases with a mean follow-up of 20.85 months against a 5-year survivorship estimate, and wide confidence intervals (down to 22.7% for all-cause reoperation). The full paper carries the authors' limitations.</dd>
+      </div>
+      <div class="sec s-impl">
+        <dt><span class="l ar">التطبيق العملي</span><span class="l en">Clinical / practical implications</span></dt>
+        <dd dir="ltr">Stacked cones are a reasonable reconstruction when metaphyseal bone loss exceeds a single cone, with low aseptic loosening at 5 years; the patient should be counselled that reoperation for infection or fracture is a real risk in this group, especially on the femoral side.</dd>
+      </div>
+      </dl>
+      <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
+    </article>
+
+  <h2 class="jsec-name"><span class="l ar">بقية محتويات العدد</span><span class="l en">Rest of the issue</span><small><span class="l ar">بنود العدد من غير abstract — مفيش ملخص ليها</span><span class="l en">Items without an abstract — no summary for these</span></small></h2>
+  <ul class="olist">
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/43043989/" target="_blank" rel="noopener"><span dir="ltr">Stacked for Success in Complex Knee Surgery: Commentary on an article by Pranit Kumaran, BS, et al.: " Stacked-Cone Constructs for Extensive Tibial and/or Femoral Bone Loss in Complex Primary and Revision TKA. A Multicenter Analysis of 84 Cases "</span><span class="opg">1943-1944</span></a></li>
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/42832586/" target="_blank" rel="noopener"><span dir="ltr">What's New in Osteoporosis and Fragility Fractures</span><span class="opg">1954-1960</span></a></li>
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/42771718/" target="_blank" rel="noopener"><span dir="ltr">From Fragmented Aid to Coordinated Orthopaedic Humanitarian Trauma Response: The Coordinated Orthopaedic Humanitarian Response Framework</span><span class="opg">1961-1964</span></a></li>
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/42566508/" target="_blank" rel="noopener"><span dir="ltr">Dorsiflex</span><span class="opg">1968-1969</span></a></li>
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/42441742/" target="_blank" rel="noopener"><span dir="ltr">Fix or Fuse: The Lisfranc Debate Persists: Commentary on an article by Wolfram Grun, MD, et al.: " A Randomized Controlled Trial of Primary Arthrodesis Versus Temporary Bridge Plating in Unstable Lisfranc Injuries. A Concise Follow-up, at 10 Years, of a Previous Report "</span><span class="opg">1937-1938</span></a></li>
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/42331361/" target="_blank" rel="noopener"><span dir="ltr">Measuring Pain and Function: Commentary on an article by Epaminondas Markos Valsamis, MB BChir, MA(Cantab), MRCS, PGCert, DPhil, et al.: " Minimal and Substantial Improvement Thresholds for Oxford Scores Following Primary Hip and Knee Replacement Based on Patient Satisfaction "</span><span class="opg">1939-1940</span></a></li>
+      <li><a class="orow" href="https://pubmed.ncbi.nlm.nih.gov/42318914/" target="_blank" rel="noopener"><span dir="ltr">Do Not Judge a Book by Its Cover: Commentary on an article by Johnathan R. Lex, MBChB, MASc, et al.: "The Effect of Bariatric Surgery on Complication Risk Following Total Hip Arthroplasty in Patients with Morbid Obesity"</span><span class="opg">1941-1942</span></a></li>
+  </ul>
+
+  <p class="jfoot"><span class="l ar">الملخصات مكتوبة بمواصفة SUMMARY_SPEC.md. لو الورقة مش مفتوحة، دوّر عليها بالـ DOI في بنك المعرفة.</span><span class="l en">Summaries follow SUMMARY_SPEC.md. If a paper is paywalled, look it up by DOI in the Egyptian Knowledge Bank.</span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=11"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "The Journal of Bone & Joint Surgery" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+</body>
+</html>
