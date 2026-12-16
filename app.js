@@ -167,7 +167,7 @@
     document.documentElement.lang = state.lang;
     document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
     document.body.setAttribute('data-lang', state.lang);
-    document.title = s.title + ' · ' + s.kicker.split('·')[0].trim();
+    document.title = s.title;
     document.getElementById('kicker').textContent = s.kicker;
     document.getElementById('title').textContent = s.title;
     document.getElementById('hint').textContent = s.hint;
