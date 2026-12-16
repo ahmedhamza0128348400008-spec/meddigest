@@ -1,4 +1,4 @@
-/* الديجست الطبي · v4
+/* الديجست الطبي · v5
    Deep night base, gold hairlines, one jewel accent per specialty.
    Display serif for headings, humanist sans for reading. */
 
@@ -307,6 +307,17 @@ body[data-lang="en"] .tip h2{font-weight:600}
 .tip p{margin:0 0 8px;font-size:14.5px;line-height:1.9;color:var(--text-2)}
 .tip p:last-child{margin-bottom:0}
 .tip-from{margin-top:11px;font-size:11.5px;color:var(--muted)}
+
+/* ---------- page views (عدّاد الزيارات) ---------- */
+.views{
+  margin:24px 0 12px;text-align:center;
+  font-size:11.5px;line-height:1.6;letter-spacing:.08em;
+  color:var(--muted);opacity:.6;
+  min-height:1.6em;            /* السطر محجوز قبل ما الرقم يوصل: مفيش أي تحرّك في التصميم */
+  font-variant-numeric:tabular-nums;
+}
+body[data-lang="ar"] .views{letter-spacing:0;font-size:12px}
+.views[data-ready="1"]{opacity:.7}
 
 @media (max-width:430px){
   .wrap{padding:16px 12px 4px}

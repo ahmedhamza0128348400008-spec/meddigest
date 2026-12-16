@@ -6,10 +6,10 @@
  *   - الملفات الثابتة (HTML و CSS و JS والأيقونات): الكاش الأول، عشان الصفحة تفتح على طول وبدون نت.
  *
  * لو غيّرت style.css أو app.js أو specialty.js أو أي HTML:
- *   زوّد CACHE_VERSION هنا، وزوّد ?v= في ملفات HTML (دلوقتي v=5).
+ *   زوّد CACHE_VERSION هنا، وزوّد ?v= في ملفات HTML (دلوقتي v=6).
  *   كده الكاش القديم بيتمسح والجديد بيتحمّل. ملفات الأيام مش محتاجة أي حاجة.
  */
-const CACHE_VERSION = 'v5';
+const CACHE_VERSION = 'v6';
 const CACHE = 'meddigest-' + CACHE_VERSION;
 const CACHE_PREFIX = 'meddigest-';
 
@@ -22,6 +22,7 @@ const SHELL = [
   'shared.js',
   'app.js',
   'specialty.js',
+  'counter.js',
   'manifest.json',
   'icon-192.png',
   'icon-512.png',
@@ -39,6 +40,9 @@ const SHELL = [
 ];
 
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
+
+/* عدّاد الزيارات: طلباته بتخرج للشبكة على طول، مش بتتحفظ في الكاش ومش بتتقري منه */
+const COUNTER_HOST = 'abacus.jasoncameron.dev';
 
 function canonical(url) {
   const u = new URL(url);
@@ -97,6 +101,9 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (req.method !== 'GET') return;
+
+  /* العدّاد: لا كاش ولا تدخّل — الطلب بيروح للخدمة زي ما هو */
+  if (url.hostname === COUNTER_HOST) return;
 
   if (isData(url)) {
     event.respondWith(networkFirst(req));
