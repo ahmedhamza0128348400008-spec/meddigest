@@ -3,46 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7f6f2">
+<meta name="theme-color" content="#070a0f">
 <title>الديجست الطبي</title>
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nJTIzZTA0NTJjJy8+PHBhdGggZD0nTTEzIDdoNnY2aDZ2NmgtNnY2aC02di02SDd2LTZoNnonIGZpbGw9J3doaXRlJy8+PC9zdmc+">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
-<body>
+<body data-lang="ar">
 <header class="top">
   <div class="top-in">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true">✚</span>
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
       <div class="brand-text">
         <p class="kicker" id="kicker">ديجست طبي · يومي</p>
         <h1 id="title">الديجست الطبي</h1>
       </div>
     </div>
-    <button class="lang-btn" id="langBtn" type="button" lang="en">English</button>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
   </div>
 </header>
 
 <main class="wrap" id="app">
-  <p class="hint" id="hint">اضغط على أي قسم تشوف الأيام اللي فيه.</p>
-  <div id="sections">
-    <div class="state-box" id="loading">جارٍ التحميل…</div>
+  <div class="spec-list" id="list">
+    <div class="state-box">جارٍ التحميل…</div>
   </div>
   <section class="tip" id="tip" hidden></section>
 </main>
 
-<footer class="foot">
-  <span id="footText">ديجست شخصي · مراجعة يومية</span>
-  <a href="https://ahmedhamza0128348400008-spec.github.io/toxguide/" target="_blank" rel="noopener">ToxGuide ↗</a>
-</footer>
 
 <noscript>
-  <div style="padding:24px;font:16px/1.8 Tahoma,Arial,sans-serif;text-align:center">
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
     الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
   </div>
 </noscript>
-<script src="app.js?v=3"></script>
+<script src="shared.js?v=4"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
