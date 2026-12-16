@@ -1,150 +1,320 @@
 {
   "date": "2026-12-16",
-  "heading": "جراحة القلب والعظام — النهاردة ١٦ ديسمبر",
-  "items": [
-    {
-      "n": 1,
-      "section": "القلب",
-      "title_en": "Single-port robotic mitral valve repair for flail P2",
-      "journal": "JACC: Case Reports · ١٦ نوفمبر ٢٠٢٦ (تعليق ١١ ديسمبر)",
-      "blocks": [
-        {
-          "label": "المشكلة",
-          "text": "الصمام الميترالي بين الأذين الشمال والبطين الشمال. لما الورقة بتاعة الصمام تتقطع (flail) والوتر اللي ماسكها ينقطع، الورقة بتتنطر جوه الأذين وقت الانقباض، والدم بيرجع من البطين للأذين (severe MR). P2 هو الجزء الأوسط من الورقة الخلفية، وهو أشهر مكان للـ flail."
+  "items": {
+    "cardiac": [
+      {
+        "title": {
+          "ar": "إصلاح الصمام الميترالي بالروبوت من بورت واحد في حالة flail P2",
+          "en": "Single-port robotic mitral valve repair for flail P2"
         },
-        {
-          "label": "العملية",
-          "text": "قصّوا الجزء المرتخي (triangular resection)، ثم قفلوا الصمام بحلقة (annuloplasty ring) بترجع شكل الحلقة اللي اتوسعت، فالورقتين بيتقابلوا تاني."
+        "meta": {
+          "ar": "JACC: Case Reports · ١٦ نوفمبر ٢٠٢٦ (تعليق ١١ ديسمبر)",
+          "en": "JACC: Case Reports · 16 November 2026 (comment 11 December)"
         },
-        {
-          "label": "Approach",
-          "text": "بورت واحد في الجنب الشمال، من غير ما يفتحوا الضلوع (no rib spreading)، والقلب واقف على الـ bypass."
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "الصمام الميترالي بين الأذين الشمال والبطين الشمال. لما الورقة بتاعة الصمام تتقطع (flail) والوتر اللي ماسكها ينقطع، الورقة بتتنطر جوه الأذين وقت الانقباض، والدم بيرجع من البطين للأذين (severe MR). P2 هو الجزء الأوسط من الورقة الخلفية، وهو أشهر مكان للـ flail.",
+              "en": "The mitral valve sits between the left atrium and the left ventricle. When a leaflet goes flail and its chordae rupture, the leaflet flips into the atrium during systole and blood runs back from the ventricle to the atrium (severe MR). P2 is the middle scallop of the posterior leaflet, the commonest site of flail."
+            }
+          },
+          {
+            "label": {
+              "ar": "العملية",
+              "en": "The repair"
+            },
+            "text": {
+              "ar": "قصّوا الجزء المرتخي (triangular resection)، ثم قفلوا الصمام بحلقة (annuloplasty ring) بترجع شكل الحلقة اللي اتوسعت، فالورقتين بيتقابلوا تاني.",
+              "en": "They resected the floppy segment (triangular resection), then stabilised the valve with an annuloplasty ring that brings the dilated annulus back to shape so the two leaflets meet again."
+            }
+          },
+          {
+            "label": {
+              "ar": "Approach",
+              "en": "Approach"
+            },
+            "text": {
+              "ar": "بورت واحد في الجنب الشمال، من غير ما يفتحوا الضلوع (no rib spreading)، والقلب واقف على الـ bypass.",
+              "en": "A single port in the left chest, no rib spreading, with the heart stopped on bypass."
+            }
+          },
+          {
+            "label": {
+              "ar": "الأرقام",
+              "en": "The numbers"
+            },
+            "text": {
+              "ar": "cross-clamp ٦٢ دقيقة، bypass ١٢٣ دقيقة، خرج يوم ٣، وبعد ٣٠ يوم مفيش MR متبقي.",
+              "en": "Cross-clamp 62 minutes, bypass 123 minutes, discharged on day 3, and no residual MR at 30 days."
+            }
+          }
+        ],
+        "why": {
+          "ar": "قبل كده الـ robotic mitral repair كان محتاج كذا بورت. دي أول مرة يتعمل إصلاح كامل من بورت واحد، ومعناها ألم أقل ونقاهة أسرع.",
+          "en": "Until now robotic mitral repair needed several ports. This is the first complete repair through a single port, which means less pain and faster recovery."
         },
-        {
-          "label": "الأرقام",
-          "text": "cross-clamp ٦٢ دقيقة، bypass ١٢٣ دقيقة، خرج يوم ٣، وبعد ٣٠ يوم مفيش MR متبقي."
+        "source": {
+          "label": {
+            "ar": "JACC: Case Reports",
+            "en": "JACC: Case Reports"
+          },
+          "url": "https://www.jacc.org/doi/10.1016/j.jaccas.2026.111218"
         }
-      ],
-      "why": "قبل كده الـ robotic mitral repair كان محتاج كذا بورت. دي أول مرة يتعمل إصلاح كامل من بورت واحد، ومعناها ألم أقل ونقاهة أسرع.",
-      "source": {
-        "label": "JACC: Case Reports",
-        "url": "https://www.jacc.org/doi/10.1016/j.jaccas.2026.111218"
-      }
-    },
-    {
-      "n": 2,
-      "section": "القلب",
-      "title_en": "Epicardial LAA exclusion clip — postmarket study",
-      "journal": "The Annals of Thoracic Surgery · ١٥ ديسمبر ٢٠٢٦",
-      "blocks": [
-        {
-          "label": "المشكلة",
-          "text": "في AF، زائدة الأذين الشمال (LAA) بتبقى مخزن للدم الراكد، ومنها بتبدأ معظم الجلطات اللي بتروح للمخ."
+      },
+      {
+        "title": {
+          "ar": "مشبك إغلاق زائدة الأذين الشمال من بره — دراسة ما بعد التسويق",
+          "en": "Epicardial LAA exclusion clip — postmarket study"
         },
-        {
-          "label": "الحل",
-          "text": "مشبك بيتحط على الزايدة من بره (epicardial) ويقفلها، فالدم مبيخشهاش خلاص، وده بديل أو إضافة للـ anticoagulation في ناس معينة."
+        "meta": {
+          "ar": "The Annals of Thoracic Surgery · ١٥ ديسمبر ٢٠٢٦",
+          "en": "The Annals of Thoracic Surgery · 15 December 2026"
         },
-        {
-          "label": "الدراسة",
-          "text": "١٩٨ مريض، ١٥٠ منهم اتحط لهم المشبك أثناء جراحة قلب تانية (٦١٪ CABG)."
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "في AF، زائدة الأذين الشمال (LAA) بتبقى مخزن للدم الراكد، ومنها بتبدأ معظم الجلطات اللي بتروح للمخ.",
+              "en": "In AF the left atrial appendage (LAA) becomes a reservoir of stagnant blood, and most clots that travel to the brain start there."
+            }
+          },
+          {
+            "label": {
+              "ar": "الحل",
+              "en": "The fix"
+            },
+            "text": {
+              "ar": "مشبك بيتحط على الزايدة من بره (epicardial) ويقفلها، فالدم مبيخشهاش خلاص، وده بديل أو إضافة للـ anticoagulation في ناس معينة.",
+              "en": "A clip is placed on the appendage from the outside (epicardial) and closes it, so blood can no longer enter it. It is an alternative or an add-on to anticoagulation in selected patients."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "١٩٨ مريض، ١٥٠ منهم اتحط لهم المشبك أثناء جراحة قلب تانية (٦١٪ CABG).",
+              "en": "198 patients; 150 had the clip placed during another cardiac operation (61% CABG)."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "صفر device-related serious cardiac events في أول ٣٠ يوم، والـ CT بعد ٣ شهور لقي exclusion كامل في ١٣٥ من ١٣٥. وفي ١٣ حالة (٩٪) المشبك اتشال واتحط تاني (recapture) ونجحوا كلهم.",
+              "en": "Zero device-related serious cardiac events in the first 30 days, and CT at 3 months showed complete exclusion in 135 of 135. In 13 cases (9%) the clip was recaptured and repositioned, and all of them succeeded."
+            }
+          }
+        ],
+        "why": {
+          "ar": "أقوى دليل لحد دلوقتي إن المشبك آمن لو اتحط في نفس الجلسة مع جراحة تانية، وإن الـ recapture مش كلام بروشور.",
+          "en": "The strongest evidence so far that the clip is safe when placed in the same sitting as another operation, and that recapture is not just brochure talk."
         },
-        {
-          "label": "النتايج",
-          "text": "صفر device-related serious cardiac events في أول ٣٠ يوم، والـ CT بعد ٣ شهور لقي exclusion كامل في ١٣٥ من ١٣٥. وفي ١٣ حالة (٩٪) المشبك اتشال واتحط تاني (recapture) ونجحوا كلهم."
+        "source": {
+          "label": {
+            "ar": "PubMed · Ann Thorac Surg",
+            "en": "PubMed · Ann Thorac Surg"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192790/"
         }
-      ],
-      "why": "أقوى دليل لحد دلوقتي إن المشبك آمن لو اتحط في نفس الجلسة مع جراحة تانية، وإن الـ recapture مش كلام بروشور.",
-      "source": {
-        "label": "PubMed · Ann Thorac Surg",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43192790/"
       }
-    },
-    {
-      "n": 3,
-      "section": "العظام",
-      "title_en": "Oral methylprednisolone taper after total knee arthroplasty",
-      "journal": "Journal of Arthroplasty · ١٤ ديسمبر ٢٠٢٦ · ١١٦ مريض",
-      "blocks": [
-        {
-          "label": "المشكلة",
-          "text": "بعد تغيير الركبة الألم والغثيان بيبقوا أعلى أول أسبوع، وده بيأخر الحركة والـ rehab."
+    ],
+    "ortho": [
+      {
+        "title": {
+          "ar": "كورتيزون بالفم بجرعة متناقصة بعد تغيير الركبة",
+          "en": "Oral methylprednisolone taper after total knee arthroplasty"
         },
-        {
-          "label": "اللي عملوه",
-          "text": "جرعة كورتيزون وريدية واحدة فايدتها بتخلص في أول يوم. هنا استخدموا كورس ٦ أيام كورتيزون بالفم (oral taper) بجرعة بتقل تدريجي."
+        "meta": {
+          "ar": "Journal of Arthroplasty · ١٤ ديسمبر ٢٠٢٦ · ١١٦ مريض",
+          "en": "Journal of Arthroplasty · 14 December 2026 · 116 patients"
         },
-        {
-          "label": "النتايج",
-          "text": "الألم ٤٣ مقابل ٥٧ على مقياس ١٠٠. المسكنات الأفيونية ١٧ مقابل ٢٦ MME. الغثيان أقل، ومدى ثني الركبة أحسن بـ١٤ درجة بين ٦ و١٠ أسابيع."
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "بعد تغيير الركبة الألم والغثيان بيبقوا أعلى أول أسبوع، وده بيأخر الحركة والـ rehab.",
+              "en": "After knee replacement, pain and nausea peak in the first week, which delays movement and rehab."
+            }
+          },
+          {
+            "label": {
+              "ar": "اللي عملوه",
+              "en": "What they did"
+            },
+            "text": {
+              "ar": "جرعة كورتيزون وريدية واحدة فايدتها بتخلص في أول يوم. هنا استخدموا كورس ٦ أيام كورتيزون بالفم (oral taper) بجرعة بتقل تدريجي.",
+              "en": "A single IV dose of steroid wears off within a day. Here they used a 6-day oral steroid course (a taper) with the dose stepping down."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "الألم ٤٣ مقابل ٥٧ على مقياس ١٠٠. المسكنات الأفيونية ١٧ مقابل ٢٦ MME. الغثيان أقل، ومدى ثني الركبة أحسن بـ١٤ درجة بين ٦ و١٠ أسابيع.",
+              "en": "Pain 43 versus 57 on a 100-point scale. Opioid use 17 versus 26 MME. Less nausea, and knee flexion 14 degrees better between 6 and 10 weeks."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "الـ trial single-blind (اللي بيعمل التقييم كان عارف مين خد إيه) والمرضى low-risk، فمش هنعممها على كل مريض.",
+              "en": "The trial was single-blind (the assessor knew who got what) and the patients were low-risk, so we would not generalise it to every patient."
+            }
+          }
+        ],
+        "why": {
+          "ar": "بيمدّ فايدة الستيرويد من يوم لأسبوع، بحاجة بسيطة ورخيصة.",
+          "en": "It stretches the steroid's benefit from a day to a week, with something simple and cheap."
         },
-        {
-          "label": "التحفظ",
-          "text": "الـ trial single-blind (اللي بيعمل التقييم كان عارف مين خد إيه) والمرضى low-risk، فمش هنعممها على كل مريض."
+        "source": {
+          "label": {
+            "ar": "PubMed · J Arthroplasty",
+            "en": "PubMed · J Arthroplasty"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186898/"
         }
-      ],
-      "why": "بيمدّ فايدة الستيرويد من يوم لأسبوع، بحاجة بسيطة ورخيصة.",
-      "source": {
-        "label": "PubMed · J Arthroplasty",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43186898/"
-      }
-    },
-    {
-      "n": 4,
-      "section": "العظام",
-      "title_en": "Outpatient versus inpatient total hip arthroplasty",
-      "journal": "Journal of Arthroplasty · ١٥ ديسمبر ٢٠٢٦ · ٣٢٧ مريض",
-      "blocks": [
-        {
-          "label": "المشكلة",
-          "text": "تغيير الورك بقى بيتعمل بمسار خروج في نفس اليوم (same-day discharge) في مراكز كتير، والسؤال هو التكلفة والنتيجة."
+      },
+      {
+        "title": {
+          "ar": "تغيير الورك بخروج في نفس اليوم مقابل الإقامة في المستشفى",
+          "en": "Outpatient versus inpatient total hip arthroplasty"
         },
-        {
-          "label": "الدراسة",
-          "text": "٣٢٧ مريض في RCT بين المسارين."
+        "meta": {
+          "ar": "Journal of Arthroplasty · ١٥ ديسمبر ٢٠٢٦ · ٣٢٧ مريض",
+          "en": "Journal of Arthroplasty · 15 December 2026 · 327 patients"
         },
-        {
-          "label": "النتايج",
-          "text": "outpatient أرخص بـ٧٧٤ دولار من ناحية الـ payer و١٨٨٢ من ناحية المجتمع. WOMAC (مقياس وظيفة المفصل والألم) زي أو أحسن شوية، والـ QALYs (سنوات عمر بجودة) مفيش فرق. يعني outpatient طلع dominant: أرخص ومش أسوأ."
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "تغيير الورك بقى بيتعمل بمسار خروج في نفس اليوم (same-day discharge) في مراكز كتير، والسؤال هو التكلفة والنتيجة.",
+              "en": "Hip replacement is increasingly done with same-day discharge at many centres, and the question is cost and outcome."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "٣٢٧ مريض في RCT بين المسارين.",
+              "en": "327 patients randomised between the two pathways."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "outpatient أرخص بـ٧٧٤ دولار من ناحية الـ payer و١٨٨٢ من ناحية المجتمع. WOMAC (مقياس وظيفة المفصل والألم) زي أو أحسن شوية، والـ QALYs (سنوات عمر بجودة) مفيش فرق. يعني outpatient طلع dominant: أرخص ومش أسوأ.",
+              "en": "Outpatient was $774 cheaper for the payer and $1,882 cheaper for society. WOMAC (joint function and pain score) was the same or slightly better, and QALYs (quality-adjusted life years) showed no difference. So outpatient came out dominant: cheaper and not worse."
+            }
+          }
+        ],
+        "why": {
+          "ar": "ده اللي بيدفع المراكز تنظم مسارات ERAS وخروج نفس اليوم.",
+          "en": "This is what pushes centres to build ERAS pathways and same-day discharge."
+        },
+        "source": {
+          "label": {
+            "ar": "PubMed · J Arthroplasty",
+            "en": "PubMed · J Arthroplasty"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192742/"
         }
-      ],
-      "why": "ده اللي بيدفع المراكز تنظم مسارات ERAS وخروج نفس اليوم.",
-      "source": {
-        "label": "PubMed · J Arthroplasty",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43192742/"
-      }
-    },
-    {
-      "n": 5,
-      "section": "العظام",
-      "title_en": "Lateral extra-articular procedure protects medial meniscus repair",
-      "journal": "KSSTA · ١٢ ديسمبر ٢٠٢٦ · ١٦١٣ حالة",
-      "blocks": [
-        {
-          "label": "المشكلة",
-          "text": "في ترميم الرباط الصليبي (ACL reconstruction)، الغضروف الداخلي (medial meniscus) بيتقطع كتير، ولما بيترمّم بيفشل في نسبة، خصوصًا في الركب اللي فيها دوران زيادة. LEAP هو إجراء بيتضاف بره المفصل (زي ALL reconstruction أو tenodesis) بيقلل الدوران الداخلي."
+      },
+      {
+        "title": {
+          "ar": "إجراء LEAP بيحمي ترميم الغضروف الداخلي",
+          "en": "Lateral extra-articular procedure protects medial meniscus repair"
         },
-        {
-          "label": "الدراسة",
-          "text": "١٦١٣ حالة ACL reconstruction، متابعة ١٠ سنين."
+        "meta": {
+          "ar": "KSSTA · ١٢ ديسمبر ٢٠٢٦ · ١٦١٣ حالة",
+          "en": "KSSTA · 12 December 2026 · 1,613 cases"
         },
-        {
-          "label": "النتايج",
-          "text": "نسبة إن المريض يحتاج استئصال جزء من الغضروف بعدين (secondary medial meniscectomy) كانت ٩.١٪ إجمالي. مع LEAP: ٧.٣٪ مقابل ١٣.٧٪ في تقنية suture-hook، و٦.٤٪ مقابل ١١.٢٪ في all-inside. وغياب الـ LEAP لوحده كان عامل خطر مضاعف (HR ٢.٠٦)."
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "في ترميم الرباط الصليبي (ACL reconstruction)، الغضروف الداخلي (medial meniscus) بيتقطع كتير، ولما بيترمّم بيفشل في نسبة، خصوصًا في الركب اللي فيها دوران زيادة. LEAP هو إجراء بيتضاف بره المفصل (زي ALL reconstruction أو tenodesis) بيقلل الدوران الداخلي.",
+              "en": "During ACL reconstruction the medial meniscus is often torn, and a repair fails in a proportion of knees, especially those with excess rotation. LEAP is an extra-articular add-on (such as ALL reconstruction or tenodesis) that reduces internal rotation."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "١٦١٣ حالة ACL reconstruction، متابعة ١٠ سنين.",
+              "en": "1,613 ACL reconstructions with 10-year follow-up."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "نسبة إن المريض يحتاج استئصال جزء من الغضروف بعدين (secondary medial meniscectomy) كانت ٩.١٪ إجمالي. مع LEAP: ٧.٣٪ مقابل ١٣.٧٪ في تقنية suture-hook، و٦.٤٪ مقابل ١١.٢٪ في all-inside. وغياب الـ LEAP لوحده كان عامل خطر مضاعف (HR ٢.٠٦).",
+              "en": "The rate of later partial meniscectomy was 9.1% overall. With LEAP: 7.3% versus 13.7% for the suture-hook technique, and 6.4% versus 11.2% for all-inside. Absence of LEAP alone was a doubled risk factor (HR 2.06)."
+            }
+          }
+        ],
+        "why": {
+          "ar": "الـ LEAP مش بس بيحسّن الثبات، كمان بيحمي ترميم الغضروف على المدى الطويل.",
+          "en": "LEAP does not only improve stability, it also protects the meniscus repair in the long run."
+        },
+        "source": {
+          "label": {
+            "ar": "PubMed · KSSTA",
+            "en": "PubMed · KSSTA"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179539/"
         }
-      ],
-      "why": "الـ LEAP مش بس بيحسّن الثبات، كمان بيحمي ترميم الغضروف على المدى الطويل.",
-      "source": {
-        "label": "PubMed · KSSTA",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43179539/"
       }
-    }
-  ],
+    ]
+  },
   "tip": {
-    "title": "نصيحة اليوم · PPH: humility",
+    "title": {
+      "ar": "نصيحة اليوم · PPH: humility",
+      "en": "Today's tip · PPH: humility"
+    },
     "paragraphs": [
-      "في الجولة بكرة، اسأل سؤال واحد «ليه؟» على قرار مش فاهمه، واكتب الإجابة في نوتة واحدة على تليفونك. لو محدش رد، اكتب «محدش رد» وابحث عنها بالليل.",
-      "سؤال واحد في اليوم مش أكتر. الفكرة إنك تعرف حدود اللي فاهمه بدل ما تعدّي عليه، ودي humility."
+      {
+        "ar": "في الجولة بكرة، اسأل سؤال واحد «ليه؟» على قرار مش فاهمه، واكتب الإجابة في نوتة واحدة على تليفونك. لو محدش رد، اكتب «محدش رد» وابحث عنها بالليل.",
+        "en": "On tomorrow's round, ask one \"why?\" about a decision you don't understand, and write the answer in one note on your phone. If nobody answers, write \"nobody answered\" and look it up at night."
+      },
+      {
+        "ar": "سؤال واحد في اليوم مش أكتر. الفكرة إنك تعرف حدود اللي فاهمه بدل ما تعدّي عليه، ودي humility.",
+        "en": "One question a day, no more. The point is to know the edge of what you understand instead of walking past it. That is humility."
+      }
     ]
   }
 }
