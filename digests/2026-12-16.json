@@ -689,6 +689,71 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43185215/"
         }
       }
+    ],
+    "psychiatry": [
+      {
+        "title": {
+          "ar": "عدوى الأم والالتهاب أثناء الحمل مش مرتبطين بسمات التوحد في كوهورت كبير",
+          "en": "Maternal infection and inflammation in pregnancy are not linked to autistic traits in a large cohort"
+        },
+        "meta": {
+          "ar": "Molecular Psychiatry · ١١ ديسمبر ٢٠٢٦",
+          "en": "Molecular Psychiatry · 11 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "السؤال",
+              "en": "The question"
+            },
+            "text": {
+              "ar": "فيه فرضية قديمة إن الـ maternal immune activation أثناء الحمل هي الطريق اللي بيربط العدوى أو الالتهاب بمرض التوحد. الدراسات الحيوانية دعمتها، لكن دراسات السكان كانت متضاربة.",
+              "en": "An old hypothesis holds that maternal immune activation in pregnancy is the pathway linking infection or inflammation to autism. Animal work supported it, but population studies disagreed."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "كوهورت Generation R في هولندا: ٥٠٧٥ زوج أم وطفل. قاسوا خمس حاجات للالتهاب: cytokines في سيرم الأم، CRP، حمى self-reported في الحمل، polygenic score للـ CRP، و methylation profile score للـ CRP في دم الحبل السري. سمات التوحد اتقاست بـ Social Responsiveness Scale عند ٦ و١٣ سنة.",
+              "en": "The Generation R cohort in the Netherlands: 5,075 mother-child pairs. They measured five inflammatory exposures: maternal serum cytokines, CRP, self-reported fever in pregnancy, a maternal polygenic score for CRP, and a CRP methylation profile score in cord blood. Autistic traits were measured with the Social Responsiveness Scale at ages 6 and 13."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "مفيش ارتباط بحجم معنى بين أي من المقاييس الخمسة وسمات التوحد، لا كـ continuous measure ولا فوق الـ clinical threshold. ومفيش interaction بين الالتهاب والـ polygenic score للتوحد عند الطفل.",
+              "en": "No meaningful association between any of the five exposures and autistic traits, neither as a continuous measure nor above the clinical threshold. No interaction between inflammation and the child's polygenic score for autism either."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "المقاس هو التغيرات المناعية الـ subclinical، يعني مش عدوى شديدة أو التهاب مستشفى. والـ outcome هو autistic traits مقاسة بمقياس، مش تشخيص autism. فالدراسة مش بتنفي الارتباط في الحالات الشديدة.",
+              "en": "What was measured is subclinical immune variation, not severe infection or hospital-level inflammation. And the outcome is autistic traits on a scale, not a diagnosis of autism. So the study does not rule out an association in severe cases."
+            }
+          }
+        ],
+        "why": {
+          "ar": "ده بيهدّي قلق بيتقال للأمهات كتير: العدوى العادية والالتهاب الخفيف في الحمل مش طريق رئيسي للتوحد. بس خد بالك من الحدود: الدراسة عن التغيرات الخفيفة، ومش عن عدوى شديدة أو التهاب مستشفى.",
+          "en": "It quiets a worry pregnant women hear often: ordinary infection and mild inflammation in pregnancy are not a major pathway to autism. Mind the boundary though: this is about mild variation, not severe infection or hospital-level inflammation."
+        },
+        "source": {
+          "label": {
+            "ar": "Molecular Psychiatry",
+            "en": "Molecular Psychiatry"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173216/"
+        }
+      }
     ]
   },
   "tip": {
