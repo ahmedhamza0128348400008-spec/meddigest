@@ -208,6 +208,20 @@ window.MD = (function () {
     return url + (url.indexOf('?') === -1 ? '?' : '&') + 'v=' + Date.now();
   }
 
+  /* ---------- PWA: register the service worker (one place for every page) ---------- */
+  function registerSW() {
+    if (!('serviceWorker' in navigator)) return;
+    var mf = document.querySelector('link[rel="manifest"]');
+    if (!mf) return;
+    var swUrl;
+    try { swUrl = new URL('sw.js', mf.href).href; } catch (e) { return; }
+    navigator.serviceWorker.register(swUrl).catch(function () {
+      /* no service worker (old browser, or opened from a file): the site still works online */
+    });
+  }
+  if (document.readyState === 'complete') registerSW();
+  else window.addEventListener('load', registerSW);
+
   return {
     t: t, lang: lang, setLang: setLang, readStoredLang: readStoredLang, langQuery: langQuery,
     el: el, svg: svg, pick: pick, num: num, fmt: fmt,
