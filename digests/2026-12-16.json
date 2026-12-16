@@ -299,6 +299,396 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43179539/"
         }
       }
+    ],
+    "neurosurgery": [
+      {
+        "title": {
+          "ar": "دخول البطين أثناء استئصال الـ glioblastoma: ميتا-أناليسس",
+          "en": "Ventricular entry during glioblastoma resection: systematic review and meta-analysis"
+        },
+        "meta": {
+          "ar": "World Neurosurgery · ١١ ديسمبر ٢٠٢٦",
+          "en": "World Neurosurgery · 11 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "الـ glioblastoma كتير بيبقى لازق في جدار البطين الجانبي، وعشان توصل لـ gross total resection ممكن تضطر تدخل جوّه البطين (ventricular entry). السؤال القديم: الدخول ده بيقصّر العمر أو بيزوّد المضاعفات؟",
+              "en": "Glioblastoma often abuts the lateral ventricular wall, and achieving gross total resection can require entering the ventricle. The long-standing question: does ventricular entry shorten survival or add complications?"
+            }
+          },
+          {
+            "label": {
+              "ar": "اللي عملوه",
+              "en": "What they did"
+            },
+            "text": {
+              "ar": "مراجعة systematic بمعايير PRISMA وميتا-أناليسس: ١٨ دراسة غير عشوائية، ٤٥١٣ مريض، ٢١٦٠ منهم فيهم ventricular entry. تقييم الجودة بـ ROBINS-I ومستوى الدليل بـ GRADE.",
+              "en": "PRISMA systematic review and meta-analysis: 18 non-randomised studies, 4,513 patients, 2,160 with ventricular entry. Risk of bias by ROBINS-I, certainty by GRADE."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "مفيش فرق معنوي في الـ overall survival (HR ١.١٦، ٩٥٪ CI ٠.٨٩–١.٥٢) ولا الـ progression-free survival (HR ١.١٣، ٠.٩٢–١.٣٨)، بس الـ heterogeneity عالية. اللي زاد فعلاً: hydrocephalus ٦.٨٪ مقابل ١.٣٪ (RR ٥.٧٢)، والـ shunt (RR ٣.٥٨)، والـ leptomeningeal dissemination (RR ٢.٠٠).",
+              "en": "No significant difference in overall survival (HR 1.16, 95% CI 0.89-1.52) or progression-free survival (HR 1.13, 0.92-1.38), with substantial heterogeneity. What did rise: hydrocephalus 6.8% vs 1.3% (RR 5.72), shunt requirement (RR 3.58), and leptomeningeal dissemination (RR 2.00)."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "كل الدراسات غير عشوائية، ومستوى الدليل low إلى very low. الـ hydrocephalus هو الوحيد اللي فضل معنوي في كل تحليلات الحساسية، والـ leptomeningeal dissemination كان معتمد على أكبر دراسة واحدة.",
+              "en": "All studies were non-randomised, with low to very low certainty. Only hydrocephalus stayed significant in every leave-one-out analysis; leptomeningeal dissemination depended on the largest cohort alone."
+            }
+          }
+        ],
+        "why": {
+          "ar": "يعني الدخول للبطين مش كارثة أونكولوجية بالضرورة، لكن تكلفته إنه بيضاعف الـ hydrocephalus والـ shunt. القرار يفضل جراحي بحت، ومحتاج دراسة prospective تحسم موضوع الـ survival.",
+          "en": "So ventricular entry is not an oncological disaster, but it roughly quintuples hydrocephalus and triples shunt need. The decision stays surgical, and a prospective study is what would settle survival."
+        },
+        "source": {
+          "label": {
+            "ar": "World Neurosurgery",
+            "en": "World Neurosurgery"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172625/"
+        }
+      }
+    ],
+    "general-surgery": [
+      {
+        "title": {
+          "ar": "برنامج coaching للجراحين — RCT على نتايج المرضى",
+          "en": "Individualised coaching programme for surgeons — cluster-randomised trial"
+        },
+        "meta": {
+          "ar": "Annals of Surgery · ١٤ ديسمبر ٢٠٢٦",
+          "en": "Annals of Surgery · 14 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "السؤال",
+              "en": "The question"
+            },
+            "text": {
+              "ar": "الـ coaching الفردي والـ performance feedback بقوا منتشرين في الجراحة، بس حد فيهم بيعمل فرق في نتايج المرضى فعلاً؟",
+              "en": "Individual coaching and structured performance feedback are spreading through surgery, but do they actually change patient outcomes?"
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "٤٢ جراح من ١٤ قسم جراحة في فرنسا، matched-pair cluster-randomised. البرنامج: جلسات coaching مع coaches محترفين + feedback على مؤشرات النتايج + habit modules للـ stress والنوم والنشاط البدني. قارنوا ٢٠٧٩١ عملية قبل التنفيذ وبعده.",
+              "en": "42 attending surgeons from 14 surgical departments in France, in matched-pair clusters. The programme: coaching sessions with professional coaches, feedback on outcome indicators, and habit modules for stress, sleep and physical activity. They compared 20,791 procedures before and after implementation."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "الـ major adverse events كانت ١٦.٦٪ إجمالي، وقلّت ٣.٢ نقطة مئوية في المجموعتين مع بعض (P<٠.٠٠١). مفيش فرق بين المجموعتين (RR ١.٠٠، ٠.٩٣–١.٠٦)، ولا حتى عند الجراحين الملتزمين بالبرنامج (٠.٩٦، ٠.٨١–١.١٣). اللي اختلف: جراحين الـ coaching كانوا أكتر إثارة لـ improvement signals على الـ control charts (١.٣٢، ١.٢٧–١.٣٨).",
+              "en": "Major adverse events were 16.6% overall and fell 3.2 percentage points in both arms (P<0.001). No between-arm difference (RR 1.00, 0.93-1.06), not even among high-adherence surgeons (0.96, 0.81-1.13). What did differ: coached surgeons triggered more improvement signals on control charts (1.32, 1.27-1.38)."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "المجموعتين اتحسنوا، يعني فيه secular trend أو إن الـ feedback لوحده كان كفاية — والتجربة مش قادرة تفصل الـ coaching عن الـ feedback اللي الكل أخده.",
+              "en": "Both arms improved, so there is a secular trend, or the feedback everyone received was enough on its own; the trial cannot separate coaching from that shared feedback."
+            }
+          }
+        ],
+        "why": {
+          "ar": "الدرس مش إن الـ coaching فاشل، الدرس إن الجراح اللي بيشوف أرقامه بانتظام بيتحسن — والـ coaching الغالي مبيضيفش على ده. ده أرخص حاجة تعملها لنفسك من دلوقتي.",
+          "en": "The lesson is not that coaching fails. It is that a surgeon who sees his own numbers regularly improves, and expensive coaching adds nothing on top. That is the cheapest thing you can start doing for yourself now."
+        },
+        "source": {
+          "label": {
+            "ar": "Annals of Surgery",
+            "en": "Annals of Surgery"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43182019/"
+        }
+      }
+    ],
+    "internal-medicine": [
+      {
+        "title": {
+          "ar": "PEITHO-3: جرعة مخفّضة من الـ alteplase في الـ intermediate-risk PE",
+          "en": "PEITHO-3: reduced-dose alteplase for intermediate-risk pulmonary embolism"
+        },
+        "meta": {
+          "ar": "The Lancet · ١٤ ديسمبر ٢٠٢٦",
+          "en": "The Lancet · 14 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "في الـ intermediate-risk PE (RV:LV ratio >١ بالتخنيط أو الإيكو + troponin عالي + معيار شدة سريري) فايدة الـ thrombolysis كانت مثار جدل: ممكن تنقذ، وممكن تنزّف.",
+              "en": "In intermediate-risk PE (RV:LV ratio >1 on CT or echo plus elevated troponin plus a clinical severity criterion) the benefit of thrombolysis has been contested: it may rescue, and it may bleed."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "تجربة مزدوجة التعمية في ٥٨ مستشفى بـ ١٠ دول، ٨٠٠ مريض. جرعة مخفّضة alteplase (٠.٦ mg/kg بحد أقصى ٥٠ mg في ١٥ دقيقة) مقابل placebo، والاتنين على anticoagulation علاجي. الـ primary: وفاة أو haemodynamic decompensation أو recurrence خلال ٣٠ يوم.",
+              "en": "Double-blind trial in 58 hospitals across 10 countries, 800 patients. Reduced-dose alteplase (0.6 mg/kg, max 50 mg, over 15 minutes) versus placebo, both on therapeutic anticoagulation. Primary outcome: death, haemodynamic decompensation, or recurrent PE within 30 days."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "الـ primary outcome: ٤٪ مقابل ٥٪ (absolute risk difference -١.٥ نقطة، OR ٠.٦٩، ٩٥٪ CI ٠.٣٤–١.٣٨، p=٠.٢٩) — يعني مش أفضل. النزيف الكبير: ٢٪ مقابل ٠٪ (٦ من ٣٩٥ مقابل ٠ من ٤٠٠، OR ١٣.٣٩)، ومفيش نزيف قاتل.",
+              "en": "Primary outcome: 4% versus 5% (absolute risk difference -1.5 percentage points, OR 0.69, 95% CI 0.34-1.38, p=0.29), so not superior. Major bleeding: 2% versus 0% (6 of 395 versus 0 of 400, OR 13.39); no fatal bleeding."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "عدد الأحداث في المجموعتين كان أقل من المتوقع، فالتجربة underpowered والـ CI واسع. يعني مفيش إثبات فايدة، ومش إثبات ضرر مؤكد.",
+              "en": "Events in both arms came in lower than expected, so the trial is underpowered and the confidence interval wide. That means no demonstrated benefit, not a proven harm."
+            }
+          }
+        ],
+        "why": {
+          "ar": "بيبرد حماس الـ thrombolysis في الـ intermediate-risk PE: مش بس مكسبه مش باين، كمان بينزف. الـ high-risk واللي بيتدهور لسه لهم حكاية تانية.",
+          "en": "It cools enthusiasm for thrombolysis in intermediate-risk PE: the gain is not visible and the bleeding is. High-risk PE and patients who deteriorate are a different story."
+        },
+        "source": {
+          "label": {
+            "ar": "The Lancet",
+            "en": "The Lancet"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186684/"
+        }
+      }
+    ],
+    "pediatrics": [
+      {
+        "title": {
+          "ar": "عدوى بعد التطعيم في الرضّع ٤٢–٩٠ يوم: ميتا-أناليسس",
+          "en": "Infections after recent immunisation in 42- to 90-day-old infants: meta-analysis"
+        },
+        "meta": {
+          "ar": "Pediatrics · ١٤ ديسمبر ٢٠٢٦",
+          "en": "Pediatrics · 14 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "السؤال",
+              "en": "The question"
+            },
+            "text": {
+              "ar": "رضيع ٤٢–٩٠ يوم عنده حمى واتطعم قريب — احتمال الـ invasive bacterial infection (IBI) والـ UTI قد إيه؟ ده سؤال بيتكرر كل شيفت في الطوارئ.",
+              "en": "A 42- to 90-day-old with fever who was immunised recently: what is the chance of an invasive bacterial infection (IBI) or a UTI? This question comes up every shift in the emergency department."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "مراجعة systematic وميتا-أناليسس: ٣٠ دراسة، ٦٩١٧ رضيع، ١٠٦٧ منهم متطعمين خلال ٧٢ ساعة.",
+              "en": "Systematic review and meta-analysis: 30 studies, 6,917 infants, 1,067 of them immunised within 72 hours."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "خلال ٧٢ ساعة: IBI ٠.٠٧٪ في المتطعمين مقابل ١.٤٣٪ في غيرهم. الـ UTI: ٣.١٨٪ مقابل ٩.٧٦٪. لكن الـ UTI بتختلف بالوقت: ٢.٤١٪ لو الحمى في أول ٢٤ ساعة، وترتفع ١٠.٠٩٪ لو الحمى بين ٢٤ و٧٢ ساعة. مفيش حالة meningitis بكتيري في المتطعمين.",
+              "en": "Within 72 hours: IBI 0.07% in recently immunised infants versus 1.43% in others. UTI: 3.18% versus 9.76%. UTI varied with timing: 2.41% for fever within 24 hours, rising to 10.09% at 24-72 hours. No bacterial meningitis in the recently immunised group."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "دراسات مشاهدة، وكثير منها مكانش بيسجل التطعيم، والـ ascertainment bias بيخلي الأرقام غالبًا مبالغ فيها. والـ CI حول الـ IBI واسع جدًا (٠–٦.٨١٪).",
+              "en": "Observational studies, many of which did not record immunisation status, and ascertainment bias probably inflates these prevalences. The IBI confidence interval is very wide (0-6.81%)."
+            }
+          }
+        ],
+        "why": {
+          "ar": "يعني الحمى في أول ٢٤ ساعة بعد التطعيم احتمال العدوى البكتيرية فيها قليل، لكن بعد ٢٤–٧٢ ساعة بترجع تقرب من الرضيع غير المتطعم — فمتطمنش نفسك لمجرد إنه متطعم.",
+          "en": "Fever within 24 hours of vaccination carries a low bacterial risk, but by 24-72 hours it is close to the unimmunised infant, so recent vaccination alone should not reassure you."
+        },
+        "source": {
+          "label": {
+            "ar": "Pediatrics",
+            "en": "Pediatrics"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43181383/"
+        }
+      }
+    ],
+    "obgyn": [
+      {
+        "title": {
+          "ar": "Manchester مقابل sacrospinous hysteropexy لتدلي الرحم — ٥ سنين",
+          "en": "Manchester procedure versus sacrospinous hysteropexy for uterine descent: five-year follow-up"
+        },
+        "meta": {
+          "ar": "American Journal of Obstetrics and Gynecology · ١٤ ديسمبر ٢٠٢٦",
+          "en": "American Journal of Obstetrics and Gynecology · 14 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "في تدلي الرحم اللي مش خارج من الـ hymen، فيه عمليتين بيحفظوا الرحم: Manchester procedure و sacrospinous hysteropexy. المقارنة طويلة المدى كانت ناقصة، والرجوع بعد سنين هو اللي بيفرق.",
+              "en": "For uterine descent that does not protrude beyond the hymen there are two uterus-preserving operations: the Manchester procedure and sacrospinous hysteropexy. Long-term comparison was missing, and recurrence after years is what matters."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "متابعة ٥ سنين ممتدة لتجربة عشوائية متعددة المراكز في ٢٢ مستشفى بهولندا: ٢٧٧ من ٤٣٤ ست اللي اتطوعوا في الأصل. الـ primary composite: مفيش prolapse خارج الـ hymen في أي compartment، ومفيش أعراض bulge مزعجة، ومفيش إعادة علاج.",
+              "en": "Five-year extended follow-up of a multicentre randomised trial in 22 Dutch hospitals: 277 of the original 434 women. Primary composite: no prolapse beyond the hymen in any compartment, no bothersome bulge symptoms, no retreatment."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "النجاح: ٦٩.٣٪ مع sacrospinous hysteropexy مقابل ٨٠.٠٪ مع Manchester، فرق -١١.٥٪ (٩٥٪ CI -٢١.٥ إلى -١.١).",
+              "en": "Success: 69.3% with sacrospinous hysteropexy versus 80.0% with the Manchester procedure, a difference of -11.5% (95% CI -21.5 to -1.1)."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "٦٤٪ بس من العينة الأصلية كملت ٥ سنين، والنتيجة composite مش outcome واحد، فالتفسير لكل عنصر لوحده محدود.",
+              "en": "Only 64% of the original sample completed five years, and the outcome is a composite rather than a single endpoint, which limits reading any one component."
+            }
+          }
+        ],
+        "why": {
+          "ar": "النتيجة ثابتة من سنتين لخمس سنين: الـ Manchester أفضل في الحفاظ على الرحم. فالاختيار بين العمليتين مش ذوق جراحي، الأرقام بتحكمه.",
+          "en": "The result holds from two years to five: the Manchester procedure does better at preserving the uterus. Choosing between them is not a matter of surgical taste; the numbers decide it."
+        },
+        "source": {
+          "label": {
+            "ar": "American Journal of Obstetrics and Gynecology",
+            "en": "American Journal of Obstetrics and Gynecology"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186786/"
+        }
+      }
+    ],
+    "urology": [
+      {
+        "title": {
+          "ar": "سلالة Tokyo من الـ BCG مقابل TICE في الـ NMIBC — تجربة عشوائية",
+          "en": "Tokyo-strain BCG versus TICE BCG in high-grade NMIBC — randomised trial"
+        },
+        "meta": {
+          "ar": "JAMA · ١٤ ديسمبر ٢٠٢٦",
+          "en": "JAMA · 14 December 2026"
+        },
+        "blocks": [
+          {
+            "label": {
+              "ar": "المشكلة",
+              "en": "The problem"
+            },
+            "text": {
+              "ar": "الـ TICE (BCG live) هو الستاندرد في high-grade non-muscle-invasive bladder cancer، ونقص الدوا خلى المراكز تدور على سلالات بديلة. وفيه فكرة قديمة إن priming بالـ BCG intradermal بيقوّي مفعول اللي بيتحط في المثانة.",
+              "en": "TICE (BCG live) is the standard intravesical treatment for high-grade non-muscle-invasive bladder cancer, and drug shortages pushed centres toward alternative strains. There was also an old idea that intradermal BCG priming boosts the intravesical effect."
+            }
+          },
+          {
+            "label": {
+              "ar": "الدراسة",
+              "en": "The study"
+            },
+            "text": {
+              "ar": "تجربة phase 3 مفتوحة في ٧٠ موقع بأمريكا، ١٠٠٠ مريض BCG-naive، median follow-up ٤.٦ سنة. ثلاث مجموعات: Tokyo strain، وTokyo + intradermal priming، وTICE.",
+              "en": "Open-label phase 3 trial at 70 US sites, 1,000 BCG-naive patients, median follow-up 4.6 years. Three arms: Tokyo strain, Tokyo plus intradermal priming, and TICE."
+            }
+          },
+          {
+            "label": {
+              "ar": "النتايج",
+              "en": "The results"
+            },
+            "text": {
+              "ar": "الرجوع أو الوفاة: ٣٢٪ Tokyo، ٣٣٪ priming، ٣٩٪ TICE. يعني Tokyo noninferior لـ TICE (HR ٠.٨٢، ٩٥.٨٪ CI ٠.٦٣–١.٠٨)، والـ priming مالوش أي فايدة (HR ١.٠٠، ٠.٧٦–١.٣٣). في المقابل الـ grade ٣–٤ adverse events أعلى مع Tokyo: ١٠.٨٪ مقابل ٦.٤٪.",
+              "en": "Recurrence or death: 32% with Tokyo, 33% with priming, 39% with TICE. Tokyo was noninferior to TICE (HR 0.82, 95.8% CI 0.63-1.08), and priming added nothing (HR 1.00, 0.76-1.33). Grade 3-4 adverse events were higher with Tokyo: 10.8% versus 6.4%."
+            }
+          },
+          {
+            "label": {
+              "ar": "التحفظ",
+              "en": "The caveat"
+            },
+            "text": {
+              "ar": "التجربة مفتوحة (open-label)، والـ CI واسع نسبيًا، والأعراض الجانبية الأعلى مع Tokyo معناها إن المتابعة مش رفاهية.",
+              "en": "The trial was open-label, the confidence interval is relatively wide, and the higher toxicity with Tokyo means closer monitoring is not optional."
+            }
+          }
+        ],
+        "why": {
+          "ar": "ده بيحل مشكلة نقص الدوا بشكل عملي: سلالة تانية بنفس الفعالية تقريبًا، فالتوريد يبقى أوسع. بس مش ببلاش — أعراض جانبية أعلى شوية، وده اللي بيتقال للمريض قبل ما تبدأ.",
+          "en": "It answers the shortage practically: a second strain with roughly the same efficacy, which widens supply. It is not free, though, with somewhat more toxicity, and that is what the patient is told before starting."
+        },
+        "source": {
+          "label": {
+            "ar": "JAMA",
+            "en": "JAMA"
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43185215/"
+        }
+      }
     ]
   },
   "tip": {
