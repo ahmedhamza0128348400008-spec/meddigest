@@ -117,8 +117,8 @@ apple-touch-icon.png       أيقونة الآيفون (180×180)
 
 `style.css` أو `app.js` أو `specialty.js` أو أي HTML: لازم تزوّد رقمين مع بعض:
 
-1. `?v=6` في ملفات HTML → `?v=7`.
-2. `CACHE_VERSION = 'v6'` في `sw.js` → `'v7'`.
+1. `?v=7` في ملفات HTML → `?v=8`.
+2. `CACHE_VERSION = 'v7'` في `sw.js` → `'v8'`.
 
 كده الكاش القديم بيتمسح والجديد بيتحمّل. ملفات الأيام (`digests/*.json`) مش محتاجة أي حاجة من ده.
 
