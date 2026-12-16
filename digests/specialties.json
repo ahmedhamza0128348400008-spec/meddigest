@@ -1,0 +1,76 @@
+{
+  "specialties": [
+    {
+      "id": "cardiac",
+      "name": {
+        "ar": "جراحة القلب",
+        "en": "Cardiac surgery"
+      },
+      "accent": "#e0452c",
+      "icon": "❤️"
+    },
+    {
+      "id": "ortho",
+      "name": {
+        "ar": "العظام",
+        "en": "Orthopaedics"
+      },
+      "accent": "#0f8a7a",
+      "icon": "🦴"
+    },
+    {
+      "id": "neurosurgery",
+      "name": {
+        "ar": "جراحة المخ والأعصاب",
+        "en": "Neurosurgery"
+      },
+      "accent": "#5b46d6",
+      "icon": "🧠"
+    },
+    {
+      "id": "general-surgery",
+      "name": {
+        "ar": "الجراحة العامة",
+        "en": "General surgery"
+      },
+      "accent": "#b83280",
+      "icon": "✂️"
+    },
+    {
+      "id": "internal-medicine",
+      "name": {
+        "ar": "الباطنة",
+        "en": "Internal medicine"
+      },
+      "accent": "#1f6fb2",
+      "icon": "🩺"
+    },
+    {
+      "id": "pediatrics",
+      "name": {
+        "ar": "الأطفال",
+        "en": "Paediatrics"
+      },
+      "accent": "#c2740a",
+      "icon": "👶"
+    },
+    {
+      "id": "obgyn",
+      "name": {
+        "ar": "النساء والتوليد",
+        "en": "Obstetrics & gynaecology"
+      },
+      "accent": "#c2185b",
+      "icon": "🤰"
+    },
+    {
+      "id": "urology",
+      "name": {
+        "ar": "الجراحة البولية",
+        "en": "Urology"
+      },
+      "accent": "#4d7c0f",
+      "icon": "💧"
+    }
+  ]
+}
