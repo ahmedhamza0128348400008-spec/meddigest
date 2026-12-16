@@ -6,7 +6,7 @@
         "ar": "جراحة القلب",
         "en": "Cardiac surgery"
       },
-      "accent": "#e0452c",
+      "accent": "#c05a6d",
       "icon": "❤️"
     },
     {
@@ -15,7 +15,7 @@
         "ar": "العظام",
         "en": "Orthopaedics"
       },
-      "accent": "#0f8a7a",
+      "accent": "#3f9a80",
       "icon": "🦴"
     },
     {
@@ -24,7 +24,7 @@
         "ar": "جراحة المخ والأعصاب",
         "en": "Neurosurgery"
       },
-      "accent": "#5b46d6",
+      "accent": "#7d6ac9",
       "icon": "🧠"
     },
     {
@@ -33,7 +33,7 @@
         "ar": "الجراحة العامة",
         "en": "General surgery"
       },
-      "accent": "#b83280",
+      "accent": "#b87a52",
       "icon": "✂️"
     },
     {
@@ -42,7 +42,7 @@
         "ar": "الباطنة",
         "en": "Internal medicine"
       },
-      "accent": "#1f6fb2",
+      "accent": "#5f8ac4",
       "icon": "🩺"
     },
     {
@@ -51,7 +51,7 @@
         "ar": "الأطفال",
         "en": "Paediatrics"
       },
-      "accent": "#c2740a",
+      "accent": "#c9a04f",
       "icon": "👶"
     },
     {
@@ -60,7 +60,7 @@
         "ar": "النساء والتوليد",
         "en": "Obstetrics & gynaecology"
       },
-      "accent": "#c2185b",
+      "accent": "#b76c95",
       "icon": "🤰"
     },
     {
@@ -69,7 +69,7 @@
         "ar": "الجراحة البولية",
         "en": "Urology"
       },
-      "accent": "#4d7c0f",
+      "accent": "#4f9dae",
       "icon": "💧"
     }
   ]
