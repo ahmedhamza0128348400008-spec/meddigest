@@ -141,7 +141,8 @@ body[dir="rtl"] .sp-head, html[dir="rtl"] .sp-head{padding:15px 14px 15px 16px}
   transition:grid-template-rows .34s cubic-bezier(.22,.61,.36,1);
 }
 .sp.is-open .sp-body{grid-template-rows:1fr}
-.sp-inner{overflow:hidden}
+.sp-inner{overflow:hidden;visibility:hidden;transition:visibility 0s linear .34s}
+.sp.is-open .sp-inner{visibility:visible;transition-delay:0s}
 .sp-pad{padding:0 16px 16px}
 
 /* ---------- date cards ---------- */
@@ -174,7 +175,8 @@ body[dir="rtl"] .sp-head, html[dir="rtl"] .sp-head{padding:15px 14px 15px 16px}
   transition:grid-template-rows .34s cubic-bezier(.22,.61,.36,1);
 }
 .day-panel.is-open{grid-template-rows:1fr}
-.day-inner{overflow:hidden}
+.day-inner{overflow:hidden;visibility:hidden;transition:visibility 0s linear .34s}
+.day-panel.is-open .day-inner{visibility:visible;transition-delay:0s}
 .day-pad{padding-top:14px}
 .day-head{
   display:flex;align-items:center;gap:8px;flex-wrap:wrap;
