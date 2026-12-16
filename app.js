@@ -112,7 +112,6 @@
         lastSection = item.section;
       }
       var card = el('article', 'tox-item');
-      if (item.section) card.appendChild(el('span', 'tox-sec', item.section));
       var t = el('h3', null, item.title_en || '');
       card.appendChild(t);
       if (item.journal) card.appendChild(el('p', 'tox-journal', item.journal));
