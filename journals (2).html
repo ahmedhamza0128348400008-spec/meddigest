@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>الجورنالز · الديجست الطبي</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=11">
+<style>
+/* قسم الجورنالز: نفس لغة التصميم، من غير أي تغيير في style.css */
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:0 0 16px}
+.jhero::before{
+  content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);
+  opacity:.55;
+}
+.jhero-icon{
+  position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30);
+}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:27px;line-height:1.25;letter-spacing:.01em}
+body[data-lang="en"] .jhero-name{font-weight:600;font-size:29px}
+.jhero-sub{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jchips{
+  display:flex;gap:8px;overflow-x:auto;padding:2px 0 16px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.jchips::-webkit-scrollbar{display:none}
+.jchip{
+  flex:none;font-size:12px;line-height:1.4;color:var(--text-2);white-space:nowrap;
+  padding:7px 13px;min-height:34px;display:inline-flex;align-items:center;
+  border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);
+  transition:color .22s ease,border-color .22s ease,background .22s ease;
+}
+.jchip:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi);background:rgba(255,255,255,.05)}
+
+.jsec{margin:0 0 26px;scroll-margin-top:76px}
+.jsec-head{display:flex;align-items:center;gap:11px;margin:0 0 10px}
+.jsec-icon{
+  flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  color:var(--jewel-ink);background:var(--jewel-soft);border:1px solid var(--jewel-line);
+}
+.jsec-icon svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.jsec-icon .emoji{font-size:18px;line-height:1}
+.jsec-name{
+  margin:0;font-family:var(--font-display);font-weight:700;
+  font-size:20px;line-height:1.35;color:var(--text);
+}
+body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
+.jsec-count{margin-inline-start:auto;font-size:11.5px;color:var(--muted);white-space:nowrap}
+
+.jlist{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.jrow{
+  display:flex;align-items:center;gap:10px;
+  padding:12px 14px;border-radius:var(--radius-sm);color:inherit;text-decoration:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  border:1px solid var(--line);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);
+  transition:border-color .24s ease,transform .2s ease,background .24s ease;
+}
+.jrow:hover{
+  text-decoration:none;border-color:var(--jewel-line);transform:translateY(-1px);
+  background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
+}
+.jrow:active{transform:translateY(0)}
+/* لينك ملخصات العدد: صف تاني تحت الدورية، منفصل عن لينك موقع الدورية */
+.jsum{
+ display:flex;align-items:center;gap:7px;margin:6px 0 0;padding:8px 13px;
+ border-radius:10px;font-size:11.5px;color:var(--gold-lt);
+ border:1px dashed rgba(201,168,106,.30);background:rgba(201,168,106,.05);
+ transition:border-color .22s ease,background .22s ease;
+}
+.jsum:hover{text-decoration:none;border-style:solid;border-color:var(--line-hi);background:rgba(201,168,106,.11)}
+.jsum-n{margin-inline-start:auto;color:var(--muted);font-size:10.5px;white-space:nowrap}
+.jbody{flex:1;min-width:0}
+.jname{display:block;font-size:14.5px;font-weight:500;line-height:1.5;color:var(--text);letter-spacing:.005em}
+.jpub{display:block;margin-top:1px;font-size:11.5px;color:var(--muted);letter-spacing:.01em}
+.jq{
+  flex:none;font-size:10.5px;font-weight:600;letter-spacing:.06em;
+  padding:3px 8px;border-radius:999px;
+  color:var(--jewel-ink);background:var(--jewel-soft);border:1px solid var(--jewel-line);
+}
+.jq.q2{color:var(--muted);background:rgba(255,255,255,.04);border-color:var(--line);font-weight:500}
+.jext{flex:none;font-size:13px;line-height:1;color:var(--gold);opacity:.5}
+.jrow:hover .jext{opacity:.9}
+
+.jnote{
+  margin:4px 0 28px;padding:13px 15px;border-radius:var(--radius-sm);
+  font-size:11.5px;line-height:1.9;color:var(--muted);
+  border:1px solid var(--line);background:rgba(255,255,255,.02);
+}
+.jnote a{color:var(--gold-lt)}
+
+@media (max-width:430px){
+  .jhero-name{font-size:24px}
+  .jsec-name{font-size:18.5px}
+  .jsec-icon{width:39px;height:39px;border-radius:12px}
+  .jrow{padding:11px 12px}
+  .jname{font-size:14px}
+}
+</style>
+</head>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" id="backLink" href="index.html"><span id="backText">كل الأقسام</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" id="jTitle">الجورنالز</h2>
+      <p class="jhero-sub" id="jSub">أهم دوريات كل تخصص</p>
+    </div>
+  </div>
+
+  <nav class="jchips" id="chips" aria-label="التخصصات"></nav>
+
+  <div id="sections">
+    <div class="state-box">جارٍ التحميل…</div>
+  </div>
+
+  <p class="jnote" id="note"></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="shared.js?v=11"></script>
+
+<script id="jdata" type="application/json">
+{"updated":"2026-12-17","quartiles":"SCImago 2025","specialties":{
+"cardiac":[
+{"n":"The Journal of Thoracic and Cardiovascular Surgery","p":"Elsevier","q":"Q1","u":"https://www.jtcvs.org/"},
+{"n":"The Annals of Thoracic Surgery","p":"Elsevier","q":"Q1","u":"https://www.annalsthoracicsurgery.org/","s":"journal/annals-of-thoracic-surgery.html","c":"23"},
+{"n":"European Journal of Cardio-Thoracic Surgery","p":"EACTS","q":"Q1","u":"https://academic.oup.com/ejcts"},
+{"n":"The Journal of Heart and Lung Transplantation","p":"Elsevier","q":"Q1","u":"https://www.jhltonline.org/"},
+{"n":"Journal of the American College of Cardiology","p":"Elsevier","q":"Q1","u":"https://www.jacc.org/"},
+{"n":"Circulation","p":"Wolters Kluwer","q":"Q1","u":"https://www.ahajournals.org/journal/circ"},
+{"n":"Journal of Cardiac Surgery","p":"Wiley","q":"Q2","u":"https://onlinelibrary.wiley.com/journal/15408203"},
+{"n":"Interdisciplinary CardioVascular and Thoracic Surgery","p":"Oxford University Press","q":"Q2","u":"https://academic.oup.com/icvts"}
+],
+"ortho":[
+{"n":"The Journal of Bone & Joint Surgery","p":"Wolters Kluwer","q":"Q1","u":"https://jbjs.org/","s":"journal/jbjs.html","c":"8"},
+{"n":"The Bone & Joint Journal","p":"Bone & Joint","q":"Q1","u":"https://online.boneandjoint.org.uk/journal/bjj"},
+{"n":"Clinical Orthopaedics and Related Research","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/corr/"},
+{"n":"Acta Orthopaedica","p":"Medical Journals Sweden","q":"Q1","u":"https://actaorthop.org/"},
+{"n":"The American Journal of Sports Medicine","p":"SAGE","q":"Q1","u":"https://journals.sagepub.com/home/ajs"},
+{"n":"Arthroscopy","p":"Elsevier","q":"Q1","u":"https://www.arthroscopyjournal.org/"},
+{"n":"The Spine Journal","p":"Elsevier","q":"Q1","u":"https://www.thespinejournalonline.com/"},
+{"n":"Injury","p":"Elsevier","q":"Q1","u":"https://www.injuryjournal.com/"}
+],
+"neurosurgery":[
+{"n":"Journal of Neurosurgery","p":"AANS","q":"Q1","u":"https://thejns.org/j-neurosurg/"},
+{"n":"Neurosurgery","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/neurosurgery/"},
+{"n":"Journal of Neurosurgery: Spine","p":"AANS","q":"Q1","u":"https://thejns.org/j-neurosurg-spine/"},
+{"n":"The Lancet Neurology","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/journals/laneur/home"},
+{"n":"Journal of Neurology, Neurosurgery & Psychiatry","p":"BMJ","q":"Q1","u":"https://jnnp.bmj.com/"},
+{"n":"Journal of Neurotrauma","p":"Mary Ann Liebert","q":"Q1","u":"https://www.liebertpub.com/loi/neu"},
+{"n":"Acta Neurochirurgica","p":"Springer Nature","q":"Q2","u":"https://link.springer.com/journal/701"},
+{"n":"World Neurosurgery","p":"Elsevier","q":"Q2","u":"https://www.worldneurosurgery.org/"}
+],
+"general-surgery":[
+{"n":"Annals of Surgery","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/annalsofsurgery/"},
+{"n":"JAMA Surgery","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamasurgery"},
+{"n":"British Journal of Surgery","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/bjs"},
+{"n":"Journal of the American College of Surgeons","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/journalacs/"},
+{"n":"Surgery","p":"Elsevier","q":"Q1","u":"https://www.surgjournal.com/"},
+{"n":"World Journal of Surgery","p":"Wiley","q":"Q1","u":"https://link.springer.com/journal/268"},
+{"n":"Surgical Endoscopy","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/464"}
+],
+"internal-medicine":[
+{"n":"The New England Journal of Medicine","p":"NEJM Group","q":"Q1","u":"https://www.nejm.org/"},
+{"n":"The Lancet","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/"},
+{"n":"JAMA","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jama"},
+{"n":"The BMJ","p":"BMJ","q":"Q1","u":"https://www.bmj.com/"},
+{"n":"Annals of Internal Medicine","p":"ACP","q":"Q1","u":"https://www.acpjournals.org/journal/aim"},
+{"n":"JAMA Internal Medicine","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamainternalmedicine"},
+{"n":"Journal of General Internal Medicine","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/11606"},
+{"n":"The American Journal of Medicine","p":"Elsevier","q":"Q1","u":"https://www.amjmed.com/"}
+],
+"pediatrics":[
+{"n":"Pediatrics","p":"AAP","q":"Q1","u":"https://publications.aap.org/pediatrics"},
+{"n":"The Journal of Pediatrics","p":"Elsevier","q":"Q1","u":"https://www.jpeds.com/"},
+{"n":"Archives of Disease in Childhood","p":"BMJ","q":"Q1","u":"https://adc.bmj.com/"},
+{"n":"JAMA Pediatrics","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamapediatrics"},
+{"n":"The Lancet Child & Adolescent Health","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/journals/lanchi/home"},
+{"n":"Pediatric Research","p":"Springer Nature","q":"Q1","u":"https://www.nature.com/pr/"},
+{"n":"European Journal of Pediatrics","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/431"},
+{"n":"Journal of Pediatric Surgery","p":"Elsevier","q":"Q1","u":"https://www.jpedsurg.org/"}
+],
+"obgyn":[
+{"n":"American Journal of Obstetrics & Gynecology","p":"Elsevier","q":"Q1","u":"https://www.ajog.org/"},
+{"n":"BJOG","p":"Wiley","q":"Q1","u":"https://obgyn.onlinelibrary.wiley.com/journal/14710528"},
+{"n":"Obstetrics & Gynecology","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/greenjournal/"},
+{"n":"Ultrasound in Obstetrics & Gynecology","p":"Wiley","q":"Q1","u":"https://obgyn.onlinelibrary.wiley.com/journal/14690705"},
+{"n":"Human Reproduction","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/humrep"},
+{"n":"Human Reproduction Update","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/humupd"},
+{"n":"Fertility and Sterility","p":"Elsevier","q":"Q1","u":"https://www.fertstert.org/"},
+{"n":"International Journal of Gynecology & Obstetrics","p":"Wiley","q":"Q2","u":"https://obgyn.onlinelibrary.wiley.com/journal/18793479"}
+],
+"urology":[
+{"n":"European Urology","p":"Elsevier","q":"Q1","u":"https://www.europeanurology.com/"},
+{"n":"The Journal of Urology","p":"Wolters Kluwer","q":"Q1","u":"https://www.auajournals.org/journal/juro"},
+{"n":"BJU International","p":"Wiley","q":"Q1","u":"https://bjui-journals.onlinelibrary.wiley.com/journal/1464410x"},
+{"n":"Nature Reviews Urology","p":"Nature","q":"Q1","u":"https://www.nature.com/nrurol/"},
+{"n":"World Journal of Urology","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/345"},
+{"n":"Journal of Endourology","p":"Mary Ann Liebert","q":"Q1","u":"https://www.liebertpub.com/loi/end"},
+{"n":"Urology","p":"Elsevier","q":"Q2","u":"https://www.goldjournal.net/"}
+],
+"psychiatry":[
+{"n":"American Journal of Psychiatry","p":"APA","q":"Q1","u":"https://psychiatryonline.org/journal/ajp"},
+{"n":"JAMA Psychiatry","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamapsychiatry"},
+{"n":"The Lancet Psychiatry","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/journals/lanpsy/home"},
+{"n":"World Psychiatry","p":"Wiley","q":"Q1","u":"https://onlinelibrary.wiley.com/journal/20515545"},
+{"n":"Molecular Psychiatry","p":"Nature","q":"Q1","u":"https://www.nature.com/mp/"},
+{"n":"Biological Psychiatry","p":"Elsevier","q":"Q1","u":"https://www.biologicalpsychiatryjournal.com/"},
+{"n":"The British Journal of Psychiatry","p":"Cambridge University Press","q":"Q1","u":"https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry"},
+{"n":"Schizophrenia Bulletin","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/schizophreniabulletin"}
+]
+}}
+</script>
+
+<script>
+/* الديجست الطبي — قسم الجورنالز
+   البيانات فوق في <script id="jdata">: عشان تضيف دورية، ضيف عنصر في مصفوفة التخصص
+   {"n": الاسم، "p": الناشر، "q": "Q1" أو "Q2"، "u": اللينك}. الترتيب هنا = الترتيب في الصفحة. */
+(function () {
+  'use strict';
+  var MD = window.MD;
+  var DATA = JSON.parse(document.getElementById('jdata').textContent);
+  var SPEC_URL = 'digests/specialties.json';
+
+  var T = {
+    ar: {
+      title: 'الجورنالز',
+      back: 'كل الأقسام',
+      sub: 'أهم دوريات كل تخصص',
+      of: 'دورية في',
+      specs: 'تخصصات',
+      loading: 'جارٍ التحميل…',
+      err: 'مش لاقي البيانات. جرّب تحديث الصفحة.',
+      note: 'المكانة Q1/Q2 من SCImago 2025، ومحتسبة على أعلى ربع وصلت له الدورية في تصنيفات Scopus. الروابط بتفتح موقع الدورية نفسه. لو الورقة مش مفتوحة، دوّر عليها بالـ DOI في بنك المعرفة.'
+    },
+    en: {
+      title: 'Journals',
+      back: 'All specialties',
+      sub: 'The top journals in every specialty',
+      of: 'journals across',
+      specs: 'specialties',
+      loading: 'Loading…',
+      err: "Couldn't load the data. Try refreshing the page.",
+      note: 'Q1/Q2 are from SCImago 2025, using each journal\u2019s best quartile across its Scopus categories. Links open the journal\u2019s own site. If a paper is paywalled, look it up by DOI in the Egyptian Knowledge Bank.'
+    }
+  };
+
+  function t() { return T[MD.lang()] || T.ar; }
+
+  function countLabel(n) {
+    if (MD.lang() === 'en') return n === 1 ? '1 journal' : n + ' journals';
+    if (n === 1) return 'دورية واحدة';
+    if (n === 2) return 'دوريتان';
+    if (n <= 10) return MD.num(n) + ' دوريات';
+    return MD.num(n) + ' دورية';
+  }
+
+  function total(list) {
+    var n = 0;
+    Object.keys(list).forEach(function (k) { n += (list[k] || []).length; });
+    return n;
+  }
+
+  function section(spec, list) {
+    var box = MD.el('section', 'jsec');
+    box.id = 'j-' + spec.id;
+    MD.applyJewel(box, spec.accent);
+
+    var head = MD.el('div', 'jsec-head');
+    var icon = MD.el('span', 'jsec-icon');
+    icon.appendChild(MD.iconEl(spec).firstChild || MD.el('span', 'emoji', spec.icon || '◆'));
+    head.appendChild(icon);
+    var txt = MD.el('div');
+    txt.appendChild(MD.el('h2', 'jsec-name', MD.pick(spec.name) || spec.id));
+    head.appendChild(txt);
+    head.appendChild(MD.el('span', 'jsec-count', countLabel(list.length)));
+    box.appendChild(head);
+
+    var ul = MD.el('ul', 'jlist');
+    list.forEach(function (j) {
+      var li = MD.el('li');
+      var a = MD.el('a', 'jrow');
+      a.href = j.u;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      var body = MD.el('div', 'jbody');
+      body.appendChild(MD.el('span', 'jname', j.n));
+      if (j.p) body.appendChild(MD.el('span', 'jpub', j.p));
+      a.appendChild(body);
+      a.appendChild(MD.el('span', 'jq' + (j.q === 'Q2' ? ' q2' : ''), j.q));
+      var ext = MD.el('span', 'jext', '↗');
+      ext.setAttribute('aria-hidden', 'true');
+      a.appendChild(ext);
+      li.appendChild(a);
+      if (j.s) {
+        var sa = MD.el('a', 'jsum');
+        sa.href = j.s;
+        sa.appendChild(MD.el('span', '', MD.lang() === 'en' ? 'Issue summaries' : 'ملخصات العدد'));
+        sa.appendChild(MD.el('span', 'jsum-n', MD.lang() === 'en' ? j.c + ' papers' : MD.num(j.c) + ' بحث'));
+        li.appendChild(sa);
+      }
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    return box;
+  }
+
+  var state = { specs: [] };
+
+  function render() {
+    MD.paintHeader({});
+    document.title = t().title + ' · ' + MD.t().title;
+
+    var back = document.getElementById('backLink');
+    back.href = 'index.html';
+    document.getElementById('backText').textContent = t().back;
+
+    document.getElementById('jTitle').textContent = t().title;
+    document.getElementById('jSub').textContent =
+      t().sub + ' · ' + MD.num(total(DATA.specialties)) + ' ' + t().of + ' ' + MD.num(state.specs.length) + ' ' + t().specs;
+    document.getElementById('note').textContent = t().note;
+
+    var chips = document.getElementById('chips');
+    chips.innerHTML = '';
+    var box = document.getElementById('sections');
+    box.innerHTML = '';
+
+    var drawn = 0;
+    state.specs.forEach(function (spec) {
+      var list = DATA.specialties[spec.id];
+      if (!list || !list.length) return;
+      drawn++;
+      var chip = MD.el('a', 'jchip', MD.pick(spec.name) || spec.id);
+      chip.href = '#j-' + spec.id;
+      chips.appendChild(chip);
+      box.appendChild(section(spec, list));
+    });
+
+    if (!drawn) box.appendChild(MD.el('div', 'state-box', t().err));
+  }
+
+  function fallbackSpecs() {
+    return Object.keys(DATA.specialties).map(function (id) {
+      return { id: id, name: { ar: id, en: id }, accent: '#c9a86a' };
+    });
+  }
+
+  function boot() {
+    MD.readStoredLang();
+    var btn = document.getElementById('langBtn');
+    if (btn) btn.addEventListener('click', function () {
+      MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+      render();
+    });
+
+    MD.getJSON(MD.bust(SPEC_URL))
+      .then(function (res) {
+        state.specs = (res && res.specialties) || [];
+        if (!state.specs.length) state.specs = fallbackSpecs();
+        render();
+      })
+      .catch(function () {
+        state.specs = fallbackSpecs();
+        render();
+      });
+  }
+
+  boot();
+})();
+</script>
+</body>
+</html>
