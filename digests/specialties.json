@@ -71,6 +71,15 @@
       },
       "accent": "#4f9dae",
       "icon": "💧"
+    },
+    {
+      "id": "psychiatry",
+      "name": {
+        "ar": "الطب النفسي",
+        "en": "Psychiatry"
+      },
+      "accent": "#9a78b5",
+      "icon": "🧩"
     }
   ]
 }
