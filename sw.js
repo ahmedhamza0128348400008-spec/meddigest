@@ -9,7 +9,7 @@
  *   زوّد CACHE_VERSION هنا، وزوّد ?v= في ملفات HTML (دلوقتي v=17).
  *   كده الكاش القديم بيتمسح والجديد بيتحمّل. ملفات الأيام مش محتاجة أي حاجة.
  */
-const CACHE_VERSION = 'v18';
+const CACHE_VERSION = 'v19';
 const CACHE = 'meddigest-' + CACHE_VERSION;
 const CACHE_PREFIX = 'meddigest-';
 

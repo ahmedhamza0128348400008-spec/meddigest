@@ -759,15 +759,6 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
       ext.setAttribute('aria-hidden', 'true');
       a.appendChild(ext);
       li.appendChild(a);
-      if (j.s) {
-        var sa = MD.el('a', 'jsum');
-        sa.href = j.u;
-        sa.target = '_blank';
-        sa.rel = 'noopener';
-        sa.appendChild(MD.el('span', '', MD.lang() === 'en' ? 'The journal\u2019s own site' : 'موقع الدورية'));
-        sa.appendChild(MD.el('span', 'jsum-n', MD.lang() === 'en' ? 'opens outside' : 'يفتح بره'));
-        li.appendChild(sa);
-      }
       ul.appendChild(li);
     });
     box.appendChild(ul);
