@@ -109,6 +109,9 @@
       card.appendChild(w);
     }
 
+    var rb = roundBlock(item);
+    if (rb) card.appendChild(rb);
+
     if (item.source && item.source.url) {
       var a = MD.el('a', 'src', (MD.pick(item.source.label) || MD.t().source) + ' ↗');
       a.href = item.source.url;
@@ -117,6 +120,29 @@
       card.appendChild(a);
     }
     return card;
+  }
+
+
+  /* بلوك «اشرحلي زي الراوند»: شرح عميق مقفول، بيتفتح باللمس (عربي بس) */
+  function roundBlock(item) {
+    var r = item && item.round;
+    if (!r || MD.lang() !== 'ar') return null;
+    var d = MD.el('details', 'rnd');
+    var s = MD.el('summary');
+    s.appendChild(MD.el('span', 'rnd-lab', r.title || 'اشرحلي زي الراوند'));
+    d.appendChild(s);
+    var body = MD.el('div', 'rnd-body');
+    (r.parts || []).forEach(function (part) {
+      var w = MD.el('div', 'rnd-part');
+      if (part.h) w.appendChild(MD.el('p', 'rnd-h', part.h));
+      var ps = part.p;
+      if (typeof ps === 'string') ps = [ps];
+      (ps || []).forEach(function (t) { if (t) w.appendChild(MD.el('p', null, t)); });
+      body.appendChild(w);
+    });
+    if (r.foot) body.appendChild(MD.el('p', 'rnd-foot', r.foot));
+    d.appendChild(body);
+    return d;
   }
 
   function tipBox(iso) {

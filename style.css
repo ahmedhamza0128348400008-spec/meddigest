@@ -337,3 +337,32 @@ body[data-lang="ar"] .views{letter-spacing:0;font-size:12px}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+
+/* ---------- الشرح زي الراوند: بلوك مقفول بيتفتح باللمس ---------- */
+.rnd{margin:14px 0 0;border-radius:var(--radius-sm);border:1px solid var(--line-hi);
+  background:linear-gradient(180deg,rgba(201,168,106,.09),rgba(201,168,106,.02));overflow:hidden}
+.rnd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  padding:12px 14px;font-size:14.5px;font-weight:600;color:var(--gold-lt);line-height:1.5;
+  -webkit-tap-highlight-color:transparent}
+.rnd>summary::-webkit-details-marker{display:none}
+.rnd>summary::marker{content:""}
+.rnd>summary::before{content:"+";flex:none;display:grid;place-items:center;width:21px;height:21px;
+  border-radius:50%;font-size:15px;line-height:1;font-weight:400;color:var(--gold-lt);
+  background:rgba(201,168,106,.14);border:1px solid rgba(201,168,106,.45)}
+.rnd[open]>summary::before{content:"\2212"}
+.rnd[open]>summary{border-bottom:1px solid rgba(201,168,106,.22)}
+.rnd-lab{flex:1 1 auto;min-width:0}
+.rnd-sub{display:none}
+.rnd-body{padding:2px 14px 14px}
+.rnd-part{margin:13px 0 0}
+.rnd-h{margin:0 0 5px;font-size:12.5px;font-weight:600;line-height:1.7;color:var(--gold);letter-spacing:.01em}
+.rnd-part p{margin:0 0 8px;font-size:14.5px;line-height:1.95;color:var(--text-2)}
+.rnd-part p:last-child{margin-bottom:0}
+.rnd-foot{margin:14px 0 0;padding:10px 12px;border-radius:10px;font-size:11.5px;line-height:1.85;
+  color:var(--muted);background:rgba(255,255,255,.025);border:1px solid var(--line)}
+@media (max-width:430px){
+  .rnd>summary{font-size:13.5px;padding:11px 12px;gap:9px}
+  .rnd-body{padding:0 12px 12px}
+  .rnd-part p{font-size:14px;line-height:1.9}
+  .rnd-h{font-size:12px}
+}
