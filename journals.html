@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=18">
 <style>
 /* قسم الجورنالز: نفس لغة التصميم، من غير أي تغيير في style.css */
 .jhero{position:relative;display:flex;align-items:center;gap:14px;padding:0 0 16px}
@@ -157,96 +157,522 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
 <script src="shared.js?v=11"></script>
 
 <script id="jdata" type="application/json">
-{"updated":"2026-12-17","quartiles":"SCImago 2025","specialties":{
-"cardiac":[
-{"n":"The Journal of Thoracic and Cardiovascular Surgery","p":"Elsevier","q":"Q1","u":"https://www.jtcvs.org/"},
-{"n":"The Annals of Thoracic Surgery","p":"Elsevier","q":"Q1","u":"https://www.annalsthoracicsurgery.org/","s":"journal/annals-of-thoracic-surgery.html","c":"23"},
-{"n":"European Journal of Cardio-Thoracic Surgery","p":"EACTS","q":"Q1","u":"https://academic.oup.com/ejcts"},
-{"n":"The Journal of Heart and Lung Transplantation","p":"Elsevier","q":"Q1","u":"https://www.jhltonline.org/"},
-{"n":"Journal of the American College of Cardiology","p":"Elsevier","q":"Q1","u":"https://www.jacc.org/"},
-{"n":"Circulation","p":"Wolters Kluwer","q":"Q1","u":"https://www.ahajournals.org/journal/circ"},
-{"n":"Journal of Cardiac Surgery","p":"Wiley","q":"Q2","u":"https://onlinelibrary.wiley.com/journal/15408203"},
-{"n":"Interdisciplinary CardioVascular and Thoracic Surgery","p":"Oxford University Press","q":"Q2","u":"https://academic.oup.com/icvts"}
+{
+"updated": "2026-12-17",
+"quartiles": "SCImago 2025",
+"specialties": {
+"cardiac": [
+{
+"n": "The Journal of Thoracic and Cardiovascular Surgery",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.jtcvs.org/",
+"s": "journal/jtcvs.html"
+},
+{
+"n": "The Annals of Thoracic Surgery",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.annalsthoracicsurgery.org/",
+"s": "journal/annals-of-thoracic-surgery.html",
+"c": "23"
+},
+{
+"n": "European Journal of Cardio-Thoracic Surgery",
+"p": "EACTS",
+"q": "Q1",
+"u": "https://academic.oup.com/ejcts",
+"s": "journal/ejcts.html"
+},
+{
+"n": "The Journal of Heart and Lung Transplantation",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.jhltonline.org/",
+"s": "journal/jhltonline.html"
+},
+{
+"n": "Journal of the American College of Cardiology",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.jacc.org/",
+"s": "journal/jacc.html"
+},
+{
+"n": "Circulation",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://www.ahajournals.org/journal/circ",
+"s": "journal/circulation.html"
+},
+{
+"n": "Journal of Cardiac Surgery",
+"p": "Wiley",
+"q": "Q2",
+"u": "https://onlinelibrary.wiley.com/journal/15408203",
+"s": "journal/journal-of-cardiac-surgery.html"
+},
+{
+"n": "Interdisciplinary CardioVascular and Thoracic Surgery",
+"p": "Oxford University Press",
+"q": "Q2",
+"u": "https://academic.oup.com/icvts",
+"s": "journal/icvts.html"
+}
 ],
-"ortho":[
-{"n":"The Journal of Bone & Joint Surgery","p":"Wolters Kluwer","q":"Q1","u":"https://jbjs.org/","s":"journal/jbjs.html","c":"8"},
-{"n":"The Bone & Joint Journal","p":"Bone & Joint","q":"Q1","u":"https://online.boneandjoint.org.uk/journal/bjj"},
-{"n":"Clinical Orthopaedics and Related Research","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/corr/"},
-{"n":"Acta Orthopaedica","p":"Medical Journals Sweden","q":"Q1","u":"https://actaorthop.org/"},
-{"n":"The American Journal of Sports Medicine","p":"SAGE","q":"Q1","u":"https://journals.sagepub.com/home/ajs"},
-{"n":"Arthroscopy","p":"Elsevier","q":"Q1","u":"https://www.arthroscopyjournal.org/"},
-{"n":"The Spine Journal","p":"Elsevier","q":"Q1","u":"https://www.thespinejournalonline.com/"},
-{"n":"Injury","p":"Elsevier","q":"Q1","u":"https://www.injuryjournal.com/"}
+"ortho": [
+{
+"n": "The Journal of Bone & Joint Surgery",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://jbjs.org/",
+"s": "journal/jbjs.html",
+"c": "8"
+},
+{
+"n": "The Bone & Joint Journal",
+"p": "Bone & Joint",
+"q": "Q1",
+"u": "https://online.boneandjoint.org.uk/journal/bjj",
+"s": "journal/bone-and-joint-journal.html"
+},
+{
+"n": "Clinical Orthopaedics and Related Research",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://journals.lww.com/corr/",
+"s": "journal/corr.html"
+},
+{
+"n": "Acta Orthopaedica",
+"p": "Medical Journals Sweden",
+"q": "Q1",
+"u": "https://actaorthop.org/",
+"s": "journal/acta-orthopaedica.html"
+},
+{
+"n": "The American Journal of Sports Medicine",
+"p": "SAGE",
+"q": "Q1",
+"u": "https://journals.sagepub.com/home/ajs",
+"s": "journal/ajsm.html"
+},
+{
+"n": "Arthroscopy",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.arthroscopyjournal.org/",
+"s": "journal/arthroscopy.html"
+},
+{
+"n": "The Spine Journal",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.thespinejournalonline.com/",
+"s": "journal/spine-journal.html"
+},
+{
+"n": "Injury",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.injuryjournal.com/",
+"s": "journal/injury.html"
+}
 ],
-"neurosurgery":[
-{"n":"Journal of Neurosurgery","p":"AANS","q":"Q1","u":"https://thejns.org/j-neurosurg/"},
-{"n":"Neurosurgery","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/neurosurgery/"},
-{"n":"Journal of Neurosurgery: Spine","p":"AANS","q":"Q1","u":"https://thejns.org/j-neurosurg-spine/"},
-{"n":"The Lancet Neurology","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/journals/laneur/home"},
-{"n":"Journal of Neurology, Neurosurgery & Psychiatry","p":"BMJ","q":"Q1","u":"https://jnnp.bmj.com/"},
-{"n":"Journal of Neurotrauma","p":"Mary Ann Liebert","q":"Q1","u":"https://www.liebertpub.com/loi/neu"},
-{"n":"Acta Neurochirurgica","p":"Springer Nature","q":"Q2","u":"https://link.springer.com/journal/701"},
-{"n":"World Neurosurgery","p":"Elsevier","q":"Q2","u":"https://www.worldneurosurgery.org/"}
+"neurosurgery": [
+{
+"n": "Journal of Neurosurgery",
+"p": "AANS",
+"q": "Q1",
+"u": "https://thejns.org/j-neurosurg/",
+"s": "journal/jns.html"
+},
+{
+"n": "Neurosurgery",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://journals.lww.com/neurosurgery/",
+"s": "journal/neurosurgery.html"
+},
+{
+"n": "Journal of Neurosurgery: Spine",
+"p": "AANS",
+"q": "Q1",
+"u": "https://thejns.org/j-neurosurg-spine/",
+"s": "journal/jns-spine.html"
+},
+{
+"n": "The Lancet Neurology",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.thelancet.com/journals/laneur/home",
+"s": "journal/lancet-neurology.html"
+},
+{
+"n": "Journal of Neurology, Neurosurgery & Psychiatry",
+"p": "BMJ",
+"q": "Q1",
+"u": "https://jnnp.bmj.com/",
+"s": "journal/jnnp.html"
+},
+{
+"n": "Journal of Neurotrauma",
+"p": "Mary Ann Liebert",
+"q": "Q1",
+"u": "https://www.liebertpub.com/loi/neu",
+"s": "journal/journal-of-neurotrauma.html"
+},
+{
+"n": "Acta Neurochirurgica",
+"p": "Springer Nature",
+"q": "Q2",
+"u": "https://link.springer.com/journal/701",
+"s": "journal/acta-neurochirurgica.html"
+},
+{
+"n": "World Neurosurgery",
+"p": "Elsevier",
+"q": "Q2",
+"u": "https://www.worldneurosurgery.org/",
+"s": "journal/world-neurosurgery.html"
+}
 ],
-"general-surgery":[
-{"n":"Annals of Surgery","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/annalsofsurgery/"},
-{"n":"JAMA Surgery","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamasurgery"},
-{"n":"British Journal of Surgery","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/bjs"},
-{"n":"Journal of the American College of Surgeons","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/journalacs/"},
-{"n":"Surgery","p":"Elsevier","q":"Q1","u":"https://www.surgjournal.com/"},
-{"n":"World Journal of Surgery","p":"Wiley","q":"Q1","u":"https://link.springer.com/journal/268"},
-{"n":"Surgical Endoscopy","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/464"}
+"general-surgery": [
+{
+"n": "Annals of Surgery",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://journals.lww.com/annalsofsurgery/",
+"s": "journal/annals-of-surgery.html"
+},
+{
+"n": "JAMA Surgery",
+"p": "AMA",
+"q": "Q1",
+"u": "https://jamanetwork.com/journals/jamasurgery",
+"s": "journal/jama-surgery.html"
+},
+{
+"n": "British Journal of Surgery",
+"p": "Oxford University Press",
+"q": "Q1",
+"u": "https://academic.oup.com/bjs",
+"s": "journal/bjs.html"
+},
+{
+"n": "Journal of the American College of Surgeons",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://journals.lww.com/journalacs/",
+"s": "journal/jacs.html"
+},
+{
+"n": "Surgery",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.surgjournal.com/",
+"s": "journal/surgery.html"
+},
+{
+"n": "World Journal of Surgery",
+"p": "Wiley",
+"q": "Q1",
+"u": "https://link.springer.com/journal/268",
+"s": "journal/world-journal-of-surgery.html"
+},
+{
+"n": "Surgical Endoscopy",
+"p": "Springer Nature",
+"q": "Q1",
+"u": "https://link.springer.com/journal/464",
+"s": "journal/surgical-endoscopy.html"
+}
 ],
-"internal-medicine":[
-{"n":"The New England Journal of Medicine","p":"NEJM Group","q":"Q1","u":"https://www.nejm.org/"},
-{"n":"The Lancet","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/"},
-{"n":"JAMA","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jama"},
-{"n":"The BMJ","p":"BMJ","q":"Q1","u":"https://www.bmj.com/"},
-{"n":"Annals of Internal Medicine","p":"ACP","q":"Q1","u":"https://www.acpjournals.org/journal/aim"},
-{"n":"JAMA Internal Medicine","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamainternalmedicine"},
-{"n":"Journal of General Internal Medicine","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/11606"},
-{"n":"The American Journal of Medicine","p":"Elsevier","q":"Q1","u":"https://www.amjmed.com/"}
+"internal-medicine": [
+{
+"n": "The New England Journal of Medicine",
+"p": "NEJM Group",
+"q": "Q1",
+"u": "https://www.nejm.org/",
+"s": "journal/nejm.html"
+},
+{
+"n": "The Lancet",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.thelancet.com/",
+"s": "journal/lancet.html"
+},
+{
+"n": "JAMA",
+"p": "AMA",
+"q": "Q1",
+"u": "https://jamanetwork.com/journals/jama",
+"s": "journal/jama.html"
+},
+{
+"n": "The BMJ",
+"p": "BMJ",
+"q": "Q1",
+"u": "https://www.bmj.com/",
+"s": "journal/bmj.html"
+},
+{
+"n": "Annals of Internal Medicine",
+"p": "ACP",
+"q": "Q1",
+"u": "https://www.acpjournals.org/journal/aim",
+"s": "journal/annals-of-internal-medicine.html"
+},
+{
+"n": "JAMA Internal Medicine",
+"p": "AMA",
+"q": "Q1",
+"u": "https://jamanetwork.com/journals/jamainternalmedicine",
+"s": "journal/jama-internal-medicine.html"
+},
+{
+"n": "Journal of General Internal Medicine",
+"p": "Springer Nature",
+"q": "Q1",
+"u": "https://link.springer.com/journal/11606",
+"s": "journal/jgim.html"
+},
+{
+"n": "The American Journal of Medicine",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.amjmed.com/",
+"s": "journal/american-journal-of-medicine.html"
+}
 ],
-"pediatrics":[
-{"n":"Pediatrics","p":"AAP","q":"Q1","u":"https://publications.aap.org/pediatrics"},
-{"n":"The Journal of Pediatrics","p":"Elsevier","q":"Q1","u":"https://www.jpeds.com/"},
-{"n":"Archives of Disease in Childhood","p":"BMJ","q":"Q1","u":"https://adc.bmj.com/"},
-{"n":"JAMA Pediatrics","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamapediatrics"},
-{"n":"The Lancet Child & Adolescent Health","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/journals/lanchi/home"},
-{"n":"Pediatric Research","p":"Springer Nature","q":"Q1","u":"https://www.nature.com/pr/"},
-{"n":"European Journal of Pediatrics","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/431"},
-{"n":"Journal of Pediatric Surgery","p":"Elsevier","q":"Q1","u":"https://www.jpedsurg.org/"}
+"pediatrics": [
+{
+"n": "Pediatrics",
+"p": "AAP",
+"q": "Q1",
+"u": "https://publications.aap.org/pediatrics",
+"s": "journal/pediatrics.html"
+},
+{
+"n": "The Journal of Pediatrics",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.jpeds.com/",
+"s": "journal/journal-of-pediatrics.html"
+},
+{
+"n": "Archives of Disease in Childhood",
+"p": "BMJ",
+"q": "Q1",
+"u": "https://adc.bmj.com/",
+"s": "journal/adc.html"
+},
+{
+"n": "JAMA Pediatrics",
+"p": "AMA",
+"q": "Q1",
+"u": "https://jamanetwork.com/journals/jamapediatrics",
+"s": "journal/jama-pediatrics.html"
+},
+{
+"n": "The Lancet Child & Adolescent Health",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.thelancet.com/journals/lanchi/home",
+"s": "journal/lancet-child-adolescent-health.html"
+},
+{
+"n": "Pediatric Research",
+"p": "Springer Nature",
+"q": "Q1",
+"u": "https://www.nature.com/pr/",
+"s": "journal/pediatric-research.html"
+},
+{
+"n": "European Journal of Pediatrics",
+"p": "Springer Nature",
+"q": "Q1",
+"u": "https://link.springer.com/journal/431",
+"s": "journal/european-journal-of-pediatrics.html"
+},
+{
+"n": "Journal of Pediatric Surgery",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.jpedsurg.org/",
+"s": "journal/journal-of-pediatric-surgery.html"
+}
 ],
-"obgyn":[
-{"n":"American Journal of Obstetrics & Gynecology","p":"Elsevier","q":"Q1","u":"https://www.ajog.org/"},
-{"n":"BJOG","p":"Wiley","q":"Q1","u":"https://obgyn.onlinelibrary.wiley.com/journal/14710528"},
-{"n":"Obstetrics & Gynecology","p":"Wolters Kluwer","q":"Q1","u":"https://journals.lww.com/greenjournal/"},
-{"n":"Ultrasound in Obstetrics & Gynecology","p":"Wiley","q":"Q1","u":"https://obgyn.onlinelibrary.wiley.com/journal/14690705"},
-{"n":"Human Reproduction","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/humrep"},
-{"n":"Human Reproduction Update","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/humupd"},
-{"n":"Fertility and Sterility","p":"Elsevier","q":"Q1","u":"https://www.fertstert.org/"},
-{"n":"International Journal of Gynecology & Obstetrics","p":"Wiley","q":"Q2","u":"https://obgyn.onlinelibrary.wiley.com/journal/18793479"}
+"obgyn": [
+{
+"n": "American Journal of Obstetrics & Gynecology",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.ajog.org/",
+"s": "journal/ajog.html"
+},
+{
+"n": "BJOG",
+"p": "Wiley",
+"q": "Q1",
+"u": "https://obgyn.onlinelibrary.wiley.com/journal/14710528",
+"s": "journal/bjog.html"
+},
+{
+"n": "Obstetrics & Gynecology",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://journals.lww.com/greenjournal/",
+"s": "journal/obstetrics-and-gynecology.html"
+},
+{
+"n": "Ultrasound in Obstetrics & Gynecology",
+"p": "Wiley",
+"q": "Q1",
+"u": "https://obgyn.onlinelibrary.wiley.com/journal/14690705",
+"s": "journal/uog.html"
+},
+{
+"n": "Human Reproduction",
+"p": "Oxford University Press",
+"q": "Q1",
+"u": "https://academic.oup.com/humrep",
+"s": "journal/human-reproduction.html"
+},
+{
+"n": "Human Reproduction Update",
+"p": "Oxford University Press",
+"q": "Q1",
+"u": "https://academic.oup.com/humupd",
+"s": "journal/human-reproduction-update.html"
+},
+{
+"n": "Fertility and Sterility",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.fertstert.org/",
+"s": "journal/fertility-and-sterility.html"
+},
+{
+"n": "International Journal of Gynecology & Obstetrics",
+"p": "Wiley",
+"q": "Q2",
+"u": "https://obgyn.onlinelibrary.wiley.com/journal/18793479",
+"s": "journal/ijgo.html"
+}
 ],
-"urology":[
-{"n":"European Urology","p":"Elsevier","q":"Q1","u":"https://www.europeanurology.com/"},
-{"n":"The Journal of Urology","p":"Wolters Kluwer","q":"Q1","u":"https://www.auajournals.org/journal/juro"},
-{"n":"BJU International","p":"Wiley","q":"Q1","u":"https://bjui-journals.onlinelibrary.wiley.com/journal/1464410x"},
-{"n":"Nature Reviews Urology","p":"Nature","q":"Q1","u":"https://www.nature.com/nrurol/"},
-{"n":"World Journal of Urology","p":"Springer Nature","q":"Q1","u":"https://link.springer.com/journal/345"},
-{"n":"Journal of Endourology","p":"Mary Ann Liebert","q":"Q1","u":"https://www.liebertpub.com/loi/end"},
-{"n":"Urology","p":"Elsevier","q":"Q2","u":"https://www.goldjournal.net/"}
+"urology": [
+{
+"n": "European Urology",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.europeanurology.com/",
+"s": "journal/european-urology.html"
+},
+{
+"n": "The Journal of Urology",
+"p": "Wolters Kluwer",
+"q": "Q1",
+"u": "https://www.auajournals.org/journal/juro",
+"s": "journal/journal-of-urology.html"
+},
+{
+"n": "BJU International",
+"p": "Wiley",
+"q": "Q1",
+"u": "https://bjui-journals.onlinelibrary.wiley.com/journal/1464410x",
+"s": "journal/bju-international.html"
+},
+{
+"n": "Nature Reviews Urology",
+"p": "Nature",
+"q": "Q1",
+"u": "https://www.nature.com/nrurol/",
+"s": "journal/nature-reviews-urology.html"
+},
+{
+"n": "World Journal of Urology",
+"p": "Springer Nature",
+"q": "Q1",
+"u": "https://link.springer.com/journal/345",
+"s": "journal/world-journal-of-urology.html"
+},
+{
+"n": "Journal of Endourology",
+"p": "Mary Ann Liebert",
+"q": "Q1",
+"u": "https://www.liebertpub.com/loi/end",
+"s": "journal/journal-of-endourology.html"
+},
+{
+"n": "Urology",
+"p": "Elsevier",
+"q": "Q2",
+"u": "https://www.goldjournal.net/",
+"s": "journal/urology.html"
+}
 ],
-"psychiatry":[
-{"n":"American Journal of Psychiatry","p":"APA","q":"Q1","u":"https://psychiatryonline.org/journal/ajp"},
-{"n":"JAMA Psychiatry","p":"AMA","q":"Q1","u":"https://jamanetwork.com/journals/jamapsychiatry"},
-{"n":"The Lancet Psychiatry","p":"Elsevier","q":"Q1","u":"https://www.thelancet.com/journals/lanpsy/home"},
-{"n":"World Psychiatry","p":"Wiley","q":"Q1","u":"https://onlinelibrary.wiley.com/journal/20515545"},
-{"n":"Molecular Psychiatry","p":"Nature","q":"Q1","u":"https://www.nature.com/mp/"},
-{"n":"Biological Psychiatry","p":"Elsevier","q":"Q1","u":"https://www.biologicalpsychiatryjournal.com/"},
-{"n":"The British Journal of Psychiatry","p":"Cambridge University Press","q":"Q1","u":"https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry"},
-{"n":"Schizophrenia Bulletin","p":"Oxford University Press","q":"Q1","u":"https://academic.oup.com/schizophreniabulletin"}
+"psychiatry": [
+{
+"n": "American Journal of Psychiatry",
+"p": "APA",
+"q": "Q1",
+"u": "https://psychiatryonline.org/journal/ajp",
+"s": "journal/ajp.html"
+},
+{
+"n": "JAMA Psychiatry",
+"p": "AMA",
+"q": "Q1",
+"u": "https://jamanetwork.com/journals/jamapsychiatry",
+"s": "journal/jama-psychiatry.html"
+},
+{
+"n": "The Lancet Psychiatry",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.thelancet.com/journals/lanpsy/home",
+"s": "journal/lancet-psychiatry.html"
+},
+{
+"n": "World Psychiatry",
+"p": "Wiley",
+"q": "Q1",
+"u": "https://onlinelibrary.wiley.com/journal/20515545",
+"s": "journal/world-psychiatry.html"
+},
+{
+"n": "Molecular Psychiatry",
+"p": "Nature",
+"q": "Q1",
+"u": "https://www.nature.com/mp/",
+"s": "journal/molecular-psychiatry.html"
+},
+{
+"n": "Biological Psychiatry",
+"p": "Elsevier",
+"q": "Q1",
+"u": "https://www.biologicalpsychiatryjournal.com/",
+"s": "journal/biological-psychiatry.html"
+},
+{
+"n": "The British Journal of Psychiatry",
+"p": "Cambridge University Press",
+"q": "Q1",
+"u": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry",
+"s": "journal/bjp.html"
+},
+{
+"n": "Schizophrenia Bulletin",
+"p": "Oxford University Press",
+"q": "Q1",
+"u": "https://academic.oup.com/schizophreniabulletin",
+"s": "journal/schizophrenia-bulletin.html"
+}
 ]
-}}
+}
+}
 </script>
 
 <script>
@@ -268,7 +694,7 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
       specs: 'تخصصات',
       loading: 'جارٍ التحميل…',
       err: 'مش لاقي البيانات. جرّب تحديث الصفحة.',
-      note: 'المكانة Q1/Q2 من SCImago 2025، ومحتسبة على أعلى ربع وصلت له الدورية في تصنيفات Scopus. الروابط بتفتح موقع الدورية نفسه. لو الورقة مش مفتوحة، دوّر عليها بالـ DOI في بنك المعرفة.'
+      note: 'المكانة Q1/Q2 من SCImago 2025، ومحتسبة على أعلى ربع وصلت له الدورية في تصنيفات Scopus. أي جورنال بيفتح صفحته على الموقع: العدد الحالي وبنوده وشرحها. لينك موقع الدورية نفسه في آخر كل صفحة. لو الورقة مش مفتوحة، دوّر عليها بالـ DOI في بنك المعرفة.'
     },
     en: {
       title: 'Journals',
@@ -278,7 +704,7 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
       specs: 'specialties',
       loading: 'Loading…',
       err: "Couldn't load the data. Try refreshing the page.",
-      note: 'Q1/Q2 are from SCImago 2025, using each journal\u2019s best quartile across its Scopus categories. Links open the journal\u2019s own site. If a paper is paywalled, look it up by DOI in the Egyptian Knowledge Bank.'
+      note: 'Q1/Q2 are from SCImago 2025, using each journal\u2019s best quartile across its Scopus categories. Every journal opens its own page on this site: the current issue, its items and what they say. The journal\u2019s own site is linked at the bottom of each page. If a paper is paywalled, look it up by DOI in the Egyptian Knowledge Bank.'
     }
   };
 
@@ -317,23 +743,29 @@ body[data-lang="en"] .jsec-name{font-weight:600;font-size:21px}
     list.forEach(function (j) {
       var li = MD.el('li');
       var a = MD.el('a', 'jrow');
-      a.href = j.u;
-      a.target = '_blank';
-      a.rel = 'noopener';
+      if (j.s) {
+        a.href = j.s;
+      } else {
+        a.href = j.u;
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
       var body = MD.el('div', 'jbody');
       body.appendChild(MD.el('span', 'jname', j.n));
       if (j.p) body.appendChild(MD.el('span', 'jpub', j.p));
       a.appendChild(body);
       a.appendChild(MD.el('span', 'jq' + (j.q === 'Q2' ? ' q2' : ''), j.q));
-      var ext = MD.el('span', 'jext', '↗');
+      var ext = MD.el('span', 'jext', j.s ? '›' : '↗');
       ext.setAttribute('aria-hidden', 'true');
       a.appendChild(ext);
       li.appendChild(a);
       if (j.s) {
         var sa = MD.el('a', 'jsum');
-        sa.href = j.s;
-        sa.appendChild(MD.el('span', '', MD.lang() === 'en' ? 'Issue summaries' : 'ملخصات العدد'));
-        sa.appendChild(MD.el('span', 'jsum-n', MD.lang() === 'en' ? j.c + ' papers' : MD.num(j.c) + ' بحث'));
+        sa.href = j.u;
+        sa.target = '_blank';
+        sa.rel = 'noopener';
+        sa.appendChild(MD.el('span', '', MD.lang() === 'en' ? 'The journal\u2019s own site' : 'موقع الدورية'));
+        sa.appendChild(MD.el('span', 'jsum-n', MD.lang() === 'en' ? 'opens outside' : 'يفتح بره'));
         li.appendChild(sa);
       }
       ul.appendChild(li);
