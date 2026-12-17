@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=13">
+<link rel="stylesheet" href="../style.css?v=14">
 <style>
 /* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
 .l{display:inline}
@@ -92,12 +92,13 @@ body[data-lang="en"] .ar{display:none}
 }
 
 /* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
-.sinfo{display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
   width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
   font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
   color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
   -webkit-tap-highlight-color:transparent;
   transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
 .sinfo:active{transform:scale(.94)}
 .sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
 .ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
@@ -1428,7 +1429,7 @@ body[data-lang="en"] .ar{display:none}
   </div>
 </noscript>
 
-<script src="../shared.js?v=13"></script>
+<script src="../shared.js?v=14"></script>
 <script>
 (function () {
   var MD = window.MD;
