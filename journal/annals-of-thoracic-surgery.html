@@ -112,6 +112,34 @@ body[data-lang="en"] .ar{display:none}
   border-top:1px solid rgba(201,168,106,.16)}
 .gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
 .gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+/* ---------- الشرح زي الراوند: بلوك مقفول بيتفتح باللمس ---------- */
+.rnd{margin:14px 0 0;border-radius:var(--radius-sm);border:1px solid var(--line-hi);
+  background:linear-gradient(180deg,rgba(201,168,106,.09),rgba(201,168,106,.02));overflow:hidden}
+.rnd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  padding:12px 14px;font-size:14.5px;font-weight:600;color:var(--gold-lt);line-height:1.5;
+  -webkit-tap-highlight-color:transparent}
+.rnd>summary::-webkit-details-marker{display:none}
+.rnd>summary::marker{content:""}
+.rnd>summary::before{content:"+";flex:none;display:grid;place-items:center;width:21px;height:21px;
+  border-radius:50%;font-size:15px;line-height:1;font-weight:400;color:var(--gold-lt);
+  background:rgba(201,168,106,.14);border:1px solid rgba(201,168,106,.45)}
+.rnd[open]>summary::before{content:"\2212"}
+.rnd[open]>summary{border-bottom:1px solid rgba(201,168,106,.22)}
+.rnd-lab{flex:1 1 auto;min-width:0}
+.rnd-sub{display:none}
+.rnd-body{padding:2px 14px 14px}
+.rnd-part{margin:13px 0 0}
+.rnd-h{margin:0 0 5px;font-size:12.5px;font-weight:600;line-height:1.7;color:var(--gold);letter-spacing:.01em}
+.rnd-part p{margin:0 0 8px;font-size:14.5px;line-height:1.95;color:var(--text-2)}
+.rnd-part p:last-child{margin-bottom:0}
+.rnd-foot{margin:14px 0 0;padding:10px 12px;border-radius:10px;font-size:11.5px;line-height:1.85;
+  color:var(--muted);background:rgba(255,255,255,.025);border:1px solid var(--line)}
+@media (max-width:430px){
+  .rnd>summary{font-size:13.5px;padding:11px 12px;gap:9px}
+  .rnd-body{padding:0 12px 12px}
+  .rnd-part p{font-size:14px;line-height:1.9}
+  .rnd-h{font-size:12px}
+}
 </style>
 </head>
 <body data-lang="ar">
@@ -1045,6 +1073,45 @@ body[data-lang="en"] .ar{display:none}
       
       </div>
       </dl>
+      <div class="ar">
+      <details class="rnd">
+        <summary><span class="rnd-lab">اشرحلي زي الراوند</span></summary>
+        <div class="rnd-body">
+          <div class="rnd-part">
+            <p class="rnd-h">السؤال اللي الورقة بتحاول تجاوبه</p>
+            <p>بقى عندنا مرضى كتير عملوا TAVR، والصمام بيقدم مع الوقت، ومحتاجين تدخل تاني. السؤال: لما مريض زي ده يحتاج جراحة مفتوحة لاستبدال الصمام، خطر العملية عليه قد إيه؟ موديل STS اللي بنستخدمه مش مبني على المرضى دول، فمحتاجين موديل مخصوص ليهم.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">ليه السؤال ده مهم، وإيه اللي محتاج تعرفه الأول</p>
+            <p>TAVR بقى شغل يومي، ومعناه إن عدد المرضى اللي صمامهم بيحتاج تدخل تاني بيزيد كل سنة. ولما تقف في الـheart team قدام مريض زي ده، قدامك طريقين: TAVR تاني، أو جراحة مفتوحة. والقرار بيقف على الخطر. لو الخطر الجراحي عالي جدًا، هتميل لـTAVR تاني. لو الخطر معقول، الجراحة بتبقى خيار حقيقي ونتايجها معروفة على المدى الطويل.</p>
+            <p>والمشكلة إن الموديلات القديمة اتبنت على مرضى SAVR عاديين. المريض اللي عنده صمام TAVR جوه عنده حاجات زيادة: الصمام القديم نفسه، والكالك على الحلقة، وإمكانية إن الجزء اللي تحت الصمام يكون اتأثر، وإعادة فتح على منطقة اتشغلت قبل كده. الموديلات القديمة مش شايفة ده، فبتطلع رقم مش دقيق. عشان كده محتاجين موديل متبني على نفس النوع من المرضى.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">اللي عملوه بالظبط</p>
+            <p>خدوا كل مرضى SAVR في سجل STS من يوليو ٢٠١٤ لـمارس ٢٠٢٥: ٦٥١٣٩٨ مريض. منهم ٥٧٠٨ عندهم TAVR سابق. ٢٢٩٨ منهم عملية معزولة، و٣٤١٠ معاهم إجراءات تانية.</p>
+            <p>استبعدوا حالات: اللي معندوش TAVR سابق، واللي معاه جراحة على الأورطي الصاعد أو النازل، واللي معاه عملية كبرى تانية، واللي ناقص بياناته. وعملوا موديلات جديدة مختصرة لكل النتايج التمانية في STS. مش خدوا موديل قديم وعدّلوه، بنوا من الأول على البيانات دي.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">الرقم ده معناه إيه، ومش معناه إيه</p>
+            <p>AUC للوفيات الجراحية ٠٫٨٢. ده نفس اللي بنسميه C-statistic في موديلات التنبؤ. معناه: لو خدت مريض مات ومريض عاش، الموديل بيدي للمريض اللي مات خطر أعلى في ٨٢ من كل ١٠٠ زوج. ده تمييز كويس، أعلى بكتير من الـ٠٫٧٠ اللي شفناه في موديلات تانية.</p>
+            <p>بس هنا لازم توقف. ٠٫٨٢ مش معناها إن الموديل بيتوقع صح في ٨٢٪ من الحالات. ومش معناها إن الرقم اللي بيطلعه لكل مريض صح. التمييز حاجة، والكالبرشن حاجة تانية. موديل ممكن يرتّب المرضى ترتيب ممتاز، وفي نفس الوقت يقول لكل واحد ٢٠٪ والمعدل الحقيقي ٥٪. الورقة قاست الكالبرشن وقالت إنه ممتاز في كل الشرائح، وده اللي بيخلي الأرقام قابلة للاستخدام في الكلام مع المريض.</p>
+            <p>وفيه حاجة كمان: رقم الموديل تقدير، مش حكم. لو الموديل قال ٢٫٩٪، ده مش معناه إن المريض ده آمن. معناه إن متوسط الناس اللي زيه خطرهم حوالي ٣٪، وفيهم ناس هتموت. الرقم بيوصف المجموعة، والقرار بيتاخد على المريض.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">خد مجموعة مرضى ومشي بالأرقام</p>
+            <p>الورقة بتبص على مجموعة معينة: حالات معزولة بعد TAVR، ومؤهلة لـTAVR تاني (مش معاهم endocarditis، ولا تكبير حلقة، ولا حالة طارئة). في المجموعة دي، ٥٣٫٣٪ خطرهم المتوقع أقل من ٣٪.</p>
+            <p>لو خدت ١٠٠ مريض من المجموعة دي، الموديل بيقول حوالي ٥٣ منهم تحت ٣٪، وحوالي ٤٧ فوق ٣٪. يعني أكتر من نص الحالات اللي كنا بنعتبرها عالية الخطر، مش عالية. ودي المعلومة اللي بتغيّر النقاش في الـheart team.</p>
+            <p>وفيه رقم تاني في الورقة محتاج وقفة: الوفيات الملاحظة نزلت من ١٣٫١٪ لـ٣٫٥٪ على مدى الفترة. نزول كبير، بس ده مش دليل إن الجراحة بقت أحسن. ده ممكن يكون اختيار حالات أحسن، أو صمامات TAVR جديدة، أو خبرة أكتر، أو مريض بيوصل بدري. الورقة نفسها دخلت الـera كـinteraction term عشان تمسك التغيير ده، بس تغيّر في الزمن بيفضل حاجة صعب ننسبها لسبب واحد.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">بيتغير إيه عندك على السرير</p>
+            <p>بقى عندك رقم تحطه في الـheart team بدل «الخطر عالي» بالإحساس. مريض عنده صمام TAVR فاشل ومحتاج جراحة: الموديل بيديك خطر الوفاة الجراحية المتوقع. لو الرقم واطي، الجراحة بقت خيار لازم يتناقش بجدية، مش آخر حل. ولو عالي، ده يديك سبب واضح إنك تروح لـTAVR تاني.</p>
+            <p>وخد بالك من حدود الورقة. هي مش بتقولك تختار إيه. مفيش تجربة عشوائية بتقارن الجراحة بـTAVR تاني. اللي عندك موديل تنبؤ من سجل، وده بيوصف الخطر، مش بيقارن النتايج.</p>
+          </div>
+          <p class="rnd-foot">الخلفية الطبية في أول الشرح دي شرح عام، عشان تفهم الفكرة قبل الأرقام. أي حاجة عن الورقة نفسها (اللي عملوه، الأرقام، النتايج) جاية من الـabstract المنشور بس. النص الكامل ما اتقراش.</p>
+        </div>
+      </details>
+      </div>
       <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
     </article>
 

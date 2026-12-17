@@ -112,6 +112,34 @@ body[data-lang="en"] .ar{display:none}
   border-top:1px solid rgba(201,168,106,.16)}
 .gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
 .gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+/* ---------- الشرح زي الراوند: بلوك مقفول بيتفتح باللمس ---------- */
+.rnd{margin:14px 0 0;border-radius:var(--radius-sm);border:1px solid var(--line-hi);
+  background:linear-gradient(180deg,rgba(201,168,106,.09),rgba(201,168,106,.02));overflow:hidden}
+.rnd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  padding:12px 14px;font-size:14.5px;font-weight:600;color:var(--gold-lt);line-height:1.5;
+  -webkit-tap-highlight-color:transparent}
+.rnd>summary::-webkit-details-marker{display:none}
+.rnd>summary::marker{content:""}
+.rnd>summary::before{content:"+";flex:none;display:grid;place-items:center;width:21px;height:21px;
+  border-radius:50%;font-size:15px;line-height:1;font-weight:400;color:var(--gold-lt);
+  background:rgba(201,168,106,.14);border:1px solid rgba(201,168,106,.45)}
+.rnd[open]>summary::before{content:"\2212"}
+.rnd[open]>summary{border-bottom:1px solid rgba(201,168,106,.22)}
+.rnd-lab{flex:1 1 auto;min-width:0}
+.rnd-sub{display:none}
+.rnd-body{padding:2px 14px 14px}
+.rnd-part{margin:13px 0 0}
+.rnd-h{margin:0 0 5px;font-size:12.5px;font-weight:600;line-height:1.7;color:var(--gold);letter-spacing:.01em}
+.rnd-part p{margin:0 0 8px;font-size:14.5px;line-height:1.95;color:var(--text-2)}
+.rnd-part p:last-child{margin-bottom:0}
+.rnd-foot{margin:14px 0 0;padding:10px 12px;border-radius:10px;font-size:11.5px;line-height:1.85;
+  color:var(--muted);background:rgba(255,255,255,.025);border:1px solid var(--line)}
+@media (max-width:430px){
+  .rnd>summary{font-size:13.5px;padding:11px 12px;gap:9px}
+  .rnd-body{padding:0 12px 12px}
+  .rnd-part p{font-size:14px;line-height:1.9}
+  .rnd-h{font-size:12px}
+}
 </style>
 </head>
 <body data-lang="ar">
@@ -471,6 +499,49 @@ body[data-lang="en"] .ar{display:none}
       
       </div>
       </dl>
+      <div class="ar">
+      <details class="rnd">
+        <summary><span class="rnd-lab">اشرحلي زي الراوند</span></summary>
+        <div class="rnd-body">
+          <div class="rnd-part">
+            <p class="rnd-h">السؤال اللي الورقة بتحاول تجاوبه</p>
+            <p>بعد تبديل الورك أو الركبة، امتى أقدر أقول إن المريض اتحسّن تحسّن يستاهل؟ مش بس الرقم زاد. زاد قد إيه عشان يبقى فرق المريض حاسه؟ وزاد قد إيه عشان يبقى فرق كبير؟</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">ليه السؤال ده مهم، وإيه اللي محتاج تعرفه الأول</p>
+            <p>عندنا سكورات زي Oxford Hip Score وOxford Knee Score. الرقم من ٠ لـ٤٨، وكل ما زاد يبقى أحسن. المشكلة إن الرقم لوحده مش بيقول حاجة. مريض بيروح من ١٠ لـ٢٠، ومريض من ٣٠ لـ٤٠. الاتنين زادوا ١٠. هل الاتنين اتحسنوا نفس الحاجة؟ مش بالضرورة.</p>
+            <p>عشان كده الدنيا فيها حدين مش حد واحد. MCID يعني minimal clinically important difference: أصغر تغيير المريض بيحس بيه وبيقول إنه بقى أحسن. وSCB يعني substantial clinical benefit: تغيير كبير، المريض بيوصفه إنه بقى أحسن بكتير. الاتنين مش نفس الرقم، وخلطهم بيخليك تقرا الأبحاث غلط وتاخد قرارات على رقم مش هو اللي في دماغك.</p>
+            <p>وليه ده يهمك؟ لأنك بتستخدم الأرقام دي في كلام حقيقي. مريض بتقوله العملية نجحت ولا لأ. قسم بيقيس جودة الشغل. باحث بيحسب حجم العينة. لو الحد اللي ماشي بيه مش مبني على حاجة المريض حاسسها، بتبقى بتحسب حاجة مالهاش معنى عنده.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">اللي عملوه بالظبط</p>
+            <p>جابوا كل حالات تبديل الورك والركبة الأولي بسبب خشونة، في مؤسسة أكاديمية واحدة، على ٦ سنين. ١٤٢٩ ورك و١٠٧٩ ركبة. الرجال والستات والناس كلها في السن ده: متوسط العمر في الورك ٦٦٫١ سنة، وفي الركبة ٦٨٫٣.</p>
+            <p>قاسوا السكور قبل العملية وبعدها، وقاسوا رضا المريض. وبعدين عملوا logistic regression يسأل: السكور بعد العملية، والتغيير في السكور، بيفسّروا الرضا؟ وطلعوا الحد اللي بيقطع بين راضي ومش راضي، مرة على أساس MCID ومرة على أساس SCB.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">الرقم ده معناه إيه، ومش معناه إيه</p>
+            <p>الحد اللي طالع مش رقم سحري. الورقة بتقول OHS بعد العملية ٣٥٫٥ للـMCID، بس الـ95% CI بتاعه من ٢٩٫١ لـ٤١٫٩. الـCI ده مش زينة في الجدول: معناه إن البيانات اللي عندهم متوافقة مع حد ٢٩، ومتوافقة مع حد ٤٢. نفس الكلام في OKS: ٣٠٫٥ للـMCID، والـCI من ٢٤٫٢ لـ٣٦٫٨. عرض الـCI بيقولك حاجة مهمة: الحد نفسه مش دقيق، وناس بتحسبه وتستخدمه كأنه مقاس بمتر.</p>
+            <p>وفيه حاجة تانية. الحد ده بيوصف مجموعة، مش بيوعد مريض. مريضك لو طلع ٣٦ في الـOHS، ده فوق الـMCID، بس ده مش معناه إنه راضي. الـMCID بيقولك نسبة الناس اللي عند الرقم ده بيرضوا، مش كلهم.</p>
+            <p>وحاجة كمان: الرضا هنا مرساة واحدة. سؤال واحد عن الرضا. مريض ممكن يبقى راضي عن الألم ومش راضي عن الحركة، والرقم هيجمعهم في إجابة واحدة، وهتخسر الفرق.</p>
+            <p>وأخيرًا: الحدود دي من مؤسسة واحدة. الورقة نفسها بتقول إن حدود مجموعة واحدة ممكن متتنقلش لمجموعة تانية.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">خد مريضين ومشي بالأرقام</p>
+            <p>مريضين من الورك. الأول كان ٢٠ قبل العملية وطلع ٤٠ بعدها. التغيير ٢٠. التاني كان ٣٠ وطلع ٤٠. التغيير ١٠. الاتنين عندهم نفس الرقم بعد العملية (٤٠)، والورقة بتقول ٤٠ فوق الـSCB بتاع الورك (٣٦٫٥) للاتنين.</p>
+            <p>بس التغيير مختلف. الأول زاد ٢٠، وده فوق حد الـMCID (١٩٫٥) وشوية تحت حد الـSCB (٢٠٫٥). والتاني زاد ١٠، وده تحت الـMCID خالص (١٩٫٥). يعني لو قيّمت بالرقم المطلق، الاتنين نجاح كبير. ولو قيّمت بالتغيير، واحد نجاح بسيط وواحد مش نجاح.</p>
+            <p>ده مش تناقض في الورقة، ده طبيعة الحكاية. اللي بدأ واطي محتاج يقفز قفزة أكبر عشان يوصل لنفس الإحساس بالتحسن. عشان كده الورقة بتقول إن اللي وظيفته قبل العملية أوحش، حدوده أعلى.</p>
+            <p>وفيه نتيجة في الورقة بتقلب الطاولة: السكور قبل العملية كان مؤشر ضعيف على الرضا. يعني متجيبش مريض عنده ١٠ قبل العملية وتقول له إنت هتبقى مبسوط عشان في مكان كتير للتحسن. الأرقام مش بتدعم الكلام ده.</p>
+          </div>
+          <div class="rnd-part">
+            <p class="rnd-h">بيتغير إيه عندك على السرير</p>
+            <p>لو بتقيّم نتيجة عملية ورك، شوف الرقم بعد العملية وشوف التغيير، والاتنين مش هيقولوا نفس الحاجة دايمًا. ولو مريضك فوق الحد بواحد أو اتنين، خد بالك إنه قريب من الحد، والـCI واسع، ومتقولوش كلام قاطع.</p>
+            <p>ولو بتشتغل على audit أو تعاقد، استخدم ٣٥٫٥ للورك و٣٠٫٥ للركبة كحد أدنى للتحسن، و٣٦٫٥ و٣٨٫٥ كحد للتحسن الكبير. ولو بتقيس بالتغيير، ١٩٫٥ و١٣٫٥ للحد الأدنى، و٢٠٫٥ و١٤٫٥ للتحسن الكبير.</p>
+            <p>وخد بالك من حاجة قبل ما تستخدم الأرقام دي: دي من مؤسسة واحدة ومجموعة واحدة. لو عايز تعتمدها، اتحقق منها على مرضاك الأول.</p>
+          </div>
+          <p class="rnd-foot">الخلفية الطبية في أول الشرح دي شرح عام، عشان تفهم الفكرة قبل الأرقام. أي حاجة عن الورقة نفسها (اللي عملوه، الأرقام، النتايج) جاية من الـabstract المنشور بس. النص الكامل ما اتقراش.</p>
+        </div>
+      </details>
+      </div>
       <p class="asrc"><span class="l ar">المصدر: الـabstract المنشور في PubMed فقط. مفيش أي معلومة من بره الورقة، والنص الكامل ما اتقراش.</span><span class="l en">Source: the published PubMed abstract only. Nothing comes from outside the paper; the full text was not read.</span></p>
     </article>
 
