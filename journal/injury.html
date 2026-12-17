@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Injury · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Injury</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة العظام · Elsevier · Q1</span><span class="l en">Orthopaedic surgery · Elsevier · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٥٧، العدد ١١</b></span><span class="l en"><b>Volume 57, Issue 11</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">١٣ بند في العدد، فيهم ١٢ بـabstract</span><span class="l en">13 items in the issue, 12 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">General anesthesia is associated with increased postoperative morbidity and mortality in frail patients underg…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Single crash, multiple stories: A finite mixture perspective of motorcycle injury severity with a focus on pos…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Profound motorcycle risks: a national mileage exposure-adjusted analysis</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Prognostic factors and visual outcomes in badminton-related ocular injuries: A retrospective study</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Development of zein-coated Ag-NPs integrated into decellularized fish skin extracellular matrix as a hybrid sc…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">How have management and outcomes of periprosthetic proximal femoral fractures changed? A comparison of two 8 y…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Outcomes of circular frame external fixation for tibia fracture in the elderly: comparison with a fracture-mat…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Treatment and outcome of proximal femur fractures in a resource limited setting: a prospective observational s…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Corrigendum to &quot;Proximal humerus fractures: A review of current management evidence and guidance on contempora…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Comparative study of autologous bone graft and bone morphogenetic protein-2 for bone regeneration using a nove…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Bacterial cellulose-sericin gold nanoparticle conduit functionalized with GDNF for peripheral nerve regenerati…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Oxidative stress in osteoarthritis: From mitochondrial homeostasis to targeted delivery systems</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Harnessing the potential of response surface methodology-based optimized scaffolds in volumetric muscle loss r…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">General anesthesia is associated with increased postoperative morbidity and mortality in frail patients undergoing hip fracture fixation</h3></div>
+      <p class="ameta" dir="ltr"><span>Sasaki Jared, Koltenyuk Victor, Mrazik Sirus, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113773</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113773" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113773</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42925671/" target="_blank" rel="noopener">PubMed 42925671</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">After controlling for ASA classification, our study found that frail and severely frail patients undergoing GA for hip fracture fixation had significantly increased odds of mortality, unplanned readmission, and all complications. Our findings suggest that SA may be safer compared to GA in frail patients undergoing hip fracture fixation. Frail patients that undergo GA may benefit from increased postoperative monitoring to help mitigate complications.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Single crash, multiple stories: A finite mixture perspective of motorcycle injury severity with a focus on post-crash medical, rescue, human and roadway-environmental factors</h3></div>
+      <p class="ameta" dir="ltr"><span>Zia-Ur-Rehman, Ahmad Numan, Ahmed Afzal, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113776</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113776" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113776</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933046/" target="_blank" rel="noopener">PubMed 42933046</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study investigates the factors, including post-crash medical conditions (i.e., Glasgow Coma Score &quot;GCS&quot;, Systolic Blood Pressure &quot;SBP&quot;), emergency response (i.e., pre-hospital time and mode of evacuation), human factors, and roadway-environment, affecting the Injury Severity Score (ISS) in motorcycle crashes. Utilizing a comprehensive hospital-based dataset in Karachi, Pakistan, and after addressing the issues of missing or inappropriate values via synthetic data generation, a Tobit regression (baseline) model was first employed in a corner solution setup. Harnessing 204,503 hospital-based motorcycle crash records (2007-2015) from Karachi (Pakistan), missing and inappaorpirate values were addressed through synthetic data generation. A baseline model and a finite mixture Tobit model (accounting for unobserved heterogeneity) were employed. The findings from the baseline model indicate that compared to mild/normal GCS (13-15) and SBP (&gt; 89 mmHg), for crash victims with severe GCS (3-8) and severely low SBP (2-49 mmHg), the ISS significantly increases by 4.5249 and 7.8042 units, respectively.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Profound motorcycle risks: a national mileage exposure-adjusted analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Pottayil Faheem, Rider Danielle E, Parry Joshua A, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113777</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113777" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113777</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914720/" target="_blank" rel="noopener">PubMed 42914720</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">MCCs contribute a disproportionately high burden of severe trauma in the United States, with higher mileage-adjusted rates of ICU admission, amputation, and in-hospital mortality than MVCs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Prognostic factors and visual outcomes in badminton-related ocular injuries: A retrospective study</h3></div>
+      <p class="ameta" dir="ltr"><span>Tara Divya, Agrawal Rupesh, Hoskin Annette, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113780</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113780" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113780</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914719/" target="_blank" rel="noopener">PubMed 42914719</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Closed-globe injury represented the most common injury in badminton-related ophthalmic trauma. Initial visual acuity, lens status, optic disc involvement, secondary glaucoma, eye surgery performed, OTS score and posterior segment injury were statistically significant in predicting final visual outcomes. Additionally, this study emphasizes how important it is to use protective glasses when playing badminton.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Development of zein-coated Ag-NPs integrated into decellularized fish skin extracellular matrix as a hybrid scaffold for wound healing: In-vitro and in vivo study</h3></div>
+      <p class="ameta" dir="ltr"><span>Azizipour Esmat, Zareshahrabadi Zahra, Vaez Ahamd, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113783</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113783" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113783</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42913115/" target="_blank" rel="noopener">PubMed 42913115</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Chronic wounds complicated by bacterial infections and poor tissue regeneration continue to present a major clinical problem in wound healing. This work describes a new hybrid scaffold made from zein-coated silver nanoparticles (Zein-Ag NPs) embedded in decellularized fish skin extracellular matrix (ECM). This scaffold has been designed to synergistically provide antimicrobial activity and enhance tissue repair. The Ag NPs were synthesized by chemically reducing silver nitrate with sodium borohydride and then coated with zein to improve the stability and biocompatibility of the Ag NPs. Upon evaluating the Ag NPs using dynamic light scattering (DLS), scanning electron microscopy (SEM), transmission electron microscopy (TEM), Fourier-transform infrared spectroscopy (FTIR), and X-ray diffraction (XRD), it was determined that optimal Ag NPs were produced using a silver nitrate precursor concentration of 5 mM, which produced nanoparticles of ~35 nm in diameter. The fish skin ECM was decellularized using the optimized physical method.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">How have management and outcomes of periprosthetic proximal femoral fractures changed? A comparison of two 8 year time periods in a high volume centre</h3></div>
+      <p class="ameta" dir="ltr"><span>Toner Ethan, Madden-McKee Christopher, Goodland Christopher, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113785</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113785" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113785</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914721/" target="_blank" rel="noopener">PubMed 42914721</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The incidence and mortality associated with PFFs are rising within our unit, despite improved time to theatre and improved discharge outcomes. This trend may reflect a frailer cohort with higher ASA grades. We demonstrate a shift in practice, with more B2 fractures treated with fixation, achieving good outcomes suggesting fixation may be a safe treatment option in selected frail patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Outcomes of circular frame external fixation for tibia fracture in the elderly: comparison with a fracture-matched younger cohort</h3></div>
+      <p class="ameta" dir="ltr"><span>Akhtar Hamza, Muir Ross, Al Omar Hussain, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113796</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113796" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113796</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42913117/" target="_blank" rel="noopener">PubMed 42913117</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">135 patients were included; 66 in the &#x27;younger&#x27; cohort and 69 in the &#x27;older&#x27; cohort. There were significantly more females in the &#x27;older&#x27; cohort, with a higher proportion having systemic co-morbidity (85% vs 24%) and diabetes (25% vs 3%). There were more smokers in the &#x27;younger&#x27; cohort (33% vs 12%). There was no significant difference in rate of or time to union. The &#x27;younger&#x27; cohort was more likely to require further procedures to achieve union. More patients in the &#x27;older&#x27; cohort suffered a problem (30% vs 3%); pin site infection accounted for all problems in the &#x27;older&#x27; group, and half the problems in the &#x27;younger&#x27; group. The rate of obstacles and complications was not different CONCLUSION: Circular frame fixation is a suitable management option for &#x27;older&#x27; patients who sustain tibia fracture, as there is no difference between rate or time to union when compared to a &#x27;younger&#x27; cohort. &#x27;Older&#x27; patients are more likely to encounter pin site infection and should be counselled regarding this. There is no difference between rate of more significant obstacles or complication.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Treatment and outcome of proximal femur fractures in a resource limited setting: a prospective observational study in rural Tanzania</h3></div>
+      <p class="ameta" dir="ltr"><span>Eleveld Anneloes J, Mtui Grayson S, Hendriks Thom C C, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113797</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113797" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113797</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42913116/" target="_blank" rel="noopener">PubMed 42913116</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Most of the patients with proximal femur fractures are treated non-operatively and not according the current standard of care which is operative fixation or arthroplasty, resulting in limited functional outcome and high mortality rates. This data shows the importance of increased attention and the need for urgent improvement of fracture treatment and outcome in resource-limited settings.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Corrigendum to &quot;Proximal humerus fractures: A review of current management evidence and guidance on contemporary surgical strategies&quot; [Injury 57(11) (2026) 113748]</h3></div>
+      <p class="ameta" dir="ltr"><span>Hoskins Wayne, Haase Douglass</span><span class="dot">·</span><span>Injury 2026;57(11):113799</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113799" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113799</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933047/" target="_blank" rel="noopener">PubMed 42933047</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Comparative study of autologous bone graft and bone morphogenetic protein-2 for bone regeneration using a novel rabbit Masquelet technique model</h3></div>
+      <p class="ameta" dir="ltr"><span>Yamamoto Yuya, Fukui Tomoaki, Kumabe Yohei, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113800</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113800" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113800</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914724/" target="_blank" rel="noopener">PubMed 42914724</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The Masquelet technique is widely used for reconstructing critical-sized bone defects; however, autologous bone grafting (ABG) is associated with donor-site morbidity such as pain and bleeding. Bone morphogenetic protein-2 (BMP-2) has attracted attention as a potential alternative strategy for promoting bone regeneration. Studies on direct comparisons between BMP-2 and autologous bone grafting within the context of the Masquelet technique are limited. The purpose of this study was to establish a novel rabbit femoral Masquelet model and compare the bone regenerative capacity of ABG with β-tricalcium phosphate (β-TCP) loaded with BMP-2. A 20-mm segmental defect was created in the femur of 24-week-old New Zealand White rabbits and stabilized with a locking plate. The defect was filled with polymethyl methacrylate cement, which was removed four weeks later to induce membrane formation. The defect was subsequently filled with autologous iliac bone (ABG group) or β-TCP granules containing BMP-2 (BMP-2 group).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Bacterial cellulose-sericin gold nanoparticle conduit functionalized with GDNF for peripheral nerve regeneration: An experimental sciatic nerve injury model in rats</h3></div>
+      <p class="ameta" dir="ltr"><span>Maral Fatih, Yasinoglu Nermin, Icbudak Fatih, et al.</span><span class="dot">·</span><span>Injury 2026;57(11):113801</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113801" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113801</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914722/" target="_blank" rel="noopener">PubMed 42914722</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In the management of peripheral nerve injury, the application of BC-AuNP/GDNF yielded healing outcomes that were comparable to those achieved through autograft, both functionally and histologically.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Oxidative stress in osteoarthritis: From mitochondrial homeostasis to targeted delivery systems</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Qihe, Li Qian</span><span class="dot">·</span><span>Injury 2026;57(11):113802</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113802" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113802</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914723/" target="_blank" rel="noopener">PubMed 42914723</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Osteoarthritis (OA) is a chronic joint disease characterized by cartilage degradation, in which oxidative stress and mitochondrial dysfunction play a pivotal role. Excessive reactive oxygen species (ROS) production, driven by inflammation, metabolic reprogramming, and systemic risk factors, leads to mitochondrial damage, impaired mitophagy, and disrupted mitochondrial dynamics, forming a vicious cycle that accelerates OA progression. Although traditional antioxidant molecules show therapeutic potential, their rapid clearance from the joint cavity limits clinical efficacy. Recent advances in tissue engineering and smart delivery systems-such as ROS-responsive hydrogels, microspheres/nanocarriers, and exosome-based platforms-enable targeted, sustained, and on-demand drug release, offering new opportunities to restore redox balance and break the pathological amplification loop. This review systematically summarizes the molecular mechanisms linking oxidative stress to mitochondrial homeostasis in OA and highlights the design principles and application status of emerging delivery strategies, aiming to provide a theoretical foundation for next-generation precision therapies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Harnessing the potential of response surface methodology-based optimized scaffolds in volumetric muscle loss repair in sprague dawley rat</h3></div>
+      <p class="ameta" dir="ltr"><span>Kumar Subodh, Iyer Venkatesh Anand, Verma Yogesh Kumar</span><span class="dot">·</span><span>Injury 2026;57(11):113806</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.injury.2026.113806" target="_blank" rel="noopener">DOI 10.1016/j.injury.2026.113806</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42925672/" target="_blank" rel="noopener">PubMed 42925672</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Volumetric Muscle Loss (VML) is a complex tissue injury characterised by loss of tissue beyond the body&#x27;s intrinsic regenerative capacity, resulting in impaired muscle regeneration and functional recovery. Limited cellular proliferation and poor in situ healing make VML one of the most challenging issues in tissue engineering. Conventional approaches of acidic gelling and use of artificial substrates compromise the structural integrity, biocompatibility and functional performance of tissue-engineered constructs. Moreover, the irregular geometries of muscle defects make surgical reconstruction technically challenging and often insufficient to achieve complete functional restoration. In this study, a novel porous scaffold containing collagen, fibronectin, and raloxifene (a cell-proliferative drug) was prepared for VML repair. The concentration of scaffold components was optimized using Response Surface Methodology (RSM) to obtain an effective scaffold composition. The regenerative efficacy of the optimized scaffold was evaluated in a Sprague-Dawley rat model of VML.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.injuryjournal.com/" target="_blank" rel="noopener" dir="ltr">www.injuryjournal.com</a></span><span class="l en">The journal's own site: <a href="https://www.injuryjournal.com/" target="_blank" rel="noopener" dir="ltr">www.injuryjournal.com</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Injury" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

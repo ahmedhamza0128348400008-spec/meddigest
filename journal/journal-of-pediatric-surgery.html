@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Journal of Pediatric Surgery · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Journal of Pediatric Surgery</h2>
+      <p class="jhero-sub"><span class="l ar">طب الأطفال · Elsevier · Q1</span><span class="l en">Paediatrics · Elsevier · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٦٢، العدد ٢</b></span><span class="l en"><b>Volume 62, Issue 2</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٧ بند في العدد، فيهم ٢٧ بـabstract</span><span class="l en">27 items in the issue, 27 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Surgery-first versus endoscopy-first for pediatric choledocholithiasis: Systematic review and meta-analysis</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Are contrast studies reliable for ruling out post-necrotizing enterocolitis strictures? A systematic review an…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Exploring outcomes for infants with surgical necrotising enterocolitis: A systematic review of surgical interv…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Opioid prescribing in children with neurocognitive disability and perforated appendicitis: A propensity score …</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Primary care drivers of early pediatric umbilical hernia referral: Opportunities for surgeon-led referral stew…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Trauma center drug screening practices and equity in screening for injured adolescents</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Artificial intelligence-assisted detection of tracheoesophageal fistula during thoracoscopic esophageal atresi…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Recurrence following congenital diaphragmatic hernia repair: A twelve-year single-center review</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Short-term postoperative complications after anorectal malformation reconstruction: A 26-year experience</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Advances in preclinical tissue engineering strategies for bladder reconstruction: a systematic review</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">A collaborative model for bladder exstrophy care: A retrospective review of surgical outcomes, urinary contine…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Noninferiority of implementing a telephone follow-up based pathway after uncomplicated pediatric appendectomy:…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">From vulnerability to violence: The intersection of social vulnerability and school shootings</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">The relationship between hospital surgical volumes and patient outcomes in Hirschsprung&#x27;s disease: A Canadian …</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Wilms tumour characteristics and outcomes across two different socioeconomic settings: A five-year multicentre…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Cardiac magnetic resonance before minimally invasive repair of pectus excavatum and after bar removal</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">From guidelines to practice: Implementing multidisciplinary care for esophageal atresia</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Extracorporeal membrane oxygenation in infants with omphalocele: A contemporary ELSO registry analysis</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Prognostic utility of the laboratory risk indicator for necrotizing fasciitis in infants: A prospective observ…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Intraductal infusion of acetic acid and lipopolysaccharide recapitulates key pathological features of biliary …</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Vaping-related pneumomediastinum in adolescents: Characterizing work up and management</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Retrospective cohort analysis of spontaneous regression in pediatric lymphatic malformations and its role in m…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Natural history of asymptomatic cholecystolithiasis in children and factors associated with gallstone clearanc…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Impact of an ultrasound-first clinical care guideline on imaging utilization and diagnostic performance in sus…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Preoperative sepsis severity and outcomes after appendectomy for complicated appendicitis in children: A NSQIP…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Incidence and factors associated with surgical site infection after neonatal surgery: A nationwide registry st…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Subsequent meatal or distal urethral reintervention after circumcision in boys with histologically confirmed p…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Surgery-first versus endoscopy-first for pediatric choledocholithiasis: Systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Scremin Giovanna Macanhã, Delgado Lucas Monteiro, Oliveira Amador Wellgner Fernandes, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163378</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163378" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163378</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43008345/" target="_blank" rel="noopener">PubMed 43008345</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Surgery-first was consistently associated with lower rates of postoperative pancreatitis, shorter hospital length of stay, and fewer 30-day readmissions, at the cost of longer operative time. Because the evidence remains observational, with low-to-very-low certainty by GRADE, these associations should be interpreted as hypothesis-strengthening rather than definitive. Surgery-first may be a reasonable first-line option for appropriately selected children at centers with laparoscopic biliary expertise, pending higher-quality prospective data.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Are contrast studies reliable for ruling out post-necrotizing enterocolitis strictures? A systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Ricci Ester, Magrini Elisa, Vincenti Mohamed, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163544</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163544" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163544</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42918490/" target="_blank" rel="noopener">PubMed 42918490</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Contrast studies demonstrate high diagnostic accuracy; however, they may miss a clinically relevant proportion of post-NEC strictures and do not consistently influence surgical decision-making. Therefore, contrast studies may not be relied upon as a standalone tool to safely exclude disease, and their routine use must be carefully reconsidered.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Exploring outcomes for infants with surgical necrotising enterocolitis: A systematic review of surgical interventions and patient characteristics associated with mortality</h3></div>
+      <p class="ameta" dir="ltr"><span>Guillot Lozano Ana, Laviola Antony, Hosking Joanne, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163545</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163545" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163545</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933558/" target="_blank" rel="noopener">PubMed 42933558</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Current evidence does not establish the superiority of one operative strategy over another. Rather, it suggests that mortality in sNEC and SIP is influenced by interacting patient, disease, and operative factors that were inconsistently reported across studies. Gestational age and birthweight remain strong prognostic indicators. Standardised definitions and data collection are therefore needed to support future adjusted analyses and more informative comparative evidence.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Opioid prescribing in children with neurocognitive disability and perforated appendicitis: A propensity score matched study</h3></div>
+      <p class="ameta" dir="ltr"><span>Lee Jenna S, Ourshalimian Shadassa, Barq Rabab M, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163555</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163555" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163555</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933562/" target="_blank" rel="noopener">PubMed 42933562</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Children with and without NCD had similar postoperative opioid and non-opioid prescribing but significantly different postoperative outcomes. Despite similar analgesic use, children with NCD may have atypical pain expressions that could contribute to postoperative outcomes. Thus, standardized approaches may not fully address their postoperative recovery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Primary care drivers of early pediatric umbilical hernia referral: Opportunities for surgeon-led referral stewardship</h3></div>
+      <p class="ameta" dir="ltr"><span>He Katherine, Hills Dunlap Jonathan L, Reich Amanda J, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163557</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163557" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163557</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42914084/" target="_blank" rel="noopener">PubMed 42914084</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Early referral for asymptomatic umbilical hernia reflects modifiable knowledge, communication, and relationship-based factors. Pediatric surgeons can use these findings to develop referral guidance, caregiver education, and feedback interventions that support evidence-based observation and reduce potentially avoidable early consultation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Trauma center drug screening practices and equity in screening for injured adolescents</h3></div>
+      <p class="ameta" dir="ltr"><span>Rook Jordan M, Orji Whitney, Lee Jenna S, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163558</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163558" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163558</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42946156/" target="_blank" rel="noopener">PubMed 42946156</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Increasing drug screening rates at pediatric trauma centers may narrow some disparities in screening. Universal screening protocols may increase opportunities to intervene on substance use disorders and encourage equitable screening for injured adolescents.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Artificial intelligence-assisted detection of tracheoesophageal fistula during thoracoscopic esophageal atresia repair: Comparison with pediatric surgeons and real-time clinical deployment</h3></div>
+      <p class="ameta" dir="ltr"><span>Kato Daiki, Hayashi Yuichiro, Shirota Chiyoe, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163559</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163559" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163559</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933560/" target="_blank" rel="noopener">PubMed 42933560</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These findings support prospective, multi-institutional evaluation of AI assistance for pediatric thoracoscopic navigation and training.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Recurrence following congenital diaphragmatic hernia repair: A twelve-year single-center review</h3></div>
+      <p class="ameta" dir="ltr"><span>De Bie Felix R, Land Sierra, Flohr Sabrina, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163561</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163561" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163561</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933563/" target="_blank" rel="noopener">PubMed 42933563</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Recurrence after CDH repair was uncommon overall and lowest after primary repair. Muscle flap and patch repairs had similar recurrence rates, though muscle flap recurrences were more often amenable to primary re-repair. Longer follow-up may allow for more definitive comparisons.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Short-term postoperative complications after anorectal malformation reconstruction: A 26-year experience</h3></div>
+      <p class="ameta" dir="ltr"><span>Borghei Minoeshka, de Beaufort Cunera M C, Kremer Marijke E B, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163563</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163563" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163563</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933561/" target="_blank" rel="noopener">PubMed 42933561</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Of all patients, 28.1% experienced short-term postoperative complications after ARM reconstruction. Minor complications were associated with type of surgery, whereas major complications were associated with VACTERL association and inversely with pre-reconstructive colostomy creation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Advances in preclinical tissue engineering strategies for bladder reconstruction: a systematic review</h3></div>
+      <p class="ameta" dir="ltr"><span>Giacomel Laura, Paraboschi Irene, Pierucci Ugo Maria, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163564</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163564" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163564</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42925919/" target="_blank" rel="noopener">PubMed 42925919</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Durable functional regeneration appears dependent on integrated scaffold designs combining mechanical support, ECM-derived bioactivity, and biological cues. Composite and biofunctionalized scaffolds yielded consistent results, but large-animal studies remain essential for clinical translation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">A collaborative model for bladder exstrophy care: A retrospective review of surgical outcomes, urinary continence, and renal function</h3></div>
+      <p class="ameta" dir="ltr"><span>Kamran Hooman, Foroutan Hamidreza, Azh Omidreza, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163566</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163566" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163566</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42925922/" target="_blank" rel="noopener">PubMed 42925922</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A structured collaborative model can deliver outcomes comparable to high-income settings, even in complex, previously operated patients. Individualized surgical planning combined with hybrid follow-up provides a practical and potentially scalable model for delivering specialized BE care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Noninferiority of implementing a telephone follow-up based pathway after uncomplicated pediatric appendectomy: A retrospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Rahmani Rayan A, Borst Johanna M, Osmulski Meredith E, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163569</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163569" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163569</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42956885/" target="_blank" rel="noopener">PubMed 42956885</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Implementation of a telephone-based follow-up pathway after uncomplicated pediatric appendectomy was noninferior for 30-day related ED visits, while improving overall follow-up completion and reducing the need for burdensome in-person visits.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">From vulnerability to violence: The intersection of social vulnerability and school shootings</h3></div>
+      <p class="ameta" dir="ltr"><span>El-Qawaqzeh Khaled, Mehta Riddhi, Grant Christa, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163571</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163571" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163571</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42956886/" target="_blank" rel="noopener">PubMed 42956886</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">School shootings are geographically concentrated in highly vulnerable counties. Higher SVI scores are associated with increased school shooting incidence, independent of county size and urbanicity. Using SVI can help identify at-risk communities and guide targeted social and structural interventions to prevent future incidents.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">The relationship between hospital surgical volumes and patient outcomes in Hirschsprung&#x27;s disease: A Canadian population-based study</h3></div>
+      <p class="ameta" dir="ltr"><span>Robinson Ashley, Ilie Gabriela, Stewart Samuel, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163572</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163572" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163572</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42971504/" target="_blank" rel="noopener">PubMed 42971504</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Findings suggest that pediatric surgical outcomes for HD are relatively homogenous across Canadian hospitals. Higher-volume centers exhibited lower rates of blood transfusion but higher rates of readmission. Further research is needed to clarify volume-outcome relationships in pediatric surgery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Wilms tumour characteristics and outcomes across two different socioeconomic settings: A five-year multicentre study</h3></div>
+      <p class="ameta" dir="ltr"><span>Preziosi Alessandra, Variawa Saffiya, Gattuso Giovanna, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163586</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163586" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163586</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43003281/" target="_blank" rel="noopener">PubMed 43003281</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Presentation with advanced disease remains a major challenge in middle-income settings, with abandonment contributing to treatment failure. The clinically relevant OS difference, despite not reaching statistical significance, highlights persistent disparities in WT outcomes. These findings support efforts to improve early diagnosis, treatment completion, and access to protocol-driven multidisciplinary care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Cardiac magnetic resonance before minimally invasive repair of pectus excavatum and after bar removal</h3></div>
+      <p class="ameta" dir="ltr"><span>Toselli Luzia, Rodriguez-Granillo Gaston A, Valle Maxroxia, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163589</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163589" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163589</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42988107/" target="_blank" rel="noopener">PubMed 42988107</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">CMR assessment before MIRPE and after bar removal demonstrated persistent anatomical decompression, with a significant decrease in the presence and severity of cardiac compression, enhanced right ventricular inflow geometry, and favorable changes of septal wall kinetics. These structural modifications reflect mechanical relief of the right ventricle following bar removal.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">From guidelines to practice: Implementing multidisciplinary care for esophageal atresia</h3></div>
+      <p class="ameta" dir="ltr"><span>Lucas Elizabeth R, Sims Jessica K, Vaughn Elizabeth, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163594</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163594" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163594</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43025684/" target="_blank" rel="noopener">PubMed 43025684</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Standardizing evidence-based multidisciplinary follow-up for EA was associated with substantial increases in longitudinal specialty care utilization as well as greater receipt of guideline-based endoscopic surveillance. The pathway reached patients with greater airway/feeding complexity, providing a framework for adoption of multidisciplinary EA care models across pediatric centers.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Extracorporeal membrane oxygenation in infants with omphalocele: A contemporary ELSO registry analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Giron Andreina, Joachim Alyssa, Wilhelm Spencer, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163595</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163595" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163595</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43020322/" target="_blank" rel="noopener">PubMed 43020322</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Infants with omphalocele requiring ECMO experience substantial mortality despite advances in neonatal and ECMO care. ECMO-related complications were independently associated with mortality. These findings add to risk stratification and multidisciplinary perinatal planning for this population. Further studies evaluating long-term outcomes and optimal patient selection are needed.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Prognostic utility of the laboratory risk indicator for necrotizing fasciitis in infants: A prospective observational study</h3></div>
+      <p class="ameta" dir="ltr"><span>Amin Iqra, Talat Nabila, Rehman Wajeeh Ur, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163596</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163596" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163596</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43051520/" target="_blank" rel="noopener">PubMed 43051520</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The conventional LRINEC threshold demonstrated poor sensitivity for adverse clinical outcomes in infants with necrotizing fasciitis. A low score should not provide prognostic reassurance or replace clinical assessment. Larger multicenter studies are needed to validate pediatric-specific prognostic tools.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Intraductal infusion of acetic acid and lipopolysaccharide recapitulates key pathological features of biliary atresia in mice</h3></div>
+      <p class="ameta" dir="ltr"><span>Takeda Masahiro, Rinehardt Hannah N, Saleh Mohamed, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163597</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163597" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163597</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43025686/" target="_blank" rel="noopener">PubMed 43025686</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study demonstrates that direct intraductal delivery of nonviral proinflammatory compounds recapitulates selected pathological features observed in human BA. These findings suggest that distinct etiologic insults may lead to overlapping pathological features and may provide a complementary experimental platform for investigating pathological processes relevant to BA.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Vaping-related pneumomediastinum in adolescents: Characterizing work up and management</h3></div>
+      <p class="ameta" dir="ltr"><span>Vincent Sage A, Tutman Jeffrey, Milla Sarah, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163600</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163600" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163600</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43057460/" target="_blank" rel="noopener">PubMed 43057460</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Management of vaping-related pneumomediastinum in adolescents, notably the use of imaging, varies considerably. Most patients may not require admission or transfer to a specialized pediatric facility unless presenting with hypoxia or respiratory distress.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Retrospective cohort analysis of spontaneous regression in pediatric lymphatic malformations and its role in modern multidisciplinary approach</h3></div>
+      <p class="ameta" dir="ltr"><span>Kobayashi Haruka, Fumino Shigehisa, Taniguchi Akihiro, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163602</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163602" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163602</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43067521/" target="_blank" rel="noopener">PubMed 43067521</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Spontaneous regression occurred in a substantial proportion of pediatric LMs and was strongly associated with macrocystic morphology. Careful initial observation may be a reasonable management strategy for selected clinically stable patients within a multidisciplinary approach.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Natural history of asymptomatic cholecystolithiasis in children and factors associated with gallstone clearance</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Xinyu, Liu Yakun, Chen Tingwei, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163603</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163603" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163603</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43072555/" target="_blank" rel="noopener">PubMed 43072555</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Gallstone clearance was observed in a substantial proportion of children with asymptomatic cholecystolithiasis during follow-up under routine clinical management. Stone type and, among solitary stones, stone size were associated with clearance. These findings may inform individualized follow-up and clinical decision-making.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Impact of an ultrasound-first clinical care guideline on imaging utilization and diagnostic performance in suspected midgut volvulus</h3></div>
+      <p class="ameta" dir="ltr"><span>Borst Johanna M, Dzakovic Daria S, Perez Mallory N, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163604</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163604" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163604</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43072556/" target="_blank" rel="noopener">PubMed 43072556</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">An ultrasound-first CCG for volvulus increased ultrasound utilization with excellent accuracy among definitive reads. For patients with inconclusive ultrasounds (37.8%), obtaining subsequent UGI studies did not result in operative delays in this limited sample.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Preoperative sepsis severity and outcomes after appendectomy for complicated appendicitis in children: A NSQIP-P analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Wiggins Whitman B, Hernandez-Rios Miguel, Decker Eric, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163607</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163607" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163607</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43098348/" target="_blank" rel="noopener">PubMed 43098348</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Increasing preoperative sepsis severity is associated with worse outcomes after appendectomy for complicated appendicitis in children and may inform risk stratification, perioperative planning, and postoperative surveillance before operative findings are available to treating clinicians.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Incidence and factors associated with surgical site infection after neonatal surgery: A nationwide registry study in Japan</h3></div>
+      <p class="ameta" dir="ltr"><span>Yamamichi Taku, Tachimori Hisateru, Umeda Satoshi, et al.</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163608</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163608" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163608</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43103695/" target="_blank" rel="noopener">PubMed 43103695</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">SSI affected approximately 5% of the neonatal operation records studied. These nationwide estimates and associated clinical and operative factors provide a basis for future neonatal SSI prevention studies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Subsequent meatal or distal urethral reintervention after circumcision in boys with histologically confirmed penile lichen sclerosus: A systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Bai Jinqing, Huang Xiaoyan, Chen Congde</span><span class="dot">·</span><span>J Pediatr Surg 2026;62(2):163611</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.jpedsurg.2026.163611" target="_blank" rel="noopener">DOI 10.1016/j.jpedsurg.2026.163611</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43103694/" target="_blank" rel="noopener">PubMed 43103694</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A first postoperative meatal or distal urethral reintervention was recorded in approximately one in ten boys during the study-specific observation periods after circumcision. Meatal involvement at circumcision may help identify boys at higher risk and support risk-stratified counseling and follow-up.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.jpedsurg.org/" target="_blank" rel="noopener" dir="ltr">www.jpedsurg.org</a></span><span class="l en">The journal's own site: <a href="https://www.jpedsurg.org/" target="_blank" rel="noopener" dir="ltr">www.jpedsurg.org</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Journal of Pediatric Surgery" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

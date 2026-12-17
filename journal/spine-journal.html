@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>The Spine Journal · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">The Spine Journal</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة العظام · Elsevier · Q1</span><span class="l en">Orthopaedic surgery · Elsevier · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٢٧، العدد ١</b></span><span class="l en"><b>Volume 27, Issue 1</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">١٧ بند في العدد، فيهم ١٧ بـabstract</span><span class="l en">17 items in the issue, 17 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Preoperative metabolite ratio improves prediction of postoperative recovery in degenerative cervical myelopath…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Impact of GLP-1 dose intensity on perioperative and long-term fusion outcomes following ACDF</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Variation in outcomes following ACDF performed by orthopedic- and neurosurgery-trained surgeons: a propensity …</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Risk factors for cervical hematoma requiring surgical evacuation after anterior cervical discectomy and fusion…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Return to sport and functional outcomes following spine surgery in hockey players: a scoping review</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">High psychosocial impact of complications, suboptimal coping strategies, and burnout among spine surgeons</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Evolution of generative artificial intelligence in clinical practice: comparative performance of OpenEvidence …</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Unsupervised identification of population clusters with distinct low back pain profiles</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Preoperative versus postoperative MRI comparisons after the MILD procedure versus open decompression for lumba…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Familial risks of hospital-treated spinal stenosis in first-, second-, and third-degree relatives: a nationwid…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Evaluation of 2D and 3D measurements of cervical sarcopenia and outcomes in patients with acute type II odonto…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Epidemiology and mechanisms of cervical spine injuries caused by nontraditional vehicles in the US: an analysi…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">MRI-defined erector spinae fatty infiltration predicts progression of sagittal spinal malalignment: a populati…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Machine learning-based identification of distinct risk factors for moderate versus severe proximal junctional …</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Reassessing bladder recovery in cauda equina syndrome: long-term outcomes after surgical decompression:a syste…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Long-term outcomes of lumbar total disc arthroplasty and hybrid constructs: a systematic review</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">When aging becomes degeneration: evidence from metabolomics of healthy age-stratified organ-donor and degenera…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Preoperative metabolite ratio improves prediction of postoperative recovery in degenerative cervical myelopathy: a prospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Ramachandran Karthik, Shetty Ajoy Prasad, Thippeswamy Pushpa Bhari, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):1-11</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.07.009" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.07.009</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42462976/" target="_blank" rel="noopener">PubMed 42462976</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">MRS metabolite ratios are significant independent predictors of recovery in DCM. The PRS integrates metabolic, clinical, and structural parameters into a single bedside tool, demonstrating high discriminative accuracy on internal validation. Prospective external validation is required before clinical implementation. The PRS preoperative counselling enables risk stratification and has the potential to support individualized patient counselling and risk stratification in DCM.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Impact of GLP-1 dose intensity on perioperative and long-term fusion outcomes following ACDF</h3></div>
+      <p class="ameta" dir="ltr"><span>Stirpe Collin, Lee Brandon, Lavu Monish, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):14-27</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.009" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.009</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42705550/" target="_blank" rel="noopener">PubMed 42705550</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">High-dose GLP-1 RA therapy was not associated with increased short-term healthcare utilization, postoperative complications, opioid exposure, or long-term fusion-related risk after ACDF compared with standard-dose therapy. These findings provide reassurance that higher-dose GLP-1 regimens do not appear to confer excess perioperative or fusion-related risk in this population.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Variation in outcomes following ACDF performed by orthopedic- and neurosurgery-trained surgeons: a propensity score-matched single-institution analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Sunkara Anoop, McDevitt Jacob W, McCloskey Connor P, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):28-34</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.013" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.013</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42674127/" target="_blank" rel="noopener">PubMed 42674127</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The pattern of short-term differences and long-term convergence suggests differences in perioperative management instead of surgical proficiency. Hospitals performing ACDF across both specialties should standardize perioperative protocols.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Risk factors for cervical hematoma requiring surgical evacuation after anterior cervical discectomy and fusion and cervical disc replacement: a retrospective analysis of 6,084 cases</h3></div>
+      <p class="ameta" dir="ltr"><span>Kazarian Gregory S, Mok Jung K, Dekhne Mihir, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):35-41</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.014" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.014</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42697490/" target="_blank" rel="noopener">PubMed 42697490</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Cervical hematoma after ACDF/CDR occurred in 0.41% of cases and was independently predicted by male sex and ≥4 surgical levels. ENT approach did not affect risk after matching. Penrose drains were associated with higher hematoma rates than closed-suction or no drain. These findings inform perioperative risk stratification and surgical decision-making.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Return to sport and functional outcomes following spine surgery in hockey players: a scoping review</h3></div>
+      <p class="ameta" dir="ltr"><span>Nguyen Kenneth T, Patel Siddharth, Pattison Sydney, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):42-51</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.005" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.005</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42697491/" target="_blank" rel="noopener">PubMed 42697491</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Overall, available evidence suggests that lumbar and cervical spine surgery can permit return to hockey participation in a majority of athletes; however, existing data are predominantly retrospective and frequently derived from mixed-sport cohorts. Performance decline and variable recovery timelines are commonly observed, and standardized criteria guiding return-to-play clearance, particularly following spinal fusion, are poorly defined and inconsistently reported. Prospective, sport-specific investigations incorporating standardized functional, radiographic, and performance metrics are needed to better guide surgical decision-making and postoperative rehabilitation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">High psychosocial impact of complications, suboptimal coping strategies, and burnout among spine surgeons</h3></div>
+      <p class="ameta" dir="ltr"><span>Kanna Rishi M, Gurusamy Gnanaprakash, Shetty Ajoy P, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):52-62</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.09.011" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.09.011</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42800565/" target="_blank" rel="noopener">PubMed 42800565</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Spine surgeons experience high psychological burden from surgical complications, with widespread burnout symptoms, and reliance on varied, often inadequate and inappropriate coping strategies. Institutional and peer-support programs are urgently needed. The beneficial effects of family &amp; peer support, and mentorship reported by surgeons in handling complications should be strengthened further.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Evolution of generative artificial intelligence in clinical practice: comparative performance of OpenEvidence 2.0 and ChatGPT-4o</h3></div>
+      <p class="ameta" dir="ltr"><span>Avrumova Fedan, Cesar Michael Dd, Loggia Giuseppe, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):63-74</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.002" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.002</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42674131/" target="_blank" rel="noopener">PubMed 42674131</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">OE demonstrated superior CSCG concordance and substantially lower susceptibility to hallucinations than ChatGPT. Nonetheless, physician oversight remains essential for safe AI integration into clinical practice.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Unsupervised identification of population clusters with distinct low back pain profiles</h3></div>
+      <p class="ameta" dir="ltr"><span>Fernández Schlein Francisco Andrés, Lira Salas María-Jesús, Lira Salas José-Miguel, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):75-85</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.004" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.004</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42679904/" target="_blank" rel="noopener">PubMed 42679904</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Unsupervised learning identified distinct subgroups within the population with heterogeneous LBP patterns. These findings contribute to a stratified understanding of population-level patterns of low back pain, highlighting the relevance of psychosocial and metabolic factors.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Preoperative versus postoperative MRI comparisons after the MILD procedure versus open decompression for lumbar spinal stenosis: multicenter cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Jones Mark R, Fandos Luis M, Daitch Jonathan S, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):86-95</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.09.010" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.09.010</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42790598/" target="_blank" rel="noopener">PubMed 42790598</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The MILD procedure did not produce anatomical decompression or SedSign reversal on MRI, whereas open decompression reliably achieved both. Secondary anatomical changes, such as scar tissue and muscle signal alterations, were observed only in the open surgery group. These findings suggest that while MILD is tissue-sparing, it may be insufficient for achieving anatomical goals in patients with central LSS. Future percutaneous strategies should aim to combine the anatomical effectiveness of open decompression with the reduced tissue disruption characteristic of less exposure approaches.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Familial risks of hospital-treated spinal stenosis in first-, second-, and third-degree relatives: a nationwide family study</h3></div>
+      <p class="ameta" dir="ltr"><span>Anker-Hansen Christian, Pirouzifard MirNabi, Sundquist Jan, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):96-105</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.017" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.017</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42679901/" target="_blank" rel="noopener">PubMed 42679901</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Heredity is associated with higher risk of hospital-treated SS in the Swedish population.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Evaluation of 2D and 3D measurements of cervical sarcopenia and outcomes in patients with acute type II odontoid fractures: a single-institution retrospective cohort analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Golubovsky Joshua L, Rajan Akshath, Massaad Elie, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):106-118</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.003" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.003</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42692265/" target="_blank" rel="noopener">PubMed 42692265</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Sarcopenia and cSMV both seem to carry valuable prognostic information regarding success of nonoperative management of T2OF, encoding information about patient frailty and functional status beyond age and comorbidity burden. This warrants further exploration in larger multicenter cohorts.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Epidemiology and mechanisms of cervical spine injuries caused by nontraditional vehicles in the US: an analysis of national emergency department data</h3></div>
+      <p class="ameta" dir="ltr"><span>Klachian Hagop, Srivastava Abhishek, Taha Rami, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):119-126</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.007" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.007</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42679903/" target="_blank" rel="noopener">PubMed 42679903</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Nontraditional vehicles were associated with a substantial estimated burden of cervical spine injuries treated in US emergency departments, particularly among adolescent and young adult males. ATVs and dirt bikes accounted for the largest shares of the weighted national estimate, and noncontact mechanisms predominated across demographic groups. These findings identify opportunities for targeted injury-prevention and safety interventions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">MRI-defined erector spinae fatty infiltration predicts progression of sagittal spinal malalignment: a population-based longitudinal cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Nagata Keiji, Hashizume Hiroshi, Murata Shizumasa, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):127-134</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.08.006" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.08.006</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42686032/" target="_blank" rel="noopener">PubMed 42686032</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">MRI-defined fatty infiltration of the erector spinae was independently associated with sagittal malalignment progression in the general population. Increased PT and lower baseline SVA may reflect a compensated state prone to subsequent decompensation. These findings highlight the importance of early identification of latent sagittal imbalance and suggest that paraspinal muscle quality may serve as a target for preventive strategies in ASD.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Machine learning-based identification of distinct risk factors for moderate versus severe proximal junctional kyphosis after adult spinal deformity surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Kang Dong-Ho, Park Jin-Sung, Lee Chong-Suh, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):135-147</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.04.030" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.04.030</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42309229/" target="_blank" rel="noopener">PubMed 42309229</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Moderate PJK appears to be driven by geometric stress concentration (eg, L1 tilt and relative hyperlordosis), whereas severe PJK stems from structural/distributional mismatch (eg, lordosis maldistribution and construct rigidity). Prevention strategies should be stratified according to these distinct mechanisms.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Reassessing bladder recovery in cauda equina syndrome: long-term outcomes after surgical decompression:a systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Najjar Elie, Muscogliati Rodrigo, Trumble Charlie, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):148-163</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.07.005" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.07.005</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42480656/" target="_blank" rel="noopener">PubMed 42480656</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Approximately one-third of patients undergoing decompression for CES secondary to degenerative lumbar pathology have persistent bladder dysfunction at long-term follow-up. Preoperative clinical severity, particularly the presence of urinary retention, appears to be an important clinical factor associated with recovery, although evidence from adjusted analyses remains limited. Standardized outcome definitions and prospective studies are needed to improve prognostic stratification and patient counselling.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Long-term outcomes of lumbar total disc arthroplasty and hybrid constructs: a systematic review</h3></div>
+      <p class="ameta" dir="ltr"><span>Salman Samer G, Phadke Rohan, Kumar Rahul, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):164-178</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.06.010" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.06.010</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42314842/" target="_blank" rel="noopener">PubMed 42314842</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Lumbar TDA provides durable long-term improvements in pain and function with low index-level revision rates, especially for single-level procedures. Across 18 studies, RCT evidence supports the durability of TDA outcomes, demonstrating comparable or superior results to fusion at 5-14 years. However, despite extended follow-up, current evidence does not substantiate a clear protective effect against ASD. High-quality, independently funded registry studies with standardized ASD definitions and long-term follow-up are needed to clarify the true benefits and limitations of lumbar TDA.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">When aging becomes degeneration: evidence from metabolomics of healthy age-stratified organ-donor and degenerated lumbar discs</h3></div>
+      <p class="ameta" dir="ltr"><span>Rajasekaran Shanmuganathan, Tangavel Chitraa, Arunachalam Divya, et al.</span><span class="dot">·</span><span>Spine J 2027;27(1):179-192</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.spinee.2026.05.010" target="_blank" rel="noopener">DOI 10.1016/j.spinee.2026.05.010</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42263859/" target="_blank" rel="noopener">PubMed 42263859</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Distinct metabolomic signatures differentiate physiological aging from disc degeneration. Degeneration is characterized by disrupted sphingolipid and redox homeostasis, suggesting a pathobiological process beyond normal senescence. These data provide a metabolic framework for future translational studies to identify disc degeneration even at the preclinical stage and in therapeutic stratification.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.thespinejournalonline.com/" target="_blank" rel="noopener" dir="ltr">www.thespinejournalonline.com</a></span><span class="l en">The journal's own site: <a href="https://www.thespinejournalonline.com/" target="_blank" rel="noopener" dir="ltr">www.thespinejournalonline.com</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "The Spine Journal" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

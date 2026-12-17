@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Acta Neurochirurgica · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Acta Neurochirurgica</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة المخ والأعصاب · Springer Nature · Q2</span><span class="l en">Neurosurgery · Springer Nature · Q2</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>أحدث المقالات</b> — 2026 Sep 24</span><span class="l en"><b>Latest articles</b> — 2026 Sep 24</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٠ بند في العدد، فيهم ٢٩ بـabstract</span><span class="l en">30 items in the issue, 29 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Intraoperative free-running electromyography as a dynamic adjunct during microvascular decompression for hemif…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Recurrent vertebral venous malformation with PIK3CA mutation: overcoming surgical challenges with alpelisib - …</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Comparative prognostic value of CT-derived temporal muscle parameters in chronic subdural hematoma: a retrospe…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Clinical significance and treatment strategies of aberrant arteries causing trigeminal neuralgia</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Paediatric CT-positive traumatic brain injury admitted to a tertiary neurotrauma centre: trends in epidemiolog…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Selective juxtapontine trigeminal rhizotomy: How I do it</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">3D-CT-assisted stereotactic localization of foramen ovale: a novel puncture technique</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Medroxyprogesterone acetate and risk of intracranial meningioma: a systematic review and meta-analysis</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Comment to: Beyond the blade: basal cisternostomy as adjuvant or standalone treatment for traumatic brain inju…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Temporal lobectomy for glioma surgery: how I do it</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Robotic versus frame-based stereotactic biopsy in the diagnostics of focal brain lesions: a retrospective comp…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Preoperative sign language acquisition in patients undergoing awake craniotomy: a prospective pilot study</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Robotic-assisted intracranial STA-MCA bypass</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Clinical course of traumatic cerebral venous sinus thrombosis: Insights from a UK major trauma centre</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Ventriculoscopic outcomes from 249 consecutive patients: the role of a left sided approach</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Impact of interrupted and continuous suturing techniques on perfusion in rat JV-CCA End-to-Side anastomosis</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">How I do it: tuck-in-pocket technique for microvascular decompression</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Neuromuscular choristoma of peripheral nerve: a systematic review of the literature and institutional cases</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">A scoping review of non-governmental organizations in global neurosurgery: contributions, gaps, and future dir…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Pneumocephalus after semi-sitting vestibular schwannoma surgery (SSAS): a volumetric analysis of risk factors …</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Intraoperative monitoring of inhibitory control : Lessons learned on the potential of the Stroop paradigm in 1…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">The influence of brain shift on ioMRI-based tractography for the corticospinal tract and the inferior fronto-o…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Beyond survival: early effects of meningioma resection on health-related quality of life and neurofunctional r…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Analysis of outcome predictors in traumatic brain injury patients requiring intensive care management reveals …</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Extradural anterior clinoidectomy and optic intra-canalicular approach for ciliary ganglion paraganglioma rese…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Skill maintenance in neurosurgery: lessons from high-reliability professions and a plea to prioritize psychomo…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Bony trigeminal nerve entrapment in autosomal dominant osteopetrosis: a rare cause of secondary trigeminal neu…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Advancing evidence quality and reproducibility in endoscopic transorbital approach in neurosurgery research: a…</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Endovascular treatment for unruptured intracranial aneurysms with moderate to severe parent artery stenosis: a…</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Anatomical location and long-term tumor control in skull base meningiomas: a cohort study with spatial visuali…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Intraoperative free-running electromyography as a dynamic adjunct during microvascular decompression for hemifacial spasm</h3></div>
+      <p class="ameta" dir="ltr"><span>Ding Feiyu, Xiao Yong, Huang Hanyu, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07029-5" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07029-5</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43158888/" target="_blank" rel="noopener">PubMed 43158888</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Intraoperative free-running EMG demonstrates reproducible waveform patterns and dynamic changes associated with specific surgical maneuvers during MVD for HFS. When interpreted in the context of operative events, free-running EMG may help distinguish nonspecific interference from clinically meaningful abnormal facial nerve activity and may serve as a useful adjunct to conventional LSR monitoring for real-time assessment of facial nerve irritation and decompression adequacy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Recurrent vertebral venous malformation with PIK3CA mutation: overcoming surgical challenges with alpelisib - a case report</h3></div>
+      <p class="ameta" dir="ltr"><span>Mineo Louis, Elia Angela, Wassef Michel, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07036-6" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07036-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149881/" target="_blank" rel="noopener">PubMed 43149881</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A 43-year-old man presented with acute spinal cord compression caused by an expansile venous mass arising within the T8 vertebral body. Despite three surgical resections, the lesion recurred rapidly, and the patient progressively developed severe neurological deficits. Molecular analysis revealed a PIK3CA p.Glu542Lys mutation, previously unreported at this anatomical location, although the precise diagnosis remained uncertain. We report the first case of a PIK3CA-mutated vertebral hemangioma/venous malformation treated with alpelisib, a PI3K inhibitor, resulting in sustained neurological and radiological remission without adverse events. Molecular profiling can uncover actionable targets in surgically challenging spinal vascular lesions, sparing patients repeated high-risk surgery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Comparative prognostic value of CT-derived temporal muscle parameters in chronic subdural hematoma: a retrospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Kawazoe Yushi, Matsumoto Shoji, Nishijima Daisuke, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07032-w" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07032-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149831/" target="_blank" rel="noopener">PubMed 43149831</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">CT-derived temporal muscle parameters were independently associated with postoperative functional outcomes in patients undergoing surgery for CSDH. TMT appeared to provide a favorable balance between prognostic information and clinical practicality and may serve as a simple imaging marker reflecting systemic vulnerability.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Clinical significance and treatment strategies of aberrant arteries causing trigeminal neuralgia</h3></div>
+      <p class="ameta" dir="ltr"><span>Kawano Yoshihisa, Kaneoka Azumi, Arai Yukika, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07055-3" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07055-3</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43139962/" target="_blank" rel="noopener">PubMed 43139962</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">TCA was specifically associated with TN and frequently exhibited anatomical features associated with increased surgical complexity. Careful preoperative identification using high-resolution MRI and meticulous surgical planning are essential for achieving favorable surgical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Paediatric CT-positive traumatic brain injury admitted to a tertiary neurotrauma centre: trends in epidemiology and surgical interventions</h3></div>
+      <p class="ameta" dir="ltr"><span>Aarhus Mads, Rønning Pål, Netteland Dag Ferner, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07031-x" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07031-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43132974/" target="_blank" rel="noopener">PubMed 43132974</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Incidence rates of CT-positive TBI and intracranial surgery remained stable over the 10-year period. Clinical severity declined, whereas radiological severity was stable. E-scooters emerged as an new injury mechanism among adolescents after 2019.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Selective juxtapontine trigeminal rhizotomy: How I do it</h3></div>
+      <p class="ameta" dir="ltr"><span>Leclerc Arthur, Kissao Nissao, Emery Evelyne</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07023-x" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07023-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43132968/" target="_blank" rel="noopener">PubMed 43132968</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Properly indicated, selective juxtapontine rhizotomy provides durable pain relief with limited sensory morbidity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">3D-CT-assisted stereotactic localization of foramen ovale: a novel puncture technique</h3></div>
+      <p class="ameta" dir="ltr"><span>Liu Yongqiang, Yan Shenglong, Zhou Hui, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07022-y" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07022-y</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43126988/" target="_blank" rel="noopener">PubMed 43126988</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Based on our preliminary experience, the novel frame-based stereotactic puncture technique for percutaneous balloon compression is useful during these trigeminal neuralgia patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Medroxyprogesterone acetate and risk of intracranial meningioma: a systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Perez-Chadid Daniela A, Wijaya Jeremiah H, Bashir Momin, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07001-3" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07001-3</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43120169/" target="_blank" rel="noopener">PubMed 43120169</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Injectable MPA exposure was associated with increased odds of intracranial meningioma, with a duration-related signal suggesting higher odds with longer use. Given substantial heterogeneity and the observational nature of the evidence, these findings should be interpreted cautiously. They support duration-aware counseling, continued pharmacovigilance, and further comparative studies using standardized exposure definitions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Comment to: Beyond the blade: basal cisternostomy as adjuvant or standalone treatment for traumatic brain injury - a systematic review and meta-analysis : Is cisternostomy an alternative to cranial decompression for surgical control of raised intracranial pressure?</h3></div>
+      <p class="ameta" dir="ltr"><span>Servadei Franco, Carone Giovanni</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07104-x" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07104-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43117586/" target="_blank" rel="noopener">PubMed 43117586</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Temporal lobectomy for glioma surgery: how I do it</h3></div>
+      <p class="ameta" dir="ltr"><span>Guerrini Francesco, Picciocchi Michele, Nicolosi Federico, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07030-y" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07030-y</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43117482/" target="_blank" rel="noopener">PubMed 43117482</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A standardized four-step approach to oncological temporal lobectomy allows reproducible execution of a supramaximal resection while preserving function. The technique is detailed in an accompanying video.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Robotic versus frame-based stereotactic biopsy in the diagnostics of focal brain lesions: a retrospective comparative study</h3></div>
+      <p class="ameta" dir="ltr"><span>Brożek Gabriela A, Pilawska Sandra A, Grzywna Ewelina, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07035-7" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07035-7</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43117431/" target="_blank" rel="noopener">PubMed 43117431</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">RA stereotactic biopsy is a reasonable alternative to MG, with no significant differences in efficacy and safety profile but remarkably shorter procedural time.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Preoperative sign language acquisition in patients undergoing awake craniotomy: a prospective pilot study</h3></div>
+      <p class="ameta" dir="ltr"><span>Gómez-Roca Núria, Lafée Alba, Ferres Abel, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07026-8" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07026-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43108221/" target="_blank" rel="noopener">PubMed 43108221</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this pilot study, patients were able to perform task-specific signed responses despite stimulation-induced speech arrest. These findings indicate that transient disruption of spoken output did not prevent the execution of recently acquired signed responses under the tested intraoperative conditions. Given the exploratory design and task-specific nature of the training, these findings should not be interpreted as evidence of postoperative communicative efficacy or as support for changes in surgical decision-making. Further studies are required to determine whether this observation has any broader clinical relevance.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Robotic-assisted intracranial STA-MCA bypass</h3></div>
+      <p class="ameta" dir="ltr"><span>Cenzato Marco, Petrella Giacomo, Capelli Federico, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07090-0" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07090-0</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43102523/" target="_blank" rel="noopener">PubMed 43102523</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Extending the use of the robotic system to the intracranial compartment proved technically feasible in this selected case. The tool design is well suited for superficial bypass (STA-MCA), filtering tremor and providing motion scaling. Larger case series are warranted to systematically evaluate its advantages and limitations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Clinical course of traumatic cerebral venous sinus thrombosis: Insights from a UK major trauma centre</h3></div>
+      <p class="ameta" dir="ltr"><span>Bin Momin Sheikh Muktadir, Anwar Faheem, Shallard Georgina, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07000-4" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07000-4</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43086446/" target="_blank" rel="noopener">PubMed 43086446</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this UK Major Trauma Centre cohort, early LMWH-based anticoagulation was commonly used in selected tCVST patients without observed inpatient anticoagulation-related intracranial haemorrhagic deterioration. However, the study was underpowered to determine treatment efficacy. Prospective multicentre studies are required to define risk stratification, anticoagulation timing and intensity, and follow-up venous imaging strategy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Ventriculoscopic outcomes from 249 consecutive patients: the role of a left sided approach</h3></div>
+      <p class="ameta" dir="ltr"><span>Tosi Umberto, Halloran Patrick J, Kocharian Gary, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07038-4" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07038-4</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43079126/" target="_blank" rel="noopener">PubMed 43079126</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Left-sided ventriculoscopy represents a valid and safe procedure in carefully selected patients in whom anatomical consideration favor ventricular access through the dominant hemisphere.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Impact of interrupted and continuous suturing techniques on perfusion in rat JV-CCA End-to-Side anastomosis</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Chen, Liu Jinghui, Heng Lijun</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07021-z" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07021-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43079125/" target="_blank" rel="noopener">PubMed 43079125</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The current short-term study indicates that there are no statistically significant differences in the perfusion of donor and recipient arteries shortly after surgery between the IS and CS groups in the JV-CCA ETS model in rats.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">How I do it: tuck-in-pocket technique for microvascular decompression</h3></div>
+      <p class="ameta" dir="ltr"><span>Lee Seunghoon</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07024-w" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07024-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43079056/" target="_blank" rel="noopener">PubMed 43079056</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The TIP technique provides a simple, fixation-free method for vascular transposition and may serve as a feasible and safe alternative MVD method in neurovascular compression syndromes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Neuromuscular choristoma of peripheral nerve: a systematic review of the literature and institutional cases</h3></div>
+      <p class="ameta" dir="ltr"><span>Marek Tomas, Maldonado Andres A, Offi Martina, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07019-7" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07019-7</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43079037/" target="_blank" rel="noopener">PubMed 43079037</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">NMC is a rare but distinctive lesion with a recognizable clinicoradiologic phenotype, most commonly affecting the sciatic nerve. Contemporary diagnosis appears increasingly imaging-based, supporting a no-touch approach and reinforcing the biologic link between NMC and NMC-DTF.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">A scoping review of non-governmental organizations in global neurosurgery: contributions, gaps, and future directions</h3></div>
+      <p class="ameta" dir="ltr"><span>Toussaint Felix, Dos Santos Rubio Ellianne Jacira, Agwu Chibueze, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07014-y" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07014-y</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43079025/" target="_blank" rel="noopener">PubMed 43079025</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This review provides the first consolidated mapping of the NGO ecosystem in global neurosurgery. To maximize impact, we recommend the establishment of a centralized collaborative platform, the adoption of standardized outcome reporting, and strategic efforts to address identified geographic and programmatic gaps. Future success depends on moving from isolated efforts to an integrated, accountable, and data-driven coalition.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Pneumocephalus after semi-sitting vestibular schwannoma surgery (SSAS): a volumetric analysis of risk factors and early clinical associations</h3></div>
+      <p class="ameta" dir="ltr"><span>Mousa Ahmed Hafez, Tufegdzic Boris, Abdullah Osama, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07018-8" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07018-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43077155/" target="_blank" rel="noopener">PubMed 43077155</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Postoperative intracranial air accumulation following semisitting vestibular schwannoma surgery is common and quantifiable. Male sex, higher BMI, longer operative duration, and larger axial tumor size consistently identify patients at increased risk for greater air burden. Intracranial air volume is associated with early postoperative morbidity and should be considered a perioperative risk marker rather than a purely incidental imaging finding. Targeted mitigation strategies in high-risk patients may help preserve the benefits of the semi-sitting approach while limiting air-related morbidity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Intraoperative monitoring of inhibitory control : Lessons learned on the potential of the Stroop paradigm in 10 years of awake tumor surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Hartung S L, Beele P, Kos T M, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07016-w" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07016-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43077020/" target="_blank" rel="noopener">PubMed 43077020</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Our findings indicate that iST is a feasible tool for intraoperative monitoring of IC in glioma patients, imposing minimal additional burden on both patient and surgical procedure preserving EF and IC among iST patient subgroups. The iST can elicit errors in various brain regions, with a predilection for the left frontal lobe. The overall low incidence of cognitive decline leading to cognitive impairments supports the efficacy of iST in preserving EF and specifically IC during awake surgery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">The influence of brain shift on ioMRI-based tractography for the corticospinal tract and the inferior fronto-occipital fasciculus in human gliomas</h3></div>
+      <p class="ameta" dir="ltr"><span>Dahn Johanna, Gebert Pimparat, Moritz Ina, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07048-2" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07048-2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43071185/" target="_blank" rel="noopener">PubMed 43071185</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Multiple factors influence extent and direction of intraoperative fiber shifts. They need to be considered when performing microsurgical glioma resections. Temporal lobe location and a head tilt of 30-60° showed significant association with larger CST shift, while temporal lobe location, initial and resected tumor volumes, head tilts of 30-90°, craniotomy size and distance to the resection cavity significantly influenced IFOF shift. The intracranial course and location of the different tracts may result in differential shifting behaviors.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Beyond survival: early effects of meningioma resection on health-related quality of life and neurofunctional recovery</h3></div>
+      <p class="ameta" dir="ltr"><span>Maier Nikolas, Kleemann Barbara, Schneider K Isabel, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07094-w" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07094-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43066809/" target="_blank" rel="noopener">PubMed 43066809</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Short-term trajectories after WHO grade I meningioma resection varied across outcome domains, with significant changes limited to selected motor and HRQoL outcomes. Larger studies are needed to further characterize the utility of individual tests and to generate data that could provide a basis for patient counselling.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Analysis of outcome predictors in traumatic brain injury patients requiring intensive care management reveals an independent role of dynamic measures</h3></div>
+      <p class="ameta" dir="ltr"><span>Thelin Eric P, Fletcher-Sandersjöö Alexander, Kiwanuka Olivia, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07092-y" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07092-y</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43049993/" target="_blank" rel="noopener">PubMed 43049993</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These results found that overall general linear and XGBoost models behave similarly with an increase in non-IMPACT LAB variables performing better in XGBoost models. Broad categories of patient states like survival and favorable outcome can be determined by basic patient variables, however more dynamic measures of individualized response improve the predictive capacity for patient outcomes. Thus, to better understand patient state and more effectively monitor patient outcomes, dynamic and individualized patient physiology needs further evaluation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Extradural anterior clinoidectomy and optic intra-canalicular approach for ciliary ganglion paraganglioma resection</h3></div>
+      <p class="ameta" dir="ltr"><span>Sadigh Yasmin, Volovici Victor</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07047-3" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07047-3</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43049984/" target="_blank" rel="noopener">PubMed 43049984</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Anterior clinoid process is localized amongst critical structures and the technique of EAC needs to be mastered to ensure a safe procedure. Optic unroofing facilitates complete lesion resection in patients presenting with intra-canalicular lesions causing optic compression.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Skill maintenance in neurosurgery: lessons from high-reliability professions and a plea to prioritize psychomotor skill retention, a mini-review</h3></div>
+      <p class="ameta" dir="ltr"><span>Sadigh Yasmin, Paun Claudia, Carciumaru Teona, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07041-9" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07041-9</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43049800/" target="_blank" rel="noopener">PubMed 43049800</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Skill retention is a critical yet underexplored component of surgical training. High-complexity procedures, low-volume procedures, and high-stakes scenarios demand structured skill maintenance strategies, informed by lessons from high-reliability professions. Across all neurosurgical career stages, retention-focused education, simulation, and assessment are essential for patient safety and procedural efficacy. Future research should define decay timelines, evaluate predictive validity of training, and optimize methods for preserving surgical competencies, ensuring that neurosurgeons remain proficient beyond their last case.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Bony trigeminal nerve entrapment in autosomal dominant osteopetrosis: a rare cause of secondary trigeminal neuralgia</h3></div>
+      <p class="ameta" dir="ltr"><span>Hendrickx Sarah, Dammers Ruben, Volovici Victor</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07044-6" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07044-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43045866/" target="_blank" rel="noopener">PubMed 43045866</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Cranial bone disorders are a rare cause of secondary trigeminal neuralgia (TN), producing pain through progressive compression of the trigeminal nerve. We report a 46-year-old man with autosomal dominant osteopetrosis type 1 with left-sided refractory TN. Osteosclerosis of the petrous bone caused medial displacement and bony entrapment of the trigeminal nerve. Through a pretemporal extradural approach, we unroofed the foramen rotundum and foramen ovale, drilled the petrous apex, released the calcified anterior petroclinoid fold and trigeminal fibrous ring, decompressing the nerve along its entire intracranial trajectory. The procedure was completed without complications and produced complete resolution of the TN.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Advancing evidence quality and reproducibility in endoscopic transorbital approach in neurosurgery research: a systematic review and reporting guideline for enhanced comparability</h3></div>
+      <p class="ameta" dir="ltr"><span>Arend Rudolfh Batista, Peroni Bruno Zilli, Lima Natan Lucca, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07004-0" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07004-0</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43043497/" target="_blank" rel="noopener">PubMed 43043497</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This systematic review revealed substantial methodological and reporting deficiencies, which undermine the reliability of current evidence and constrain the advancement of knowledge in this field. The proposed Reporting Guideline provides a structured framework to address these shortcomings and to improve transparency, reproducibility, and comparability in future research, ultimately strengthening the evidence base and improving patient care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Endovascular treatment for unruptured intracranial aneurysms with moderate to severe parent artery stenosis: a retrospective study</h3></div>
+      <p class="ameta" dir="ltr"><span>Peng Cheng, Gao Fan, Rao Wei, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07013-z" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07013-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43043408/" target="_blank" rel="noopener">PubMed 43043408</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Our findings indicate that the proposed interventional strategy, based on aneurysm and stenosis characteristics, is effective and safe for UIAs with moderate to severe parent artery stenosis. Nevertheless, these preliminary findings warrant confirmation through larger-scale, more rigorous prospective studies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Anatomical location and long-term tumor control in skull base meningiomas: a cohort study with spatial visualization</h3></div>
+      <p class="ameta" dir="ltr"><span>Yang Cheng, Liu Hengjian, Alvarado Daniel, et al.</span><span class="dot">·</span><span>Acta Neurochir (Wien) 2026;168(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00701-026-07009-9" target="_blank" rel="noopener">DOI 10.1007/s00701-026-07009-9</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43040103/" target="_blank" rel="noopener">PubMed 43040103</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">WHO grade was the dominant prognostic factor for long-term tumor control. Posterior fossa location was associated with shorter PFS in an exploratory adjusted analysis, although the overall effect of anatomical location did not reach conventional significance after adjustment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://link.springer.com/journal/701" target="_blank" rel="noopener" dir="ltr">link.springer.com/journal/701</a></span><span class="l en">The journal's own site: <a href="https://link.springer.com/journal/701" target="_blank" rel="noopener" dir="ltr">link.springer.com/journal/701</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Acta Neurochirurgica" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

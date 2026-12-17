@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Interdisciplinary CardioVascular and Thoracic Surgery · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Interdisciplinary CardioVascular and Thoracic Surgery</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة القلب · Oxford University Press · Q2</span><span class="l en">Cardiac surgery · Oxford University Press · Q2</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٤١، العدد ١٢</b></span><span class="l en"><b>Volume 41, Issue 12</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٤٧ بند في العدد، فيهم ٤٦ بـabstract</span><span class="l en">47 items in the issue, 46 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Diagnostic Yield and Biomarker Kinetics of an Institutional CK-MB Trigger for Emergency Coronary Angiography A…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Additional Pulmonary Blood Flow Strategy at Bidirectional Glenn: Impact on Pulmonary Artery Growth and Long-Te…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Uniportal Robotic Sleeve Tracheal and Carinal Resection With Bronchial Flap Reconstruction</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">The EMBO (EMbolization in BOlogna) approach: A Transcatheter Coil-Based Approach to Proximal Thoracic Aortic P…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Prognostic Factors After Multimodality Treatment for Pleural Mesothelioma</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">MicroRNA Expressions in Right Ventricular Outflow Tract Myocardium Correlate With Pulmonary Valve Size in Pati…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Tricuspid Valve Repair: A Systematic Review and Meta-Analysis of Different Surgical Techniques and Their Long-…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Role of Pulmonary Segmentectomy in Stage IB Non-Small-Cell Lung Cancer ≤ 3 cm With Visceral Pleural Invasion: …</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Segmentectomy Versus Wedge Resection in Physiologically Vulnerable Patients With Stage IA Lung Cancer</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Ventilation Strategies in Reconstructive Surgery of the Tracheal Bifurcation and Bronchi: A 40-Year Retrospect…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Plasma Magnesium Levels and Postoperative Atrial Fibrillation After Cardiac Surgery: A Cohort Study</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Comprehensive Hemodynamic Assessment of the Fontan Pathway Using 4-Dimensional Flow Magnetic Resonance Imaging</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Postoperative Vocal Fold Mobility Impairment After Thoracic Aortic Surgery: A Systematic Review and Meta-Analy…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Does Thrombocytopaenia Predict Short-Term Mortality After Transcatheter and Surgical Aortic Valve Replacement?</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Prosthesis-Patient Mismatch After Surgical Aortic Valve Replacement With Aortic Annular Enlargement in Small A…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Long-term Outcomes of Congenital Subaortic Stenosis Surgery: Systematic Review and Meta-analysis</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Electromagnetic Bronchoscopy Versus CT for Pulmonary Nodule Localization</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Aortic Morphology and Fenestration-related Leak in Fenestrated Frozen Elephant Trunk: A Cohort Study</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Occlusion Test-Guided Ligation of an Aneurysmal Sinus Node Artery Feeding a Recanalized Fistula</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Embolic Complications of Cardiac Myxoma: A Systematic Review and Meta-Analysis of Frequency, Clinical Characte…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Minimally Invasive Lobectomy Following Pathologic Complete Response to Neoadjuvant Lorlatinib in ALK-Positive …</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Metal-Supported Versus Conventional Ultra-Fine Chest Drains After Pulmonary Resection: A Historical Cohort Stu…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Operating Room-Complete Venovenous Extracorporeal Membrane Oxygenation for Thoracoscopic Surgery Without Repos…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Oncologic Outcomes of Sublobar Resection in Non-small Cell Lung Cancer ≤3 cm with Adverse Pathologic Features</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Antiphospholipid Syndrome and Late Pulmonary Thrombosis After Pulmonary Endarterectomy</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Reoperations After Failed Aortic Valve Neocuspidization: Histopathological Analysis of Explanted Leaflet Mater…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Postoperative Survival and Oncologic Characteristics of Stage IA Invasive Mucinous Adenocarcinoma</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Association Between Preoperative EQ-5D Visual Analogue Scale Score and Recurrence-Free Survival After Lung Can…</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Percutaneous Decannulation With a Suture-Mediated Closure Device Versus Open Surgical Repair for Peripheral Ve…</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Unwarranted Variation in Training in Isolated Coronary Artery Bypass Grafting in the United Kingdom</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Massive Haemoptysis From Embolization Coils After Chemo-immunotherapy</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Postoperative Atrial Fibrillation and Long-Term Outcomes After Isolated Coronary Artery Bypass Grafting</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">Physiological Impact of Coronary Artery Bypass Surgery on Chronic Total Occlusion: A Functional Evaluation Usi…</span></a></li>      <li><a class="tocrow" href="#a34"><span class="tnum">34</span><span dir="ltr">Left Atrial Appendage Clip Causing Left Main Coronary Artery Occlusion and Mortality Despite Removal</span></a></li>      <li><a class="tocrow" href="#a35"><span class="tnum">35</span><span dir="ltr">Long-Term Outcome of Patients With Positive Lavage Cytology of Staplers Used During Surgery for Non-Small Cell…</span></a></li>      <li><a class="tocrow" href="#a36"><span class="tnum">36</span><span dir="ltr">Coronary Artery Bypass Grafting Outcomes in Patients with Prior Percutaneous Coronary Intervention: A Retrospe…</span></a></li>      <li><a class="tocrow" href="#a37"><span class="tnum">37</span><span dir="ltr">Alpha-Amino Oleic Acid as Anticalcification Agent for Porcine Bioprosthetic Heart Valves: A Narrative Review</span></a></li>      <li><a class="tocrow" href="#a38"><span class="tnum">38</span><span dir="ltr">Preoperative PET-CT SUVmax and Predominant Histological Pattern in Resected Lung Adenocarcinoma: A Retrospecti…</span></a></li>      <li><a class="tocrow" href="#a39"><span class="tnum">39</span><span dir="ltr">Does the Type of Aortic Valve Substitute Affect Patients&#x27; Survival?</span></a></li>      <li><a class="tocrow" href="#a40"><span class="tnum">40</span><span dir="ltr">Association Between Stent Graft Landing Zone Angle and Aneurysm Remodelling After Total Arch Replacement With …</span></a></li>      <li><a class="tocrow" href="#a41"><span class="tnum">41</span><span dir="ltr">Brain-First Strategy for Infective Endocarditis With Infectious Intracranial Aneurysm: Coil Embolization Follo…</span></a></li>      <li><a class="tocrow" href="#a42"><span class="tnum">42</span><span dir="ltr">8F Small-Bore Versus Conventional 24F Chest Drainage Strategies Within a Standardized Thoracic ERAS Pathway Af…</span></a></li>      <li><a class="tocrow" href="#a43"><span class="tnum">43</span><span dir="ltr">Outcome of Primary Mitral Valve Surgery in Paediatric Patients: Results From a Bi-Centric Study</span></a></li>      <li><a class="tocrow" href="#a44"><span class="tnum">44</span><span dir="ltr">Five-Year Durability of Aortic Root Preservation in Type A Aortic Dissection: A Single-Centre Experience in 13…</span></a></li>      <li><a class="tocrow" href="#a45"><span class="tnum">45</span><span dir="ltr">Impact of Treatment-Related Complications on Long-term Outcomes in Recurrence-Free Survivors With Locally Adva…</span></a></li>      <li><a class="tocrow" href="#a46"><span class="tnum">46</span><span dir="ltr">Fibrillar Haemostatic Agents Mimicking Nodal Recurrence After Thoracic Surgery: A Cohort Study</span></a></li>      <li><a class="tocrow" href="#a47"><span class="tnum">47</span><span dir="ltr">A Case of Lemierre-Like Syndrome With Mediastinal-Pulmonary Communication Managed Without Lung Resection</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Diagnostic Yield and Biomarker Kinetics of an Institutional CK-MB Trigger for Emergency Coronary Angiography After Elective Cardiac Surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>König Karl Christian, Wiebe Jens, Günther Thomas, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag251" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag251</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43055359/" target="_blank" rel="noopener">PubMed 43055359</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">While an unstratified CK-MB trigger demonstrates high diagnostic yield in CABG patients, it causes a high rate of unnecessary catheterizations in valve surgery due to transient surgical trauma washout. Rigid biomarker cut-offs without kinetic tracking and procedural stratification are clinically insufficient.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Additional Pulmonary Blood Flow Strategy at Bidirectional Glenn: Impact on Pulmonary Artery Growth and Long-Term Fontan Outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Orioli Valentina, Careddu Lucio, Berardi Marianna, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag299" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag299</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43006911/" target="_blank" rel="noopener">PubMed 43006911</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">APBF appears to promote PA growth without increasing pulmonary pressures, but both APBF strategies may be associated with branch PA stenosis, with different timing according to flow type.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Uniportal Robotic Sleeve Tracheal and Carinal Resection With Bronchial Flap Reconstruction</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Chang, Jin Tianren, Gonzalez-Rivas Diego, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag278" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag278</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42984408/" target="_blank" rel="noopener">PubMed 42984408</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Carinal reconstruction remains technically challenging because of complex airway management and anastomotic tension. A 42-year-old man with adenoid cystic carcinoma extending from the distal trachea to the right main bronchus underwent uniportal robotic-assisted right upper lobectomy and sleeve tracheocarinal resection with pedicled right upper lobe bronchial flap reconstruction under veno-venous extracorporeal membrane oxygenation support. This case suggests that this approach may be technically feasible for selected eccentric, complex tracheocarinal tumours.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">The EMBO (EMbolization in BOlogna) approach: A Transcatheter Coil-Based Approach to Proximal Thoracic Aortic Pseudoaneurysms</h3></div>
+      <p class="ameta" dir="ltr"><span>Di Marco Luca, Piperata Antonio, Snaidero Silvia, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag290" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag290</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42969404/" target="_blank" rel="noopener">PubMed 42969404</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Transcatheter coil embolization appears to be a safe, technically feasible, and durable alternative for the exclusion of proximal aortic pseudoaneurysms. In this small high-risk cohort, the technique achieved excellent local control and mid-term structural stability in fragile, multioperated patients who were not candidates for conventional open surgery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Prognostic Factors After Multimodality Treatment for Pleural Mesothelioma</h3></div>
+      <p class="ameta" dir="ltr"><span>Hashimoto Masaki, Nakamura Shota, Nakamura Akifumi, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag296" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag296</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42969395/" target="_blank" rel="noopener">PubMed 42969395</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Advanced age, non-epithelioid histology, higher preoperative T category according to the ninth edition TNM classification, severe postoperative complications, and greater intraoperative blood loss were independently associated with poorer OS in this highly selected surgically treated cohort.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">MicroRNA Expressions in Right Ventricular Outflow Tract Myocardium Correlate With Pulmonary Valve Size in Patients With Tetralogy of Fallot</h3></div>
+      <p class="ameta" dir="ltr"><span>Suzuki Hiroyuki, Kotani Yasuhiro, Kasahara Shingo, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag294" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag294</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42969390/" target="_blank" rel="noopener">PubMed 42969390</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Differential expression of several miRNAs in RVOT myocardium was significantly associated with PV size. These identified miRNAs may provide molecular pathways for future studies investigating the mechanisms underlying RVOT development.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Tricuspid Valve Repair: A Systematic Review and Meta-Analysis of Different Surgical Techniques and Their Long-Term Results</h3></div>
+      <p class="ameta" dir="ltr"><span>Caldonazo Tulio, Consoli Leo, Kirov Hristo, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag298" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag298</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42969379/" target="_blank" rel="noopener">PubMed 42969379</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Long-term durability of TVr techniques is extremely heterogeneous. We identified the use of rigid rings and flexible bands as being associated with lower recurrence rates compared to suture techniques.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Role of Pulmonary Segmentectomy in Stage IB Non-Small-Cell Lung Cancer ≤ 3 cm With Visceral Pleural Invasion: A Single-Centre Retrospective Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Zanfrini Edoardo, Tossut Samuele, Tian Ye, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag302" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag302</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42969378/" target="_blank" rel="noopener">PubMed 42969378</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">After adjustment for measured baseline differences, segmentectomy was not associated with a statistically significant difference in intermediate-term OS or RFS compared with lobectomy in this selected VPI-positive cohort. These findings support further evaluation of segmentectomy in carefully selected VPI-positive patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Segmentectomy Versus Wedge Resection in Physiologically Vulnerable Patients With Stage IA Lung Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Suzuki Shigeki, Asakura Keisuke, Chaudhuri Nilanjan, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag297" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag297</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42968387/" target="_blank" rel="noopener">PubMed 42968387</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">No statistically significant difference in major morbidity was observed. Locoregional recurrence was 14.9% after wedge resection and 7.1% after segmentectomy (relative risk 0.48; 95% CI, 0.15-1.54); this exploratory estimate was imprecise.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Ventilation Strategies in Reconstructive Surgery of the Tracheal Bifurcation and Bronchi: A 40-Year Retrospective Institutional Experience of 1345 Procedures</h3></div>
+      <p class="ameta" dir="ltr"><span>Giller Dmitry B, Arzamasova Arina A, Giller Boris D, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag303" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag303</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42968380/" target="_blank" rel="noopener">PubMed 42968380</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A procedure-tailored ventilation strategy provides safe and reliable intraoperative gas exchange. For carinal reconstructions, catheter-based HFJV is technically advantageous by avoiding bulky tubes in the operative field. For isolated bronchial sleeve resections, conventional selective OLV is sufficient. Managing post-pneumonectomy fistulas requires adaptable manoeuvres to maintain gas exchange during induction and airway transection.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Plasma Magnesium Levels and Postoperative Atrial Fibrillation After Cardiac Surgery: A Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Hernández-Leiva Edgar, Burgos-Cárdenas Alvaro Javier, Marmolejo-Valois Libardo, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag289" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag289</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42960880/" target="_blank" rel="noopener">PubMed 42960880</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Under a protocol of active postoperative magnesium repletion, we did not detect an independent association between plasma magnesium concentration-within the observed normal-to-high range-and POAF. This complication was primarily related to age, type of surgery, and severe ventricular dysfunction, factors that should guide postoperative risk stratification; AKI showed a concurrent association with POAF and may act as a marker of shared postoperative risk factors rather than a causal factor.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Comprehensive Hemodynamic Assessment of the Fontan Pathway Using 4-Dimensional Flow Magnetic Resonance Imaging</h3></div>
+      <p class="ameta" dir="ltr"><span>Matsubara Muneaki, Schaeffer Thibault, Palm Jonas, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag293" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag293</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42960863/" target="_blank" rel="noopener">PubMed 42960863</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Four-dimensional flow MRI with iTFlow software enables comprehensive haemodynamic assessment throughout the Fontan pathway, revealing substantial patient-specific heterogeneity in energy efficiency. With larger cohorts and correlation with clinical outcomes, this technique may become a valuable screening tool for post-Fontan evaluation and long-term surveillance.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Postoperative Vocal Fold Mobility Impairment After Thoracic Aortic Surgery: A Systematic Review and Meta-Analysis of Incidence, Anatomy, and Ascertainment</h3></div>
+      <p class="ameta" dir="ltr"><span>Farooq Omar, Jamileh Eyad, Muhammad Fahad, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag291" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag291</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42958650/" target="_blank" rel="noopener">PubMed 42958650</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A single pooled incidence does not adequately describe postoperative VFMI after thoracic aortic surgery. Observed risk varies markedly with anatomical exposure and ascertainment strategy. The evidence supports targeted postoperative laryngeal assessment in symptomatic patients and highlights the need to evaluate routine screening in selected high-risk distal arch and descending procedures.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Does Thrombocytopaenia Predict Short-Term Mortality After Transcatheter and Surgical Aortic Valve Replacement?</h3></div>
+      <p class="ameta" dir="ltr"><span>Taban Volkan Burak, Güner Abdullah, Alsancak Yakup, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag295" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag295</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42958636/" target="_blank" rel="noopener">PubMed 42958636</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Postprocedural platelet and inflammatory responses showed different temporal patterns after TAVI and sAVR. However, these biomarker changes were not independently associated with 90-day mortality after adjustment, whereas EuroSCORE II remained independently associated with mortality. Serial haematological changes should therefore be interpreted together with baseline clinical risk rather than as isolated prognostic markers.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Prosthesis-Patient Mismatch After Surgical Aortic Valve Replacement With Aortic Annular Enlargement in Small Aortic Annuli</h3></div>
+      <p class="ameta" dir="ltr"><span>Jacquemyn Xander, Imran Mahnoor, Serna-Gallegos Derek, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag285" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag285</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42937128/" target="_blank" rel="noopener">PubMed 42937128</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In patients with small aortic annuli undergoing SAVR with AAE, the incidence of residual PPM was low and was not associated with early clinical outcomes, mid-term mortality, HF readmission, or impaired valve haemodynamics.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Long-term Outcomes of Congenital Subaortic Stenosis Surgery: Systematic Review and Meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Shieba Yusuf, Olivello Juan, Asiri Abdulrahman, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag284" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag284</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42937125/" target="_blank" rel="noopener">PubMed 42937125</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Reoperation and clinically important AI remain substantial during follow-up after paediatric SAS surgery. Meta-regression findings are exploratory, aggregate associations and should not guide individual operative timing or risk prediction.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Electromagnetic Bronchoscopy Versus CT for Pulmonary Nodule Localization</h3></div>
+      <p class="ameta" dir="ltr"><span>Csaba Márton, Megyesfalvi Zsolt, Salamon Anita, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag283" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag283</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42928610/" target="_blank" rel="noopener">PubMed 42928610</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The randomized trial failed to demonstrate a significant difference in overall surgery duration between electromagnetic navigational bronchoscopy and CT-guided transthoracic marking.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Aortic Morphology and Fenestration-related Leak in Fenestrated Frozen Elephant Trunk: A Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Ikebata Koki, Koizumi Kiyoshi, Hashimoto Takashi, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag287" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag287</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42921886/" target="_blank" rel="noopener">PubMed 42921886</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Fenestration-related leak was associated with larger preoperative aortic diameter and flat TL morphology, most evidently above 36 mm. Because fixation was chosen intraoperatively and few events occurred, these findings are exploratory and require prospective validation before they can be used to guide selective fixation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Occlusion Test-Guided Ligation of an Aneurysmal Sinus Node Artery Feeding a Recanalized Fistula</h3></div>
+      <p class="ameta" dir="ltr"><span>Vo Tue Minh, Nguyen Hung Xuan, Bui Vinh Duc An, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag282" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag282</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42921884/" target="_blank" rel="noopener">PubMed 42921884</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A 23-year-old man presented with 1 year of exertional dyspnoea. Computed tomography angiography showed an aneurysmal right coronary artery (RCA) (ostium 10 mm, proximal segment 11 mm) giving rise to a 13-mm sinus node artery (SNA) aneurysm draining into the lateral right atrial wall through a 9-mm fistula; left ventricular ejection fraction was 65%. A 4-mm intra-atrial orifice was closed with pledgeted sutures, and the extracardiac tract was ligated, preserving the SNA. He was discharged on postoperative day 7. One year later, the fistula had recanalized, with the coronary ostium enlarged to 11.8 mm and the aneurysm to 15.6 mm. At reoperation, the proximal SNA was snared under continuous electrocardiographic monitoring; P waves persisted at 3 and 5 min (70 and 75 beats/min), and definitive ligation and division followed. P waves were absent between 7 and 19 min, at 70 to 73 beats/min, and returned spontaneously at 20 min. At 6 months, he was asymptomatic and in sinus rhythm, with no residual fistula and regression of the RCA to 7.4 mm. Temporary occlusion testing guided SNA ligation, but delayed sinus node dysfunction may occur, requiring continuous rhythm monitoring.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Embolic Complications of Cardiac Myxoma: A Systematic Review and Meta-Analysis of Frequency, Clinical Characteristics, Anatomical Distribution, and Outcomes in Contemporary Cohorts</h3></div>
+      <p class="ameta" dir="ltr"><span>Dahil Arun, Hill Callum, Pinn Cameron, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag288" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag288</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42921881/" target="_blank" rel="noopener">PubMed 42921881</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Embolism is common and predominantly cerebral. Villous surface and tumour mobility were more consistently associated with embolization than size and may inform the urgency of resection. However, evidence is retrospective; the optimal timing after embolic presentation remains undefined, and prospective validation is required.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Minimally Invasive Lobectomy Following Pathologic Complete Response to Neoadjuvant Lorlatinib in ALK-Positive Squamous Cell Carcinoma</h3></div>
+      <p class="ameta" dir="ltr"><span>Molkova Alexandra, Li Ruifeng, Li Shuben</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag280" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag280</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42921880/" target="_blank" rel="noopener">PubMed 42921880</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">ALK rearrangements are uncommon in lung squamous cell carcinoma, and neoadjuvant ALK inhibition remains investigational. We report a 52-year-old never-smoking female with stage IIIB ALK-positive squamous cell carcinoma treated with neoadjuvant lorlatinib for 12 weeks. Serial imaging demonstrated a 61% reduction in tumour size with nodal regression. The patient subsequently underwent a uniportal video-assisted thoracoscopic (uVATS) lobectomy, and final pathology revealed a complete pathological response (pCR) of the primary tumour. This case highlights the feasibility and safety of minimally invasive anatomical lung resection following neoadjuvant lorlatinib despite treatment-related hilar fibrosis and vascular-bronchial adhesions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Metal-Supported Versus Conventional Ultra-Fine Chest Drains After Pulmonary Resection: A Historical Cohort Study of Drainage Outcomes and Placement Learning Curves</h3></div>
+      <p class="ameta" dir="ltr"><span>Liu Yaxuan, Ma Kexin, Lin Ruijiang, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag286" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag286</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42911653/" target="_blank" rel="noopener">PubMed 42911653</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The metal-supported drain was associated with fewer drainage-related reinterventions, fewer encapsulated pleural effusions, and shorter placement times. Because device use was determined by treatment era, residual temporal confounding precludes firm causal inference.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Operating Room-Complete Venovenous Extracorporeal Membrane Oxygenation for Thoracoscopic Surgery Without Repositioning</h3></div>
+      <p class="ameta" dir="ltr"><span>Murakami Junichi, Yoshimine Sota, Tanaka Toshiki, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag281" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag281</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42905502/" target="_blank" rel="noopener">PubMed 42905502</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Patients who cannot sustain gas exchange during 1-lung ventilation may still require a brief thoracoscopic procedure. Venovenous extracorporeal membrane oxygenation can support them, but conventional practice involves cannulating the supine patient and then turning them laterally while they are circuit-dependent. We describe an operating-room-complete strategy in which the semi-supine position is the single operative position: femoral access and video-assisted thoracoscopic surgery proceed without repositioning, with exposure adjusted by rotating the table. The vein is cannulated with a purse-string, permitting direct repair at decannulation. No heparin is given systemically or in the prime; antithrombogenicity relies on heparin-bonded surfaces, a flow of 2.5-3.5 L/min, brief support, and predefined rescue triggers. Between October 2022 and June 2025, the strategy was applied in 5 of 548 thoracoscopic procedures. Operative times were 124-172 min, and venovenous extracorporeal membrane oxygenation support was 27-69 min; all were weaned in the operating room without thromboembolic or haemorrhagic complications.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Oncologic Outcomes of Sublobar Resection in Non-small Cell Lung Cancer ≤3 cm with Adverse Pathologic Features</h3></div>
+      <p class="ameta" dir="ltr"><span>Yun Taeyoung, Lee Dongsun, Park Ji Hyeon, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag263" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag263</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42867137/" target="_blank" rel="noopener">PubMed 42867137</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Visceral pleural invasion, STAS, and high-grade histology were independently associated with recurrence, whereas resection extent was not. The weighted analysis did not show a clear separation between surgical groups, although the present analysis was not designed to demonstrate comparable efficacy between the 2 surgical approaches.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Antiphospholipid Syndrome and Late Pulmonary Thrombosis After Pulmonary Endarterectomy</h3></div>
+      <p class="ameta" dir="ltr"><span>Lin Hengqiang, Liu Sheng, Xu Xinhe, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag269" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag269</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42836672/" target="_blank" rel="noopener">PubMed 42836672</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Antiphospholipid syndrome is associated with elevated late in situ pulmonary artery thrombosis after pulmonary endarterectomy. The adjusted association was borderline. Triple positivity warrants validation in larger cohorts. Preoperative antibody testing may inform surveillance.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Reoperations After Failed Aortic Valve Neocuspidization: Histopathological Analysis of Explanted Leaflet Material</h3></div>
+      <p class="ameta" dir="ltr"><span>Mokryk Igor, Nechai Illia, Snisarevskyi Pavlo, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag275" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag275</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832286/" target="_blank" rel="noopener">PubMed 42832286</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Failed AVNeo leaflets demonstrate heterogeneous degeneration and time-dependent host integration. Late non-IE GTAP failures demonstrated histological evidence of tissue integration, including endothelialization, cellular and vascular ingrowth, whereas early IE-related failures lack these features. Larger standardized studies are required.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Postoperative Survival and Oncologic Characteristics of Stage IA Invasive Mucinous Adenocarcinoma</h3></div>
+      <p class="ameta" dir="ltr"><span>Ueda Daisuke, Mimae Takahiro, Kudo Yujin, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag272" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag272</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42820784/" target="_blank" rel="noopener">PubMed 42820784</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The postoperative prognosis of patients with pathological stage IA invasive mucinous adenocarcinoma was comparable to that of patients with non-mucinous adenocarcinoma. These findings suggest that mucinous histology alone should not be considered an adverse prognostic factor in early-stage disease.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Association Between Preoperative EQ-5D Visual Analogue Scale Score and Recurrence-Free Survival After Lung Cancer Resection</h3></div>
+      <p class="ameta" dir="ltr"><span>Ichimura Hideo, Kobayashi Keisuke, Gosho Masahiko, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag271" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag271</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42813973/" target="_blank" rel="noopener">PubMed 42813973</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Lower preoperative EQ-5D VAS scores were associated with poorer RFS in patients with clinical stage I NSCLC, driven primarily by increased recurrence rather than by other-cause mortality.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Percutaneous Decannulation With a Suture-Mediated Closure Device Versus Open Surgical Repair for Peripheral Veno-Arterial Extracorporeal Membrane Oxygenation: A Systematic Review and Meta-Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Hon Joshua J, Lizwan Marco, Niam Jen Yong, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag274" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag274</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42799675/" target="_blank" rel="noopener">PubMed 42799675</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">PD for VA-ECMO is associated with a lower incidence of access-related wound complications than OSR. Given the observational designs, clinical heterogeneity, and non-standardized outcome definitions of the available evidence, PD is best regarded as a reasonable option in carefully selected patients at centres with appropriate endovascular expertise, rather than as a default strategy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Unwarranted Variation in Training in Isolated Coronary Artery Bypass Grafting in the United Kingdom</h3></div>
+      <p class="ameta" dir="ltr"><span>Chan Jeremy, Comanici Maria, Dong Tim, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag270" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag270</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42788686/" target="_blank" rel="noopener">PubMed 42788686</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Substantial unwarranted variation exists in trainee operating opportunities for isolated CABG at the hospital and consultant levels in the United Kingdom. This variation persists after adjustment for patient case mix and operative factors, supporting the need for more standardized, transparent, and equitable monitoring of operative exposure across institutions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Massive Haemoptysis From Embolization Coils After Chemo-immunotherapy</h3></div>
+      <p class="ameta" dir="ltr"><span>Fiorelli Alfonso, Di Filippo Vincenzo, Di Perna Felicia, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag266" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag266</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42786671/" target="_blank" rel="noopener">PubMed 42786671</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">We report the case of massive haemoptysis caused by vascular embolization coils following tumour necrosis induced by chemo-immunotherapy, which was successfully managed via an emergency surgical resection. No postoperative recurrence of haemoptysis was observed, allowing the patient to safely resume systemic therapy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Postoperative Atrial Fibrillation and Long-Term Outcomes After Isolated Coronary Artery Bypass Grafting</h3></div>
+      <p class="ameta" dir="ltr"><span>Soares Moreira Henrique, Brandão Beatriz, Abreu Armando, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag258" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag258</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42786670/" target="_blank" rel="noopener">PubMed 42786670</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In patients undergoing isolated CABG, POAF was associated, after IPW, with major perioperative complications and reduced long-term survival. These findings suggest that POAF may represent a marker of increased postoperative and long-term risk.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">Physiological Impact of Coronary Artery Bypass Surgery on Chronic Total Occlusion: A Functional Evaluation Using Coronary Flow Reserve</h3></div>
+      <p class="ameta" dir="ltr"><span>Honda Kentaro, Kunimoto Hideki, Nakamura Ryo, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag273" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag273</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42773504/" target="_blank" rel="noopener">PubMed 42773504</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Coronary artery bypass grafting achieves reliable physiological improvement (CFR &gt; 2.0) and favourable outcomes for LAD-CTO revascularization, independent of preoperative Rentrop collateral grade.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a34">
+      <div class="ahead"><span class="anum">34</span><h3 class="atitle" dir="ltr">Left Atrial Appendage Clip Causing Left Main Coronary Artery Occlusion and Mortality Despite Removal</h3></div>
+      <p class="ameta" dir="ltr"><span>Waterford Stephen D</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag267" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag267</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42770878/" target="_blank" rel="noopener">PubMed 42770878</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">An 80-year-old man underwent coronary bypass to the left anterior descending and posterior descending arteries, ablation, and left atrial appendage (LAA) clipping. Weaning from bypass was complicated by global left ventricular dysfunction, and the clip was removed with improvement in ventricular function. The clip had been placed away from the circumflex artery and was not at or below the base of the appendage. The patient had recurrent low cardiac output postoperatively, and cardiac catheterization showed midshaft occlusion of the left main coronary artery where the removed appendage clip had damaged the artery. This report is the first to show that even removed LAA clips can result in lasting coronary artery damage including to the left main, and that any clip-related haemodynamic problems in the operating room should be followed by prompt cardiac catheterization. This report also shows that it is not only circumflex injury, but left main coronary injury, that can result from LAA clips.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a35">
+      <div class="ahead"><span class="anum">35</span><h3 class="atitle" dir="ltr">Long-Term Outcome of Patients With Positive Lavage Cytology of Staplers Used During Surgery for Non-Small Cell Lung Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Mitsuboshi Shota, Omata Motoka, Shidei Hiroaki, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag268" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag268</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42767997/" target="_blank" rel="noopener">PubMed 42767997</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Stapler lavage cytology (SLC) is an intraoperative method used to detect malignant cells by cytologic examination of saline used to rinse the stapling device. This study evaluated the prognostic significance of positive SLC after lung cancer surgery. Of 674 patients who underwent lung cancer surgery between January 2013 and July 2019, 589 were included after excluding biopsy-only cases, clinical stage IIIB-IV disease, small-cell lung cancer, and cases with unavailable SLC results, and were classified according to SLC status. Overall survival (OS) and recurrence-free survival (RFS) comparisons showed a significantly lower 5-year survival rate in the SLC[+] group. Univariable analysis showed that older age, pleural invasion, higher pathological T and N classifications, non-adenocarcinoma histology, and SLC positivity were associated with poorer OS. Similarly, pleural invasion, higher pathological T and N classifications, non-adenocarcinoma histology, and SLC positivity were associated with poorer RFS. Notably, all 5 recurrences in the SLC[+] group were local recurrences. SLC positivity was associated with poor OS and RFS.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a36">
+      <div class="ahead"><span class="anum">36</span><h3 class="atitle" dir="ltr">Coronary Artery Bypass Grafting Outcomes in Patients with Prior Percutaneous Coronary Intervention: A Retrospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Kletzer Joseph, Kreibich Maximilian, Micek Laurin, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag265" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag265</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42765519/" target="_blank" rel="noopener">PubMed 42765519</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Prior PCI was not independently associated with increased mortality after CABG but is a predictor of repeat revascularization. The effect is heterogeneous and most pronounced among patients with additional risk factors and reduced right coronary graft flow. These findings underscore the need for individualized risk assessment and tailored perioperative management in CABG patients with a history of PCI.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a37">
+      <div class="ahead"><span class="anum">37</span><h3 class="atitle" dir="ltr">Alpha-Amino Oleic Acid as Anticalcification Agent for Porcine Bioprosthetic Heart Valves: A Narrative Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Vanglabeke Lennart, Van den Bosch Marie, Anseele Kenny, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag246" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag246</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42758117/" target="_blank" rel="noopener">PubMed 42758117</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Alpha-amino oleic acid provides effective anticalcification protection of bioprosthetic valve leaflets, supporting durable clinical performance in surgical platforms.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a38">
+      <div class="ahead"><span class="anum">38</span><h3 class="atitle" dir="ltr">Preoperative PET-CT SUVmax and Predominant Histological Pattern in Resected Lung Adenocarcinoma: A Retrospective Cohort Study of 166 Patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Kiliç Murat, Biyikli Merve, Akatli Ayşenur</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag264" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag264</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42757690/" target="_blank" rel="noopener">PubMed 42757690</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Maximum standardized uptake value shows a graded association with the predominant histological pattern and with LVI, but discrimination is modest. Our thresholds are 2 to 3 times higher than those from screen-detected series, indicating that published cut-offs are not transferable across populations, and SUVmax complements rather than replaces clinical and radiological assessment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a39">
+      <div class="ahead"><span class="anum">39</span><h3 class="atitle" dir="ltr">Does the Type of Aortic Valve Substitute Affect Patients&#x27; Survival?</h3></div>
+      <p class="ameta" dir="ltr"><span>David Tirone E</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag256" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag256</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42752568/" target="_blank" rel="noopener">PubMed 42752568</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a40">
+      <div class="ahead"><span class="anum">40</span><h3 class="atitle" dir="ltr">Association Between Stent Graft Landing Zone Angle and Aneurysm Remodelling After Total Arch Replacement With Frozen Elephant Trunk for Distal Aortic Arch Aneurysm</h3></div>
+      <p class="ameta" dir="ltr"><span>Kanemitsu Shinji, Maruyama Satoshi, Yamasaki Takato, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag259" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag259</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42750146/" target="_blank" rel="noopener">PubMed 42750146</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this exploratory subgroup analysis, a larger initial stent graft landing zone angle was associated with failure of aneurysm shrinkage after TARFET for true degenerative distal arch aneurysms. Preoperative 3D CT assessment of the predicted landing angle may be a useful adjunct to surgical planning.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a41">
+      <div class="ahead"><span class="anum">41</span><h3 class="atitle" dir="ltr">Brain-First Strategy for Infective Endocarditis With Infectious Intracranial Aneurysm: Coil Embolization Followed by Endoscopic Mitral Valve Repair</h3></div>
+      <p class="ameta" dir="ltr"><span>Hattori Shigeru, Hosoba Soh, Fujinawa Takahiro, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag255" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag255</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42742124/" target="_blank" rel="noopener">PubMed 42742124</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Infective endocarditis (IE) complicated by infectious intracranial aneurysms (IIAs) presents a therapeutic dilemma, as cardiopulmonary bypass (CPB) with systemic heparinization may trigger aneurysm rupture, whereas delaying surgery carries the risks of disease worsening. A 38-year-old man presented with active IE caused by Streptococcus agalactiae with severe mitral regurgitation and a symptomatic 5-mm IIA located in the distal left posterior cerebral artery. Urgent cardiac surgery was required, but the aneurysm carried a substantial risk of rupture during CPB; endovascular coil embolization was performed first. Five days later, endoscopic minimally invasive mitral valve repair with an autologous pericardial patch was performed without complications. The patient was discharged after 4 weeks of antibiotic therapy. At 6 months postoperatively, the patient remains asymptomatic without recurrent infection or valve dysfunction.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a42">
+      <div class="ahead"><span class="anum">42</span><h3 class="atitle" dir="ltr">8F Small-Bore Versus Conventional 24F Chest Drainage Strategies Within a Standardized Thoracic ERAS Pathway After Uniportal VATS Pulmonary Resection</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Lan, Cheng Fengyue, Li Minglong, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag244" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag244</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42742122/" target="_blank" rel="noopener">PubMed 42742122</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this retrospective cohort, the 8F strategy was associated with faster short-term recovery. Because drain calibre, insertion site, and fixation differed and allocation was non-randomized, findings are hypothesis-generating rather than proof of causal superiority or safety equivalence.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a43">
+      <div class="ahead"><span class="anum">43</span><h3 class="atitle" dir="ltr">Outcome of Primary Mitral Valve Surgery in Paediatric Patients: Results From a Bi-Centric Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Poncelet Alain, Rubay Jean, El Khoury Gebrine, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag250" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag250</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42723615/" target="_blank" rel="noopener">PubMed 42723615</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Although primary MV surgery in children remains challenging, an acceptable repair is achievable in more than 90%. Whereas younger age at repair is a strong predictor of clinical outcome, repair durability is equally dependent on the type of MV disease to the disadvantage of the stenosis phenotype.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a44">
+      <div class="ahead"><span class="anum">44</span><h3 class="atitle" dir="ltr">Five-Year Durability of Aortic Root Preservation in Type A Aortic Dissection: A Single-Centre Experience in 1333 Patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Zuo Zheng, Li Jun, Zhai Junyu, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag249" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag249</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42711262/" target="_blank" rel="noopener">PubMed 42711262</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Aortic root preservation demonstrated satisfactory mid-term outcomes and may represent a safe and durable strategy for ATAAD with significant preoperative AR. Intraoperative residual mild AR increases risk of recurrence, warranting closer monitoring.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a45">
+      <div class="ahead"><span class="anum">45</span><h3 class="atitle" dir="ltr">Impact of Treatment-Related Complications on Long-term Outcomes in Recurrence-Free Survivors With Locally Advanced Non-Small-Cell Lung Cancer After Trimodality Therapy</h3></div>
+      <p class="ameta" dir="ltr"><span>Okada Kazuhiro, Suzawa Ken, Aoyama Hideki, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag247" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag247</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42711257/" target="_blank" rel="noopener">PubMed 42711257</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">We observed an association between treatment-related pulmonary morbidity and long-term survival among recurrence-free patients after trimodality therapy. These findings suggest that minimizing treatment-related complications may be important for long-term outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a46">
+      <div class="ahead"><span class="anum">46</span><h3 class="atitle" dir="ltr">Fibrillar Haemostatic Agents Mimicking Nodal Recurrence After Thoracic Surgery: A Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Roberts Thomas, Raffaele Giulia, Bhakhri Kunal, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag245" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag245</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42711255/" target="_blank" rel="noopener">PubMed 42711255</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Fibrillar residues are a recognised and clinically significant mimic of nodal recurrence across imaging modalities, particularly on PET-CT. Recognition of characteristic imaging features and correlation with surgical history are essential to avoid unnecessary invasive procedures. Where tissue diagnosis is required, endobronchial ultrasound-guided biopsy is recommended as the preferred first-line approach before surgical reintervention.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a47">
+      <div class="ahead"><span class="anum">47</span><h3 class="atitle" dir="ltr">A Case of Lemierre-Like Syndrome With Mediastinal-Pulmonary Communication Managed Without Lung Resection</h3></div>
+      <p class="ameta" dir="ltr"><span>Takemura Sotaro, Keiya Tomoki, Uehara Hirofumi, et al.</span><span class="dot">·</span><span>Interdiscip Cardiovasc Thorac Surg 2026;41(12)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/icvts/ivag242" target="_blank" rel="noopener">DOI 10.1093/icvts/ivag242</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42678375/" target="_blank" rel="noopener">PubMed 42678375</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Lemierre-like syndrome, an atypical variant of Lemierre&#x27;s syndrome, is characterized by septic thrombophlebitis without classical features and may be complicated by descending necrotizing mediastinitis (DNM). Contrast-enhanced computed tomography (CT) revealed extensive thrombosis of the right internal jugular, external jugular, and subclavian veins, along with multiple cervical and mediastinal abscesses, consistent with DNM. A cystic lesion in the right upper lobe suggested a lung abscess. Emergency cervical drainage was performed, followed by thoracoscopic mediastinal drainage. Communication between the mediastinal and pulmonary abscess cavities was identified intraoperatively. As no air leak was detected during a 20 cmH2O leak test, pulmonary resection was avoided. Methicillin-susceptible Staphylococcus aureus was isolated, and the patient recovered with antibiotics and anticoagulants. The patient remained recurrence-free for 7 months. Careful intraoperative assessment may allow successful management without resection in selected cases of mediastinal-pulmonary communication.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://academic.oup.com/icvts" target="_blank" rel="noopener" dir="ltr">academic.oup.com/icvts</a></span><span class="l en">The journal's own site: <a href="https://academic.oup.com/icvts" target="_blank" rel="noopener" dir="ltr">academic.oup.com/icvts</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Interdisciplinary CardioVascular and Thoracic Surgery" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

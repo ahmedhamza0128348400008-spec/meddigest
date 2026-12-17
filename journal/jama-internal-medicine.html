@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>JAMA Internal Medicine · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">JAMA Internal Medicine</h2>
+      <p class="jhero-sub"><span class="l ar">الباطنة · AMA · Q1</span><span class="l en">Internal medicine · AMA · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٨٦، العدد ١٢</b></span><span class="l en"><b>Volume 186, Issue 12</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٨ بند في العدد، فيهم ١٠ بـabstract</span><span class="l en">38 items in the issue, 10 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Buprenorphine via Telehealth-Closing the Gap for Pregnant and Postpartum Women With Opioid Use Disorder</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Policy and Design Considerations for Most-Favored-Nation Drug Pricing</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Institutional Fear of Falling-Causes, Consequences, and Cures</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Moving From Laboratory to Clinical Metrics for Diagnostic Tests</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Randomized Clinical Trial of the Year</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">The Growing Role of Phenobarbital in Managing Inpatient Alcohol Withdrawal Syndrome</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Communicating Uncertainty and Influence on Treatment Decision-Making by Patients</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Preoperative Intranasal Oxytocin and Probable Acute Stress Disorder After Traumatic Fracture Surgery: A Random…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Preventing Acute Stress in the Operating Room-Is Oxytocin Ready?</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Temporary Cessation of DMARD Therapy and COVID-19 Supplemental Dose Vaccine Immunogenicity in Patients With In…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Not All Immunosuppressive Agents Need to Be Interrupted During COVID-19 Vaccination</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Video Decision Support and Advance Care Planning in Older Adults With Advanced Kidney Disease: The VIDEO-KD Ra…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Comparative Effectiveness of Phenobarbital vs Diazepam for Alcohol Withdrawal Syndrome</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Mifepristone Patient Agreement Form and Medication Abortion Knowledge: A Randomized Clinical Trial</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Rethinking the Risk Evaluation and Mitigation Strategies (REMS) Program: Moving Toward Rigorous Evaluation of …</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Cost-Effectiveness of HCV Screening in Emergency Departments Using DETECT Hep C Trial Results</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Emergency Department Hepatitis C Virus Testing-To Do or Not to Do?</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Evaluation of Intervention Strategies to Improve Follow-Up Colonoscopy After Abnormal FIT/FOBT Result: A Syste…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">From Positive FIT Result to Colonoscopy-Closing a Gap in Care</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Surveillance Mammography and Second Primary Breast Cancer Diagnosis Among Older Women With a History of Breast…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Communicating Uncertainties About the Benefits and Risks of New Cancer Drugs: Two Randomized Clinical Trials</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Preoperative Medicine for the Internal Medicine Clinician: A Review</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Preventing Low-Value Admission for Suspected Osteomyelitis: A Teachable Moment</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Palpitations and Muscle Cramps in an Older Man</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Changes in US Life Expectancy From 2019 to 2024</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Medication for Alcohol Use Disorder Awareness and Attitudes Among US Adults</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Expiration of COVID-19 Pandemic Food Assistance and Food Insufficiency in Adults With Disabilities</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Noncompete Agreements for US Physicians</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Landmark Significance and Future Directions of the RAPID-TEST Trial-Core Limitations and Advanced Pathways</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Morning Stiffness as a Sentinel Symptom-Refining Inflammatory Arthritis Screening in Older Adults</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Landmark Significance and Future Directions of the RAPID-TEST Trial-Core Limitations and Advanced Pathways-Rep…</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Morning Stiffness as a Sentinel Symptom-Refining Inflammatory Arthritis Screening in Older Adults-Reply</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">The Case for Multidimensional Optimization in Food Is Medicine Interventions-Finding the Right Recipe</span></a></li>      <li><a class="tocrow" href="#a34"><span class="tnum">34</span><span dir="ltr">The Case for Multidimensional Optimization in Food Is Medicine Interventions-Finding the Right Recipe-Reply</span></a></li>      <li><a class="tocrow" href="#a35"><span class="tnum">35</span><span dir="ltr">Interpretation of Between-Group Differences in Regard to Minimal Clinically Important Differences</span></a></li>      <li><a class="tocrow" href="#a36"><span class="tnum">36</span><span dir="ltr">Errors in Methods, Citations, and eTable 2</span></a></li>      <li><a class="tocrow" href="#a37"><span class="tnum">37</span><span dir="ltr">Interpretation of Between-Group Differences in Regard to Minimal Clinically Important Differences-Reply</span></a></li>      <li><a class="tocrow" href="#a38"><span class="tnum">38</span><span dir="ltr">Error in Text</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Buprenorphine via Telehealth-Closing the Gap for Pregnant and Postpartum Women With Opioid Use Disorder</h3></div>
+      <p class="ameta" dir="ltr"><span>Landis Rachel K, Terplan Mishka, Andraka-Christou Barbara, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1421-1422</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4106" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4106</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42766292/" target="_blank" rel="noopener">PubMed 42766292</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Policy and Design Considerations for Most-Favored-Nation Drug Pricing</h3></div>
+      <p class="ameta" dir="ltr"><span>Vogel Matthew, Wouters Olivier J</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1423-1424</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4520" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4520</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42804201/" target="_blank" rel="noopener">PubMed 42804201</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Institutional Fear of Falling-Causes, Consequences, and Cures</h3></div>
+      <p class="ameta" dir="ltr"><span>Dolan Hanne R, Haines Terry P, Shorr Ronald I</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1425-1426</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.3996" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.3996</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42734932/" target="_blank" rel="noopener">PubMed 42734932</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Moving From Laboratory to Clinical Metrics for Diagnostic Tests</h3></div>
+      <p class="ameta" dir="ltr"><span>Morgan Daniel J, Korenstein Deborah, Diekema Daniel J</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1427-1428</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.3784" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.3784</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42606872/" target="_blank" rel="noopener">PubMed 42606872</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Randomized Clinical Trial of the Year</h3></div>
+      <p class="ameta" dir="ltr"><span>Wang Tracy Y</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1429</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5268" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5268</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895710/" target="_blank" rel="noopener">PubMed 42895710</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">The Growing Role of Phenobarbital in Managing Inpatient Alcohol Withdrawal Syndrome</h3></div>
+      <p class="ameta" dir="ltr"><span>Dempsey Timothy M, Anderson Timothy S</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1430</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4946" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4946</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862564/" target="_blank" rel="noopener">PubMed 42862564</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Communicating Uncertainty and Influence on Treatment Decision-Making by Patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Chaitoff Alexander, Inouye Sharon K, Richman Ilana B</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1431-1432</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4982" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4982</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862571/" target="_blank" rel="noopener">PubMed 42862571</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Preoperative Intranasal Oxytocin and Probable Acute Stress Disorder After Traumatic Fracture Surgery: A Randomized Clinical Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Huang Qingqing, Wen Yi, Li Qin, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1433-1440</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5326" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5326</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931765/" target="_blank" rel="noopener">PubMed 42931765</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this randomized clinical trial, preoperative intranasal oxytocin is associated with a lower cumulative incidence of probable ASD after traumatic fracture surgery. These findings suggest that intranasal oxytocin may represent a feasible perioperative preventive strategy; however, these exploratory mechanistic insights and long-term safety profile warrant further investigation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Preventing Acute Stress in the Operating Room-Is Oxytocin Ready?</h3></div>
+      <p class="ameta" dir="ltr"><span>Subramaniam Balachundhar</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1441-1442</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5340" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5340</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931750/" target="_blank" rel="noopener">PubMed 42931750</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Temporary Cessation of DMARD Therapy and COVID-19 Supplemental Dose Vaccine Immunogenicity in Patients With Inflammatory Arthritis: The COVER Randomized Clinical Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Curtis Jeffrey R, Mudano Amy S, Cutter Gary, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1443-1450</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4894" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4894</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832241/" target="_blank" rel="noopener">PubMed 42832241</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This randomized clinical trial found that, among patients with inflammatory arthritis, holding select biologic or JAKi therapies for 2 weeks at the time of supplemental COVID-19 vaccine dose did not significantly enhance humoral immunogenicity and was associated with transient but clinically meaningful disease flare. Routine interruption of these therapies at the time of COVID-19 dose administration is likely not warranted.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Not All Immunosuppressive Agents Need to Be Interrupted During COVID-19 Vaccination</h3></div>
+      <p class="ameta" dir="ltr"><span>Park Jin Kyun, Lee Eun Bong</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1451-1452</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4891" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4891</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832214/" target="_blank" rel="noopener">PubMed 42832214</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Video Decision Support and Advance Care Planning in Older Adults With Advanced Kidney Disease: The VIDEO-KD Randomized Clinical Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Volandes Angelo E, Lakin Joshua R, Chang Yuchiao, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1453-1460</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5989" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5989</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42911803/" target="_blank" rel="noopener">PubMed 42911803</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This randomized clinical trial found that, among older adults with advanced CKD, a video decision aid increased ACP documentation and reduced the proportion of patients who were undecided about treatment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Comparative Effectiveness of Phenobarbital vs Diazepam for Alcohol Withdrawal Syndrome</h3></div>
+      <p class="ameta" dir="ltr"><span>Bradley Tess, Feeney Megan, Law Anica C, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1461-1468</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4939" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4939</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862568/" target="_blank" rel="noopener">PubMed 42862568</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this multicenter study of patients hospitalized for alcohol withdrawal syndrome, there were no differences in hospital length of stay or the need for invasive mechanical ventilation between initiation of phenobarbital vs diazepam. These results may suggest near therapeutic equivalence between phenobarbital and long-acting benzodiazepines.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Mifepristone Patient Agreement Form and Medication Abortion Knowledge: A Randomized Clinical Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Biggs M Antonia, Ehrenreich Katherine, Kaller Shelly, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1469-1478</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5197" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5197</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895726/" target="_blank" rel="noopener">PubMed 42895726</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The randomized clinical trial found that patient knowledge about medication abortion following standard counseling was high. Exposure to the required PAF did not result in a clinically meaningful increase in medication abortion knowledge. The findings raise questions about the PAF requirement from the US Food and Drug Administration, as it does not appear to be useful.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Rethinking the Risk Evaluation and Mitigation Strategies (REMS) Program: Moving Toward Rigorous Evaluation of the FDA&#x27;s Drug Safety Programs</h3></div>
+      <p class="ameta" dir="ltr"><span>Sun Eric P, Ramachandran Reshma</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1478-1480</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5209" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5209</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895706/" target="_blank" rel="noopener">PubMed 42895706</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Cost-Effectiveness of HCV Screening in Emergency Departments Using DETECT Hep C Trial Results</h3></div>
+      <p class="ameta" dir="ltr"><span>Czoty Larsan M W, Munroe Sarah, Stewart Emily, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1481-1491</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5163" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5163</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895735/" target="_blank" rel="noopener">PubMed 42895735</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Results of this economic evaluation study suggest that nontargeted HCV screening was cost-effective when compared with no HCV screening or targeted HCV screening in the ED. Implementing routine nontargeted HCV screening in emergency departments provides good economic value and could be an important pillar of HCV elimination.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Emergency Department Hepatitis C Virus Testing-To Do or Not to Do?</h3></div>
+      <p class="ameta" dir="ltr"><span>Coupet Edouard, Hawk Kathryn F, D&#x27;Onofrio Gail</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1492-1493</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5172" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5172</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895734/" target="_blank" rel="noopener">PubMed 42895734</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Evaluation of Intervention Strategies to Improve Follow-Up Colonoscopy After Abnormal FIT/FOBT Result: A Systematic Review and Meta-Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Chua Wei Yu, Chew Luke Xavier, Chan Claire K M, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1494-1507</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4827" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4827</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832233/" target="_blank" rel="noopener">PubMed 42832233</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this systematic review and meta-analysis, patient-level and system-level interventions, including patient navigation, patient reminders, and clinician reminders, are associated with increased completion of follow-up colonoscopy after an abnormal FIT/FOBT result. More studies are required to evaluate the efficacy of automated referrals to gastrointestinal consult due to large heterogeneity between studies and to study the incremental effect of each intervention in multicomponent interventions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">From Positive FIT Result to Colonoscopy-Closing a Gap in Care</h3></div>
+      <p class="ameta" dir="ltr"><span>Gross Cary P, Richman Ilana B</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1508</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4836" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4836</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832243/" target="_blank" rel="noopener">PubMed 42832243</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Surveillance Mammography and Second Primary Breast Cancer Diagnosis Among Older Women With a History of Breast Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Richman Ilana B, Long Jessica B, Lindsay Meghan E, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1509-1516</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5465" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5465</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42970273/" target="_blank" rel="noopener">PubMed 42970273</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The results of this cohort study suggest that among older survivors of breast cancer, continued surveillance mammography was not associated with a reduced risk of advanced second primary breast cancer. The absolute risk of advanced cancer was low, and surveillance decisions should be individualized given the potential burdens of continued surveillance.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Communicating Uncertainties About the Benefits and Risks of New Cancer Drugs: Two Randomized Clinical Trials</h3></div>
+      <p class="ameta" dir="ltr"><span>Cherla Avi, Wagner Anita K, Woloshin Steven, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1517-1525</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4969" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4969</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862585/" target="_blank" rel="noopener">PubMed 42862585</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In 2 randomized clinical trials including a demographically diverse sample of US adults, learning about common uncertainties with a new cancer drug&#x27;s benefits and risks reduced hypothetical decisions to take the drug.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Preoperative Medicine for the Internal Medicine Clinician: A Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Irizarry-Alvarado Joan M, Strizich Lindee, Hays Elizabeth, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1526-1536</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4386" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4386</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931780/" target="_blank" rel="noopener">PubMed 42931780</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Using an evidence-informed, stepwise approach, internal medicine clinicians can have a beneficial impact on the preoperative course for their patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Preventing Low-Value Admission for Suspected Osteomyelitis: A Teachable Moment</h3></div>
+      <p class="ameta" dir="ltr"><span>Wagner Daniel, Arora Shitij</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1537-1538</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5349" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5349</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931767/" target="_blank" rel="noopener">PubMed 42931767</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Palpitations and Muscle Cramps in an Older Man</h3></div>
+      <p class="ameta" dir="ltr"><span>Akkineni Mohan Prasad, Akkineni Krishna Prasad, Mondal Sudipta</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1539-1540</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5156" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5156</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895701/" target="_blank" rel="noopener">PubMed 42895701</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Changes in US Life Expectancy From 2019 to 2024</h3></div>
+      <p class="ameta" dir="ltr"><span>Dowell Deborah, Xu Fang, Jiang Xinyi, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1541-1545</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4589" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4589</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862550/" target="_blank" rel="noopener">PubMed 42862550</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Medication for Alcohol Use Disorder Awareness and Attitudes Among US Adults</h3></div>
+      <p class="ameta" dir="ltr"><span>Uscher-Pines Lori, Busch Alisa B, Sousa Jessica, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1545-1547</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4873" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4873</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931784/" target="_blank" rel="noopener">PubMed 42931784</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Expiration of COVID-19 Pandemic Food Assistance and Food Insufficiency in Adults With Disabilities</h3></div>
+      <p class="ameta" dir="ltr"><span>Nehru Banushree Jawaharlal, Parekh Tarang</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1547-1550</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4583" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4583</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832228/" target="_blank" rel="noopener">PubMed 42832228</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Noncompete Agreements for US Physicians</h3></div>
+      <p class="ameta" dir="ltr"><span>Singh Yashaswini, Boun Isabelle, Quadri Hasan, et al.</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1550-1552</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4593" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4593</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895757/" target="_blank" rel="noopener">PubMed 42895757</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Landmark Significance and Future Directions of the RAPID-TEST Trial-Core Limitations and Advanced Pathways</h3></div>
+      <p class="ameta" dir="ltr"><span>Yang Weifeng, Li Yaling, Li Jun</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1552-1553</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4675" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4675</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832232/" target="_blank" rel="noopener">PubMed 42832232</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Morning Stiffness as a Sentinel Symptom-Refining Inflammatory Arthritis Screening in Older Adults</h3></div>
+      <p class="ameta" dir="ltr"><span>Kong Qingfei, Xiao Wen</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1553-1554</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4681" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4681</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862577/" target="_blank" rel="noopener">PubMed 42862577</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Landmark Significance and Future Directions of the RAPID-TEST Trial-Core Limitations and Advanced Pathways-Reply</h3></div>
+      <p class="ameta" dir="ltr"><span>Hay Alastair D</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1553</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4678" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4678</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42832217/" target="_blank" rel="noopener">PubMed 42832217</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Morning Stiffness as a Sentinel Symptom-Refining Inflammatory Arthritis Screening in Older Adults-Reply</h3></div>
+      <p class="ameta" dir="ltr"><span>Levinson Justin B, Lee Jiha, Makris Una E</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1554-1555</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.4684" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.4684</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42862578/" target="_blank" rel="noopener">PubMed 42862578</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">The Case for Multidimensional Optimization in Food Is Medicine Interventions-Finding the Right Recipe</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Jing, Schneider-Worthington Camille R, Mehta Tapan</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1555</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5032" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5032</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895758/" target="_blank" rel="noopener">PubMed 42895758</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a34">
+      <div class="ahead"><span class="anum">34</span><h3 class="atitle" dir="ltr">The Case for Multidimensional Optimization in Food Is Medicine Interventions-Finding the Right Recipe-Reply</h3></div>
+      <p class="ameta" dir="ltr"><span>Drake Connor, Spratt Susan E, Pignone Michael</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1555-1556</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5035" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5035</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895720/" target="_blank" rel="noopener">PubMed 42895720</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a35">
+      <div class="ahead"><span class="anum">35</span><h3 class="atitle" dir="ltr">Interpretation of Between-Group Differences in Regard to Minimal Clinically Important Differences</h3></div>
+      <p class="ameta" dir="ltr"><span>Chen Shu-Cheng</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1556-1557</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5147" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5147</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931757/" target="_blank" rel="noopener">PubMed 42931757</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a36">
+      <div class="ahead"><span class="anum">36</span><h3 class="atitle" dir="ltr">Errors in Methods, Citations, and eTable 2</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1557</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.6751" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.6751</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43147555/" target="_blank" rel="noopener">PubMed 43147555</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a37">
+      <div class="ahead"><span class="anum">37</span><h3 class="atitle" dir="ltr">Interpretation of Between-Group Differences in Regard to Minimal Clinically Important Differences-Reply</h3></div>
+      <p class="ameta" dir="ltr"><span>Bronfort Gert, Leininger Brent</span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1557</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5144" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5144</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931755/" target="_blank" rel="noopener">PubMed 42931755</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a38">
+      <div class="ahead"><span class="anum">38</span><h3 class="atitle" dir="ltr">Error in Text</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>JAMA Intern Med 2026;186(12):1557</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1001/jamainternmed.2026.5668" target="_blank" rel="noopener">DOI 10.1001/jamainternmed.2026.5668</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42895702/" target="_blank" rel="noopener">PubMed 42895702</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://jamanetwork.com/journals/jamainternalmedicine" target="_blank" rel="noopener" dir="ltr">jamanetwork.com/journals/jamainternalmedicine</a></span><span class="l en">The journal's own site: <a href="https://jamanetwork.com/journals/jamainternalmedicine" target="_blank" rel="noopener" dir="ltr">jamanetwork.com/journals/jamainternalmedicine</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "JAMA Internal Medicine" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

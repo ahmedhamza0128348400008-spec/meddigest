@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>BJU International · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">BJU International</h2>
+      <p class="jhero-sub"><span class="l ar">المسالك البولية · Wiley · Q1</span><span class="l en">Urology · Wiley · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٣٨، العدد ٦</b></span><span class="l en"><b>Volume 138, Issue 6</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٢ بند في العدد، فيهم ٢٣ بـabstract</span><span class="l en">32 items in the issue, 23 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">A Right Royal Weebelion</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Artificial Intelligence (AI)-enhanced journal club: integrating podcasts, AI, and social media in medical educ…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Antegrade versus retrograde ureteroscopy for large proximal ureteric stones: a meta-analysis</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">The optimal stent-strategy in paediatric pyeloplasty: a systematic review and network meta-analysis</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Inguinal/pelvic lymph node involvement in penile squamous cell carcinoma by 18F-fluorodeoxyglucose PET/CT</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Diet and risk of bladder cancer: a systematic review of epidemiological evidence</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Identifying the ideal candidate for irreversible electroporation in localized prostate cancer: a comprehensive…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Improved survival in newly diagnosed metastatic prostate cancer: a National Prostate Cancer Audit study</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Quality of life in patients on active surveillance for bladder cancer</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">The PART randomised trial protocol: Partial Ablation versus Radical Treatment for prostate cancer</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Urinary oxalate excretion in astronauts during long-duration spaceflight: an exploratory analysis</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Global trends in urological cancers: an analysis of the global burden of disease study 2023</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Real-world radical cystectomy use in high-risk non-muscle-invasive bladder cancer: a global survey</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Long-term oncological outcomes from a prospective cohort of patients with localised prostate cancer</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Kidney stones composition prediction using artificial intelligence (KiSCAI) study</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Real-time artificial intelligence-based anatomy recognition in single-port transvesical enucleation of the pro…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Patient-reported outcomes as non-muscle-invasive bladder cancer clinical trial endpoints</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Sexual function after prostate cancer surgery or radiotherapy in an international registry</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Prospective randomised double-blind trial: holmium laser lithotripsy with vs without Moses™ 2.0</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Safety and feasibility of telesurgical robot assisted radical prostatectomy: prospective pilot study</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Noninvasive photoacoustic imaging maps collagen and muscle remodelling in bladder outlet obstruction</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Towards sustainable multidisciplinary renal cancer tumour boards: redesigning the referral pathway</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Long-term outcomes of augmentation cystoplasty for neurogenic lower urinary tract dysfunction after spinal cor…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">CT urography and urinary cytology in surveillance of endoscopically managed UTUC</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">The effect of time to nephrectomy on cancer-specific mortality in pathological T stage (pT)1b-2 renal cancer</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Aquablation as salvage therapy for benign prostatic hyperplasia: an international multicentre study</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Comment on &#x27;Active surveillance for intermediate risk prostate cancer: the Manitoba Prostate Center experience…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Comment on &#x27;Tumour size outperforms nephrometry scores to predict surgical success following partial nephrecto…</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Measuring the right quality targets in TURBT: detection bias and audit priorities</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Reply to Bayraktar and Işler</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">The BICEP classification for bladder injury during endoscopic enucleation of the prostate: considerations for …</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Reply to: Comment on the BICEP classification for bladder injury during AEEP</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">A Right Royal Weebelion</h3></div>
+      <p class="ameta" dir="ltr"><span>Lee Eugenia</span><span class="dot">·</span><span>BJU Int 2026;138(6):941</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70499" target="_blank" rel="noopener">DOI 10.1111/bju.70499</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42990004/" target="_blank" rel="noopener">PubMed 42990004</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Artificial Intelligence (AI)-enhanced journal club: integrating podcasts, AI, and social media in medical education</h3></div>
+      <p class="ameta" dir="ltr"><span>Abouelenein Mohamed, Ibis Muhammed Arif, Nichols Molly, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):942-951</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70479" target="_blank" rel="noopener">DOI 10.1111/bju.70479</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42838743/" target="_blank" rel="noopener">PubMed 42838743</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">An AI-assisted, multimodal journal club integrating podcasts, slides, and digital dissemination was associated with improved participant-reported engagement and accessibility. This scalable model supports asynchronous learning and may complement traditional journal club formats in postgraduate medical education.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Antegrade versus retrograde ureteroscopy for large proximal ureteric stones: a meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Manolitsis Ioannis, Kristilere Heritage, Cheriyan Abhilash, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):952-962</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70419" target="_blank" rel="noopener">DOI 10.1111/bju.70419</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42601843/" target="_blank" rel="noopener">PubMed 42601843</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">For large proximal ureteric stones, antegrade ureteroscopy offers superior stone clearance and fewer auxiliary procedures than retrograde ureteroscopy, at the cost of longer operative time, longer hospital stay, and higher haematuria rates. These findings support antegrade ureteroscopy when definitive single-stage stone clearance is the primary treatment goal.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">The optimal stent-strategy in paediatric pyeloplasty: a systematic review and network meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Aubert Ophelia, M&#x27;Tiri Samira, Kühnapfel Andreas, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):963-975</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70423" target="_blank" rel="noopener">DOI 10.1111/bju.70423</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42604881/" target="_blank" rel="noopener">PubMed 42604881</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Paediatric pyeloplasty achieves high success rates regardless of drainage strategy. Stented approaches may reduce major leakage-related complications compared with stentless repair, while JJ stents may increase infectious complications. Drainage strategy should remain individualised.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Inguinal/pelvic lymph node involvement in penile squamous cell carcinoma by 18F-fluorodeoxyglucose PET/CT</h3></div>
+      <p class="ameta" dir="ltr"><span>Vallecilla Katherine, Bechara Gustavo Ruschi, Melão Bárbara Vieira Lima Aguiar, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):976-987</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70426" target="_blank" rel="noopener">DOI 10.1111/bju.70426</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42613739/" target="_blank" rel="noopener">PubMed 42613739</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Use of 18F-FDG PET/CT shows good diagnostic performance for nodal staging in penile SCC, particularly as a confirmatory tool. However, its limited ability to exclude disease, especially in clinically node-negative patients, supports its use within a multimodal diagnostic approach rather than as a standalone test.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Diet and risk of bladder cancer: a systematic review of epidemiological evidence</h3></div>
+      <p class="ameta" dir="ltr"><span>Miyajima Keiichiro, Miszczyk Marcin, Roessler Navid, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):988-997</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70435" target="_blank" rel="noopener">DOI 10.1111/bju.70435</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42634248/" target="_blank" rel="noopener">PubMed 42634248</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Available evidence does not support a strong or consistent association between dietary factors and BC incidence. Although a healthy diet is beneficial for overall well-being, patients should be informed that dietary modifications alone are unlikely to meaningfully alter their BC risk.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Identifying the ideal candidate for irreversible electroporation in localized prostate cancer: a comprehensive narrative review from the EAU Section of Endourology</h3></div>
+      <p class="ameta" dir="ltr"><span>La Mura Raffaele, Maiolino Giuseppe, Anract Julien, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):998-1006</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70436" target="_blank" rel="noopener">DOI 10.1111/bju.70436</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42643154/" target="_blank" rel="noopener">PubMed 42643154</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Primary IRE appears safe and effective in selected localized PCa. The ideal candidate has unilateral MRI-visible, organ-confined ISUP 2-3 disease, prostate-specific antigen density &lt;0.15-0.20 ng/mL/cm3, and a lesion small enough for reliable electrode coverage. Hemi-gland templates may improve oncologic reliability, whereas focal ablation maximizes functional outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Improved survival in newly diagnosed metastatic prostate cancer: a National Prostate Cancer Audit study</h3></div>
+      <p class="ameta" dir="ltr"><span>Nathan Arjun, Parry Matthew G, Mayne Emily, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1007-1010</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70432" target="_blank" rel="noopener">DOI 10.1111/bju.70432</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42845147/" target="_blank" rel="noopener">PubMed 42845147</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Quality of life in patients on active surveillance for bladder cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Hurle Rodolfo, Contieri Roberto, Sormani Francesco, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1010-1012</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70449" target="_blank" rel="noopener">DOI 10.1111/bju.70449</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42716914/" target="_blank" rel="noopener">PubMed 42716914</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">The PART randomised trial protocol: Partial Ablation versus Radical Treatment for prostate cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Bryant Richard J, Leslie Tom, Laniado Marc, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1013-1024</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70448" target="_blank" rel="noopener">DOI 10.1111/bju.70448</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42760023/" target="_blank" rel="noopener">PubMed 42760023</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The PART trial will provide robust prospective data and high-level randomised evidence to determine oncological treatment effectiveness of PA vs RT for localised irPCa, along with comparative side effect, HRQoL, and health economics evaluations, to inform clinical decision-making.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Urinary oxalate excretion in astronauts during long-duration spaceflight: an exploratory analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Villanueva-Congote Juliana, Smith Stephanie, Hansen Nathaniel, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1025-1033</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70484" target="_blank" rel="noopener">DOI 10.1111/bju.70484</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42888869/" target="_blank" rel="noopener">PubMed 42888869</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Hyperoxaluria was observed during long-duration spaceflights and persisted throughout the in-flight phase under controlled dietary conditions. Although high dietary oxalate was the strongest predictor, evidence of inter-individual susceptibility was observed, with some astronauts exhibiting elevated oxalate pre-flight levels, which increased further during flight. Assessment of oxalate content in current astronaut food systems, mitigation of dietary oxalate load through timed calcium intake, and further investigation of microgravity-related effects on oxalate absorption and metabolism are required.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Global trends in urological cancers: an analysis of the global burden of disease study 2023</h3></div>
+      <p class="ameta" dir="ltr"><span>Lu Hanbo, Zhang Yusa, Zhao Yang, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1034-1042</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70473" target="_blank" rel="noopener">DOI 10.1111/bju.70473</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42830190/" target="_blank" rel="noopener">PubMed 42830190</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The growing absolute burden of these cancers was predominantly demographic, but cancer-specific and geographic trajectories differed. Testicular cancer added a young-adult, rising-incidence component to the conventional older-age urological cancer profile. Rankings for small populations require cautious interpretation, and prevention priorities should reflect cancer-specific risk patterns.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Real-world radical cystectomy use in high-risk non-muscle-invasive bladder cancer: a global survey</h3></div>
+      <p class="ameta" dir="ltr"><span>Escrig Jose Luis Dominguez, Black Peter, Inokuchi Junichi, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1043-1052</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70480" target="_blank" rel="noopener">DOI 10.1111/bju.70480</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826930/" target="_blank" rel="noopener">PubMed 42826930</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Despite guideline recommendations, real-world RC use was low, and most patients offered RC refused it because of quality-of-life and safety concerns. These findings highlight an unmet need for alternative and efficacious bladder-preserving treatments for patients with BCG-unresponsive HR-NMIBC.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Long-term oncological outcomes from a prospective cohort of patients with localised prostate cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Baskin Avi S, Hoffman Karen E, Penson David F, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1053-1064</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70410" target="_blank" rel="noopener">DOI 10.1111/bju.70410</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42581832/" target="_blank" rel="noopener">PubMed 42581832</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this population-based cohort treated with contemporary modalities, the 10-year risk of PCa death was low across all treatment strategies, including active surveillance. OS differences favouring surgery likely reflect residual confounding from baseline health and treatment selection. These findings underscore the importance of patient values and comorbidities in shared decision-making for localised PCa.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Kidney stones composition prediction using artificial intelligence (KiSCAI) study</h3></div>
+      <p class="ameta" dir="ltr"><span>Duffaut Louise, Scilipoti Pietro, Khene Zine-Eddine, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1065-1076</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70442" target="_blank" rel="noopener">DOI 10.1111/bju.70442</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42670720/" target="_blank" rel="noopener">PubMed 42670720</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A clinical-only model can predict the major stone component and may support preoperative decision-making. Performance further improved when morpho-constitutional features were added, confirming Daudon&#x27;s classification as the ground truth; however, this combined model relies on intra- and postoperative descriptors and is best regarded as an intra- or postoperative decision-support tool rather than a preoperative one. External prospective validation is needed before clinical implementation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Real-time artificial intelligence-based anatomy recognition in single-port transvesical enucleation of the prostate</h3></div>
+      <p class="ameta" dir="ltr"><span>Morgantini Luca A, Cruciani Laura, Lettieri Andrea Calzolai, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1077-1084</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70424" target="_blank" rel="noopener">DOI 10.1111/bju.70424</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42595333/" target="_blank" rel="noopener">PubMed 42595333</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This pilot study demonstrates the potential utility of AI to provide intraoperative anatomical guidance during STEP, establishing a foundation for future clinical integration and performance optimization.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Patient-reported outcomes as non-muscle-invasive bladder cancer clinical trial endpoints</h3></div>
+      <p class="ameta" dir="ltr"><span>Toumazos Kimberly, Bell Spencer, Spencer Katelyn, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1085-1091</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70461" target="_blank" rel="noopener">DOI 10.1111/bju.70461</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42806610/" target="_blank" rel="noopener">PubMed 42806610</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Despite recent emphasis from the FDA, patient advocacy groups, and the scientific community on the use of PRO measurements to capture the holistic, lived experience of patients on investigational cancer therapeutics, there is limited incorporation of PROs in NMIBC interventional trials. These data serve as a call to action for PRO tool harmonisation and universal incorporation in NMIBC clinical trial design.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Sexual function after prostate cancer surgery or radiotherapy in an international registry</h3></div>
+      <p class="ameta" dir="ltr"><span>Hess-Busch Y, Darr C, Püllen L, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1092-1103</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70431" target="_blank" rel="noopener">DOI 10.1111/bju.70431</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42644433/" target="_blank" rel="noopener">PubMed 42644433</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">All curative PC treatments were associated with substantial deterioration in SF. These findings support enhanced pre-treatment counselling and early integration of proactive management and structured sexual rehabilitation into survivorship care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Prospective randomised double-blind trial: holmium laser lithotripsy with vs without Moses™ 2.0</h3></div>
+      <p class="ameta" dir="ltr"><span>Maciolek Kimberly A, Nimmagadda Naren, Lee Aaron X, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1104-1114</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70446" target="_blank" rel="noopener">DOI 10.1111/bju.70446</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42733216/" target="_blank" rel="noopener">PubMed 42733216</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Our study evaluated the impact of Moses 2.0 technology on high-powered renal stone dusting, constituting the largest double-blind trial of its kind to date. There was insufficient evidence to suggest any difference in operative times or clinical outcomes when using Moses 2.0 compared to standard laser lithotripsy. Moses 2.0 was associated with reduced surgeon workload, which has implicit impact on surgeon wellness.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Safety and feasibility of telesurgical robot assisted radical prostatectomy: prospective pilot study</h3></div>
+      <p class="ameta" dir="ltr"><span>De Naeyer Geert, Beatrici Edoardo, Barretta Attilio, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1115-1122</span><span class="abadge">Trial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70430" target="_blank" rel="noopener">DOI 10.1111/bju.70430</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42619482/" target="_blank" rel="noopener">PubMed 42619482</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة إكلينيكية.</span><span class="l en">Trial.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This prospective pilot study provides early clinical evidence that telesurgical RARP can be safely implemented under stable low-latency conditions. These findings support the clinical applicability of telesurgery, providing a framework for larger-scale evaluations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Noninvasive photoacoustic imaging maps collagen and muscle remodelling in bladder outlet obstruction</h3></div>
+      <p class="ameta" dir="ltr"><span>Koven Alexander, He Xiaolin, Zhang Tianzhou, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1123-1132</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70444" target="_blank" rel="noopener">DOI 10.1111/bju.70444</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42802299/" target="_blank" rel="noopener">PubMed 42802299</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Bladder remodelling in pBOO is spatially heterogeneous, involving coordinated alterations in collagen deposition and detrusor muscle architecture that are most pronounced in the midsection. Collagen-specific PA imaging enables quantitative assessment of these structural changes and represents a promising noninvasive tool for early detection and longitudinal monitoring of obstruction-associated bladder wall remodelling.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Towards sustainable multidisciplinary renal cancer tumour boards: redesigning the referral pathway</h3></div>
+      <p class="ameta" dir="ltr"><span>Ghoshal Bhargab, Nalagatla Sarika, Roberts Max, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1133-1141</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70451" target="_blank" rel="noopener">DOI 10.1111/bju.70451</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42817743/" target="_blank" rel="noopener">PubMed 42817743</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Complexity-stratified MDT referral structure improved efficiency and sustainability by diverting lower complexity protocolised cases to dedicated Benign and SoC MDTs. This enabled the main SMDT to prioritise clinically complex decision making and optimise utilisation of specialist multidisciplinary expertise.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Long-term outcomes of augmentation cystoplasty for neurogenic lower urinary tract dysfunction after spinal cord injury</h3></div>
+      <p class="ameta" dir="ltr"><span>Tsikopoulos Ioannis, Knight Sarah, Furrer Marc A, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1142-1149</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70464" target="_blank" rel="noopener">DOI 10.1111/bju.70464</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42851250/" target="_blank" rel="noopener">PubMed 42851250</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Augmentation cystoplasty provides durable long-term improvements in bladder capacity, storage pressures, and continence in patients with SCI with refractory NLUTD, with sustained protection of the upper urinary tract. Although associated with notable late complications, outcomes remain favourable with structured lifelong surveillance. Adjunctive intradetrusor onabotulinumtoxinA injections offers additional benefit in a subset of patients and may optimise long-term bladder dynamics.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">CT urography and urinary cytology in surveillance of endoscopically managed UTUC</h3></div>
+      <p class="ameta" dir="ltr"><span>Scilipoti Pietro, Mura Raffaele La, Zorzi Federico, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1150-1159</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70469" target="_blank" rel="noopener">DOI 10.1111/bju.70469</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42806640/" target="_blank" rel="noopener">PubMed 42806640</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">CT urography and urinary cytology may reduce the frequency of URS but cannot safely replace endoscopic surveillance because of the high rate of missed recurrences. Stable recurrence rates over time support the need for continued long-term endoscopic follow-up after eKSS.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">The effect of time to nephrectomy on cancer-specific mortality in pathological T stage (pT)1b-2 renal cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Nicolazzini Michele, Polverino Federico, Quarta Leonardo, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1160-1170</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70468" target="_blank" rel="noopener">DOI 10.1111/bju.70468</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42808865/" target="_blank" rel="noopener">PubMed 42808865</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In patients with pT1b-2N0M0 treated with either PN or RN, prolonged time from diagnosis to surgery was associated with higher CSM. This association was not observed among patients with non-clear cell RCC.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Aquablation as salvage therapy for benign prostatic hyperplasia: an international multicentre study</h3></div>
+      <p class="ameta" dir="ltr"><span>Leathead Anouk, Lee Nick, Arezki Adel, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1171-1179</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70481" target="_blank" rel="noopener">DOI 10.1111/bju.70481</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42843985/" target="_blank" rel="noopener">PubMed 42843985</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">We observed no statistically significant differences in safety or effectiveness for Aquablation as a salvage therapy for recurrent lower urinary tract symptoms after BPH intervention. Aquablation should be offered to men for whom prior procedures have failed and who want to preserve continence and sexual function.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Comment on &#x27;Active surveillance for intermediate risk prostate cancer: the Manitoba Prostate Center experience&#x27;</h3></div>
+      <p class="ameta" dir="ltr"><span>Xu Yang, Hu Dejun, Ruan Yuanfeng</span><span class="dot">·</span><span>BJU Int 2026;138(6):1180-1181</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70369" target="_blank" rel="noopener">DOI 10.1111/bju.70369</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42429188/" target="_blank" rel="noopener">PubMed 42429188</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Comment on &#x27;Tumour size outperforms nephrometry scores to predict surgical success following partial nephrectomy&#x27;</h3></div>
+      <p class="ameta" dir="ltr"><span>Chen Jinxin, Cai Xiangran</span><span class="dot">·</span><span>BJU Int 2026;138(6):1181-1182</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70379" target="_blank" rel="noopener">DOI 10.1111/bju.70379</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42383581/" target="_blank" rel="noopener">PubMed 42383581</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Measuring the right quality targets in TURBT: detection bias and audit priorities</h3></div>
+      <p class="ameta" dir="ltr"><span>Bayraktar Ahmet Murat, Işler Bilgi</span><span class="dot">·</span><span>BJU Int 2026;138(6):1183-1184</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70401" target="_blank" rel="noopener">DOI 10.1111/bju.70401</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42532833/" target="_blank" rel="noopener">PubMed 42532833</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Reply to Bayraktar and Işler</h3></div>
+      <p class="ameta" dir="ltr"><span>Orecchia Luca, Albisinni Simone</span><span class="dot">·</span><span>BJU Int 2026;138(6):1184-1185</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70402" target="_blank" rel="noopener">DOI 10.1111/bju.70402</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42528279/" target="_blank" rel="noopener">PubMed 42528279</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">The BICEP classification for bladder injury during endoscopic enucleation of the prostate: considerations for clinical application</h3></div>
+      <p class="ameta" dir="ltr"><span>Boaz Ranil Johann, Johnston Max, Brewin James, et al.</span><span class="dot">·</span><span>BJU Int 2026;138(6):1185-1186</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70456" target="_blank" rel="noopener">DOI 10.1111/bju.70456</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42869776/" target="_blank" rel="noopener">PubMed 42869776</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Reply to: Comment on the BICEP classification for bladder injury during AEEP</h3></div>
+      <p class="ameta" dir="ltr"><span>Soyturk Selim, Guven Selcuk</span><span class="dot">·</span><span>BJU Int 2026;138(6):1186-1187</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/bju.70457" target="_blank" rel="noopener">DOI 10.1111/bju.70457</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42872532/" target="_blank" rel="noopener">PubMed 42872532</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://bjui-journals.onlinelibrary.wiley.com/journal/1464410x" target="_blank" rel="noopener" dir="ltr">bjui-journals.onlinelibrary.wiley.com/journal/1464410x</a></span><span class="l en">The journal's own site: <a href="https://bjui-journals.onlinelibrary.wiley.com/journal/1464410x" target="_blank" rel="noopener" dir="ltr">bjui-journals.onlinelibrary.wiley.com/journal/1464410x</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "BJU International" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

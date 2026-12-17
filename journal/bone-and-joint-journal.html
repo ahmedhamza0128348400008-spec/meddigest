@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>The Bone &amp; Joint Journal · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">The Bone &amp; Joint Journal</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة العظام · Bone &amp; Joint · Q1</span><span class="l en">Orthopaedic surgery · Bone &amp; Joint · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٠٨-B، العدد ١٢</b></span><span class="l en"><b>Volume 108-B, Issue 12</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">١٤ بند في العدد، فيهم ١١ بـabstract</span><span class="l en">14 items in the issue, 11 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">2027: a year to look forward to</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Surgical management of periprosthetic distal femoral fractures</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Cost-utility analysis of robotic and conventional total hip arthroplasty : a micro-costing study in a public s…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplast…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Predicting treatment success of debridement, antibiotics, and implant retention for periprosthetic joint infec…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Increasing use, future projections, and 15-year survivorship of primary total ankle arthroplasty : data from a…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for …</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Conversion rate and long-term functional outcomes after nonoperative treatment for acute, high-grade acromiocl…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Augmented reality-integrated intraoperative navigation enhances the precision of glenoid guide-wire targeting …</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Long-term implant survival and functional outcomes following combined acetabular fixation and total hip arthro…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">A modified Delphi consensus on pelvic sarcoma treatment : a report from the Birmingham Orthopaedic Oncology Me…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Clinical outcomes of diaphyseal bone reconstruction after oncological resection : bone union, complications, a…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Corrigendum</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Corrigendum</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">2027: a year to look forward to</h3></div>
+      <p class="ameta" dir="ltr"><span>Haddad Fares S</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1394-1395</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-1533" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-1533</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112900/" target="_blank" rel="noopener">PubMed 43112900</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Surgical management of periprosthetic distal femoral fractures</h3></div>
+      <p class="ameta" dir="ltr"><span>Scott Chloe E H, Esland Joe, Garner Amy J</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1396-1407</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0463.R1" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0463.R1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112895/" target="_blank" rel="noopener">PubMed 43112895</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Periprosthetic distal femoral fractures present a challenge to orthopaedic surgeons. They are less common than their proximal counterparts and are described by a variety of different classification systems which do not robustly guide management. Fixation of these fractures can be technically demanding, especially for those in osteoporotic bone. There has been a recent trend towards using distal femoral replacement in these patients, but outcomes are variable and complication rates are high. Modern techniques of internal fixation offer an effective surgical alternative if performed well, and they are increasingly being used. This annotations describes the processes involved in deciding between internal fixation and endoprosthetic replacement or revision arthroplasty in these patients. We consider the first principles which should be applied to select the correct form of fixation to maximize the chances of bony union. We also provide descriptions of the fracture patterns which are encountered, the challenges they present, their appropriate modes of fixation, and tips for success in their surgical management.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Cost-utility analysis of robotic and conventional total hip arthroplasty : a micro-costing study in a public sector institution</h3></div>
+      <p class="ameta" dir="ltr"><span>Wignadasan Warran, Fontalis Andreas, Tahmassebi Jenni, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1408-1416</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0237.R2" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0237.R2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112914/" target="_blank" rel="noopener">PubMed 43112914</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Robotic THA demonstrated significantly increased early health utility gains and improved postoperative efficiency, with reduced LOS translating to lower ward and pharmacy costs. Despite modestly higher overall in-hospital costs, we found that robotic THA was cost-effective in a public healthcare setting. Longer-term data will be required to clarify whether these economic and clinical benefits are sustained.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study</h3></div>
+      <p class="ameta" dir="ltr"><span>Turgeon Thomas R, Lanting Brent A, Vasarhelyi Edward M, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1417-1424</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0136.R2" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0136.R2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112910/" target="_blank" rel="noopener">PubMed 43112910</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The surgical alignment techniques showed no significant difference in tibial baseplate migration, indicating that either method will achieve implant fixation with a low risk of long-term aseptic loosening.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Predicting treatment success of debridement, antibiotics, and implant retention for periprosthetic joint infection: a piece of CAKE</h3></div>
+      <p class="ameta" dir="ltr"><span>Huda Shefta, Luong Adelene, Nusem Iulian, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1425-1435</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2025-0295.R1" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2025-0295.R1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112897/" target="_blank" rel="noopener">PubMed 43112897</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The C2A2KE score may be a useful clinical adjunct in the decision-making process for surgeons considering curative treatment with DAIR for patients presenting with PJI. Validation in external cohorts is necessary to determine whether it is more or less useful in this setting than existing scoring systems.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Increasing use, future projections, and 15-year survivorship of primary total ankle arthroplasty : data from a national joint registry</h3></div>
+      <p class="ameta" dir="ltr"><span>Porter Patrick J, Kennedy Matthew J, Brunt Andrew C C, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1436-1443</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0367.R2" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0367.R2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112894/" target="_blank" rel="noopener">PubMed 43112894</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study reports the longest follow-up data from the UK on TAA, which demonstrated good long-term survivorship, with 81.6% of implants surviving at 15 years. Outcomes following TAA were primarily affected by implant design rather than patient demographic details or socioeconomic deprivation. These results provide reassurance regarding the durability of TAA and support its ongoing use in treatment for end-stage ankle arthritis, for which demand will likely continue to grow.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months&#x27; follow-up: a randomized controlled trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Lalevée Matthieu, Piclet Barbara, Mehdi Nazim, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1444-1453</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0220.R2" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0220.R2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112893/" target="_blank" rel="noopener">PubMed 43112893</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">We found that adding a supination component to a chevron osteotomy significantly improved the radiological outcomes six months postoperatively without increasing complications, although the clinical outcomes remained unchanged. Correcting the pronation component of the deformity could contribute to achieving a more stable 3D correction after surgery for hallux valgus.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Conversion rate and long-term functional outcomes after nonoperative treatment for acute, high-grade acromioclavicular dislocations</h3></div>
+      <p class="ameta" dir="ltr"><span>Van Eecke Eduard, Postma Sam C J, Schroven Wouter, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1454-1461</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0503.R1" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0503.R1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112899/" target="_blank" rel="noopener">PubMed 43112899</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Nonoperative management of high-grade AC joint dislocations results in very low long-term conversion-to-surgery rates and excellent functional outcomes. These findings support nonoperative treatment as a durable and reliable first-line strategy for most Rockwood type III to V injuries, reserving surgery for the small sub-set with persistent pain or instability.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Augmented reality-integrated intraoperative navigation enhances the precision of glenoid guide-wire targeting in reverse total shoulder arthroplasty : impact on surgeons of varying experience levels</h3></div>
+      <p class="ameta" dir="ltr"><span>Dey Hazra Rony-Orijit, Hayta Agahan, Paksoy Alp, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1462-1468</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2025-1741.R1" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2025-1741.R1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112903/" target="_blank" rel="noopener">PubMed 43112903</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">ARIN significantly enhanced the accuracy of simulated K-wire placement for glenoid component positioning in RTSA, improving inclination, version, and AP and SI positioning for both experienced and less experienced surgeons.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Long-term implant survival and functional outcomes following combined acetabular fixation and total hip arthroplasty (&#x27;fix and replace&#x27;) for complex acetabular fractures</h3></div>
+      <p class="ameta" dir="ltr"><span>Scott Georgia, Berwin James Theo, Acharya Mehool R, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1469-1477</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0300.R1" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0300.R1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112909/" target="_blank" rel="noopener">PubMed 43112909</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Combined acetabular fixation and THA (&#x27;fix and replace&#x27;) provided durable long-term implant survival and favourable functional outcomes in the management of complex acetabular fractures. These results support its role as an effective primary surgical strategy in patients with poor prognostic factors such as osteoporosis and articular impaction, which have inferior results with fixation only.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">A modified Delphi consensus on pelvic sarcoma treatment : a report from the Birmingham Orthopaedic Oncology Meeting (BOOM)</h3></div>
+      <p class="ameta" dir="ltr"><span>Jeys Lee M, Botello Eduardo, Boyle Richard A, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1478-1486</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0697.R1" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0697.R1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112898/" target="_blank" rel="noopener">PubMed 43112898</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This international consensus provides practical guidance for the surgical management of pelvic bone sarcomas, promoting greater consistency in surgical decision-making. Although strong consensus was achieved for most statements, important areas, including surgical margins and pelvic ring reconstruction, remain unresolved because of limited evidence and require further research.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Clinical outcomes of diaphyseal bone reconstruction after oncological resection : bone union, complications, and revision in a French multicentre cohort</h3></div>
+      <p class="ameta" dir="ltr"><span>Huguet Romain, Chalopin Antoine, Le Nail Louis-Romée, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1487-1495</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0639.R2" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-0639.R2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112906/" target="_blank" rel="noopener">PubMed 43112906</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Biological reconstruction achieved union in most patients, at the cost of frequent complications and revision. Earlier union in adults and a higher rate of final union in paediatric patients were descriptive patterns: no technique was uniformly superior, supporting individualized selection and prolonged follow-up.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Corrigendum</h3></div>
+      <p class="ameta" dir="ltr"><span>Lee Gun-Woo, Shen ChengChun, Kim Jong-Eun, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1497</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-00068" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-00068</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112908/" target="_blank" rel="noopener">PubMed 43112908</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Corrigendum</h3></div>
+      <p class="ameta" dir="ltr"><span>Onoi Yuma, Kamenaga Tomoyuki, Nakano Naoki, et al.</span><span class="dot">·</span><span>Bone Joint J 2026;108-B(12):1498</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-00069" target="_blank" rel="noopener">DOI 10.1302/0301-620X.108B12.BJJ-2026-00069</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43112896/" target="_blank" rel="noopener">PubMed 43112896</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://online.boneandjoint.org.uk/journal/bjj" target="_blank" rel="noopener" dir="ltr">online.boneandjoint.org.uk/journal/bjj</a></span><span class="l en">The journal's own site: <a href="https://online.boneandjoint.org.uk/journal/bjj" target="_blank" rel="noopener" dir="ltr">online.boneandjoint.org.uk/journal/bjj</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "The Bone & Joint Journal" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

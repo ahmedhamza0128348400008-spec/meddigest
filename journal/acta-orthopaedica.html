@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Acta Orthopaedica · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Acta Orthopaedica</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة العظام · Medical Journals Sweden · Q1</span><span class="l en">Orthopaedic surgery · Medical Journals Sweden · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>أحدث المقالات</b> — 2026 Sep 24</span><span class="l en"><b>Latest articles</b> — 2026 Sep 24</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٠ بند في العدد، فيهم ٢٥ بـabstract</span><span class="l en">30 items in the issue, 25 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">A comparison of revision risk between lateral knee replacement and total knee replacement: results from the Du…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">When do patients resume driving after fast-track hip and knee arthroplasty: a cohort study of 408 patients</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Nonoperative treatment of Achilles tendon rupture with 6- versus 8-week protocol: a single-center cohort study…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Pathological fracture as initial manifestation of malignancy and survival based on diagnoses: a register-based…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Ultrasound- and fluoroscopy-guided hip aspiration before revision total hip arthroplasty: procedural outcomes …</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Letter to the Editor: Re-rupture is not the only failure: tendon elongation and the 6-week nonoperative protoc…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Response to the Letter: Re-rupture is not the only failure: tendon elongation and the 6-week nonoperative prot…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Alcohol use is common in older patients with fall-related fractures: a secondary analysis from a prospective c…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Plasma calprotectin as infection biomarker in hip fracture patients: a prospective cohort study</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Arthroplasty versus internal fixation for displaced femoral neck fractures in older patients with dementia: a …</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Stable 2-year migration on radiostereometric analysis and improved gait speed and function after bicruciate-re…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Temporary percutaneous trans-tibiofibular K-wire stabilization of selected unstable ankle fractures</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Perspective: When the most popular outcome measure becomes a problem: a critical perspective on PROMs in ortho…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Association between cemented and uncemented cups and risk of revision in patients aged 65 years or older follo…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Long-term use of opioids and neuropathic medication after diaphyseal humerus fractures with or without nerve i…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Translation and cultural adaptation of the Oxford Shoulder Score to Swedish and validation of a new 7-day reca…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">The impact of functional sagittal pelvic tilt on CT-based hip dysplasia diagnostics in adults: a cross-section…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">A randomized study on migration of the Spectron EF and the Charnley flanged 40 cemented femoral stems: seconda…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">After-hours hip fracture surgery-influence on reoperation risk, mortality, and surgical complications: a cohor…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Patient, surgeon, and institutional variation in implant selection at first-time aseptic revision knee arthrop…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Need for removal of flexible intramedullary nails used to treat femoral shaft fractures in children: an observ…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Association of dislocation and patient-reported improvements after total hip arthroplasty: a multicenter regis…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Perspective: Could you randomize this comparison? Consider comparability before you emulate a target trial</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Association between lumbar fusion and the risk of fragility fractures: a cohort study of the Finnish populatio…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">The interaction between multimorbidity and end-stage osteoarthritis on the risk of long-term opioid use: a coh…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Supine-to-standing sacro-femoral-pubic angle changes minimally after total hip arthroplasty: a prospective coh…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Association of prior osteotomy around the knee and patient-reported outcomes after total knee arthroplasty: a …</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Pain and sleep in the first 8 postoperative weeks after primary total knee arthroplasty: a Latent Class Growth…</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">The physical and psychological influence of fracture-related infection: a qualitative study of patient experie…</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Outcomes after implant removal for implant-related discomfort after instrumented lumbar fusion: a nationwide r…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">A comparison of revision risk between lateral knee replacement and total knee replacement: results from the Dutch Arthroplasty Register</h3></div>
+      <p class="ameta" dir="ltr"><span>Koenraadt-van Oost Iris, Van Boekel Leonieke C, Hoorntje Alexander, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:708-714</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46374" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46374</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42781970/" target="_blank" rel="noopener">PubMed 42781970</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study showed a significantly higher risk of revision for lateral knee replacements compared with TKRs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">When do patients resume driving after fast-track hip and knee arthroplasty: a cohort study of 408 patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Danielsen Oddrún, Lauritsen Jens, Lindberg-Larsen Martin</span><span class="dot">·</span><span>Acta Orthop 2026;97:715-720</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46649" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46649</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42781971/" target="_blank" rel="noopener">PubMed 42781971</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Overall, 65-80% of patients resumed driving within 6 weeks with median time being shorter (4 weeks) among mUKA patients and patients who underwent surgery on the left leg. Female sex was associated with delayed resumption of car driving beyond 6 weeks postoperatively.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Nonoperative treatment of Achilles tendon rupture with 6- versus 8-week protocol: a single-center cohort study from Finland</h3></div>
+      <p class="ameta" dir="ltr"><span>Happonen Ville, Koivisto Anu, Härkönen Anssi, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:722-726</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46872" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46872</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42812010/" target="_blank" rel="noopener">PubMed 42812010</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Outcomes regarding re-rupture and treatment failure following the 6-week nonoperative protocol were comparable to those observed with the 8-week protocol However, larger comparative studies in more diverse populations are needed to confirm the generalizability of these findings.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Pathological fracture as initial manifestation of malignancy and survival based on diagnoses: a register-based cohort study from the Swedish Fracture Register and the Swedish Cancer Register</h3></div>
+      <p class="ameta" dir="ltr"><span>Sundkvist Jonas, Giaever Jenny, Wennergren David, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:727-733</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46894" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46894</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42842223/" target="_blank" rel="noopener">PubMed 42842223</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Hematogenous and lung malignancies were the most common in pathological fracture as initial manifestation of malignancy. Survival was short and varied substantially by tumor type. Age and primary tumor site were prognostic factors, emphasizing the importance of comprehensive diagnostic work-up to guide acute treatment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Ultrasound- and fluoroscopy-guided hip aspiration before revision total hip arthroplasty: procedural outcomes and diagnostic accuracy in sequential cohorts</h3></div>
+      <p class="ameta" dir="ltr"><span>Van Schaik Thomas J A, May Kevin, Hannink Gerjon, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:734-739</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46931" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46931</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42844910/" target="_blank" rel="noopener">PubMed 42844910</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Dry-tap proportions were similar in these sequential cohorts. 2 complications were recorded, both in patients who underwent biopsy. Specificity was high, whereas sensitivity could be assessed only in patients with a successful aspiration and available culture results, resulting in less precise estimates. The findings do not establish equivalence or superiority.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Letter to the Editor: Re-rupture is not the only failure: tendon elongation and the 6-week nonoperative protocol for Achilles tendon rupture</h3></div>
+      <p class="ameta" dir="ltr"><span>Spiezia Filippo, Oliva Francesco, Maffulli Nicola</span><span class="dot">·</span><span>Acta Orthop 2026;97:740-741</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46973" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46973</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42894495/" target="_blank" rel="noopener">PubMed 42894495</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Response to the Letter: Re-rupture is not the only failure: tendon elongation and the 6-week nonoperative protocol for Achilles tendon rupture</h3></div>
+      <p class="ameta" dir="ltr"><span>Happonen Ville, Kröger Heikki</span><span class="dot">·</span><span>Acta Orthop 2026;97:742</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46976" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46976</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42894496/" target="_blank" rel="noopener">PubMed 42894496</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Alcohol use is common in older patients with fall-related fractures: a secondary analysis from a prospective cohort study using PEth as an objective assessment of consumption</h3></div>
+      <p class="ameta" dir="ltr"><span>Rogmark Cecilia, Malmgren Linnea, Holmgren Anna, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:743-750</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46961" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46961</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42894497/" target="_blank" rel="noopener">PubMed 42894497</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A minimum of 1/5 older patients with fall-related fractures have continuous alcohol consumption. Non-frail patients had a higher intake than frail individuals. Alcohol consumption was associated with higher odds of hyponatremia. Otherwise, no apparent negative effects were identified in the short term.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Plasma calprotectin as infection biomarker in hip fracture patients: a prospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Pyrhönen Helmi-Sisko, Tham Johan, Stefánsdóttir Anna, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:751-757</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46719" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46719</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42894498/" target="_blank" rel="noopener">PubMed 42894498</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Calprotectin demonstrated a trend towards superior discriminatory ability for infections compared with PCT and CRP, particularly for infections within 7 days. Calprotectin provided moderate diagnostic accuracy, likewise WBC count.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Arthroplasty versus internal fixation for displaced femoral neck fractures in older patients with dementia: a target trial emulation study</h3></div>
+      <p class="ameta" dir="ltr"><span>Jensen Simon Storgaard, Gundtoft Per Hviid, Nelissen Rob G H H, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:758-766</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46936" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46936</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42928573/" target="_blank" rel="noopener">PubMed 42928573</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">IF was associated with fewer recorded reoperations and lower mortality than arthroplasty in routine care. Active-comparator target trial emulation enabled a transparent comparison of the treatment strategies, but residual confounding and differential outcome ascertainment limited causal and clinical interpretation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Stable 2-year migration on radiostereometric analysis and improved gait speed and function after bicruciate-retaining TKA: a prospective cohort of 25 patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Mills Kelly, Van Laarhoven Simon N, Defoort Koen C, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:767-775</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46950" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46950</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42928574/" target="_blank" rel="noopener">PubMed 42928574</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">RSA analysis of this BCR TKA demonstrated a stabilizing migration pattern that remained below established TKA benchmark values (for different designs), indicating good fixation at 2-year follow-up. The findings were accompanied by an improved PROM, whereas gait speed improvement was below MCID.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Temporary percutaneous trans-tibiofibular K-wire stabilization of selected unstable ankle fractures</h3></div>
+      <p class="ameta" dir="ltr"><span>Overgaard Anders F, Bloch Thomas, Dreyer Chris H</span><span class="dot">·</span><span>Acta Orthop 2026;97:776-778</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46960" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46960</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42948961/" target="_blank" rel="noopener">PubMed 42948961</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Perspective: When the most popular outcome measure becomes a problem: a critical perspective on PROMs in orthopedics</h3></div>
+      <p class="ameta" dir="ltr"><span>Hansen Christian Fugl, Krogsgaard Michael Rindom</span><span class="dot">·</span><span>Acta Orthop 2026;97:779-780</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47062" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47062</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42948962/" target="_blank" rel="noopener">PubMed 42948962</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Association between cemented and uncemented cups and risk of revision in patients aged 65 years or older following primary total hip arthroplasty: a study of 310,515 patients from the Nordic Arthroplasty Register Association</h3></div>
+      <p class="ameta" dir="ltr"><span>Latifi Roshan, Kornvig Simon, Mohaddes Maziar, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:781</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46937" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46937</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42948963/" target="_blank" rel="noopener">PubMed 42948963</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Cemented cups were associated with a lower risk of cup revision during the first year across all age groups and a higher risk at 6-26 years in the overall cohort. Among patients aged 80 years or older, we found no evidence of an association between fixation method and cup revision after the first year.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Long-term use of opioids and neuropathic medication after diaphyseal humerus fractures with or without nerve injury: a nationwide register-based cohort study of 4,185 patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Nyman Erika, Andersson Simone, Perez Raquel, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:790-798</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46808" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46808</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42961444/" target="_blank" rel="noopener">PubMed 42961444</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Patients with a diaphyseal humerus fracture were associated with a substantial burden of pain medication use, particularly for opioids during the first year post-injury in surgically treated fractures with nerve injury (RR 17.6) and a persistent risk in the second year among nonoperatively treated fractures with nerve injury (RR 8.3). Demographics and socioeconomic factors strongly relate to medication use, highlighting the need for careful early pain management and monitoring for prolonged medication use in exposed groups.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Translation and cultural adaptation of the Oxford Shoulder Score to Swedish and validation of a new 7-day recall version in patients with a proximal humerus fracture</h3></div>
+      <p class="ameta" dir="ltr"><span>Lundin Per C, Sundh Therése F D, Adolfsson Lars E, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:799-805</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46975" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46975</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43018402/" target="_blank" rel="noopener">PubMed 43018402</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The Swedish translation of the OSS demonstrated excellent measurement properties. The 7-day recall version demonstrated equivalent good validity, responsiveness, and reliability and seems valuable for monitoring fresh injuries such as proximal humerus fractures.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">The impact of functional sagittal pelvic tilt on CT-based hip dysplasia diagnostics in adults: a cross-sectional 3D simulation study</h3></div>
+      <p class="ameta" dir="ltr"><span>Hüsken Milou Femie To, Lissendorp Fianne, Magré Joëll, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:806-813</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46974" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46974</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43018403/" target="_blank" rel="noopener">PubMed 43018403</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Functional sagittal pelvic tilt resulted in generally small changes in CT-based acetabular measurements in dysplastic hips, which may be clinically relevant in borderline cases, particularly for AASA, PASA, acetabular version, and EI, whereas LCEA and AI were not significantly affected.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">A randomized study on migration of the Spectron EF and the Charnley flanged 40 cemented femoral stems: secondary analysis of a randomized controlled trial using radiostereometric analysis (RSA) with 10 years&#x27; follow-up</h3></div>
+      <p class="ameta" dir="ltr"><span>Johannessen Håkon Greve, Hallan Geir, Furnes Ove, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:814-820</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46836" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46836</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43018404/" target="_blank" rel="noopener">PubMed 43018404</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">After 10 years, the Spectron EF stem showed less retroversion, but more subsidence than the Charnley stem, with otherwise similar migration and clinical outcomes. XLPE articulating stems had more subsidence than CPE with the Spectron EF stem.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">After-hours hip fracture surgery-influence on reoperation risk, mortality, and surgical complications: a cohort study of 98,607 patients from the Norwegian Hip Fracture Register</h3></div>
+      <p class="ameta" dir="ltr"><span>Boutera Andrea Toft, Dybvik Eva, Engesæter Lars Birger, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:821-828</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47007" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47007</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43037242/" target="_blank" rel="noopener">PubMed 43037242</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Evening and nighttime hip fracture surgery were not associated with increased risk for 1-year reoperation, 30-day mortality, or intraoperative complications compared with daytime surgery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Patient, surgeon, and institutional variation in implant selection at first-time aseptic revision knee arthroplasty: a registry-based study from the National Joint Registry for England, Wales, Northern Ireland, the Isle of Man, and the Channel Islands</h3></div>
+      <p class="ameta" dir="ltr"><span>Tyas Ben, Hewitt Catherine, Deehan David, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:829-836</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47125" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47125</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43062361/" target="_blank" rel="noopener">PubMed 43062361</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Implant selection changed substantially over time and varied with patient factors and surgeon/institutional context. Measured factors explained few of the examined implant decisions, highlighting substantial practice variation and the need for clearer evidence-based guidance to support implant choices in this setting.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Need for removal of flexible intramedullary nails used to treat femoral shaft fractures in children: an observational study of 55 children with a minimum of 5-year follow-up</h3></div>
+      <p class="ameta" dir="ltr"><span>Nietosvaara Nicolas Robert, Kosola Jussi, Nietosvaara Yrjänä, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:837-842</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47063" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47063</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43062362/" target="_blank" rel="noopener">PubMed 43062362</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Half of the children with unbent FIN placed flush to the bone in femoral shaft fractures had removal of nails. Extending the nail to or below the distal femoral growth plate leads to hardware removal in nearly all cases, mainly due to pain.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Association of dislocation and patient-reported improvements after total hip arthroplasty: a multicenter registry-based study of 4,725 patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Varnum Claus, Nomberg Marc Alexander, Jakobsen Thomas, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:843-849</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47064" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47064</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43097699/" target="_blank" rel="noopener">PubMed 43097699</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Early dislocation treated with closed reduction was associated with smaller patient-reported improvements 12 months after THA compared with no dislocation. This difference was just below the minimal important difference, but a clinically relevant association could not be excluded. Estimates for late dislocation were imprecise. These findings support continued efforts to prevent dislocation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Perspective: Could you randomize this comparison? Consider comparability before you emulate a target trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Christensen Robin, Haugegaard Tobias, Frihagen Frede</span><span class="dot">·</span><span>Acta Orthop 2026;97:850-852</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47232" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47232</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43124149/" target="_blank" rel="noopener">PubMed 43124149</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Association between lumbar fusion and the risk of fragility fractures: a cohort study of the Finnish population</h3></div>
+      <p class="ameta" dir="ltr"><span>Mononen Henri, Sund Reijo, Kröger Heikki, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:853-860</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.46837" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.46837</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43164445/" target="_blank" rel="noopener">PubMed 43164445</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Prior lumbar fusion was associated with higher rates of fragility related fractures across multiple skeletal sites, particularly vertebral fractures and fractures in younger patients. Because key factors such as osteoporosis, frailty, comorbidities, medication use, functional status, and surgical details were unavailable, these findings should be interpreted as associations rather than evidence of causation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">The interaction between multimorbidity and end-stage osteoarthritis on the risk of long-term opioid use: a cohort study of 85,471 patients with total hip arthroplasty</h3></div>
+      <p class="ameta" dir="ltr"><span>Mikkelsen Isabella Engelbrekt, Hedelund Shannie Sangild, Pedersen Alma B</span><span class="dot">·</span><span>Acta Orthop 2026;97:861-867</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47183" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47183</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43182795/" target="_blank" rel="noopener">PubMed 43182795</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">THA and multimorbidity showed limited additive interaction for long-term opioid use. However, individuals undergoing THA exhibit nearly a twofold increased risk of developing long-term opioid use compared with matched persons from the general populations and risk increases with multimorbidity burden. This highlights the importance of targeted opioid management in multimorbid THA patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Supine-to-standing sacro-femoral-pubic angle changes minimally after total hip arthroplasty: a prospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Koh Chuan Kong, Vorimore Camille, Verhaegen Jeroen, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:868-874</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47181" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47181</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43182796/" target="_blank" rel="noopener">PubMed 43182796</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Supine-to-standing PT (ΔSFP) increased after surgery (0.8°), and ΔSFP &gt; 7° was strongly associated with PT &gt; 19°. In clinical practice, minimal changes in ΔSFP pre- and postoperatively reinforced that supine and standing AP pelvis radiographs are both reliable options for THA templating, and dynamic supine and standing AP pelvis radiographs can be used as an adjunct to identify patients at risk of excessive PT.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Association of prior osteotomy around the knee and patient-reported outcomes after total knee arthroplasty: a Swedish registry-based study on 5,625 patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Syrikas Ioannis, Karikis Ioannis, Desai Neel, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:875-882</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47184" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47184</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43182797/" target="_blank" rel="noopener">PubMed 43182797</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Prior osteotomy does not appear to be associated with inferior 1-year PROs following TKA, with generally small between-group differences compared with matched controls, providing reassuring evidence regarding short-term patient-reported recovery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Pain and sleep in the first 8 postoperative weeks after primary total knee arthroplasty: a Latent Class Growth Modelling analysis of 964 patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Van der Weegen Walter, Craamer Casper, Hesseling Brechtje, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:883-888</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47180" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47180</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43182798/" target="_blank" rel="noopener">PubMed 43182798</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In the first 8 weeks after TKA, recovery of pain progresses well for the majority of patients, while sleeping problems are more persistent.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">The physical and psychological influence of fracture-related infection: a qualitative study of patient experiences</h3></div>
+      <p class="ameta" dir="ltr"><span>Khalili Pendar, Eriksson Hannah K, Tevell Staffan, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:889-896</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47299" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47299</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43196621/" target="_blank" rel="noopener">PubMed 43196621</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Fracture-related infections impose a considerable physical and psychological burden that extends beyond the infection itself. Patients reported unmet needs regarding information, rehabilitation, psychosocial support, and continuity of care. These findings highlight the potential importance of structured communication, coordinated follow-up, and psychosocial support as part of fracture-related infection management, optimally in a dedicated fracture-related infection unit.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Outcomes after implant removal for implant-related discomfort after instrumented lumbar fusion: a nationwide registry-based cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Gripensvärd Tiger, MacDowall Anna, Gerdhem Paul, et al.</span><span class="dot">·</span><span>Acta Orthop 2026;97:897-902</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.2340/17453674.2026.47247" target="_blank" rel="noopener">DOI 10.2340/17453674.2026.47247</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43196622/" target="_blank" rel="noopener">PubMed 43196622</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Most patients with pre- and postoperative NRS and ODI data did not experience a clinically meaningful change in back pain. These findings suggest that implant removal does not reliably relieve discomfort.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://actaorthop.org/" target="_blank" rel="noopener" dir="ltr">actaorthop.org</a></span><span class="l en">The journal's own site: <a href="https://actaorthop.org/" target="_blank" rel="noopener" dir="ltr">actaorthop.org</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Acta Orthopaedica" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

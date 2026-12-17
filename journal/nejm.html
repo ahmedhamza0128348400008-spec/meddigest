@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>The New England Journal of Medicine · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">The New England Journal of Medicine</h2>
+      <p class="jhero-sub"><span class="l ar">الباطنة · NEJM Group · Q1</span><span class="l en">Internal medicine · NEJM Group · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٣٩٥، العدد ٢٣</b></span><span class="l en"><b>Volume 395, Issue 23</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٣ بند في العدد، فيهم ٤ بـabstract</span><span class="l en">23 items in the issue, 4 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Beyond a Single Tragedy - Rethinking Postpartum Care in the United States</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Covering Clinical Trial Costs - Challenging Proposed Boundaries</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Bring Back the Storytellers</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Coronary-Artery Bypass Grafting</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Mature Cystic Teratoma of the Ovary</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer - Dawn of a New Era?</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Perioperative Enfortumab Vedotin in Bladder Cancer</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">The Valve before the Stent - Sequencing Coronary Revascularization and TAVI</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia. Reply</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Functional Coronary Angiography in STEMI</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Functional Coronary Angiography in STEMI</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Functional Coronary Angiography in STEMI. Reply</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Chemical Ocular Injury from Acid</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Beyond a Single Tragedy - Rethinking Postpartum Care in the United States</h3></div>
+      <p class="ameta" dir="ltr"><span>Sultan Pervez</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2285-2287</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMp2613252" target="_blank" rel="noopener">DOI 10.1056/NEJMp2613252</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43147046/" target="_blank" rel="noopener">PubMed 43147046</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Covering Clinical Trial Costs - Challenging Proposed Boundaries</h3></div>
+      <p class="ameta" dir="ltr"><span>Singhal Udit, Stensland Kristian D, Unger Joseph M, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2287-2289</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMp2612545" target="_blank" rel="noopener">DOI 10.1056/NEJMp2612545</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43147043/" target="_blank" rel="noopener">PubMed 43147043</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Bring Back the Storytellers</h3></div>
+      <p class="ameta" dir="ltr"><span>Kassirer Jerome P, Verghese Abraham, Horwitz Ralph I</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2290-2291</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMp2610481" target="_blank" rel="noopener">DOI 10.1056/NEJMp2610481</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43147047/" target="_blank" rel="noopener">PubMed 43147047</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Geyer Charles E, Bardia Aditya, Hurvitz Sara A, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2293-2305</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMoa2608669" target="_blank" rel="noopener">DOI 10.1056/NEJMoa2608669</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43111415/" target="_blank" rel="noopener">PubMed 43111415</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this trial, giredestrant resulted in significantly better invasive disease-free survival outcomes than standard endocrine therapy. The incidence of adverse events was similar in the two groups. (Funded by F. Hoffmann-La Roche; lidERA Breast Cancer ClinicalTrials.gov number, NCT04961996.).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Powles Thomas, Grande Enrique, Simone Giuseppe, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2306-2318</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMoa2608323" target="_blank" rel="noopener">DOI 10.1056/NEJMoa2608323</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42929692/" target="_blank" rel="noopener">PubMed 42929692</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Perioperative durvalumab with or without tremelimumab plus three cycles of neoadjuvant enfortumab vedotin resulted in significantly better event-free survival outcomes than surgery alone. Perioperative durvalumab plus enfortumab vedotin led to significantly better overall survival outcomes than surgery alone. Grade 3 or higher adverse events of any cause were noted in more than half the patients in the durvalumab groups. (Funded by AstraZeneca; VOLGA ClinicalTrials.gov number, NCT04960709; EudraCT number, 2020-005452-38.).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Rizk Dana V, Barratt Jonathan, Suzuki Yusuke, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2332-2343</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMoa2609127" target="_blank" rel="noopener">DOI 10.1056/NEJMoa2609127</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42911185/" target="_blank" rel="noopener">PubMed 42911185</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Among patients with IgA nephropathy, treatment with sibeprenlimab stabilized the eGFR slope over 24 months, a finding consistent with a reduced risk of kidney-function decline. (Funded by Otsuka Pharmaceutical Development and Commercialization; VISIONARY ClinicalTrials.gov number, NCT05248646.).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Coronary-Artery Bypass Grafting</h3></div>
+      <p class="ameta" dir="ltr"><span>Gaudino Mario, Sandner Sigrid</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2344-2357</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMra2516382" target="_blank" rel="noopener">DOI 10.1056/NEJMra2516382</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159651/" target="_blank" rel="noopener">PubMed 43159651</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Coronary-artery bypass grafting is the most common cardiac operation worldwide. Evolving from early indirect procedures and enabled by coronary angiography in the late 1950s, contemporary coronary surgery includes median sternotomy, cardiopulmonary bypass, and grafting of the left internal thoracic artery to the left anterior descending artery and of the saphenous vein to the remaining coronary targets. Despite an increasingly older population with an increasing incidence of coexisting conditions, operative mortality remains low, with outcomes largely driven by the risk profile of patients. Major complications include myocardial infarction, stroke, delirium, acute kidney injury, postoperative atrial fibrillation, surgical-wound complications, and early readmissions, but most patients have a marked and durable reduction of symptoms and improvement in quality of life. Technical variations such as the use of multiple arterial grafts, no-touch harvesting of the saphenous vein, and off-pump and minimally invasive approaches have not consistently translated into improved clinical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Mature Cystic Teratoma of the Ovary</h3></div>
+      <p class="ameta" dir="ltr"><span>Xie Peng, Zhang Xiaodong</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2358</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMicm2611291" target="_blank" rel="noopener">DOI 10.1056/NEJMicm2611291</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159652/" target="_blank" rel="noopener">PubMed 43159652</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass</h3></div>
+      <p class="ameta" dir="ltr"><span>Sarma Amy A, Kozak Benjamin M, Chatur Safia, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2359-2368</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMcpc2603188" target="_blank" rel="noopener">DOI 10.1056/NEJMcpc2603188</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159653/" target="_blank" rel="noopener">PubMed 43159653</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer - Dawn of a New Era?</h3></div>
+      <p class="ameta" dir="ltr"><span>Goetz Matthew P</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2370-2371</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMe2613377" target="_blank" rel="noopener">DOI 10.1056/NEJMe2613377</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43111416/" target="_blank" rel="noopener">PubMed 43111416</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Perioperative Enfortumab Vedotin in Bladder Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Bedke Jens</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2372-2374</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMe2613109" target="_blank" rel="noopener">DOI 10.1056/NEJMe2613109</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159654/" target="_blank" rel="noopener">PubMed 43159654</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">The Valve before the Stent - Sequencing Coronary Revascularization and TAVI</h3></div>
+      <p class="ameta" dir="ltr"><span>Kapadia Samir R</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2374-2377</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMe2612574" target="_blank" rel="noopener">DOI 10.1056/NEJMe2612574</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159655/" target="_blank" rel="noopener">PubMed 43159655</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease</h3></div>
+      <p class="ameta" dir="ltr"><span>Schett Georg, June Carl</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2377-2379</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMe2612937" target="_blank" rel="noopener">DOI 10.1056/NEJMe2612937</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159656/" target="_blank" rel="noopener">PubMed 43159656</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Ting, Zhao Yun, Liu Lingyu, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2380-2381</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2613590" target="_blank" rel="noopener">DOI 10.1056/NEJMc2613590</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159657/" target="_blank" rel="noopener">PubMed 43159657</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants</h3></div>
+      <p class="ameta" dir="ltr"><span>Schlingmann Karl P, Halwish Mohamed I, Mansouri Maysam, et al.</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2382-2384</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2602781" target="_blank" rel="noopener">DOI 10.1056/NEJMc2602781</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159658/" target="_blank" rel="noopener">PubMed 43159658</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</h3></div>
+      <p class="ameta" dir="ltr"><span>Groothof Dion, Bakker Stephan J L, Gans Reinold O B</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2384-2385</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2612946" target="_blank" rel="noopener">DOI 10.1056/NEJMc2612946</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159659/" target="_blank" rel="noopener">PubMed 43159659</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</h3></div>
+      <p class="ameta" dir="ltr"><span>Fan Jianhui, Zhao Si, Zhang Kaili</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2385-2386</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2612946" target="_blank" rel="noopener">DOI 10.1056/NEJMc2612946</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159661/" target="_blank" rel="noopener">PubMed 43159661</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</h3></div>
+      <p class="ameta" dir="ltr"><span>Delrue Charlotte, Speeckaert Marijn M</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2385</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2612946" target="_blank" rel="noopener">DOI 10.1056/NEJMc2612946</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159660/" target="_blank" rel="noopener">PubMed 43159660</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia. Reply</h3></div>
+      <p class="ameta" dir="ltr"><span>Vafai Scott B, Flight Patrick A, Kathiresan Sekar</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2386</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2612946" target="_blank" rel="noopener">DOI 10.1056/NEJMc2612946</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159662/" target="_blank" rel="noopener">PubMed 43159662</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Functional Coronary Angiography in STEMI</h3></div>
+      <p class="ameta" dir="ltr"><span>Skalidis Ioannis, Togni Mario, Cook Stephane</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2387-2388</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2613283" target="_blank" rel="noopener">DOI 10.1056/NEJMc2613283</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159664/" target="_blank" rel="noopener">PubMed 43159664</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Functional Coronary Angiography in STEMI</h3></div>
+      <p class="ameta" dir="ltr"><span>Magouliotis Dimitrios E, Sicouri Serge, Ramlawi Basel</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2387</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2613283" target="_blank" rel="noopener">DOI 10.1056/NEJMc2613283</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159663/" target="_blank" rel="noopener">PubMed 43159663</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Functional Coronary Angiography in STEMI. Reply</h3></div>
+      <p class="ameta" dir="ltr"><span>Biscaglia Simone, Erriquez Andrea, Campo Gianluca</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):2388</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMc2613283" target="_blank" rel="noopener">DOI 10.1056/NEJMc2613283</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43159665/" target="_blank" rel="noopener">PubMed 43159665</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Chemical Ocular Injury from Acid</h3></div>
+      <p class="ameta" dir="ltr"><span>Han Shaolei, Wang Tingting</span><span class="dot">·</span><span>N Engl J Med 2026;395(23):e37</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1056/NEJMicm2609707" target="_blank" rel="noopener">DOI 10.1056/NEJMicm2609707</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43147033/" target="_blank" rel="noopener">PubMed 43147033</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.nejm.org/" target="_blank" rel="noopener" dir="ltr">www.nejm.org</a></span><span class="l en">The journal's own site: <a href="https://www.nejm.org/" target="_blank" rel="noopener" dir="ltr">www.nejm.org</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "The New England Journal of Medicine" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

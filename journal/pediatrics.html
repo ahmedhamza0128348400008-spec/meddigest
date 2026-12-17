@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Pediatrics · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Pediatrics</h2>
+      <p class="jhero-sub"><span class="l ar">طب الأطفال · AAP · Q1</span><span class="l en">Paediatrics · AAP · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٥٨، العدد ٦</b></span><span class="l en"><b>Volume 158, Issue 6</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٤٢ بند في العدد، فيهم ٣١ بـabstract</span><span class="l en">42 items in the issue, 31 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical R…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Parent Tobacco or E-Cigarette Use and Adolescent Substance Use</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Correction to &quot;Pneumococcal Pneumonia in Hospitalized Children: 2017-2023&quot;</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">A National Pediatric Primary Care Research Agenda</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Interstitial Lung Disease in Term Born Neonates</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Bridging Treatment Gaps in Adolescent Depression With Neuromodulation Targeting Anhedonia</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arres…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Intermittent Theta-Burst Stimulation for Adolescent Depression: A Randomized Trial</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Acute Neurologic Decline in a Child With Unexplained Syndromic Features</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Euglycemic DKA in an Adolescent Treated With a Sodium-Glucose Cotransporter-2 Inhibitor</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Changes in Childhood Food Allergy Following Implementation of Infant Feeding Guidelines</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Rethinking the &quot;Best&quot; NICU</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">How Discrimination Shapes Care-Seeking for Black Caregivers of Children With Medical Complexity</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Supporting Children, Adolescents, and Families Experiencing Separation and Divorce: Clinical Report</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Recognizing and Responding to Medical Neglect: Clinical Report</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Mental Health Diagnoses Among Children With and Without Complex and Chronic Conditions</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Beyond Croup: A Phenotype-Based Perspective on Parainfluenza Virus Types in Children</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Are They Flourishing? Enhancing Learner Well-Being in the Clinical Learning Environment</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Gestational Age-Associated Pathogen Distributions in Very Preterm Infants With Sepsis</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">To Test or Not to Test? A Dilemma in Prenatal Testing for an Adult-Onset Genetic Condition</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Adolescent Hypertrophic Cardiomyopathy Can Be the First Clue to Multisystem Mitochondrial Disease</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">A Community-Engaged Research Partnership to Address Behavioral Health Inequities in ADHD Care</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Weight Estimation and Dose Calculation in Resuscitation: A Systematic Review and Meta-Analysis</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Supporting the Health and Well-Being of Youth Aging Out of Foster Care: Policy Statement</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Engaging Fathers and Mothers to Promote Responsive Feeding and Healthy Infant Growth</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Father-Inclusive Perinatal Obesity Prevention: A Randomized Clinical Trial</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Advancing Pediatric Workforce Diversity and Culturally Effective Health Care for a Changing US Child Populatio…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Parent Perceptions of Australia&#x27;s Social Media Minimum Age Law</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Human in the Loop Might Not Be Enough: Large Language Model Oversight in Pediatrics</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Facial Dysmorphism in Infants Following Combined Prenatal Exposure to Alcohol and Tobacco</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Islamic Fatwa Guiding the Use of Pasteurized Donor Human Milk</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Low-Level Pyuria and Antibiotic Prescribing for Suspected Urinary Tract Infection in Children</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">Increasing Chlamydia/Gonorrhea Screening in Adolescents Across a Multisite Primary Care Network</span></a></li>      <li><a class="tocrow" href="#a34"><span class="tnum">34</span><span dir="ltr">Middle Lobe Displacement Post Lobectomy in a Child With Congenital Pulmonary Airway Malformation</span></a></li>      <li><a class="tocrow" href="#a35"><span class="tnum">35</span><span dir="ltr">Complications in Pediatric Cancer Patients With Staphylococcus aureus Bloodstream Infection</span></a></li>      <li><a class="tocrow" href="#a36"><span class="tnum">36</span><span dir="ltr">Penicillin Allergy Delabeling in Children</span></a></li>      <li><a class="tocrow" href="#a37"><span class="tnum">37</span><span dir="ltr">Dupilumab in Pediatric Eosinophilic Esophagitis</span></a></li>      <li><a class="tocrow" href="#a38"><span class="tnum">38</span><span dir="ltr">Racial and Ethnic Differences in Pediatric Perioperative Cardiac Arrest Survival</span></a></li>      <li><a class="tocrow" href="#a39"><span class="tnum">39</span><span dir="ltr">Shared Clinical Decision-Making for Vaccines: Looking Backward and Ahead</span></a></li>      <li><a class="tocrow" href="#a40"><span class="tnum">40</span><span dir="ltr">Literacy Promotion and Child Health: The Role of Reach Out and Read</span></a></li>      <li><a class="tocrow" href="#a41"><span class="tnum">41</span><span dir="ltr">Oral Health for Adolescents: Technical Report</span></a></li>      <li><a class="tocrow" href="#a42"><span class="tnum">42</span><span dir="ltr">Oral Health for Adolescents: Clinical Report</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical Report</h3></div>
+      <p class="ameta" dir="ltr"><span>Angeles-Han Sheila T, Utz Virginia Miraldi, Imundo Lisa, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Guideline</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079383" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079383</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43068708/" target="_blank" rel="noopener">PubMed 43068708</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">إرشادات من جمعية علمية — توصيات مش بحث.</span><span class="l en">Guideline.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Ophthalmic screening examinations are critical in children at risk for inflammatory ocular diseases or toxicity from medication use. Children with juvenile idiopathic arthritis (JIA) who are at risk for or have had a diagnosis of uveitis require scheduled ophthalmic examinations. Hydroxychloroquine (HCQ) is a treatment for several pediatric diseases and has a risk for retinal toxicity. Guidance is needed on the frequency of ophthalmic screening and the critical tests to be performed in both settings. Clinicians are highly encouraged to follow adult HCQ dosing recommendations (&lt;5 mg/kg actual weight) until there are more specific data for children. This clinical report addresses recommendations for ophthalmic examinations in children with JIA, children with JIA-associated uveitis, and children receiving HCQ treatment. Families should be counseled about the critical importance of regular screening examinations for reducing the risk of visual impairment from disease-associated complications or medication toxicity. They can be reassured about the relative safety of medical therapy for these conditions if screening guidelines are followed.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Parent Tobacco or E-Cigarette Use and Adolescent Substance Use</h3></div>
+      <p class="ameta" dir="ltr"><span>Jenssen Brian P, Ramachandran Janani, Nabi-Burza Emara, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078682" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078682</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43068704/" target="_blank" rel="noopener">PubMed 43068704</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Correction to &quot;Pneumococcal Pneumonia in Hospitalized Children: 2017-2023&quot;</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079043" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079043</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43057323/" target="_blank" rel="noopener">PubMed 43057323</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">A National Pediatric Primary Care Research Agenda</h3></div>
+      <p class="ameta" dir="ltr"><span>Fiks Alexander G, Macario Everly, Stockwell Melissa S, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076589" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076589</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43057312/" target="_blank" rel="noopener">PubMed 43057312</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Pediatric primary care (PPC) promotes child wellbeing through health supervision, anticipatory guidance, screening, and intervention. Given an evolving PPC landscape, content experts collaborated with the American Academy of Pediatrics Pediatric Research in Office Settings network in an iterative, multiyear process to create a PPC research agenda to advance child health that reflects professional and family priorities. Using an adapted nominal group technique, we identified research areas of focus based on (1) what PPC clinicians said they frequently encounter in practice; (2) the extent of the problem for families nationally; (3) evidence gaps; and (4) areas in which research could have the highest impact on child health. From 2022 to 2024, we synthesized contributor feedback from 8 key content expert sessions. This process resulted in 6 interconnected domains of highest priority for PPC research: (1) child mental health, (2) obesity, (3) communicating science to support families, (4) pediatric workforce, (5) injury prevention, and (6) adolescent health.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Interstitial Lung Disease in Term Born Neonates</h3></div>
+      <p class="ameta" dir="ltr"><span>Havet Lucile, Fouatih Khadidja, Tauzin Manon, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2025-073374" target="_blank" rel="noopener">DOI 10.1542/peds.2025-073374</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43057305/" target="_blank" rel="noopener">PubMed 43057305</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Congenital panhypopituitarism, also referred to as combined pituitary hormone deficiency (CPHD), is a rare endocrine disorder characterized by deficiency of multiple pituitary hormones, including somatotropins, thyrotropins, lactotropins, gonadotropins, and corticotropins. Neonates with CPHD may initially be asymptomatic or present with nonspecific clinical features, frequently resulting in delayed diagnosis of this potentially life-threatening condition. This article presents 3 cases of term-born neonates in whom early diagnosis of CPHD was established during the investigation of atypical neonatal respiratory distress syndrome, presenting with radiological features suggestive of interstitial lung disease (ILD). All 3 infants exhibited persistent oxygen dependency. Etiological work-up of the ILD revealed central hypothyroidism and cortisol deficiency, consistent with CPHD. Brain magnetic resonance imaging in all cases confirmed ectopic posterior pituitary with pituitary stalk interruption syndrome. Initiation of hydrocortisone replacement therapy led to complete resolution of respiratory symptoms and successful weaning from oxygen.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Bridging Treatment Gaps in Adolescent Depression With Neuromodulation Targeting Anhedonia</h3></div>
+      <p class="ameta" dir="ltr"><span>Hu Yupei Pearl</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078654" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078654</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43051258/" target="_blank" rel="noopener">PubMed 43051258</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arrest - A Joint Position Statement and Resource Document of NAEMSP, ACS-COT, ACEP, and AAP</h3></div>
+      <p class="ameta" dir="ltr"><span>Anders Jennifer F, Harris Matthew I, Adelgais Kathleen M, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079371" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079371</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43051248/" target="_blank" rel="noopener">PubMed 43051248</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In 2014 the National Association of EMS Physicians (NAEMSP), American College of Surgeons Committee on Trauma (ACS-COT), American College of Emergency Physicians (ACEP), and American Academy of Pediatrics (AAP) published the first joint position statement discussing withholding and discontinuing resuscitation attempts for pediatric traumatic out-of-hospital circulatory arrest (TOHCA). Since then, the body of literature addressing pediatric TOHCA has evolved and evidence has grown that demonstrates the nearly uniformly poor prognosis of children who suffer circulatory arrest in the prehospital setting as a result of trauma. To support emergency medical services (EMS) clinicians in their approach to these high-acuity, low-frequency, and challenging cases, this project aimed to update guidance regarding decisions to withhold or discontinue resuscitation efforts for pediatric traumatic circulatory arrest. NAEMSP, ACEP, ACS-COT, and AAP recommend: EMS resuscitation of pediatric TOHCA should: ○ Prioritize prompt identification of patients who may benefit from transport to definitive care at trauma centers when safe and appropriate.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Intermittent Theta-Burst Stimulation for Adolescent Depression: A Randomized Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Duan Xiaoxia, Tao Yujie, Situ Mingjing, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077541" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077541</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43051241/" target="_blank" rel="noopener">PubMed 43051241</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Connectivity-guided iTBS significantly reduced depressive symptoms and anhedonia in adolescents with MDD, with effects significantly mediated by anhedonia improvement. Further research into this approach as a precision intervention for adolescent depression is warranted.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Acute Neurologic Decline in a Child With Unexplained Syndromic Features</h3></div>
+      <p class="ameta" dir="ltr"><span>Brown Catherine, Carter Kristin, Abrams Aaron W, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2025-074458" target="_blank" rel="noopener">DOI 10.1542/peds.2025-074458</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43044665/" target="_blank" rel="noopener">PubMed 43044665</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A 17-year-old female patient was admitted for expedited neurologic examination after multiple falls. She had a history of 34-week prematurity, cognitive impairment, attention deficit hyperactivity disorder, and hypotonia without a unifying diagnosis. Over the past 2 months, she developed slurred speech, new extremity tremors, impaired concentration and memory, gait instability, and more frequent incontinence. Initial examination was notable for hypernasal, slurred speech, tremors, tongue fasciculations, and intrusion saccades. Imaging and laboratory analysis were inconclusive for a definitive diagnosis, and she was discharged with several genetic and metabolic panels pending. Five days later, she was readmitted with worsening headache, vomiting, and altered mental status. This case provides key insights into a rare pediatric neurologic disorder, as well as a potentially life-threatening complication early in the course of the disease.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Euglycemic DKA in an Adolescent Treated With a Sodium-Glucose Cotransporter-2 Inhibitor</h3></div>
+      <p class="ameta" dir="ltr"><span>Walker John T, Leavens Karla F, Kelly Andrea, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077033" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077033</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43044660/" target="_blank" rel="noopener">PubMed 43044660</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Sodium-glucose cotransporter-2 inhibitors (SGLT2i) are a class of glucose-lowering medications that were recently approved for pediatric type 2 diabetes (T2D). A serious adverse effect of SGLT2i is euglycemic diabetic ketoacidosis (euDKA), a rare life-threatening metabolic emergency that was recognized after an increase in adult cases noted in postapproval safety surveillance programs. To our knowledge, SGLT2i-assoicated euDKA has not yet been described in youth with T2D since SGLT2i received pediatric approval in 2023. We report on a 17-year-old female patient with T2D on an SGLT2i who developed euDKA. She initially presented with vomiting that improved with antiemetics; however, she had persistent ketosis and developed significant acidosis, prompting diagnosis of euDKA. She was treated with intravenous insulin, dextrose-containing fluids, and electrolyte replacement with resolution of euDKA. This case highlights the challenges of recognizing SGLT2i-asosciated euDKA because of its rarity and the lack of hyperglycemia.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Changes in Childhood Food Allergy Following Implementation of Infant Feeding Guidelines</h3></div>
+      <p class="ameta" dir="ltr"><span>Peters Rachel L, Wijesuriya Rushani, Dharmage Shyamali C, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077960" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077960</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43039025/" target="_blank" rel="noopener">PubMed 43039025</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These findings provide evidence that infant feeding guidelines recommending earlier allergen introduction may translate to measurable reductions in childhood food allergy at the population level.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Rethinking the &quot;Best&quot; NICU</h3></div>
+      <p class="ameta" dir="ltr"><span>Duby Jessica</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078777" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078777</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43039024/" target="_blank" rel="noopener">PubMed 43039024</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">How Discrimination Shapes Care-Seeking for Black Caregivers of Children With Medical Complexity</h3></div>
+      <p class="ameta" dir="ltr"><span>Nmoh Ashley, Fish Laura J, Rodriguez Javier, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077079" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077079</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43035110/" target="_blank" rel="noopener">PubMed 43035110</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Perceived racism and discrimination shaped how Black caregivers of CMC communicated with clinicians and navigated health care, underscoring the need for health care systems and clinicians to foster trusting partnerships, address structural inequities, and provide equitable, family-centered care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Supporting Children, Adolescents, and Families Experiencing Separation and Divorce: Clinical Report</h3></div>
+      <p class="ameta" dir="ltr"><span>Nasir Arwa, Zubler Jennifer, Grace Helen, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079372" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079372</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43035107/" target="_blank" rel="noopener">PubMed 43035107</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Parental separation and divorce are common and can be associated with a range of adverse outcomes for children and families. Pediatricians are well positioned to support children and families who are experiencing separation and divorce through providing anticipatory guidance and by helping parents support their children during this transition. Additionally, by promoting relational health with all families, pediatricians can support emotional well-being and resilience that may help in mitigating adversities, including separation and divorce.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Recognizing and Responding to Medical Neglect: Clinical Report</h3></div>
+      <p class="ameta" dir="ltr"><span>Rosado Norell, Simonton Kirsten, Gavril Amy R, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079368" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079368</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43035104/" target="_blank" rel="noopener">PubMed 43035104</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Medical neglect occurs when a caregiver fails to provide or seek necessary medical care, resulting in harm or risk of harm to a child. This clinical report outlines key diagnostic criteria for medical neglect, emphasizing that medical nonadherence alone does not constitute neglect unless accompanied by (1) harm or risk of harm; (2) significant benefit from recommended care (when care is sought); (3) a favorable risk-benefit ratio; (4) demonstrated accessibility of care; and (5) clear communication of medical advice. Medical neglect disproportionately affects children with chronic conditions, mental health needs, or special health care requirements, while systemic inequities such as poverty, racial disparities, and limited access to care further exacerbate risks. Clinical presentations vary widely, from untreated dental caries to life-threatening exacerbations of chronic illness. A multidisciplinary, family-centered approach is critical to address modifiable barriers including health literacy, transportation needs, and implicit biases while prioritizing the child&#x27;s safety.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Mental Health Diagnoses Among Children With and Without Complex and Chronic Conditions</h3></div>
+      <p class="ameta" dir="ltr"><span>Newmaster Maria, Hall Matthew, DePorre Adrienne, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076830" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076830</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43020123/" target="_blank" rel="noopener">PubMed 43020123</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">MH prevalence increased significantly with increasing medical complexity and chronicity. Differences in MH diagnoses were identified across individual NCCC and CCC categories and sociodemographic characteristics. These results may inform future screening, intervention, and health equity efforts among medically vulnerable populations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Beyond Croup: A Phenotype-Based Perspective on Parainfluenza Virus Types in Children</h3></div>
+      <p class="ameta" dir="ltr"><span>Jaramillo-Cerezo Andrea, Parra-Buitrago Andrea, Ulloa-Gutierrez Rolando, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078012" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078012</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43020122/" target="_blank" rel="noopener">PubMed 43020122</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Human parainfluenza viruses (PIVs) caused an estimated 18.8 million acute lower respiratory infection episodes, 725 000 hospitalizations, and 34 400 deaths among children under 5 in 2018, ranking second only to respiratory syncytial virus (RSV). Despite this burden, clinical attention has historically focused on croup, leading to the common perception that parainfluenza is a single disease entity. However, the 4 types differ substantially in taxonomy, tropism, clinical syndrome, and severity. PIV-1, the most common cause of croup, drives biennial epidemics in toddlers, whereas PIV-2 is less frequent but can cause severe disease, particularly in children with underlying conditions. PIV-3 predominates in young infants, causing bronchiolitis and pneumonia clinically like RSV infection, reflecting its early postnatal susceptibility, which may relate to earlier and more frequent viral exposure. PIV-4, historically underrecognized due to culture limitations, usually does not cause croup but is linked to lower respiratory tract disease, hypoxemia, and occasional neurologic complications.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Are They Flourishing? Enhancing Learner Well-Being in the Clinical Learning Environment</h3></div>
+      <p class="ameta" dir="ltr"><span>Oddiri Uchechi, Hirschfeld Ryan, Meyer Rina</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077790" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077790</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43014408/" target="_blank" rel="noopener">PubMed 43014408</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Gestational Age-Associated Pathogen Distributions in Very Preterm Infants With Sepsis</h3></div>
+      <p class="ameta" dir="ltr"><span>Flannery Dustin D, Edwards Erika M, Horbar Jeffrey D, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077402" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077402</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43014406/" target="_blank" rel="noopener">PubMed 43014406</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">To Test or Not to Test? A Dilemma in Prenatal Testing for an Adult-Onset Genetic Condition</h3></div>
+      <p class="ameta" dir="ltr"><span>Lowe Chenery, Ross Lainie F, Moore Bryanna, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076297" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076297</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43008809/" target="_blank" rel="noopener">PubMed 43008809</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Pediatric genetic testing for adult-onset genetic conditions is controversial and generally not recommended because of concerns about protecting a future child&#x27;s autonomy to decide as an adult whether to know their genetic status. Yet, preimplantation genetic testing of embryos and prenatal diagnosis of fetuses for adult-onset genetic conditions are routinely offered to at-risk prospective parents when parents intend to select unaffected embryos or terminate an affected pregnancy to avoid having a child with the condition. These commentaries consider a case in which expecting parents (1 of whom is at risk) request prenatal testing for Huntington disease (HD), a genetic, progressive, adult-onset neurological condition, but do not intend to terminate the pregnancy if affected. Such situations highlight the tension between protecting a potential child&#x27;s interest in an open future and honoring prospective parents&#x27; reproductive autonomy and ability to make decisions that they determine to be in the best interests of their family and future child.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Adolescent Hypertrophic Cardiomyopathy Can Be the First Clue to Multisystem Mitochondrial Disease</h3></div>
+      <p class="ameta" dir="ltr"><span>Ngue Harrison, Perez-Atayde Antonio R, Meka Praveen N</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077835" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077835</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43008805/" target="_blank" rel="noopener">PubMed 43008805</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Up to 40% of children with mitochondrial disease develop hypertrophic cardiomyopathy (HCM) during their disease course, but HCM is almost never the first presenting manifestation. When it is, the underlying mitochondrial disorder is easily missed: the cardiomyopathy is managed in isolation, and extracardiac findings that emerge later may be dismissed as unrelated. We describe an adolescent whose severe HCM was the first major manifestation of clinicopathologically confirmed multisystem mitochondrial disease with a phenotype consistent with Leber hereditary optic neuropathy. Her cardiomyopathy was managed in isolation for over a year before optic atrophy, primary ovarian insufficiency, osteopenia, and exercise intolerance were ultimately recognized as part of a single mitochondrial process. Endomyocardial and skeletal muscle biopsy confirmed mitochondrial pathology. The diagnosis directly changed management: cofactor supplementation was initiated, her visual acuity stabilized on idebenone, and perioperative planning for transplantation was adapted to prevent catabolic decompensation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">A Community-Engaged Research Partnership to Address Behavioral Health Inequities in ADHD Care</h3></div>
+      <p class="ameta" dir="ltr"><span>Holdaway Alex S, Power Thomas J, Davis Amala, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076849" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076849</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43003125/" target="_blank" rel="noopener">PubMed 43003125</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Weight Estimation and Dose Calculation in Resuscitation: A Systematic Review and Meta-Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Tijssen Janice A, Wells Mike, Goldstein Lara, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078217" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078217</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43003124/" target="_blank" rel="noopener">PubMed 43003124</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">There were no studies of patient outcomes for instruments calculating drug dosing during resuscitation. Time to drug administration, drug dose, and weight estimation accuracy were superior with a length-based tape with body habitus correction compared with tapes without habitus correction in all populations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Supporting the Health and Well-Being of Youth Aging Out of Foster Care: Policy Statement</h3></div>
+      <p class="ameta" dir="ltr"><span>Keefe Rachael J, Broussard Camille, Budolfson Katie, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079367" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079367</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43000055/" target="_blank" rel="noopener">PubMed 43000055</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This policy statement examines disparities and structural barriers affecting youth aging out of foster care and evaluates existing policy efforts, such as extended foster care and Medicaid expansion, that have expanded access to care but remain constrained by administrative complexity, workforce shortages, and fragmented systems of care. This statement provides policy recommendations to improve outcomes for this population, including centering lived experience in policy development, strengthening collaboration between pediatricians and child welfare systems, expanding access to extended foster care, and enhancing transition planning for health care. Pediatricians play a key role in advocacy and trauma-informed care to support successful transitions to adulthood.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Engaging Fathers and Mothers to Promote Responsive Feeding and Healthy Infant Growth</h3></div>
+      <p class="ameta" dir="ltr"><span>Gilley Stephanie P, Cohen Catherine C, Johnson Susan L</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077929" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077929</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43000054/" target="_blank" rel="noopener">PubMed 43000054</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Father-Inclusive Perinatal Obesity Prevention: A Randomized Clinical Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Whooten Rachel, Gundewar Anisha, Kotelchuck Milton, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2025-075313" target="_blank" rel="noopener">DOI 10.1542/peds.2025-075313</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43000053/" target="_blank" rel="noopener">PubMed 43000053</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The First Heroes trial was associated with improvements in rapid infant weight gain, although other primary infant growth outcomes were not significantly different between groups. Future studies should examine strategies to sustain family-based obesity prevention across infancy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Advancing Pediatric Workforce Diversity and Culturally Effective Health Care for a Changing US Child Population: Policy Recommendations for Change: Policy Statement</h3></div>
+      <p class="ameta" dir="ltr"><span>Ndjatou Tatiana, Trevino Robert, Ray Kristin, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079369" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079369</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43000049/" target="_blank" rel="noopener">PubMed 43000049</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This policy statement provides recommendations on enhancing pediatrician workforce diversity and providing culturally effective health care (CEHC). It highlights the barriers that racism and other biases create in providing culturally effective pediatric care and achieving child health equity. There are 3 interconnected areas needing greater attention: 1) expanding the underrepresented in medicine (URiM) candidate pool through fostering health career aspirations among diverse youth; 2) enhancing recruitment, retention, and leadership development of URiM pediatricians through facilitating health care system change; and 3) advancing CEHC delivery through synergistic efforts addressing care during clinical encounters, ability to access care, and ongoing improvement processes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Parent Perceptions of Australia&#x27;s Social Media Minimum Age Law</h3></div>
+      <p class="ameta" dir="ltr"><span>Lin Sylvia C, Vijayakumar Nandita, Rhodes Anthea, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078697" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078697</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42987973/" target="_blank" rel="noopener">PubMed 42987973</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Human in the Loop Might Not Be Enough: Large Language Model Oversight in Pediatrics</h3></div>
+      <p class="ameta" dir="ltr"><span>Hunter R Brandon, Salomon Juan Carlos Espinoza</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-078527" target="_blank" rel="noopener">DOI 10.1542/peds.2026-078527</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42987972/" target="_blank" rel="noopener">PubMed 42987972</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Facial Dysmorphism in Infants Following Combined Prenatal Exposure to Alcohol and Tobacco</h3></div>
+      <p class="ameta" dir="ltr"><span>Wetherill Leah, Moghaddasi Hanie, Parnell Scott E, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2025-074567" target="_blank" rel="noopener">DOI 10.1542/peds.2025-074567</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42982091/" target="_blank" rel="noopener">PubMed 42982091</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Combined prenatal exposure to alcohol and tobacco is associated with greater facial dysmorphism than single exposures. These findings highlight the importance of interventions targeting alcohol and smoking cessation during pregnancy to reduce teratogenic risk.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Islamic Fatwa Guiding the Use of Pasteurized Donor Human Milk</h3></div>
+      <p class="ameta" dir="ltr"><span>Jordan Leah, Maalimisaq Munira, Jumale Shukri, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-075879" target="_blank" rel="noopener">DOI 10.1542/peds.2026-075879</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42982090/" target="_blank" rel="noopener">PubMed 42982090</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Neonatologists noted hesitancy in Minnesota&#x27;s Muslim community to use pasteurized donor human milk, even when medically advised for premature and ill babies, due in part to religious concerns about milk kinship. To address these concerns and promote equitable health outcomes, we forged a coalition of partners including the Minnesota Islamic Council, Children&#x27;s Minnesota, M Health Fairview/University of Minnesota, Minnesota Milk Bank for Babies, Brighter Health Minnesota, and the Minnesota Breastfeeding Coalition. On Nov 16th, 2023, the Minnesota Islamic Council issued a fatwa, or a religious clarification, encouraging the use of pasteurized donor human milk for babies when a mother&#x27;s own milk is not available. The fatwa provides information on the health benefits of human milk for newborns, clarifies Islamic teachings, and encourages the use of donor human milk when indicated. This is believed to be the first fatwa regarding donor milk use in the United States, although there are precedents in other countries.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Low-Level Pyuria and Antibiotic Prescribing for Suspected Urinary Tract Infection in Children</h3></div>
+      <p class="ameta" dir="ltr"><span>Wattier Rachel L, Usac Felicity R, Mama-Farah Abyan, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077011" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077011</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42982088/" target="_blank" rel="noopener">PubMed 42982088</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">To promote selective UTI treatment, clinicians should consider degree of pyuria in context with age, risk factors, symptoms, and other urinalysis results. Health system interventions should be designed to mitigate excess influence of low pyuria levels and promote integrated diagnostic assessments.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">Increasing Chlamydia/Gonorrhea Screening in Adolescents Across a Multisite Primary Care Network</h3></div>
+      <p class="ameta" dir="ltr"><span>Jenssen Brian P, DiFiore Gabrielle, Foppert Leigh, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076482" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076482</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42982085/" target="_blank" rel="noopener">PubMed 42982085</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A systematic, EHR-enabled QI intervention significantly improved adolescent CT/GC screening rates while increasing case detection. Universal opt-out screening protocols proved most effective in achieving comprehensive screening and identifying previously undiagnosed infections, demonstrating the clinical value of systematic CT/GC screening in pediatric primary care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a34">
+      <div class="ahead"><span class="anum">34</span><h3 class="atitle" dir="ltr">Middle Lobe Displacement Post Lobectomy in a Child With Congenital Pulmonary Airway Malformation</h3></div>
+      <p class="ameta" dir="ltr"><span>Zahra Mahmoud Abu, Patel Neha, Mansour Ali, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Case report</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076900" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076900</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42976939/" target="_blank" rel="noopener">PubMed 42976939</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تقرير حالة — مريض واحد أو كام مريض.</span><span class="l en">Case report.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Congenital pulmonary airway malformations (CPAMs) are an important cause of structural lung disease in children and may remain undetected until later childhood. Although surgical resection is well established for symptomatic lesions, the long-term anatomical effects of lobectomy in pediatric patients remain incompletely understood. Postoperative changes in lung mechanics and lobar positioning can result in uncommon airway complications that are often under-recognized and diagnostically challenging. Obstruction of the right middle lobe (RML) bronchus due to postoperative lobar displacement is particularly rare, with reported cases originating from the adult surgical literature. We report a 9-year-old girl with mild persistent asthma who presented with an infected cystic lesion in the right upper lobe consistent with CPAM. She completed antimicrobial therapy and underwent right upper lobectomy, with pathology confirming type 1 CPAM. One month later, she developed a persistent cough refractory to optimized asthma treatment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a35">
+      <div class="ahead"><span class="anum">35</span><h3 class="atitle" dir="ltr">Complications in Pediatric Cancer Patients With Staphylococcus aureus Bloodstream Infection</h3></div>
+      <p class="ameta" dir="ltr"><span>Slatnick Leonora R, Giles Jessica, Miller Tamara P, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2025-075263" target="_blank" rel="noopener">DOI 10.1542/peds.2025-075263</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42976932/" target="_blank" rel="noopener">PubMed 42976932</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">CVC removal was associated with fewer short-term and late complications in pediatric cancer patients with S aureus BSIs, supporting recommendations for catheter removal in this population.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a36">
+      <div class="ahead"><span class="anum">36</span><h3 class="atitle" dir="ltr">Penicillin Allergy Delabeling in Children</h3></div>
+      <p class="ameta" dir="ltr"><span>Larson Anthony S, Lim Peter Paul, Angal Jyoti, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077964" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077964</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42976931/" target="_blank" rel="noopener">PubMed 42976931</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Nearly 10% of the global population has been labeled as having a penicillin allergy. Of those labeled, about 95% are not truly allergic, yet most do not receive any allergy evaluations. Patients with penicillin allergy labels are more likely to have worse clinical outcomes and incur higher health care costs, largely because they do not receive penicillin and other first-line β-lactam antibiotics for the treatment of infectious diseases. Consequently, the process of evaluating and removing inaccurate penicillin allergy labels-a process known as &quot;delabeling&quot;-has become increasingly supported by a growing body of evidence. Recently, penicillin allergy has garnered substantial public interest with the proposal of federal legislation to include evaluation of penicillin allergy during routine medical visits for Medicare patients. Although this moves delabeling into the generalist purview, most of the emphasis on penicillin allergies and delabeling has been on adult patients. Yet, penicillin allergy is a pressing issue for pediatrics, as most penicillin allergy labels are placed in childhood.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a37">
+      <div class="ahead"><span class="anum">37</span><h3 class="atitle" dir="ltr">Dupilumab in Pediatric Eosinophilic Esophagitis</h3></div>
+      <p class="ameta" dir="ltr"><span>Russo Giusy, Alsarhan Ali, Slae Mordechai, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076556" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076556</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42971260/" target="_blank" rel="noopener">PubMed 42971260</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In a large international registry-based pediatric cohort, dupilumab achieved high and durable rates of combined remission and enabled substantial treatment simplification, supporting its role as an effective long-term treatment strategy for pediatric EoE.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a38">
+      <div class="ahead"><span class="anum">38</span><h3 class="atitle" dir="ltr">Racial and Ethnic Differences in Pediatric Perioperative Cardiac Arrest Survival</h3></div>
+      <p class="ameta" dir="ltr"><span>Kitio Sibelle Aurelie Yemele, Jung Sarah, Gbadegesin Simisola, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077013" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077013</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42971259/" target="_blank" rel="noopener">PubMed 42971259</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">We found no significant racial or ethnic differences in mortality risk following POCA among children undergoing inpatient surgery. Mortality was associated with clinical and perioperative factors, including emergent surgery and preoperative inotrope use. This suggests that efforts to identify drivers of disparities in pediatric postsurgical mortality must look beyond POCA outcomes alone.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a39">
+      <div class="ahead"><span class="anum">39</span><h3 class="atitle" dir="ltr">Shared Clinical Decision-Making for Vaccines: Looking Backward and Ahead</h3></div>
+      <p class="ameta" dir="ltr"><span>Wong Charlene A, Cipriano Chelsea, Higgins David, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-076175" target="_blank" rel="noopener">DOI 10.1542/peds.2026-076175</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42971254/" target="_blank" rel="noopener">PubMed 42971254</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a40">
+      <div class="ahead"><span class="anum">40</span><h3 class="atitle" dir="ltr">Literacy Promotion and Child Health: The Role of Reach Out and Read</h3></div>
+      <p class="ameta" dir="ltr"><span>Needlman Robert, McFadden Terri, Jimenez Manuel E, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077966" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077966</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42967501/" target="_blank" rel="noopener">PubMed 42967501</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This Special Article draws on a State of the Art Plenary, Literacy Promotion and Child Health: Reach Out and Read at 37, presented at the 2026 Pediatric Academic Societies meeting, which reviewed the evolution of Reach Out and Read (ROR) as a clinical intervention, a subject of research, and an increasingly incorporated component of pediatric primary care. The ROR model, supported by a national organization, now reaches 4.8 million children and families throughout the United States. Much of this growth has been driven by clinicians seeking to support family relationships, child development, and educational trajectories through primary care, especially for families at social risk.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a41">
+      <div class="ahead"><span class="anum">41</span><h3 class="atitle" dir="ltr">Oral Health for Adolescents: Technical Report</h3></div>
+      <p class="ameta" dir="ltr"><span>Breuner Cora Collette, Sarvas Elise W, Fisher-Owens Susan A, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-077688" target="_blank" rel="noopener">DOI 10.1542/peds.2026-077688</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42894310/" target="_blank" rel="noopener">PubMed 42894310</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Excellent oral health is a fundamental need for all adolescents as they gain health independence and autonomy. Pediatricians already perform an essential and vital function by incorporating an oral health history, physical examination, and anticipatory guidance into adolescent well visits. This technical report provides support for this work, as highlighted in the clinical report, with an overview on adolescent oral health including growth and development, medical issues, and treatments for adolescents with complex medical needs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a42">
+      <div class="ahead"><span class="anum">42</span><h3 class="atitle" dir="ltr">Oral Health for Adolescents: Clinical Report</h3></div>
+      <p class="ameta" dir="ltr"><span>Fisher-Owens Susan A, Sarvas Elise W, Breuner Cora Collette, et al.</span><span class="dot">·</span><span>Pediatrics 2026;158(6)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1542/peds.2026-079040" target="_blank" rel="noopener">DOI 10.1542/peds.2026-079040</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42894291/" target="_blank" rel="noopener">PubMed 42894291</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This clinical report marks a significant milestone in the United States, addressing oral health in the adolescent from the pediatrician&#x27;s perspective. Poor oral health can affect adolescents in many ways, including pain, missed school, overall health, and decreased social engagement. Oral health issues particularly pertinent to adolescents include oral sports injury prevention, orthodontic issues, and certain behaviors contributing to poor oral health outcomes. This statement will provide pediatricians: 1) Evidence-based information on practice-based skills for the prevention and management of oral health issues in adolescent patients. 2) Recommendations to incorporate these skills in the health supervision visit.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://publications.aap.org/pediatrics" target="_blank" rel="noopener" dir="ltr">publications.aap.org/pediatrics</a></span><span class="l en">The journal's own site: <a href="https://publications.aap.org/pediatrics" target="_blank" rel="noopener" dir="ltr">publications.aap.org/pediatrics</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Pediatrics" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

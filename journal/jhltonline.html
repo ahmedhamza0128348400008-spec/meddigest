@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>The Journal of Heart and Lung Transplantation · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">The Journal of Heart and Lung Transplantation</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة القلب · Elsevier · Q1</span><span class="l en">Cardiac surgery · Elsevier · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٤٥، العدد ١٢</b></span><span class="l en"><b>Volume 45, Issue 12</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٦ بند في العدد، فيهم ١٣ بـabstract</span><span class="l en">26 items in the issue, 13 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Engagement of Social Support Systems in Patients Being Considered for and Following Advanced Heart and Lung Su…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Impact of kidney ischemic time on two-year survival and graft outcomes after simultaneous heart-kidney transpl…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">It&#x27;s a cold, cold, world: Interpreting kidney cold ischemia in simultaneous heart-kidney transplantation</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Tissue perfusion pressure as a physiologic indicator of renal failure risk after heart transplantation</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Beyond the mean arterial pressure: Tissue perfusion pressure and end-organ dysfunction after heart transplanta…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Clinical course and outcomes of antibody-mediated rejection after heart transplant in the contemporary era</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Antibody-mediated rejection after heart transplantation: Diagnostic gaps, suboptimal outcomes, and emerging to…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Elevated donor-derived cell-free DNA correlates with donor-specific antibodies and cardiac allograft vasculopa…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Donor disposition and lung utilization following &quot;Not Expected to Progress&quot; coding in donation after circulato…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Can we reach the promised land in donation after circulatory death for lung transplantation?</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Effect of surgical exposure on outcomes in bilateral lung transplantation: Insight from the international mult…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Beyond the incision: Rethinking surgical access in lung transplantation</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Beyond incision choices: Enhancing recovery in lung transplantation</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Spatial transcriptomics reveals differences in bronchus-associated lymphoid tissue composition in stable and r…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Could transbronchial biopsies tell us more? Searching for deeper meaning in the tissue</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Dapagliflozin in pulmonary arterial hypertension and chronic thromboembolic pulmonary hypertension: The DAPAH …</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">A familiar drug in unfamiliar territory: Will we manage to repurpose SGLT2 inhibitors in pulmonary arterial hy…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Misdiagnosed as idiopathic pulmonary arterial hypertension: Methylmalonic acidemia as a reversible cause of pe…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Safety and immunogenicity of live-attenuated measles-mumps-rubella vaccination after pediatric heart transplan…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Measles and varicella protection - surge in cases, but now a surge in hope!</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Improved sensitivity for respiratory pathogen detection in bronchoalveolar lavage from lung transplant recipie…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Global approaches to chronic lung allograft dysfunction: Toward evidence-based harmonization</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Translating the International Society for Heart and Lung Transplantation consensus criteria for baseline lung …</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Successful treatment of bronchial anastomotic dehiscence after lung transplantation: First-in-man use of aeros…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Beyond the apical LVAD</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Engagement of Social Support Systems in Patients Being Considered for and Following Advanced Heart and Lung Su…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Engagement of Social Support Systems in Patients Being Considered for and Following Advanced Heart and Lung Surgical Therapies: A Perspective on an ISHLT Expert Consensus Statement</h3></div>
+      <p class="ameta" dir="ltr"><span>McIlvennan Colleen K, Anthony Samantha J, Dobbels Fabienne, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1893-1896</span><span class="abadge">Guideline</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.002" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.002</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43045266/" target="_blank" rel="noopener">PubMed 43045266</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">إرشادات من جمعية علمية — توصيات مش بحث.</span><span class="l en">Guideline.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Impact of kidney ischemic time on two-year survival and graft outcomes after simultaneous heart-kidney transplantation: Analysis of the OPTN registry</h3></div>
+      <p class="ameta" dir="ltr"><span>Tadokoro Naoki, Givertz Michael M, Nordan Taylor, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1897-1907</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.06.001" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.06.001</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42263894/" target="_blank" rel="noopener">PubMed 42263894</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Prolonged kidney CIT in SHKT is independently associated with increased 2-year mortality but not kidney graft failure, with excess mortality driven by infection-related death.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">It&#x27;s a cold, cold, world: Interpreting kidney cold ischemia in simultaneous heart-kidney transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Fabbri Matteo, Contreras Johanna</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1908-1909</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.003" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.003</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42570741/" target="_blank" rel="noopener">PubMed 42570741</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Tissue perfusion pressure as a physiologic indicator of renal failure risk after heart transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Wang Chen Chia, Navid Walter, Eidson Christian, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1910-1917</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.025" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.025</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42521130/" target="_blank" rel="noopener">PubMed 42521130</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Early postoperative TPP independently predicted the need for CRRT after heart transplantation and demonstrated superior risk reclassification compared with conventional pressure-based hemodynamic metrics.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Beyond the mean arterial pressure: Tissue perfusion pressure and end-organ dysfunction after heart transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Kanelidis Anthony, Grinstein Jonathan</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1918-1920</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.004" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.004</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42570742/" target="_blank" rel="noopener">PubMed 42570742</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Clinical course and outcomes of antibody-mediated rejection after heart transplant in the contemporary era</h3></div>
+      <p class="ameta" dir="ltr"><span>Yang Bin Q, Elesawy Mahmoud, Laux Sofia, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1921-1929</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.06.005" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.06.005</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42314813/" target="_blank" rel="noopener">PubMed 42314813</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">AMR after HT is associated with poor clinical outcomes and BN-AMR is common. Future studies should focus on incorporating novel tools for earlier detection of AMR and investigating AMR sub-phenotypes and optimal modes of treatment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Antibody-mediated rejection after heart transplantation: Diagnostic gaps, suboptimal outcomes, and emerging tools</h3></div>
+      <p class="ameta" dir="ltr"><span>Cruz Rodriguez Jose B, Acharya Deepak</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1930-1932</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.06.018" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.06.018</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42379278/" target="_blank" rel="noopener">PubMed 42379278</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Elevated donor-derived cell-free DNA correlates with donor-specific antibodies and cardiac allograft vasculopathy in pediatric heart transplant patients without rejection</h3></div>
+      <p class="ameta" dir="ltr"><span>Olsen Benjamin A, MacBeth Morgan L, Cole Jason M, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1937-1940</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.010" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.010</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42463023/" target="_blank" rel="noopener">PubMed 42463023</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Donor-derived cell-free DNA (dd-cfDNA) is a biomarker used to screen for rejection, but its significance when elevated without rejection remains unclear in pediatric recipients. We performed a single-center retrospective study of 81 pediatric heart transplant recipients with ≥1 dd-cfDNA measurement. Samples associated with rejection, as defined by decision-to-treat with increased immunosuppression were excluded. Associations were analyzed using linear mixed-effects models and generalized estimating equations to account for repeated sampling within patients. Elevated dd-cfDNA was associated with concurrent donor-specific antibodies (median 0.33% vs 0.11%; β=1.5, 95% CI 0.97-2.2, p=0.071) and history of cardiac allograft vasculopathy (median 0.48% vs 0.11%, p=0.005; β=1.8, 95% CI 0.99-3.3, p=0.052). Donor specific antibodies and cardiac allograft vasculopathy were more prevalent among dd-cfDNA samples exceeding 0.2%. In pediatric heart transplantation, elevated dd-cfDNA without rejection may reflect subclinical alloimmune or vascular injury. Donor-derived cell-free DNA levels may possess utility beyond screening for rejection.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Donor disposition and lung utilization following &quot;Not Expected to Progress&quot; coding in donation after circulatory death: A national registry analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Jafari Brian, Spinetta Lauryn, Kaza Vaidehi, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1941-1948</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.018" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.018</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42501878/" target="_blank" rel="noopener">PubMed 42501878</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Many DCD donors declined using code 753 ultimately progressed after withdrawal of life-sustaining therapy, with lungs recovered in only a minority of these cases. The uncertainty surrounding donor progression may restrict access to DCD lung transplantation for waitlisted patients. Standardized DCD assessment, donor management, and policy guidance may help centers manage uncertainty when fielding DCD offers.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Can we reach the promised land in donation after circulatory death for lung transplantation?</h3></div>
+      <p class="ameta" dir="ltr"><span>Kukrety Shweta, Siddique Aleem</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1949-1950</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.005" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.005</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42612813/" target="_blank" rel="noopener">PubMed 42612813</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Effect of surgical exposure on outcomes in bilateral lung transplantation: Insight from the international multicenter extracorporeal life support in lung transplantation registry</h3></div>
+      <p class="ameta" dir="ltr"><span>de Manna Nunzio Davide, Kruszona Sophie, Leon-Pena Andres, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1951-1963</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.019" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.019</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42526777/" target="_blank" rel="noopener">PubMed 42526777</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Surgical access in BLTx affects perioperative morbidity and recovery. IBT was associated with improved early/intermediate graft survival compared with clamshell incision, although the absolute difference was attenuated at 5 years. Incision choice should be tailored to patient profile, procedural demands, and institutional expertise.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Beyond the incision: Rethinking surgical access in lung transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Benazzo Alberto, Hoetzenecker Konrad</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1964-1965</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.034" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.034</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42562207/" target="_blank" rel="noopener">PubMed 42562207</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Beyond incision choices: Enhancing recovery in lung transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Hayes Don, Date Hiroshi</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1966-1967</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.010" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.010</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42628889/" target="_blank" rel="noopener">PubMed 42628889</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Spatial transcriptomics reveals differences in bronchus-associated lymphoid tissue composition in stable and rejecting human lung allografts</h3></div>
+      <p class="ameta" dir="ltr"><span>Wein Alexander N, Fan Changxu, Sukhov Vladimir, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1968-1980</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.06.003" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.06.003</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42263893/" target="_blank" rel="noopener">PubMed 42263893</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study suggests a relationship between the immune microenvironment in BALT and graft rejection. Additionally, lymphoid infiltration in allografts graded A3 may be more widespread than apparent on Hematoxylin and Eosin (H&amp;E) stain.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Could transbronchial biopsies tell us more? Searching for deeper meaning in the tissue</h3></div>
+      <p class="ameta" dir="ltr"><span>Tikkanen Jussi M, Juvet Stephen C</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1981-1982</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.06.020" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.06.020</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42456838/" target="_blank" rel="noopener">PubMed 42456838</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Dapagliflozin in pulmonary arterial hypertension and chronic thromboembolic pulmonary hypertension: The DAPAH randomized controlled trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Ersbøll Mads Kristian, Kjærgaard Jesper, Waidtløw Karin, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1983-1994</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.008" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.008</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42671364/" target="_blank" rel="noopener">PubMed 42671364</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This randomized study of SGLT2i in pre-capillary PH showed that 12 weeks of dapagliflozin did not significantly improve exercise capacity, hemodynamics, or functional status compared to placebo.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">A familiar drug in unfamiliar territory: Will we manage to repurpose SGLT2 inhibitors in pulmonary arterial hypertension?</h3></div>
+      <p class="ameta" dir="ltr"><span>Jeffery Daniel A, Toshner Mark, Pepke-Zaba Joanna</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1995-1996</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.020" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.020</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42692123/" target="_blank" rel="noopener">PubMed 42692123</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Misdiagnosed as idiopathic pulmonary arterial hypertension: Methylmalonic acidemia as a reversible cause of pediatric pulmonary hypertension</h3></div>
+      <p class="ameta" dir="ltr"><span>Wu Yan, Deng Yuan-Rui, Cui Xiao-Pei, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):1997-2004</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.021" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.021</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42501877/" target="_blank" rel="noopener">PubMed 42501877</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Elevated total homocysteine and multisystem involvement should prompt metabolic screening in children with unexplained PH. Early diagnosis and metabolite-targeted treatment can lead to sustained, nearly curative outcomes, distinguishing MMA-PH from IPAH/HPAH. Routine homocysteine testing is recommended in the diagnostic workup of pediatric PH.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Safety and immunogenicity of live-attenuated measles-mumps-rubella vaccination after pediatric heart transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Rosenthal Lisa-Maria, Seifert-Hansen Mirna, Scavuzzo Lauren, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2005-2013</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.013" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.013</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42456835/" target="_blank" rel="noopener">PubMed 42456835</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In carefully selected pediatric heart transplant recipients, MMR vaccination was safe and provided acceptable immunogenicity. These findings challenge the historical exclusion of this population from live vaccination and suggest current eligibility criteria may be overly restrictive.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Measles and varicella protection - surge in cases, but now a surge in hope!</h3></div>
+      <p class="ameta" dir="ltr"><span>Rolfe Robert J, Wolfe Cameron R</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2014-2015</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.013" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.013</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42641899/" target="_blank" rel="noopener">PubMed 42641899</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Improved sensitivity for respiratory pathogen detection in bronchoalveolar lavage from lung transplant recipients using targeted next-generation sequencing</h3></div>
+      <p class="ameta" dir="ltr"><span>Iacono Aldo, Tipton Craig D, Sniffen Jason C, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2016-2019</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.035" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.035</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42551813/" target="_blank" rel="noopener">PubMed 42551813</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Next-generation sequencing (NGS) can improve pathogen detection in pulmonary infections among lung transplant recipients (LTRs). Here, NGS was retrospectively compared to conventional cultures (CC) in parallel bronchoalveolar lavage (BAL) specimens from LTRs. Positivity rates were compared using sensitivity and specificity relative to a composite reference for infection. NGS species-level diagnostic accuracy was assessed against culture as reference. In total, 122 bronchoscopies from 31 LTRs were included. Compared to infection, broad-range sensitivity of CC was 50.5% (95% confidence interval [CI], 35.6% to 65.4%), which was lower than NGS at 74.2% (95%CI, 64.0% to 2.3%, p=0.0016) and NGS+CC at 77.4% (95%CI, 66.0% to 85.8%). However, NGS specificity was lower at 86.2% (95%CI, 66.6% to 95.1%) compared to CC at 100% (95%CI, 100% to 100%, p=0.049). For pathogens detected by CC, NGS had a pooled sensitivity, specificity, and accuracy of 82.1%, 98.7%, and 98.6%, respectively. In conclusion, adding NGS improves microbiologic workups for pulmonary infection in immunocompromised patients after lung transplantation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Global approaches to chronic lung allograft dysfunction: Toward evidence-based harmonization</h3></div>
+      <p class="ameta" dir="ltr"><span>Vos Robin</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2020-2027</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.029" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.029</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42521131/" target="_blank" rel="noopener">PubMed 42521131</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Chronic lung allograft dysfunction (CLAD) remains the leading cause of late graft failure and mortality after lung transplantation, imposing a substantial societal burden. Over the past decade, international efforts have refined diagnostic criteria and phenotypic classification of CLAD, and advanced our understanding of the multifactorial mechanisms underlying CLAD onset. Contemporary international surveys provide valuable insight into real-world CLAD management, demonstrating practice harmonization alongside persistent geographic variation. Diagnostic evaluation of CLAD has converged through international consensus. Most transplant centers now incorporate spirometry, chest CT, bronchoscopy with bronchoalveolar lavage and transbronchial biopsies, and donor-specific antibody testing for CLAD surveillance and work-up. However, greater international standardization is still needed for pulmonary function test reporting, imaging protocols, and pathology workflows. Therapeutic management, however, remains more heterogeneous.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Translating the International Society for Heart and Lung Transplantation consensus criteria for baseline lung allograft dysfunction to pediatric lung transplantation</h3></div>
+      <p class="ameta" dir="ltr"><span>Carlens Julia, Hayes Don</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2028-2030</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.08.007" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.08.007</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43045267/" target="_blank" rel="noopener">PubMed 43045267</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Successful treatment of bronchial anastomotic dehiscence after lung transplantation: First-in-man use of aerosolized cold atmospheric plasma</h3></div>
+      <p class="ameta" dir="ltr"><span>Langer Frank, Rixecker Torben, Zeiner Carsten, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2031-2035</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.028" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.028</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42521128/" target="_blank" rel="noopener">PubMed 42521128</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Beyond the apical LVAD</h3></div>
+      <p class="ameta" dir="ltr"><span>Strueber Martin, Dellgren Göran</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):2036-2038</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.09.001" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.09.001</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42727717/" target="_blank" rel="noopener">PubMed 42727717</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Engagement of Social Support Systems in Patients Being Considered for and Following Advanced Heart and Lung Surgical Therapies: An ISHLT Expert Consensus Statement</h3></div>
+      <p class="ameta" dir="ltr"><span>McIlvennan Colleen K, Anthony Samantha J, Dobbels Fabienne, et al.</span><span class="dot">·</span><span>J Heart Lung Transplant 2026;45(12):e121-e147</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.healun.2026.07.037" target="_blank" rel="noopener">DOI 10.1016/j.healun.2026.07.037</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42776096/" target="_blank" rel="noopener">PubMed 42776096</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Social support systems, particularly caregivers, play a critical role in the evaluation, treatment, and recovery of patients undergoing heart or lung transplantation or left ventricular assist device (LVAD) implantation. However, definitions, assessment practices, and expectations for social support vary considerably across programs, and evidence guiding optimal caregiver engagement remains limited. This International Society for Heart and Lung Transplantation expert consensus statement summarizes current evidence and provides recommendations for assessing, engaging, and supporting social support systems across adult and pediatric populations. A multidisciplinary international writing committee reviewed the literature and developed recommendations through a structured consensus process. Social support encompasses medical management, logistical, emotional, informational, psychological, and companionship assistance, with caregiver needs and responsibilities evolving across the treatment trajectory. Existing assessment approaches and interventions are heterogeneous, with limited longitudinal evidence.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.jhltonline.org/" target="_blank" rel="noopener" dir="ltr">www.jhltonline.org</a></span><span class="l en">The journal's own site: <a href="https://www.jhltonline.org/" target="_blank" rel="noopener" dir="ltr">www.jhltonline.org</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "The Journal of Heart and Lung Transplantation" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

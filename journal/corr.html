@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Clinical Orthopaedics and Related Research · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Clinical Orthopaedics and Related Research</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة العظام · Wolters Kluwer · Q1</span><span class="l en">Orthopaedic surgery · Wolters Kluwer · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٤٨٤، العدد ١٢</b></span><span class="l en"><b>Volume 484, Issue 12</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٨ بند في العدد، فيهم ٥ بـabstract</span><span class="l en">28 items in the issue, 5 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Editor&#x27;s Spotlight/Take 5: For Love, Money, or Country: What Is the Return on Investment for Orthopaedic Surge…</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">For Love, Money, or Country: What Is the Return on Investment for Orthopaedic Surgeons Who Pursue Fellowship, …</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Cochrane in CORR ®: Autologous Blood and Platelet-rich Plasma Injection Therapy for Lateral Elbow Pain (Review…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Behind the Mask: Obsessed? Me? Never…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Medicolegal Sidebar: Could a Malpractice Verdict Bankrupt You?</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Your Best Life: Write the Script of Your Best Self</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Not the Last Word: Are Orthopaedic Surgeons Working Class?</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">CORR Synthesis: Rethinking Value in Orthopaedic Surgery-Why Current Metrics Fall Short</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">How Is Platelet-rich Plasma Utilized by Outpatient Providers When Covered by Insurance Without Need for Preaut…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">CORR Insights®: How Is Platelet-rich Plasma Utilized by Outpatient Providers When Covered by Insurance Without…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">CORR Insights®: Are Age-based Cutoffs for THA Logically Consistent?</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">CORR Insights®: Clinical Presentation Patterns and Outcomes of Decompression for Suprascapular Neuropathy: A R…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Is Dose Reduction After Initial Treatment With Denosumab Associated With Subsequent Skeletal-related Events, O…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">CORR Insights®: Is Dose Reduction After Initial Treatment With Denosumab Associated With Subsequent Skeletal-r…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical Outcomes in Pedia…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">CORR Insights®: Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical O…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Kyphotic Scapular Posture Increases Posterior Deltoid Demand and Acromial-Spine Strain During Shoulder Motion:…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">CORR Insights®: Kyphotic Scapular Posture Increases Posterior Deltoid Demand and Acromial-Spine Strain During …</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Letter to the Editor: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable …</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Reply to the Letter to the Editor: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Ver…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Letter to the Editor: Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Inflammatory Respo…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Reply to the Letter to the Editor: Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Infla…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Letter to the Editor: Is a Resorbable Citrate-based Bioceramic Device Associated With Osseous Integration? An …</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Reply to the Letter to the Editor: Is a Resorbable Citrate-based Bioceramic Device Associated With Osseous Int…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Letter to the Editor: A Novel Classification System for Fifth Metatarsal Base Fractures Is Reliable and Clinic…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Reply to the Letter to the Editor: A Novel Classification System for Fifth Metatarsal Base Fractures Is Reliab…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Letter to the Editor: What Factors and Patient-reported Outcome Measures Are Associated With Stress Fracture A…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Erratum to: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instrument…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Editor&#x27;s Spotlight/Take 5: For Love, Money, or Country: What Is the Return on Investment for Orthopaedic Surgeons Who Pursue Fellowship, Academic Practice, and Military-funded Pathways?</h3></div>
+      <p class="ameta" dir="ltr"><span>Manner Paul A</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2291-2294</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004168" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004168</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42879219/" target="_blank" rel="noopener">PubMed 42879219</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">For Love, Money, or Country: What Is the Return on Investment for Orthopaedic Surgeons Who Pursue Fellowship, Academic Practice, and Military-funded Pathways?</h3></div>
+      <p class="ameta" dir="ltr"><span>Jhand Amolak Singh, Elnaggar Alqasim, Almaat Ahmad, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2295-2308</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004077" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004077</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42498277/" target="_blank" rel="noopener">PubMed 42498277</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Under contemporary compensation conditions, spine surgery remains the only subspecialty with a positive financial return relative to general orthopaedic practice; most fellowship, academic, and military-funded pathways carry measurable long-term financial trade-offs. Medical schools and residency programs should present career-long earnings comparisons alongside the nonfinancial rewards of each pathway, and trainees may be best served by choosing fellowships based on clinical interest, lifestyle, and job-market realities rather than expected financial gain.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Cochrane in CORR ®: Autologous Blood and Platelet-rich Plasma Injection Therapy for Lateral Elbow Pain (Review)</h3></div>
+      <p class="ameta" dir="ltr"><span>Hantouly Ashraf, Khan Moin</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2309-2314</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004153" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004153</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42837673/" target="_blank" rel="noopener">PubMed 42837673</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Behind the Mask: Obsessed? Me? Never…</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Steven E</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2315-2316</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004157" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004157</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42847915/" target="_blank" rel="noopener">PubMed 42847915</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Medicolegal Sidebar: Could a Malpractice Verdict Bankrupt You?</h3></div>
+      <p class="ameta" dir="ltr"><span>Bal B Sonny</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2317-2319</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004175" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004175</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42931813/" target="_blank" rel="noopener">PubMed 42931813</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Your Best Life: Write the Script of Your Best Self</h3></div>
+      <p class="ameta" dir="ltr"><span>Kelly John D</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2320-2321</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004162" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004162</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42841487/" target="_blank" rel="noopener">PubMed 42841487</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Not the Last Word: Are Orthopaedic Surgeons Working Class?</h3></div>
+      <p class="ameta" dir="ltr"><span>Bernstein Joseph</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2322-2325</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004176" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004176</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42944544/" target="_blank" rel="noopener">PubMed 42944544</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">CORR Synthesis: Rethinking Value in Orthopaedic Surgery-Why Current Metrics Fall Short</h3></div>
+      <p class="ameta" dir="ltr"><span>Day Charles S, Franchino Jack T, Gudi Mithil</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2326-2336</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004060" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004060</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42419290/" target="_blank" rel="noopener">PubMed 42419290</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">How Is Platelet-rich Plasma Utilized by Outpatient Providers When Covered by Insurance Without Need for Preauthorization?</h3></div>
+      <p class="ameta" dir="ltr"><span>Olsen Aaron A, Goldman Ashton H, Abraham Vivek M, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2337-2344</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004034" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004034</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42419289/" target="_blank" rel="noopener">PubMed 42419289</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">During the 5 years that outpatient PRP treatment was covered by TRICARE without preauthorization, utilization showed substantial year-on-year increases, with associated increases in reimbursement to providers. The value of these treatments is questionable given the weak evidence base for its use. The program allowed for one outlier clinic to receive millions of dollars while still technically adhering to requirements. Policymakers should consider both the efficacy of treatment and the potential for exploitation when considering coverage of newer treatments and institute administrative controls to protect against outlier behaviors.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">CORR Insights®: How Is Platelet-rich Plasma Utilized by Outpatient Providers When Covered by Insurance Without Need for Preauthorization?</h3></div>
+      <p class="ameta" dir="ltr"><span>McEachan Jane E</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2345-2347</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004072" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004072</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42447318/" target="_blank" rel="noopener">PubMed 42447318</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">CORR Insights®: Are Age-based Cutoffs for THA Logically Consistent?</h3></div>
+      <p class="ameta" dir="ltr"><span>Sambare Tanmaya D</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2357-2358</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004105" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004105</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636408/" target="_blank" rel="noopener">PubMed 42636408</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">CORR Insights®: Clinical Presentation Patterns and Outcomes of Decompression for Suprascapular Neuropathy: A Retrospective Surgical Series</h3></div>
+      <p class="ameta" dir="ltr"><span>Duralde Xavier Ampuero</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2368-2370</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004094" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004094</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42566314/" target="_blank" rel="noopener">PubMed 42566314</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Is Dose Reduction After Initial Treatment With Denosumab Associated With Subsequent Skeletal-related Events, Osteonecrosis of the Jaw, or Osteoporotic Fractures in Patients With Metastatic Carcinoma? A Nationwide Retrospective Comparative Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Heng Xi-Qian, Lin Wei-Hsin, Yeh Chun-Chieh, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2390-2410</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004052" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004052</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42417549/" target="_blank" rel="noopener">PubMed 42417549</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this nationwide retrospective comparative study, extending the denosumab dosing interval up to 90 days maintained efficacy against SREs and was associated with a low risk of ONJ. However, dosage intervals beyond 90 days or very low cumulative dosing were associated with a high risk of SREs. These findings support the potential feasibility of modest dose reduction in clinical practice, but they highlight the need for larger controlled trials to confirm the efficacy of extending dosing intervals and adjusting cumulative dosage.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">CORR Insights®: Is Dose Reduction After Initial Treatment With Denosumab Associated With Subsequent Skeletal-related Events, Osteonecrosis of the Jaw, or Osteoporotic Fractures in Patients With Metastatic Carcinoma? A Nationwide Retrospective Comparative Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Levin Adam S</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2411-2413</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004100" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004100</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42593113/" target="_blank" rel="noopener">PubMed 42593113</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical Outcomes in Pediatric Acute Hematogenous Osteomyelitis?</h3></div>
+      <p class="ameta" dir="ltr"><span>Hamada Sophia, Matthews Brya G, McDonald Anna C E, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2414-2426</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004045" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004045</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43111983/" target="_blank" rel="noopener">PubMed 43111983</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Our findings suggest that complicated outcomes in MSSA infections in PAHO are associated with specific virulence gene carriage rather than classical antimicrobial resistance mechanisms. In a clinical setting, these findings have the potential to contribute to improved outcomes by molecular detection of high-risk virulence profiles, enabling targeted management in high-risk cases. Future studies could investigate whether biofilm formation and differential virulence factor gene expression contribute to variable clinical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">CORR Insights®: Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical Outcomes in Pediatric Acute Hematogenous Osteomyelitis?</h3></div>
+      <p class="ameta" dir="ltr"><span>Reinker Kent A</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2427-2429</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004084" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004084</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42628020/" target="_blank" rel="noopener">PubMed 42628020</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Kyphotic Scapular Posture Increases Posterior Deltoid Demand and Acromial-Spine Strain During Shoulder Motion: A Cadaver Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Haddara Mohammad, Sun Kevin, Hasler Julian, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2430-2444</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004053" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004053</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42413941/" target="_blank" rel="noopener">PubMed 42413941</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A type C posture increases posterior deltoid demand and acromial-spine strain while reducing anterior deltoid contribution. These findings suggest posture-dependent mechanical inefficiency rather than joint restriction as a potential driver of reduced shoulder performance in individuals with kyphosis. Preoperative CT-based posture classification may help surgeons anticipate the posterior shift in deltoid demand and elevated acromial strain associated with type C alignment, informing implant positioning decisions to account for the reduced anterior deltoid mechanical advantage in this group.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">CORR Insights®: Kyphotic Scapular Posture Increases Posterior Deltoid Demand and Acromial-Spine Strain During Shoulder Motion: A Cadaver Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Koh Jason L</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2445-2447</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004103" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004103</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42612191/" target="_blank" rel="noopener">PubMed 42612191</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Letter to the Editor: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instruments in TKA</h3></div>
+      <p class="ameta" dir="ltr"><span>Bellaire Laura L</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2448-2449</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004088" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004088</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42607041/" target="_blank" rel="noopener">PubMed 42607041</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Reply to the Letter to the Editor: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instruments in TKA</h3></div>
+      <p class="ameta" dir="ltr"><span>Monadjemi Shirin, Villatte Guillaume, Erivan Roger, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2450-2452</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004158" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004158</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42837674/" target="_blank" rel="noopener">PubMed 42837674</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Letter to the Editor: Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Inflammatory Response After Lumbar Spine Surgery?</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Ding, Ye Song</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2453</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004110" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004110</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42640950/" target="_blank" rel="noopener">PubMed 42640950</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Reply to the Letter to the Editor: Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Inflammatory Response After Lumbar Spine Surgery?</h3></div>
+      <p class="ameta" dir="ltr"><span>Reysner Tomasz, Ciftci Bahadir, Alver Selcuk, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2454-2455</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004132" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004132</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42771009/" target="_blank" rel="noopener">PubMed 42771009</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Letter to the Editor: Is a Resorbable Citrate-based Bioceramic Device Associated With Osseous Integration? An Early Retrospective MRI Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Sağlıcak Harun</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2456-2457</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004140" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004140</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42771440/" target="_blank" rel="noopener">PubMed 42771440</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Reply to the Letter to the Editor: Is a Resorbable Citrate-based Bioceramic Device Associated With Osseous Integration? An Early Retrospective MRI Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Berberian Wayne S, Day Jonathan, Schon Lew</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2458-2459</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004163" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004163</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42879240/" target="_blank" rel="noopener">PubMed 42879240</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Letter to the Editor: A Novel Classification System for Fifth Metatarsal Base Fractures Is Reliable and Clinically Validated</h3></div>
+      <p class="ameta" dir="ltr"><span>Bolaños Bermúdez Isabella Andrea, Ariza Echavarría Dayana Marcela, Vallejo Alejandra Duarte, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2460-2461</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004091" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004091</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42550041/" target="_blank" rel="noopener">PubMed 42550041</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Reply to the Letter to the Editor: A Novel Classification System for Fifth Metatarsal Base Fractures Is Reliable and Clinically Validated</h3></div>
+      <p class="ameta" dir="ltr"><span>Marcus Randall E, Rascoe Alexander S, Pasternack Jordan, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2462-2463</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004148" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004148</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42809313/" target="_blank" rel="noopener">PubMed 42809313</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Letter to the Editor: What Factors and Patient-reported Outcome Measures Are Associated With Stress Fracture After Periacetabular Osteotomy?</h3></div>
+      <p class="ameta" dir="ltr"><span>Qin Kang, Xu Yichen, Liang Weiqiang</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2464-2465</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004065" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004065</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42447387/" target="_blank" rel="noopener">PubMed 42447387</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Erratum to: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instruments in TKA</h3></div>
+      <p class="ameta" dir="ltr"><span>Monadjemi Shirin, Villatte Guillaume, Erivan Roger, et al.</span><span class="dot">·</span><span>Clin Orthop Relat Res 2026;484(12):2466</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/CORR.0000000000004156" target="_blank" rel="noopener">DOI 10.1097/CORR.0000000000004156</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42993527/" target="_blank" rel="noopener">PubMed 42993527</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://journals.lww.com/corr/" target="_blank" rel="noopener" dir="ltr">journals.lww.com/corr</a></span><span class="l en">The journal's own site: <a href="https://journals.lww.com/corr/" target="_blank" rel="noopener" dir="ltr">journals.lww.com/corr</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Clinical Orthopaedics and Related Research" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

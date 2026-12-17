@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>BJOG · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">BJOG</h2>
+      <p class="jhero-sub"><span class="l ar">النساء والتوليد · Wiley · Q1</span><span class="l en">Obstetrics &amp; gynaecology · Wiley · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٣٤، العدد ٢</b></span><span class="l en"><b>Volume 134, Issue 2</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٣ بند في العدد، فيهم ١٨ بـabstract</span><span class="l en">33 items in the issue, 18 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Glucagon-Like Peptide-1 Receptor Agonists in Pregnancy: Periconception Exposure and Perinatal Outcomes</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">A Uterus-Preserving Laparoscopic Technique for Cervicovaginal Agenesis With Functional Uterine Remnants</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Optimising Clinical Support and Access to Information on Menopause Transition in India-Barriers and Opportunit…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Novel Antimicrobials and the Evolving Landscape of Urinary Tract Infection Management in Women</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Clinical and Ethical Dilemmas in the Contemporary Use of Antenatal Corticosteroids: Commentary</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Myomectomy for Uterine Preservation, Not Only for Fertility: How Surgical Innovation Should Reshape Counsellin…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">The Probe Leads the Scalpel-A New Dimension to Gynaecology Care</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Modernizing Histopathology in Placenta Accreta Spectrum: Towards a 21st-Century Clinico-Pathologic Protocol</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Comparative Efficacy of Elinzanetant Versus Other Non-Hormonal Pharmaceutical Therapies for the Treatment of M…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Vaginal Misoprostol Compared to Vaginal Dinoprostone for Induction of Labour: A Systematic Review and Meta-Ana…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Efficacy and Safety of Lidocaine Compared to Other Agents for Intrauterine Device Insertion Pain: A Systematic…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Adenomyosis in Congenital Müllerian Anomalies: Pathogenetic Insights From a Systematic Review</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Indications and Efficacy of Progestogen-Monotherapy as Menopause Hormone Therapy: A Narrative Review</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Mate Whenua-Follow-Up After Early Medical Abortion in New Zealand: A Randomised Controlled Trial</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Trends in Gestational Diabetes Identified through Universal Screening: A Population-Based Observational Study</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Timing of Delivery Following Transabdominal Cerclage: A Retrospective Cohort Study</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">High Versus Low Transvaginal Cerclage and Pregnancy Outcomes: A Secondary Analysis of the C-STICH Trial</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Added Value of Estimated Fetal Weight Growth Velocity to Doppler Evaluation for the Prediction of Perinatal Ou…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Temporal Trends and Spatial Variation in Preterm Prelabour Rupture of Membranes: A Population-Based Study</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Pre-Procedure Predictors of Six-Month Survival After Fetoscopic Laser Ablation for Twin-Twin Transfusion Syndr…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Population Prevalence and Incident HPA-1a Alloimmunisation in Pregnancy: A Prospective, Multi-Ethnic, Natural …</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Association Between Proteinuria and Pregnancy Outcomes in Women With Preterm Pre-Eclampsia Undergoing Expectan…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Prediction of Term Birth in First Nations Women: A Retrospective Cohort Study</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Peritoneal Fluid-Derived Small Extracellular Vesicle Proteins as Potential Biomarkers for Endometriosis: A Cas…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Concern About the Trends of Letters to Editors</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Validity of Informed Consent and Care Outside Clinical Guidance in Maternity Care</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Twin-Twin Transfusion Syndrome: &quot;It&#x27;s Not Over Until It&#x27;s Over&quot;</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Declining Episiotomy Rates and OASIS: Association Is Not Causation</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Risk-Reducing Salpingectomy: An Emerging, Novel Ovarian Cancer Prevention Strategy</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">&#x27;The UK Maternity Crisis: Analysing the Underlying Causes to Find Solutions&#x27;: The Timing of Prophylactic Caesa…</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Large Language Models on European Guidelines for Cervical Cancer: Implications of Design and Clinical Applicab…</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Correction to &#x27;The Management of Ovarian Hyperstimulation Syndrome Green-Top Guideline No. 5&#x27;</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">Diagnostic Biomarkers for Predicting Adverse Early Pregnancy Outcomes (Scientific Impact Paper No. 58, 2026 Se…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Glucagon-Like Peptide-1 Receptor Agonists in Pregnancy: Periconception Exposure and Perinatal Outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Lau Katherine G Y, Chopra Anisha, Mullins Edward, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):313-330</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70339" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70339</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42830218/" target="_blank" rel="noopener">PubMed 42830218</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Current observational data have not identified a clear safety signal associated with inadvertent periconceptional exposure to GLP-1 RAs. However, robust pregnancy safety data remain limited and are insufficient to exclude clinically important risks. Further prospective data and consistent reporting of pregnancy exposures are needed. In the meantime, women with inadvertent exposure should receive individualised counselling based on the available evidence rather than assuming that exposure is either established to be harmful or proven to be safe.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">A Uterus-Preserving Laparoscopic Technique for Cervicovaginal Agenesis With Functional Uterine Remnants</h3></div>
+      <p class="ameta" dir="ltr"><span>Aslan Kiper, Kasapoglu Isil, Kosan Bahadir, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):331-338</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70329" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70329</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42684013/" target="_blank" rel="noopener">PubMed 42684013</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Laparoscopic peritoneal pull-down neovaginoplasty combined with catheter-guided uterovaginal anastomosis may restore menstrual drainage and anatomical patency in carefully selected patients. Further multicentre experience with objective imaging, hysteroscopic follow-up and reproductive outcome data is required to assess fertility potential, pregnancy safety and long-term durability.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Optimising Clinical Support and Access to Information on Menopause Transition in India-Barriers and Opportunities for Provision of Evidence-Based Healthcare</h3></div>
+      <p class="ameta" dir="ltr"><span>Kaushik Nalini, Wattar Bassel, Talaulikar Vikram Sinai</span><span class="dot">·</span><span>BJOG 2027;134(2):339-340</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70272" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70272</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42178767/" target="_blank" rel="noopener">PubMed 42178767</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Novel Antimicrobials and the Evolving Landscape of Urinary Tract Infection Management in Women</h3></div>
+      <p class="ameta" dir="ltr"><span>Al-Jawahiri Zainab, Basu Maya</span><span class="dot">·</span><span>BJOG 2027;134(2):341-343</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70316" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70316</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42578312/" target="_blank" rel="noopener">PubMed 42578312</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Clinical and Ethical Dilemmas in the Contemporary Use of Antenatal Corticosteroids: Commentary</h3></div>
+      <p class="ameta" dir="ltr"><span>Vidaeff Alex C, Kaempf Joseph W, McDonald Sarah D, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):344-347</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70327" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70327</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42698230/" target="_blank" rel="noopener">PubMed 42698230</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Myomectomy for Uterine Preservation, Not Only for Fertility: How Surgical Innovation Should Reshape Counselling, Not Only Technique</h3></div>
+      <p class="ameta" dir="ltr"><span>Madueke-Laveaux Obianuju Sandra, Douglass Laura, Patanwala Insiyyah, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):348-351</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70354" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70354</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42933370/" target="_blank" rel="noopener">PubMed 42933370</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">The Probe Leads the Scalpel-A New Dimension to Gynaecology Care</h3></div>
+      <p class="ameta" dir="ltr"><span>Keizerswaard Jolanda van, Leeuw Robert A de, Tellum Tina, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):352-355</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70359" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70359</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42960559/" target="_blank" rel="noopener">PubMed 42960559</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Modernizing Histopathology in Placenta Accreta Spectrum: Towards a 21st-Century Clinico-Pathologic Protocol</h3></div>
+      <p class="ameta" dir="ltr"><span>Jauniaux Eric, Hecht Jonathan L, Afshar Yalda, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):356-360</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70361" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70361</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42963885/" target="_blank" rel="noopener">PubMed 42963885</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Comparative Efficacy of Elinzanetant Versus Other Non-Hormonal Pharmaceutical Therapies for the Treatment of Moderate-to-Severe Vasomotor Symptoms Associated With Menopause: A Network Meta-Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Wojciechowski Piotr, Kolonko Klaudia, Giannopoulou Andromachi, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):361-374</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70213" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70213</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/41834312/" target="_blank" rel="noopener">PubMed 41834312</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this indirect comparison, elinzanetant showed superior or comparable efficacy to NKT or nHT in reducing the frequency and severity of VMS, along with improving sleep disturbances, supporting its role in VMS management.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Vaginal Misoprostol Compared to Vaginal Dinoprostone for Induction of Labour: A Systematic Review and Meta-Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Andersson Georgina, Greenfield Benjamin, Hunt Alexandra, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):375-386</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70314" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70314</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42615117/" target="_blank" rel="noopener">PubMed 42615117</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Vaginal misoprostol is more effective for achieving vaginal birth in 24 h, reducing time to birth and oxytocin use when compared to vaginal dinoprostone. It does not seem to increase caesarean birth and has a similar side-effect profile. At lower doses (25-μg), it is likely to be similarly effective with a lower incidence of uterine hyperstimulation. This information can be used to support discussions around choice of induction agent.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Efficacy and Safety of Lidocaine Compared to Other Agents for Intrauterine Device Insertion Pain: A Systematic Review and Meta-Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Pirrami Rachael G, Pandya Greeshma, Islam Aminah, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):387-395</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70345" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70345</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42876039/" target="_blank" rel="noopener">PubMed 42876039</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Lidocaine did not demonstrate a statistically significant reduction in pain. It remains unclear whether lidocaine, NSAIDs, and misoprostol are clinically comparable options. Secondary outcomes varied, and safety data were limited, highlighting the need for standardized endpoints. Further head-to-head trials are needed to guide optimal pain management for IUD insertion.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Adenomyosis in Congenital Müllerian Anomalies: Pathogenetic Insights From a Systematic Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Saponara Stefania, Angioni Stefano, Picci Federica, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):396-414</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70362" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70362</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42982030/" target="_blank" rel="noopener">PubMed 42982030</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Adenomyosis preferentially involved structurally abnormal or obstructed uterine compartments. The endometriosis gradient was compatible with impaired menstrual efflux as a shared mechanical determinant. These findings derive from a low-quality evidence base and should therefore be regarded as hypothesis-generating. Prospective confirmation is required, although these findings may support increased clinical awareness in women with Müllerian anomalies, particularly obstructive variants.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Indications and Efficacy of Progestogen-Monotherapy as Menopause Hormone Therapy: A Narrative Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Thomas Chloe, Carere Olivia, Clarfield Lauren, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):415-426</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70292" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70292</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42347558/" target="_blank" rel="noopener">PubMed 42347558</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Menopausal hormone therapy (MHT) remains the most effective treatment for vasomotor symptoms (VMS) and other manifestations of menopause; however, its use is limited in women with contraindications to oestrogen. Progestogen monotherapy, though historically underutilized, represents a viable alternative in this population. This narrative review summarizes the indications, efficacy, and limitations of progestogen monotherapy as MHT. A structured literature search identified systematic reviews, guidelines, randomized controlled trials, and cohort studies evaluating progestogen monotherapy for menopausal symptom management, bone health, and oncologic safety. Evidence supports its use in patients with contraindications specific to oestrogen, including those with certain gynecologic malignancies (e.g., low-grade endometrial stromal sarcoma, select ovarian cancers), prior venous thromboembolism, coronary artery disease, compensated liver disease, and endometriosis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Mate Whenua-Follow-Up After Early Medical Abortion in New Zealand: A Randomised Controlled Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Wise Michelle R, Knowles Alison, Talbot Sally, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):427-435</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70346" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70346</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42928632/" target="_blank" rel="noopener">PubMed 42928632</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The authors recommend self-assessment after EMA for improved follow-up. In addition to demonstrating clinical effectiveness and safety, the findings have important implications for improving reproductive health equity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Trends in Gestational Diabetes Identified through Universal Screening: A Population-Based Observational Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Panykó István, Kun Attila, Visolyi Gergely Á, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):436-445</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70261" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70261</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42115700/" target="_blank" rel="noopener">PubMed 42115700</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Our finding suggests that BMI-gain during the first two trimesters of pregnancy is a more important determinant of the GDM epidemic in Hungary than early-pregnancy BMI. To prevent the further increase in the prevalence of GDM, both factors should be targeted.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Timing of Delivery Following Transabdominal Cerclage: A Retrospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>van der Krogt Laura, Story Lisa, Suff Natalie, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):446-447</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70315" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70315</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42581679/" target="_blank" rel="noopener">PubMed 42581679</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">High Versus Low Transvaginal Cerclage and Pregnancy Outcomes: A Secondary Analysis of the C-STICH Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>van der Krogt Laura, Pilarski Nicole, Hodgetts Morton Victoria, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):448-458</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70320" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70320</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42625281/" target="_blank" rel="noopener">PubMed 42625281</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Pregnancy loss rates do not differ significantly between high and low vaginal cerclage techniques. High cerclage may be associated with a small prolongation of pregnancy in women at high risk of preterm birth and reduction in preterm births &lt; 32 weeks.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Added Value of Estimated Fetal Weight Growth Velocity to Doppler Evaluation for the Prediction of Perinatal Outcomes Among Foetuses With EFW &lt; 10th Centile at Term: A Retrospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Meler Eva, Gil-Armas Cesar, Moliner Marina, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):459-467</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70324" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70324</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42644290/" target="_blank" rel="noopener">PubMed 42644290</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In term foetuses with EFW &lt; 10th centile, slow EFW GV does not enhance the prediction of adverse perinatal outcomes beyond established Doppler and biometric criteria, questioning its clinical utility.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Temporal Trends and Spatial Variation in Preterm Prelabour Rupture of Membranes: A Population-Based Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Rouzaire Marion, Bénézet Laetitia, Souchal Angélique, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):468-474</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70331" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70331</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42678064/" target="_blank" rel="noopener">PubMed 42678064</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This first population-based study describing PPROM cases in metropolitan France paves the way for further studies to explore environmental hypotheses. Identifying temporal and geographical disparities in PPROM incidence is relevant to public health policy and practice as such disparities argue for the development of targeted prevention strategies in high-risk areas.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Pre-Procedure Predictors of Six-Month Survival After Fetoscopic Laser Ablation for Twin-Twin Transfusion Syndrome (TTTS): Retrospective Observational Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Ng Yang Huang Grace, Shah Prakesh S, Lee Seungwoo, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):475-484</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70332" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70332</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42689378/" target="_blank" rel="noopener">PubMed 42689378</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Short cervical length (≤ 15 mm), presence of abnormal donor umbilical artery Doppler waveform, and early GA at time of intervention are significant predictors of fetal/neonatal survival at 6 months following FLA in TTTS and thus, are valuable parameters to consider for pre-procedural counselling.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Population Prevalence and Incident HPA-1a Alloimmunisation in Pregnancy: A Prospective, Multi-Ethnic, Natural History Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Sitras Vasilis, Vander Haar Emilie, Miller Russell, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):485-495</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70326" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70326</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42733297/" target="_blank" rel="noopener">PubMed 42733297</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This prospective study confirms the rarity of a population at higher risk for HPA-1a alloimmunisation and FNAIT, describes the risk among Black and Asian women, and establishes a rigorous methodology to assess for risk of HPA-1a immunisation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Association Between Proteinuria and Pregnancy Outcomes in Women With Preterm Pre-Eclampsia Undergoing Expectant Management: Secondary Analysis of Two Randomised Trials</h3></div>
+      <p class="ameta" dir="ltr"><span>Rooyen Amy van, Bergman Lina, Imberg Henrik, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):496-504</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70335" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70335</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42760504/" target="_blank" rel="noopener">PubMed 42760504</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Levels of proteinuria strongly correlate with pregnancy latency and adverse maternal outcomes, but not perinatal outcomes, in women with pre-eclampsia undergoing expectant management. They perform similarly to angiogenic markers. Proteinuria levels may confer useful prognostic information to assist clinical decision-making.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Prediction of Term Birth in First Nations Women: A Retrospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Jarrett Kate, Crawford Kylie, Hong Jesrine, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):505-516</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70336" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70336</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42777785/" target="_blank" rel="noopener">PubMed 42777785</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Many factors that influence term birth in First Nations women are amenable to culturally safe and responsive supports.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Peritoneal Fluid-Derived Small Extracellular Vesicle Proteins as Potential Biomarkers for Endometriosis: A Case-Control Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Nazri Hannah M, Fischer Roman, Steele Joel, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):517-530</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70334" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70334</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42786124/" target="_blank" rel="noopener">PubMed 42786124</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">PF-derived sEVs differ between endometriosis and control patients. Concentrations vary regardless of cycle phase and disease stage, and this difference appears to be reflected in the proteomics analysis. However, higher sampling numbers are needed to confirm findings and functional assays to be performed delineate sEV function in endometriosis pathophysiology. Correlating PF-derived sEV proteins with those in blood or urine could help further understand endometriosis and lead to the identification of biomarkers for diagnosis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Concern About the Trends of Letters to Editors</h3></div>
+      <p class="ameta" dir="ltr"><span>Matsubara Shigeki</span><span class="dot">·</span><span>BJOG 2027;134(2):531-532</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70312" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70312</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42578376/" target="_blank" rel="noopener">PubMed 42578376</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Validity of Informed Consent and Care Outside Clinical Guidance in Maternity Care</h3></div>
+      <p class="ameta" dir="ltr"><span>Rafi Junaid</span><span class="dot">·</span><span>BJOG 2027;134(2):533-534</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70340" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70340</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42839748/" target="_blank" rel="noopener">PubMed 42839748</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Twin-Twin Transfusion Syndrome: &quot;It&#x27;s Not Over Until It&#x27;s Over&quot;</h3></div>
+      <p class="ameta" dir="ltr"><span>Lanna Mariano</span><span class="dot">·</span><span>BJOG 2027;134(2):535-536</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70353" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70353</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42897816/" target="_blank" rel="noopener">PubMed 42897816</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Declining Episiotomy Rates and OASIS: Association Is Not Causation</h3></div>
+      <p class="ameta" dir="ltr"><span>Amorim Melania Maria, Marinho Geyson, Pinheiro Filipe, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):545-546</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70210" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70210</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/41815090/" target="_blank" rel="noopener">PubMed 41815090</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Risk-Reducing Salpingectomy: An Emerging, Novel Ovarian Cancer Prevention Strategy</h3></div>
+      <p class="ameta" dir="ltr"><span>Gajjar Ketankumar, Idahl Annika, Strandel Annika, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):547-548</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70224" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70224</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/41877396/" target="_blank" rel="noopener">PubMed 41877396</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">&#x27;The UK Maternity Crisis: Analysing the Underlying Causes to Find Solutions&#x27;: The Timing of Prophylactic Caesarean Antibiotics</h3></div>
+      <p class="ameta" dir="ltr"><span>Hofmeyr G Justus</span><span class="dot">·</span><span>BJOG 2027;134(2):549-550</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70254" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70254</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42051154/" target="_blank" rel="noopener">PubMed 42051154</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Large Language Models on European Guidelines for Cervical Cancer: Implications of Design and Clinical Applicability</h3></div>
+      <p class="ameta" dir="ltr"><span>Mudrik Aya</span><span class="dot">·</span><span>BJOG 2027;134(2):551-552</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70299" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70299</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42381178/" target="_blank" rel="noopener">PubMed 42381178</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Correction to &#x27;The Management of Ovarian Hyperstimulation Syndrome Green-Top Guideline No. 5&#x27;</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>BJOG 2027;134(2):553</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70379" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70379</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43068692/" target="_blank" rel="noopener">PubMed 43068692</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">Diagnostic Biomarkers for Predicting Adverse Early Pregnancy Outcomes (Scientific Impact Paper No. 58, 2026 Second Edition)</h3></div>
+      <p class="ameta" dir="ltr"><span>Farren J, Jurkovic D, Memtsa M, et al.</span><span class="dot">·</span><span>BJOG 2027;134(2):e29-e36</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1111/1471-0528.70338" target="_blank" rel="noopener">DOI 10.1111/1471-0528.70338</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43068594/" target="_blank" rel="noopener">PubMed 43068594</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Complications in early pregnancy include miscarriage, ectopic pregnancy (when the pregnancy develops in the wrong place, usually in the fallopian tube) and molar pregnancy (when the pregnancy develops abnormally). If women have pain or bleeding in early pregnancy, it can be a symptom of one of these complications, so they are usually offered an ultrasound scan. If the pregnancy cannot be seen on the scan (this is known as a pregnancy of unknown location or PUL), or the pregnancy is ectopic or molar, blood tests from the pregnant woman are taken to measure substances known as biomarkers. This can give more information about the status of pregnancy, and help plan any follow-up, or decide which treatment might be best. Common biomarkers already in daily use include human chorionic gonadotrophin (hCG, the hormone tested in pregnancy tests) and progesterone. For women with PUL, measuring these hormones in blood tests can help determine whether further monitoring is needed and when it should take place.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://obgyn.onlinelibrary.wiley.com/journal/14710528" target="_blank" rel="noopener" dir="ltr">obgyn.onlinelibrary.wiley.com/journal/14710528</a></span><span class="l en">The journal's own site: <a href="https://obgyn.onlinelibrary.wiley.com/journal/14710528" target="_blank" rel="noopener" dir="ltr">obgyn.onlinelibrary.wiley.com/journal/14710528</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "BJOG" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

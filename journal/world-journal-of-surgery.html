@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>World Journal of Surgery · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">World Journal of Surgery</h2>
+      <p class="jhero-sub"><span class="l ar">الجراحة العامة · Wiley · Q1</span><span class="l en">General surgery · Wiley · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٥٠، العدد ١١</b></span><span class="l en"><b>Volume 50, Issue 11</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٩ بند في العدد، فيهم ٢٣ بـabstract</span><span class="l en">29 items in the issue, 23 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">The Evolution of Terrorism-Related Injuries in the Sahel: Perspective From Local Surgical Teams</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">The Leaky Pipe: Closing the Surgical Data-Learning Loop in Low- and Middle-Income Countries</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Ebola and Safe Surgery: Strengthening an Overlooked Dimension of Global Health Security</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Turning the World Health Organization Emergency Medical Team Experiences Into Actionable Standards as Climate …</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Direct-to-Implant Versus Two-Stage Tissue Expander/Implant Reconstruction: A Decade of Institutional Experienc…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Comparison of Patient Satisfaction Using the BREAST-Q Questionnaire in Patients Undergoing Breast-Conserving S…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Socioeconomic Vulnerability as a Predictor of Burn Severity: Development of a Multidimensional Risk Model</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Clinicopathological Features and Prognosis of Alpha-Fetoprotein-Producing Colorectal Cancer</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Development of a Predictive Model for Patient Compliance in Enhanced Recovery After Surgery (ERAS) Programs fo…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Perioperative Hospital-at-Home Program: A Scoping Review</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Short-Term Clinical Outcomes and Complication Timing in Patients With Postoperative Delirium After Major Emerg…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Outcomes of Long-Term Absorbable Mesh Use for Ventral Hernia Repair in Immunosuppressed Patients</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">The Use of Adhesion Barriers in Abdominopelvic Surgery: A Systematic Review and Meta-Analysis of Randomized Co…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Big Five Personality Traits Across the Surgical Career Spectrum: A Cross-Sectional Study of Surgically Oriente…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Predictive Factors for Malignancy of Thyroid Nodules in Children and Adolescents</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Factors Predicting the Need for Intravenous Calcium Infusion in Patients With Advanced Primary Hyperparathyroi…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">A Training-of-Trainers Approach to Scaling Surgical Antibiotic Stewardship Knowledge and Practices in Rwanda: …</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">From Effectiveness to Long-Term Impact. Sustainability of a Frugal Managed Surgical Consultation Network in Lo…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Establishing a Routine Teleconsultation Follow-Up Clinic in a Tertiary Care Hospital of a Low-Middle-Income Co…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">The Modified Frailty Index Predicts Failure-to-Rescue Mortality After Pancreatoduodenectomy: A Comparison of t…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Perioperative Outcomes of Patients With Pancreatic Neuroendocrine Neoplasms in the Context of Different Body C…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Effects of Lymphatic and Venous Invasion Status on Postoperative Prognosis and Metastasis Pattern in Patients …</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Beyond Frailty in Pancreatic Surgery: Toward a Pancreas-Specific Surgical Vulnerability Framework</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Defining the Role of Staging Laparoscopy in the Management of the Gallbladder Cancers: A Single Institution Ex…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Predictive Value of Follow-Up CT in Conservatively Managed Traumatic Brain Injury</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Bolus-Only Versus Bolus-Plus-Infusion Tranexamic Acid for Trauma: A Propensity Score-Matched Study</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Global Disparity Within the Management of Traumatic Abdominal Vascular Injuries: Analysis of a Global Dataset</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Letter to the Editor: Gastroesophageal Reflux Disease After Sleeve Gastrectomy Versus Roux-en-Y Gastric Bypass…</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Interpret With Caution the Protective Effect of Delayed Appendectomy Within 24 Hours</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">The Evolution of Terrorism-Related Injuries in the Sahel: Perspective From Local Surgical Teams</h3></div>
+      <p class="ameta" dir="ltr"><span>Sanou S Yves G, Moustapha Touré, Sanou Abdoulaye, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3157-3159</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70581" target="_blank" rel="noopener">DOI 10.1002/wjs.70581</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42788244/" target="_blank" rel="noopener">PubMed 42788244</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">The Leaky Pipe: Closing the Surgical Data-Learning Loop in Low- and Middle-Income Countries</h3></div>
+      <p class="ameta" dir="ltr"><span>Faizullabhoy Ebrahim, Bocian Thomas, Hirani Fatema, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3160-3162</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70593" target="_blank" rel="noopener">DOI 10.1002/wjs.70593</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42800020/" target="_blank" rel="noopener">PubMed 42800020</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Ebola and Safe Surgery: Strengthening an Overlooked Dimension of Global Health Security</h3></div>
+      <p class="ameta" dir="ltr"><span>Sikakulya Franck Katembo, Masumbuko Claude Kasereka</span><span class="dot">·</span><span>World J Surg 2026;50(11):3163-3164</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70592" target="_blank" rel="noopener">DOI 10.1002/wjs.70592</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42872587/" target="_blank" rel="noopener">PubMed 42872587</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Turning the World Health Organization Emergency Medical Team Experiences Into Actionable Standards as Climate Disasters, Mass Casualty Incidents and Conflict Outpace Our Systems of Response</h3></div>
+      <p class="ameta" dir="ltr"><span>Stewart Barclay T</span><span class="dot">·</span><span>World J Surg 2026;50(11):3165-3167</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70594" target="_blank" rel="noopener">DOI 10.1002/wjs.70594</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42802531/" target="_blank" rel="noopener">PubMed 42802531</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Direct-to-Implant Versus Two-Stage Tissue Expander/Implant Reconstruction: A Decade of Institutional Experience From China</h3></div>
+      <p class="ameta" dir="ltr"><span>Su Cong, Wang Shu, He Shanshan, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3168-3177</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70598" target="_blank" rel="noopener">DOI 10.1002/wjs.70598</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42828428/" target="_blank" rel="noopener">PubMed 42828428</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">TE group had higher complication rates than DTI group, but postoperative radiotherapy significantly modifies the risk profile. In irradiated patients, TE may offer a protective effect against flap necrosis. These findings provide evidence-based guidance for individualized surgical decision-making in Asian populations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Comparison of Patient Satisfaction Using the BREAST-Q Questionnaire in Patients Undergoing Breast-Conserving Surgery and Implant-Based Breast Reconstruction</h3></div>
+      <p class="ameta" dir="ltr"><span>Alibalayev Gudrat, Mollavelioglu Baran, Müslümanoglu Mahmut, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3178-3186</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70538" target="_blank" rel="noopener">DOI 10.1002/wjs.70538</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42847990/" target="_blank" rel="noopener">PubMed 42847990</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Breast satisfaction subscale scores on the BREAST-Q were significantly higher in patients undergoing breast-conserving surgery compared with those undergoing subcutaneous mastectomy with implant reconstruction. Radiotherapy, smoking, and chronic disease history were associated with reduced satisfaction with breast appearance in the mastectomy and implant groups, whereas satisfaction levels in the breast-conserving surgery group were not influenced by any clinical or demographic factors.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Socioeconomic Vulnerability as a Predictor of Burn Severity: Development of a Multidimensional Risk Model</h3></div>
+      <p class="ameta" dir="ltr"><span>Ordoñez-Arenas Laura, Alzate-Ricaurte Sergio, Tobon Valeria, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3187-3193</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70599" target="_blank" rel="noopener">DOI 10.1002/wjs.70599</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42817869/" target="_blank" rel="noopener">PubMed 42817869</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">ICU admission following burn injury is influenced by a combination of injury severity, physiological response, and social vulnerability. Incorporating social determinants of health into burn severity assessment may improve early risk stratification and provide a more comprehensive framework for predicting critical care needs, particularly in resource-limited settings.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Clinicopathological Features and Prognosis of Alpha-Fetoprotein-Producing Colorectal Cancer</h3></div>
+      <p class="ameta" dir="ltr"><span>Wang Maoshan, Bi Sheng, Wang Feipeng, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3194-3202</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70555" target="_blank" rel="noopener">DOI 10.1002/wjs.70555</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42711851/" target="_blank" rel="noopener">PubMed 42711851</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">AFPCRC represents a rare but aggressive subtype of colorectal cancer, characterized by adverse clinicopathological features and a poor prognosis. Preoperative serum AFP level may serve as a useful prognostic biomarker in this patient population.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Development of a Predictive Model for Patient Compliance in Enhanced Recovery After Surgery (ERAS) Programs for Colorectal Surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Taha Anas, Mohandes Bushra, Honaker Michael Drew, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3203-3209</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70580" target="_blank" rel="noopener">DOI 10.1002/wjs.70580</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42817924/" target="_blank" rel="noopener">PubMed 42817924</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The newly developed compliance model will enable early identification of patients at risk of low adherence, thus supporting personalized perioperative management and improved recovery outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Perioperative Hospital-at-Home Program: A Scoping Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Chua Chun En, Low Shi Yun, Peh Adena L, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3210-3224</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70589" target="_blank" rel="noopener">DOI 10.1002/wjs.70589</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42856052/" target="_blank" rel="noopener">PubMed 42856052</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Perioperative HaH shows promise as a rapidly evolving model of perioperative care, but the current evidence base is limited by small, largely noncomparative studies and a lack of standardized outcome measures. This is the first scoping review to systematically map perioperative-specific HaH models across pre- and postoperative phases and surgical specialties. Strengthening the quality of evidence is essential to inform policy, guide best practices, and support the safe and scalable adoption of perioperative HaH programs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Short-Term Clinical Outcomes and Complication Timing in Patients With Postoperative Delirium After Major Emergency Abdominal Surgery: A Prospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Jensen Astrid Warmbier, Jensen Julie, Jensen Lasse Rehné, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3225-3234</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70585" target="_blank" rel="noopener">DOI 10.1002/wjs.70585</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42800036/" target="_blank" rel="noopener">PubMed 42800036</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Delirium was strongly associated with worse short-term outcomes after emergency abdominal surgery. Delirium onset coincided with the highest complication rate, underscoring the systemic physiological stress associated with delirium. These findings support the importance of early detection of delirium and possible prevention strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Outcomes of Long-Term Absorbable Mesh Use for Ventral Hernia Repair in Immunosuppressed Patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Joliat Gaëtan-Romain, Romain Benoit, Passot Guillaume</span><span class="dot">·</span><span>World J Surg 2026;50(11):3235-3241</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70609" target="_blank" rel="noopener">DOI 10.1002/wjs.70609</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42829876/" target="_blank" rel="noopener">PubMed 42829876</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Immunosuppressed patients with P4HB mesh had similar short- and mid-term infectious complications to non-immunosuppressed patients. Long-term recurrence rates remain to be evaluated.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">The Use of Adhesion Barriers in Abdominopelvic Surgery: A Systematic Review and Meta-Analysis of Randomized Controlled Trials</h3></div>
+      <p class="ameta" dir="ltr"><span>Mang Paul Van Siang Lian, Chuen Hui Jun, Ng Ka Ting</span><span class="dot">·</span><span>World J Surg 2026;50(11):3242-3259</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70606" target="_blank" rel="noopener">DOI 10.1002/wjs.70606</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42867027/" target="_blank" rel="noopener">PubMed 42867027</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Adhesion barriers reduced adhesions at second-look assessment in a meta-analysis of pooling eight heterogeneous agent classes and procedures against an inconsistently scored surrogate outcome. Thus, evidence remains insufficient to recommend routine use or to define which patients, procedures, or risk levels warrant its use. Until adequately powered, agent-specific trials with standardized scoring and patient-centered endpoints exist, adhesion-barrier use should remain an individual clinical decision, not standard care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Big Five Personality Traits Across the Surgical Career Spectrum: A Cross-Sectional Study of Surgically Oriented Individuals in Malaysia</h3></div>
+      <p class="ameta" dir="ltr"><span>Lai Wick Champ, Rajandram Retnagowri, Rampal Sanjay Rampal Lekhraj, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3260-3271</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70607" target="_blank" rel="noopener">DOI 10.1002/wjs.70607</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42876157/" target="_blank" rel="noopener">PubMed 42876157</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Surgically oriented individuals in Malaysia share broadly similar personality profiles across career stages, suggesting an underlying predisposition. However, increasing conscientiousness with seniority may reflect training effects. Personality assessment may inform surgical selection, training strategies, and burnout prevention initiatives.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Predictive Factors for Malignancy of Thyroid Nodules in Children and Adolescents</h3></div>
+      <p class="ameta" dir="ltr"><span>Tbini Makram, Kamel Houssem Eddine, Idriss Sarra, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3272-3274</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70584" target="_blank" rel="noopener">DOI 10.1002/wjs.70584</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42773745/" target="_blank" rel="noopener">PubMed 42773745</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Nodular thyroid disease is a common condition. However, thyroid nodules are rare in children and adolescents compared with the adult population. Moreover, the risk of thyroid cancer associated with these nodules is significantly higher in pediatric population than in adults (20% vs. 5%), thus underlining the crucial importance of early diagnosis and prompt, appropriate management. Several risk factors have been studied and described, particularly in adults. The aim of our work was to identify factors predictive of malignancy of thyroid nodules in children and adolescents.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Factors Predicting the Need for Intravenous Calcium Infusion in Patients With Advanced Primary Hyperparathyroidism Undergoing Parathyroidectomy</h3></div>
+      <p class="ameta" dir="ltr"><span>Krishnatrey Prachi, Mishra Anjali, Mehrotra Prateek Kumar, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3275-3284</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70586" target="_blank" rel="noopener">DOI 10.1002/wjs.70586</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42798192/" target="_blank" rel="noopener">PubMed 42798192</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Young age, bony symptoms, BNE, and higher PTH levels and gland weight are significant predictors of the need for IV Ca after PTx in advanced PHPT. However, most patients can be effectively managed with oral Ca and vitamin D supplementation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">A Training-of-Trainers Approach to Scaling Surgical Antibiotic Stewardship Knowledge and Practices in Rwanda: A Quality Improvement Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Nofal Maia R, Rwamatwara Alype, Uwayesu Roda, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3285-3287</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70605" target="_blank" rel="noopener">DOI 10.1002/wjs.70605</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42834765/" target="_blank" rel="noopener">PubMed 42834765</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Changes in prolonged postoperative antibiotic prescribing practices (&gt; 24 hours of antibiotics for prophylaxis) in relation to initial workshop and TOT-led training cascade. Proportion of patients receiving prolonged postoperative antibiotic prophylaxis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">From Effectiveness to Long-Term Impact. Sustainability of a Frugal Managed Surgical Consultation Network in Low-Income Settings: Evidence From Malawi</h3></div>
+      <p class="ameta" dir="ltr"><span>Gajewski Jakub, Czwojda Kaja, Pittalis Chiara, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3288-3295</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70602" target="_blank" rel="noopener">DOI 10.1002/wjs.70602</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42829841/" target="_blank" rel="noopener">PubMed 42829841</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The Malawi Surgical MCN has evolved into a sustainable, locally owned platform supporting real-time decision-making, capacity building, and coordination of surgical care across district and central hospitals. Its continuation, after donor funding ended, demonstrates the feasibility of affordable, digitally enabled clinical networks in resource-constrained environments. The MCN is a potentially scalable model that could be used to strengthen surgical systems and reduce inequities in access to specialist care across sub-Saharan Africa and other similar contexts.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Establishing a Routine Teleconsultation Follow-Up Clinic in a Tertiary Care Hospital of a Low-Middle-Income Country: An Operational Blueprint and Implementation Experience</h3></div>
+      <p class="ameta" dir="ltr"><span>Idrees Sarrah, Ahmed Firoz, Mishra S K</span><span class="dot">·</span><span>World J Surg 2026;50(11):3296-3302</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70601" target="_blank" rel="noopener">DOI 10.1002/wjs.70601</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42839805/" target="_blank" rel="noopener">PubMed 42839805</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Literature on teleconsultation is rich in outcome data, and only a smaller body of work has described the operational setup of specific teleconsultation services, mainly from the COVID-era. However, publications on a routine, non-pandemic, low-cost, and asynchronous departmental teleconsultation model built on a widely available messaging application remain scarce. No structured replicable blueprint exists for establishing such a model for follow-up clinics at the departmental level in a government tertiary care hospital. We describe a step-by-step operational framework implemented in the Department of Endocrine and Breast Surgery since May 2025, which has now served 587 teleconsultations (post-thyroidectomy, post-parathyroidectomy, breast carcinoma, and pheochromocytoma) over 13 months. The model requires no dedicated funding, no institutional IT infrastructure, and no proprietary telemedicine platform.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">The Modified Frailty Index Predicts Failure-to-Rescue Mortality After Pancreatoduodenectomy: A Comparison of the 11-Item and 5-Item Versions</h3></div>
+      <p class="ameta" dir="ltr"><span>De Pastena Matteo, Paiella Salvatore, Veneroni Simone, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3303-3313</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70542" target="_blank" rel="noopener">DOI 10.1002/wjs.70542</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42779191/" target="_blank" rel="noopener">PubMed 42779191</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The mFI-5 performs similarly to the mFI-11 after PD and is preferable for routine use due to its simplicity. Frailty is more strongly linked to mortality, especially pancreas-specific failure-to-rescue trajectories, than to major morbidity alone.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Perioperative Outcomes of Patients With Pancreatic Neuroendocrine Neoplasms in the Context of Different Body Composition Phenotypes</h3></div>
+      <p class="ameta" dir="ltr"><span>Bechtiger Fabiola A, Herbrich Mariah, Hassan Hazem K A A, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3314-3324</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70537" target="_blank" rel="noopener">DOI 10.1002/wjs.70537</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42788261/" target="_blank" rel="noopener">PubMed 42788261</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study describes the role of BC in patients undergoing surgery for pNEN showing that impaired BC is highly prevalent in pNEN patients. Obesity-related phenotypes and myosteatosis show a potentially negative impact on perioperative outcomes, underscoring the relevance of BC assessment in preoperative risk stratification and surgical decision-making.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Effects of Lymphatic and Venous Invasion Status on Postoperative Prognosis and Metastasis Pattern in Patients With Esophageal Squamous Cell Carcinoma: A Retrospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Kitasaki Nao, Hamai Yoichi, Ibuki Yuta, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3325-3338</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70590" target="_blank" rel="noopener">DOI 10.1002/wjs.70590</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42820346/" target="_blank" rel="noopener">PubMed 42820346</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">LI and VI provide distinct and complementary prognostic information for patients with ESCC. VI positivity, especially when it coexists with LI, is associated with worse postoperative survival and a higher risk of distant metastasis. These findings support the use of risk-adapted postoperative strategies for improved clinical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Beyond Frailty in Pancreatic Surgery: Toward a Pancreas-Specific Surgical Vulnerability Framework</h3></div>
+      <p class="ameta" dir="ltr"><span>Marchese Tiziana, Valle Valentina, Comandatore Annalisa, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3339-3357</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70595" target="_blank" rel="noopener">DOI 10.1002/wjs.70595</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42844912/" target="_blank" rel="noopener">PubMed 42844912</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Frailty is clinically relevant to postoperative risk assessment in pancreatic surgery and should be incorporated into preoperative evaluation. Existing tools, however, inadequately capture the multidimensional nature of surgical vulnerability. We therefore propose the PANFRAIL framework, a conceptual, hypothesis-generating model integrating frailty, nutritional status, body composition, procedure-related complexity, and pancreas-specific risk to guide future development of pancreatic surgery-specific risk assessment strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Defining the Role of Staging Laparoscopy in the Management of the Gallbladder Cancers: A Single Institution Experience</h3></div>
+      <p class="ameta" dir="ltr"><span>Shah Niket, Patkar Shraddha, Varty Gurudutt P, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3358-3366</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70608" target="_blank" rel="noopener">DOI 10.1002/wjs.70608</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42851212/" target="_blank" rel="noopener">PubMed 42851212</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">SL provides an incremental detection of radiologically occult metastasis in up to 11.5% patients. The study underscores the benefit of SL and suggests that it should be incorporated in the management of all GBC patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Predictive Value of Follow-Up CT in Conservatively Managed Traumatic Brain Injury</h3></div>
+      <p class="ameta" dir="ltr"><span>Marie Hatem, Alkandari Dana Abdullatif, Forssten Maximilian Peter, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3367-3370</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70588" target="_blank" rel="noopener">DOI 10.1002/wjs.70588</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42827387/" target="_blank" rel="noopener">PubMed 42827387</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Progression of intracranial hematoma on routine follow-up CT in conservative managed traumatic brain injury patients rarely leads to operative intervention. Initial Marshall score is. more predictive than progression of intracranial hematoma on routine follow-up CT for the need of surgical intervention (AUC 0.88 vs. 057, p=0.016).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Bolus-Only Versus Bolus-Plus-Infusion Tranexamic Acid for Trauma: A Propensity Score-Matched Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Min Soon Ki, Choi Kang Kook, Yu Byungchul, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3371-3379</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70587" target="_blank" rel="noopener">DOI 10.1002/wjs.70587</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42829856/" target="_blank" rel="noopener">PubMed 42829856</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this single-center retrospective cohort study, a 1-g TXA bolus alone was associated with mortality outcomes comparable to those of the conventional bolus-plus-infusion regimen among patients treated within 3 hours of injury. Prospective studies are warranted to validate these findings.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Global Disparity Within the Management of Traumatic Abdominal Vascular Injuries: Analysis of a Global Dataset</h3></div>
+      <p class="ameta" dir="ltr"><span>Amoako J, Bath M F, Kohler K, et al.</span><span class="dot">·</span><span>World J Surg 2026;50(11):3380-3387</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70596" target="_blank" rel="noopener">DOI 10.1002/wjs.70596</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42852464/" target="_blank" rel="noopener">PubMed 42852464</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">As trauma systems become integrated into national healthcare services, prioritizing vascular care is crucial. There remains considerable variation in the provision of vascular services in trauma globally, yet given the time-critical nature of vascular injuries, it is essential to ensure effective, integrated care pathways.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Letter to the Editor: Gastroesophageal Reflux Disease After Sleeve Gastrectomy Versus Roux-en-Y Gastric Bypass: An 8-Year Prospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Xin Yunyi, Shi Xiaojia</span><span class="dot">·</span><span>World J Surg 2026;50(11):3388-3389</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70583" target="_blank" rel="noopener">DOI 10.1002/wjs.70583</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42773870/" target="_blank" rel="noopener">PubMed 42773870</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Interpret With Caution the Protective Effect of Delayed Appendectomy Within 24 Hours</h3></div>
+      <p class="ameta" dir="ltr"><span>Wu Yuze, Qiu Chengzhi</span><span class="dot">·</span><span>World J Surg 2026;50(11):3390-3391</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/wjs.70582" target="_blank" rel="noopener">DOI 10.1002/wjs.70582</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42802547/" target="_blank" rel="noopener">PubMed 42802547</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://link.springer.com/journal/268" target="_blank" rel="noopener" dir="ltr">link.springer.com/journal/268</a></span><span class="l en">The journal's own site: <a href="https://link.springer.com/journal/268" target="_blank" rel="noopener" dir="ltr">link.springer.com/journal/268</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "World Journal of Surgery" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Journal of Neurosurgery · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Journal of Neurosurgery</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة المخ والأعصاب · AANS · Q1</span><span class="l en">Neurosurgery · AANS · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٤٥، العدد ٦</b></span><span class="l en"><b>Volume 145, Issue 6</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٨ بند في العدد، فيهم ٢٥ بـabstract</span><span class="l en">28 items in the issue, 25 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Publisher&#x27;s Note. Partnering with Oxford University Press: a new chapter for JNSPG</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Combining responsive neurostimulation with resection or ablation for treatment of epilepsy: a multicenter expe…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Re-evaluating sources of electrode deviation in deep brain stimulation: surgical technique versus patient-spec…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Association between choroid plexus susceptibility features and motor outcomes following deep brain stimulation…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Cryoprobe to current practice: neurosurgical legacies of Dr. Irving S. Cooper in movement disorders</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Brain network changes in patients with glioma-related epilepsy after frontal resection</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Use of structure-function coupling to assess compensatory motor cortex flexibility and predict postoperative m…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Brain tumor surgery outcomes in rural America: a cross-sectional statewide study</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Increased risk of early recurrence after gross-total resection in males with a WHO grade II meningioma: the im…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Tailored endoscopic endonasal transoculomotor triangle approach for pituitary neuroendocrine tumors invading t…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Spatial localization patterns in MRI-negative Cushing disease: a comparative pituitary heat map analysis</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Social determinants of health and increased length of stay following endoscopic endonasal pituitary surgery</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Douglas W. C. Northfield (1902-1976): his crucial contribution to safer craniopharyngioma surgery</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Angiographic classification of nonacute carotid artery occlusion to predict the feasibility and clinical outco…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Carotid atherosclerotic disease in aneurysmal subarachnoid hemorrhage: an underrated risk for cerebral infarct…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Development of a prediction model for aneurysmal events to guide imaging surveillance in autosomal dominant po…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Comparative performance of 4 image scoring systems for vasospasm prediction after aneurysmal subarachnoid hemo…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Development and validation of a prediction model for neurological outcomes of brain arteriovenous malformation…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Diagnostic performance of bedside transcranial ultrasound after decompressive craniectomy: a comparative study…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Impact of the absence of a designated healthcare proxy preadmission in adults 65 years or older with operative…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Morphological subtypes of Chiari malformation type I and clinical outcomes after posterior fossa decompression</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Effectiveness of endoscopic third ventriculostomy in improving cognition and gait in adults with chronic obstr…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Quantitative MRI to assess baseline shunt flow in patients with hydrocephalus: a noninvasive tool to aid clini…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Magnetically guided microrobot via minimally invasive percutaneous cisternal access: a first preclinical evalu…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">A network analysis of faculty training and hiring in US academic neurosurgery departments</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">The new era of neurosurgery department chairs in the United States: a national analysis of leadership trends</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">The balancing act: ethical challenges in vestibular schwannomas</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Letter to the Editor. Toward risk-stratified decision-making in cranioplasty after decompressive craniectomy</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Publisher&#x27;s Note. Partnering with Oxford University Press: a new chapter for JNSPG</h3></div>
+      <p class="ameta" dir="ltr"><span>Shasby Gillian, Barker Fred G</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1567-1568</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.9.JNS268000" target="_blank" rel="noopener">DOI 10.3171/2026.9.JNS268000</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826406/" target="_blank" rel="noopener">PubMed 42826406</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Combining responsive neurostimulation with resection or ablation for treatment of epilepsy: a multicenter experience</h3></div>
+      <p class="ameta" dir="ltr"><span>Lopez Ramos Christian G, Raslan Ahmed M, Rao Vikram R, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1569-1577</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.5.JNS252911" target="_blank" rel="noopener">DOI 10.3171/2026.5.JNS252911</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42887034/" target="_blank" rel="noopener">PubMed 42887034</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Combined RNS with resection or ablation might provide meaningful seizure control in complex drug-resistant epilepsy with acceptable safety profiles. These findings describe current practice and support further investigation of hybrid surgical strategies in patients with challenging seizure networks as a potential treatment strategy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Re-evaluating sources of electrode deviation in deep brain stimulation: surgical technique versus patient-specific brain mechanics</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhou Bingjie, Ziechmann Robert, Chen Siyu, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1578-1586</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.3.JNS252633" target="_blank" rel="noopener">DOI 10.3171/2026.3.JNS252633</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42759066/" target="_blank" rel="noopener">PubMed 42759066</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study demonstrated that brain biomechanical properties as measured via MRE are dominant predictors of persistent electrode deviation in DBS surgery. The findings suggest the need for a personalized patient-specific biomechanics-informed approach to improve targeting precision and surgical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Association between choroid plexus susceptibility features and motor outcomes following deep brain stimulation in Parkinson&#x27;s disease</h3></div>
+      <p class="ameta" dir="ltr"><span>Fang Siyuan, Yang Chunhui, Tang Ying, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1587-1596</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252510" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252510</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42759058/" target="_blank" rel="noopener">PubMed 42759058</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This exploratory study suggests that ChP microvascular damage and iron dysregulation are linked to preoperative motor severity in PD, while ChP calcification is significantly associated with motor responsiveness to STN-DBS. Combining the susceptibility histogram features of ChP calcification with clinical characteristics may offer additional value for improving patient-specific prognostication.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Cryoprobe to current practice: neurosurgical legacies of Dr. Irving S. Cooper in movement disorders</h3></div>
+      <p class="ameta" dir="ltr"><span>Fisher Kelly, Tsirelman Kate, Baweja Sahdev Singh, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1597-1603</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS26203" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS26203</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826401/" target="_blank" rel="noopener">PubMed 42826401</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Before the advent of levodopa therapy for Parkinson&#x27;s disease, surgical lesioning of the motor thalamus or globus pallidus represented the primary therapeutic intervention for Parkinson&#x27;s disease and essential tremor at a time when effective medical alternatives were severely limited. In this context, Irving S. Cooper directed one of the most prolific and controversial lesioning practices of the mid-20th century, performing thousands of procedures and documenting outcomes. Through chemopallidectomy, chemothalamectomy, and later cryosurgical techniques, Cooper investigated the relationship between basal ganglia targets and motor symptoms, establishing reproducible symptom-anatomy associations for tremor and rigidity. Cooper&#x27;s work introduced a systematic approach to target selection that contrasted with earlier lesioning methods. His outcomes demonstrated alleviation of tremor and rigidity when lesions were accurately placed, while highlighting risks of bilateral procedures.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Brain network changes in patients with glioma-related epilepsy after frontal resection</h3></div>
+      <p class="ameta" dir="ltr"><span>Fang Shengyu, Wang Jiangwei, Zhang Zhiyin, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1604-1615</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS26314" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS26314</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42854240/" target="_blank" rel="noopener">PubMed 42854240</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Altered structural-functional coupling and FC between attention-related networks are associated with postoperative GRE in frontal glioma. Enhanced DAN-FPN coupling and thalamocortical connectivity may serve as protective network markers.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Use of structure-function coupling to assess compensatory motor cortex flexibility and predict postoperative motor outcomes in patients with motor area gliomas</h3></div>
+      <p class="ameta" dir="ltr"><span>Wang Xijie, Yu Tao, Zhang Xiaokang, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1616-1627</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS26181" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS26181</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826412/" target="_blank" rel="noopener">PubMed 42826412</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The SDI captures adaptive functional decoupling in the contralateral motor cortex, which may be associated with compensatory mechanisms in glioma patients. Combined with callosal integrity, the SDI enhances the prediction of postoperative motor outcomes, offering a novel biomarker for preoperative risk stratification and personalized rehabilitation planning.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Brain tumor surgery outcomes in rural America: a cross-sectional statewide study</h3></div>
+      <p class="ameta" dir="ltr"><span>Epstein Sophie, Asfaw Zerubabbel K, Young Tirone, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1628-1635</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252166" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252166</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826404/" target="_blank" rel="noopener">PubMed 42826404</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Rural NYS residents undergoing neurosurgical treatment for BT face increasing procedural demand despite a shrinking rural population. Targeted care coordination, improved access pathways, and telemedicine/artificial intelligence-supported interventions may reduce disparities, costs, and adverse outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Increased risk of early recurrence after gross-total resection in males with a WHO grade II meningioma: the impact of sex on recurrence and death in 5441 meningioma patients</h3></div>
+      <p class="ameta" dir="ltr"><span>Broechner Anders, Rehné Jensen Lasse, Juratli Tareq A, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1636-1649</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.3.JNS252398" target="_blank" rel="noopener">DOI 10.3171/2026.3.JNS252398</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42727103/" target="_blank" rel="noopener">PubMed 42727103</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this observational cohort, males with WHO grade II meningiomas who received GTR had a higher risk of early recurrence than females, an effect that appeared to be age dependent. These results do not exclude the possibility of sex-related risk differences in more slowly growing WHO grade I meningiomas with follow-up beyond 10 years. The findings raise the possibility of biological contributions linked to sex hormones, and the impact of sex on these survival outcomes should be validated in molecularly annotated cohorts.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Tailored endoscopic endonasal transoculomotor triangle approach for pituitary neuroendocrine tumors invading the parapeduncular space through the oculomotor triangle</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhu Haibo, Xiao Zehao, Yang Jianing, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1650-1660</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252128" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252128</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42759065/" target="_blank" rel="noopener">PubMed 42759065</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">An extended EEA can effectively resect PitNETs invading into PPS through the oculomotor triangle. For tumors with a narrower tumor neck and larger MM ratio, the parapeduncular tumor component usually cannot descend into the cavernous sinus through the oculomotor triangle after removal of the cavernous sinus tumor component. Therefore, a TSICL approach can achieve higher GTR rates despite temporarily increased oculomotor nerve dysfunction.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Spatial localization patterns in MRI-negative Cushing disease: a comparative pituitary heat map analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Chung Richard J, Mbacke Oumou Kalsoum, Feng Xue, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1661-1670</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.5.JNS252620" target="_blank" rel="noopener">DOI 10.3171/2026.5.JNS252620</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42887023/" target="_blank" rel="noopener">PubMed 42887023</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">MRI-negative corticotroph adenomas were less frequently localized in the lateral and dorsal aspects of the anterior pituitary compared to MRI-positive tumors, with no distinct region of increased prevalence. These findings support a unique surgical strategy that leverages the anatomical distribution of histologically confirmed adenomas to guide gland exploration and resection of hidden tumors. While these observations may provide anatomical context for surgical exploration in radiographically occult disease, operative decision-making should remain guided by intraoperative findings and individual patient anatomy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Social determinants of health and increased length of stay following endoscopic endonasal pituitary surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Chinthala Anoop S, Purcell Chad A, Woodburn Bobby T, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1671-1680</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252634" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252634</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42854250/" target="_blank" rel="noopener">PubMed 42854250</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Social determinants of health, particularly a higher ADI percentile and unemployment, were associated with prolonged hospitalization following endoscopic pituitary surgery. These findings highlight the impact of social determinants on the postoperative course and surgical recovery. Increased understanding of these associations might enable interventions to reduce LOS and related healthcare costs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Douglas W. C. Northfield (1902-1976): his crucial contribution to safer craniopharyngioma surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Prieto Ruth, Barrios Laura, Pascual José María</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1681-1694</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.5.JNS26584" target="_blank" rel="noopener">DOI 10.3171/2026.5.JNS26584</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42854243/" target="_blank" rel="noopener">PubMed 42854243</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Douglas W. C. Northfield (1902-1976) was one of the pioneers of modern British neurosurgery. He trained under Sir Hugh Cairns (1896-1952) at The London Hospital, replacing him as director of the neurosurgical unit. Cairns was instrumental in transmitting Cushing&#x27;s work methodology, including the painstaking upkeep of detailed clinical records with insightful reflections. Northfield&#x27;s dismal surgical outcome record with craniopharyngiomas (CPs) tormented him. An examination of his records held by the Barts Health NHS Trust Archives allowed the authors to identify 52 CP patients, 38 of whom underwent surgery with a mortality rate as high as 26.3%. Like Cushing, Northfield gained insight through the CP brain specimens of his patients who had died. This served to illuminate the definitive correlation between poor surgical outcome and anatomical involvement of the tuber cinereum by the tumor. Northfield proposed a novel CP topographical classification based on the type of tumor relationship with the basal hypothalamus. Despite this scheme allowing for both predicting patient outcome and tailoring surgical strategy, it fell into oblivion.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Angiographic classification of nonacute carotid artery occlusion to predict the feasibility and clinical outcomes of endovascular recanalization</h3></div>
+      <p class="ameta" dir="ltr"><span>Hou Chao, Hou Huajuan, Shi Xuan, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1695-1702</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS251437" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS251437</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826402/" target="_blank" rel="noopener">PubMed 42826402</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In NASCAO patients with recanalization attempts, type A/B occlusion was associated with a higher success rate and a lower long-term risk of ischemic cerebrovascular event. The NASCAO classification may assist in the selection of appropriate patients for endovascular treatment.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Carotid atherosclerotic disease in aneurysmal subarachnoid hemorrhage: an underrated risk for cerebral infarction</h3></div>
+      <p class="ameta" dir="ltr"><span>Engel Adrian, Rauschenbach Laurèl, Rodemerk Jan, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1703-1711</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.3.JNS252031" target="_blank" rel="noopener">DOI 10.3171/2026.3.JNS252031</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42759055/" target="_blank" rel="noopener">PubMed 42759055</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These findings highlight the negative impact of CAD on the risk of cerebral ischemia and a poor outcome after aSAH. Further studies are needed to confirm the relevance of CAD during the clinical course of aSAH and to identify potential treatment strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Development of a prediction model for aneurysmal events to guide imaging surveillance in autosomal dominant polycystic kidney disease</h3></div>
+      <p class="ameta" dir="ltr"><span>Miyamoto Satoshi, Egashira Shuhei, Otomo Yuta, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1712-1718</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252347" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252347</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826403/" target="_blank" rel="noopener">PubMed 42826403</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The authors developed an internally validated, easily applicable risk score for predicting aneurysm-related events in ADPKD patients. Generalization requires caution because of potential selection bias, and external validation is warranted.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Comparative performance of 4 image scoring systems for vasospasm prediction after aneurysmal subarachnoid hemorrhage: superiority of the modified Hijdra total score</h3></div>
+      <p class="ameta" dir="ltr"><span>Sarkis Hraq, Kerhani Abed Alrazzak, Albrecht Carolin, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1719-1728</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.3.JNS26201" target="_blank" rel="noopener">DOI 10.3171/2026.3.JNS26201</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42759064/" target="_blank" rel="noopener">PubMed 42759064</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The modified Hijdra total score outperformed Fisher-based categorical scales in vasospasm prediction in this cohort. Quantitative cisternal blood assessment provided superior discrimination compared to categorical grading, with an optimal threshold of ≥ 28 points. The superior performance of the modified Hijdra total score, which excludes ventricular blood, suggests that cisternal blood burden is the primary driver of vasospasm risk. Prospective validation in independent cohorts is needed.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Development and validation of a prediction model for neurological outcomes of brain arteriovenous malformations undergoing microsurgical resection: a nationwide retrospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Yukun, Li Zhipeng, Chen Yu, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1729-1740</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252453" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252453</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42790000/" target="_blank" rel="noopener">PubMed 42790000</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">By integrating a refined eloquence classification, quantitative lesion volume, and key vascular features, the AVM-NOS surpasses existing models in predicting postoperative neurological outcome.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Diagnostic performance of bedside transcranial ultrasound after decompressive craniectomy: a comparative study with cranial computed tomography</h3></div>
+      <p class="ameta" dir="ltr"><span>Kwiatkowski Artur, Sbriglio Claudia, Druszcz Adam, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1741-1749</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS26111" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS26111</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42826408/" target="_blank" rel="noopener">PubMed 42826408</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">BTUS provides a rapid, noninvasive, and readily available tool for the initial detection and monitoring of postcraniectomy complications. While it does not entirely replace CT in complex cases, it holds significant potential as a first-line screening and monitoring modality in neurosurgical intensive care settings. Bedside ultrasonography can significantly reduce reliance on CT scans, particularly in unstable or radiation-sensitive patients. Incorporating routine BTUS into post-DC monitoring protocols could enhance patient safety, expedite diagnosis, and optimize resource utlization in neurocritical care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Impact of the absence of a designated healthcare proxy preadmission in adults 65 years or older with operative traumatic brain injury</h3></div>
+      <p class="ameta" dir="ltr"><span>Sconzo Daniel, Arunachalam Sakthiyendran Naveen, Wadhwa Aryan, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1750-1757</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS253016" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS253016</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42759057/" target="_blank" rel="noopener">PubMed 42759057</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The absence of a designated HCP in older adults with operative TBI is associated with significantly higher mortality, worse functional outcomes, and longer hospitalizations. These findings highlight the need for proactive advance care planning and routine HCP designation discussions for older adults. Routine HCP designation could reduce unnecessary invasive care, improve patient-centered outcomes, and lower healthcare expenditures in this vulnerable population.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Morphological subtypes of Chiari malformation type I and clinical outcomes after posterior fossa decompression</h3></div>
+      <p class="ameta" dir="ltr"><span>Nanda Pranav, Kons Zachary A, Muñoz William J, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1758-1768</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.3.JNS241132" target="_blank" rel="noopener">DOI 10.3171/2026.3.JNS241132</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42854237/" target="_blank" rel="noopener">PubMed 42854237</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These analyses suggest that there are different subtypes of CM-I in patients, with distinct cerebellar shapes that respond differently to PFD, indicating that global cerebellar morphology may inform more personalized evaluation and treatment of CM-I. Future research should involve independent validation of this cluster scheme, identification of genetic and other etiological factors responsible for phenotypic heterogeneity, and optimization of treatment for patients with cluster B morphology, which was observed here to be associated with less effective surgical outcomes. Broadly, implementation of automated statistical shape analysis may represent an effective method to identify clinically meaningful subgroups of diseases characterized by structural deformations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Effectiveness of endoscopic third ventriculostomy in improving cognition and gait in adults with chronic obstructive hydrocephalus: a cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Veilleux Catherine, Larkin Gregory, Karmur Brij S, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1769-1779</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252871" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252871</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42789998/" target="_blank" rel="noopener">PubMed 42789998</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Cognition and gait improved at 3 months and were sustained 12 months after ETV in adult patients with COH. These findings provide additional evidence that ETV is an effective surgical choice for this patient group. The authors recommend using standardized, objective methods to evaluate etiology-specific ETV outcomes in adults.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Quantitative MRI to assess baseline shunt flow in patients with hydrocephalus: a noninvasive tool to aid clinical decision-making</h3></div>
+      <p class="ameta" dir="ltr"><span>Ha Joseph H, Gutierrez Madison E, Toliao Jason M, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1780-1787</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.5.JNS253071" target="_blank" rel="noopener">DOI 10.3171/2026.5.JNS253071</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42887022/" target="_blank" rel="noopener">PubMed 42887022</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Addition of PC-MRI to routine imaging examinations in patients with ventricular shunts accurately and noninvasively measured CSF shunt flow. Flow rate data can provide supplementary information regarding shunt function and serve as a baseline for future comparison assessments. These findings suggest a role for routine acquisition of patient-specific baseline shunt flow measurement in shunted pediatric patients with hydrocephalus.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Magnetically guided microrobot via minimally invasive percutaneous cisternal access: a first preclinical evaluation</h3></div>
+      <p class="ameta" dir="ltr"><span>Mereuta Oana M, Ognard Julien, Loudon William G, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1788-1798</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS252541" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS252541</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42854255/" target="_blank" rel="noopener">PubMed 42854255</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Percutaneous cisternal delivery and retrieval of an untethered microrobot were feasible and tolerated in sheep, with localized tissue responses at 28 days. These findings support further studies focused on longer follow-up, workflow optimization, and disease-specific efficacy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">A network analysis of faculty training and hiring in US academic neurosurgery departments</h3></div>
+      <p class="ameta" dir="ltr"><span>Qureshi Kashif, Klug Trevan, Sun George, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1799-1809</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.3.JNS252473" target="_blank" rel="noopener">DOI 10.3171/2026.3.JNS252473</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42727111/" target="_blank" rel="noopener">PubMed 42727111</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The network of academic neurosurgery programs is nonrandom and highly structured. Connectivity, institutional cross-pollination, and alumni mobility are limited and unevenly distributed. Characterizing academic programs using graph theoretical approaches has the potential to advance clinical practice, trainee education, transparency, and equity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">The new era of neurosurgery department chairs in the United States: a national analysis of leadership trends</h3></div>
+      <p class="ameta" dir="ltr"><span>Khalafallah Adham M, Shah Khushi H, Tierney Lauren K, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1810-1822</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.5.JNS26254" target="_blank" rel="noopener">DOI 10.3171/2026.5.JNS26254</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42887033/" target="_blank" rel="noopener">PubMed 42887033</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Contemporary neurosurgery department chairs are appointed later in their careers, with substantially greater academic productivity and shorter tenures than prior generations, reflecting a fundamental shift in leadership expectations within academic neurosurgery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">The balancing act: ethical challenges in vestibular schwannomas</h3></div>
+      <p class="ameta" dir="ltr"><span>Kelly Patrick D, Gauhar Fatima, Langerman Alexander, et al.</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1823-1827</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.6.JNS252785" target="_blank" rel="noopener">DOI 10.3171/2026.6.JNS252785</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42887025/" target="_blank" rel="noopener">PubMed 42887025</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Letter to the Editor. Toward risk-stratified decision-making in cranioplasty after decompressive craniectomy</h3></div>
+      <p class="ameta" dir="ltr"><span>Wang Fang, Tian Kuilin</span><span class="dot">·</span><span>J Neurosurg 2026;145(6):1828-1829</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.3171/2026.4.JNS26760" target="_blank" rel="noopener">DOI 10.3171/2026.4.JNS26760</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42790001/" target="_blank" rel="noopener">PubMed 42790001</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://thejns.org/j-neurosurg/" target="_blank" rel="noopener" dir="ltr">thejns.org/j-neurosurg</a></span><span class="l en">The journal's own site: <a href="https://thejns.org/j-neurosurg/" target="_blank" rel="noopener" dir="ltr">thejns.org/j-neurosurg</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Journal of Neurosurgery" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>International Journal of Gynecology &amp; Obstetrics · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">International Journal of Gynecology &amp; Obstetrics</h2>
+      <p class="jhero-sub"><span class="l ar">النساء والتوليد · Wiley · Q2</span><span class="l en">Obstetrics &amp; gynaecology · Wiley · Q2</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٧٥، العدد ٣</b></span><span class="l en"><b>Volume 175, Issue 3</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">١٩ بند في العدد، فيهم ١١ بـabstract</span><span class="l en">19 items in the issue, 11 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">From guidelines to practice: A call for FIGO member societies to lead the way to end postpartum hemorrhage</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">From guidelines to delivery rooms: Accelerating global action to end preventable deaths from postpartum hemorr…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Vaccinating women across the life course: Gendered social norms, obligations and vaccine uptake</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Protecting newborns and infants before birth: Accelerating equitable maternal vaccine introduction in low- and…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Bridging reproductive medicine and surgery: Toward an integrated approach to fertility care</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Menopause hormone therapy in women with cardiovascular risk factors or established ischemic heart disease: A j…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Vaccinations in pregnancy: An update for a changing time</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Fertility counseling and preservation considerations in patients with gynecologic and non-gynecologic BRCA and…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Vaccination for girls and women across the life course: Evidence-based recommendations for clinical practice a…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Opportunities to harmonize postpartum hemorrhage recommendations</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Response: Diagnostic utility of APRI, FIB-4, and FIB-5 in intrahepatic cholestasis of pregnancy</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">EXPRESSION OF CONCERN: Randomized controlled trial comparing ondansetron and placebo for the reduction of spin…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">EXPRESSION OF CONCERN: A Randomized Placebo-Controlled Trial of Preoperative Tranexamic Acid Among Women Under…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">RETRACTION: Preliminary Uterine Artery Ligation versus Pericervical Mechanical Tourniquet in Reducing Hemorrha…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">RETRACTION: Reproductive Outcome after Letrozole versus Laparoscopic Ovarian Drilling for Clomiphene-Resistant…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">RETRACTION: Short-Term Metformin Treatment for Clomiphene Citrate-Resistant Women with Polycystic Ovary Syndro…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">RETRACTION: Effect of Follicular Diameter at the Time of Ovulation Triggering on Pregnancy Outcomes During Int…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">RETRACTION: Prospective Study of the Effect of Maternal Body Mass Index on Labor Progress in Nulliparous Women…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">RETRACTION: Combined Contraceptive Ring Versus Combined Oral Contraceptive (30-μg Ethinylestradiol and 3-mg Dr…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">From guidelines to practice: A call for FIGO member societies to lead the way to end postpartum hemorrhage</h3></div>
+      <p class="ameta" dir="ltr"><span>Louwen Frank, Chandran Ravi, FIGO Committee on Childbirth and Postpartum Hemorrhage</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1083-1085</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71396" target="_blank" rel="noopener">DOI 10.1002/ijgo.71396</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42830674/" target="_blank" rel="noopener">PubMed 42830674</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">From guidelines to delivery rooms: Accelerating global action to end preventable deaths from postpartum hemorrhage</h3></div>
+      <p class="ameta" dir="ltr"><span>Ubom Akaninyene E, Ortiz Edgar I, Begum Ferdousi, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1086-1088</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71397" target="_blank" rel="noopener">DOI 10.1002/ijgo.71397</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42830682/" target="_blank" rel="noopener">PubMed 42830682</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Vaccinating women across the life course: Gendered social norms, obligations and vaccine uptake</h3></div>
+      <p class="ameta" dir="ltr"><span>Wiley Kerrie, Divakar Hema, Pasupathy Dharmintra, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1089-1091</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71338" target="_blank" rel="noopener">DOI 10.1002/ijgo.71338</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42841246/" target="_blank" rel="noopener">PubMed 42841246</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Protecting newborns and infants before birth: Accelerating equitable maternal vaccine introduction in low- and middle-income countries</h3></div>
+      <p class="ameta" dir="ltr"><span>Nakimuli Annettee, Fay Kate, Groome Michelle J, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1092-1094</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71381" target="_blank" rel="noopener">DOI 10.1002/ijgo.71381</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42841270/" target="_blank" rel="noopener">PubMed 42841270</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Bridging reproductive medicine and surgery: Toward an integrated approach to fertility care</h3></div>
+      <p class="ameta" dir="ltr"><span>Tinelli Andrea, Favilli Alessandro, Horton Marcos, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1095-1097</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71437" target="_blank" rel="noopener">DOI 10.1002/ijgo.71437</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42859871/" target="_blank" rel="noopener">PubMed 42859871</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Menopause hormone therapy in women with cardiovascular risk factors or established ischemic heart disease: A joint FIGO and WHF position paper</h3></div>
+      <p class="ameta" dir="ltr"><span>Benedetto Chiara, Gulati Martha, Khadilkar Suvarna S, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1098-1123</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71356" target="_blank" rel="noopener">DOI 10.1002/ijgo.71356</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42768976/" target="_blank" rel="noopener">PubMed 42768976</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Extending women&#x27;s health-span is a key challenge for the medical community. Although women live longer than men, they face a higher burden of chronic diseases, such as cardiovascular diseases (CVDs) and disabilities. Endogenous estrogens appear to benefit cardiovascular health, and their marked decline at menopause is associated with increased cardiovascular risk; conversely, poor cardiovascular health may hasten menopause onset. Systemic menopause hormone therapy (MHT) begun early-ideally soon after symptom onset and at most within 10 years of the final menstrual period-alleviates climacteric symptoms and is associated with long-term benefits. This joint position paper between the International Federation of Gynecology and Obstetrics (FIGO) and the World Heart Federation (WHF) aims at supporting both gynecologists and cardiologists in providing a tailored and evidence-based counseling on systemic MHT use to women with increased CVD risk or established ischemic heart disease (IHD). Women with CVD risk factors require thorough risk stratification to tailor MHT type, dose, and route.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Vaccinations in pregnancy: An update for a changing time</h3></div>
+      <p class="ameta" dir="ltr"><span>Hodge Wendy, Bhuinneáin Méabh, Goba Gelila, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1124-1132</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71273" target="_blank" rel="noopener">DOI 10.1002/ijgo.71273</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42841243/" target="_blank" rel="noopener">PubMed 42841243</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Maternal immunization is one of the most effective public health interventions to reduce infectious morbidity and mortality in pregnant women, fetuses, and newborns. Despite robust evidence supporting vaccine safety and effectiveness in pregnancy, global uptake has declined following the COVID-19 pandemic, contributing to resurgent outbreaks of vaccine-preventable diseases. While national immunization schedules vary, there is broad international consensus recommending influenza and tetanus-diphtheria-acellular pertussis (Tdap) vaccination during pregnancy, with increasing adoption of maternal respiratory syncytial virus (RSV) immunization. This review provides an updated, globally relevant summary of recommended vaccines before, during, and after pregnancy, highlights vaccines under development, and discusses implementation challenges. Strengthening maternal immunization requires coordinated action across governments, healthcare systems, industry, and media to improve access, trust, and equity in vaccine delivery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Fertility counseling and preservation considerations in patients with gynecologic and non-gynecologic BRCA and Lynch-associated malignancies</h3></div>
+      <p class="ameta" dir="ltr"><span>Weimer Anna, Abu-Rustum Nadeem, Mutch David, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1133-1144</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71419" target="_blank" rel="noopener">DOI 10.1002/ijgo.71419</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42852624/" target="_blank" rel="noopener">PubMed 42852624</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Lynch syndrome and BRCA-mutation associated malignancies are fortunately rare. Affected patients have an increased risk of cancer diagnosis at a young age, often significantly overlapping with their reproductive years. In helping these patients, oncologists must navigate the following areas of care: cancer prevention, impact of cancer prevention strategies on fertility, impact of cancer treatment on fertility, effective cancer therapies, and preservation of fertility without compromising oncologic outcomes. This intersectionality between fertility preservation and effective cancer prevention/therapy makes the care of these patients extremely complex. With the utility of multidisciplinary care models, careful employment of evolving new treatment strategies, it is possible for patients to achieve their fertility desires while at the same time being protected from the risks imposed by their genetic mutations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Vaccination for girls and women across the life course: Evidence-based recommendations for clinical practice and policy</h3></div>
+      <p class="ameta" dir="ltr"><span>Divakar Hema, McAuliffe Fionnuala M, Goba Gelila, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1145-1151</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71330" target="_blank" rel="noopener">DOI 10.1002/ijgo.71330</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42861791/" target="_blank" rel="noopener">PubMed 42861791</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Vaccination across the life course is a cornerstone of preventive health care for girls and women. Although WHO recommends completion of essential vaccines by adolescence, global coverage remains suboptimal. Vaccine-preventable diseases-including HPV-related cancers, vaginal, vulvar, anal, oropharyngeal, influenza, pertussis, hepatitis B, herpes zoster, and pneumococcal disease-continue to impose a disproportionate burden on girls and women, particularly in low- and middle-income countries (LMICs) and migrant populations. Key life stages, such as childhood (early and middle), adolescence, preconception, pregnancy, postpartum, midlife, and beyond, offer critical opportunities for immunization. Obstetricians, gynecologists, midwives, and other women&#x27;s healthcare providers are uniquely positioned to integrate vaccination into routine care in all settings and influence vaccine acceptance. Strengthening vaccine advocacy within women&#x27;s health care is essential to reduce preventable morbidity and mortality and advance health equity for girls and women globally.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Opportunities to harmonize postpartum hemorrhage recommendations</h3></div>
+      <p class="ameta" dir="ltr"><span>Hofmeyr George Justus, Moran N F, Fawcus S R, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1725-1727</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71353" target="_blank" rel="noopener">DOI 10.1002/ijgo.71353</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42757918/" target="_blank" rel="noopener">PubMed 42757918</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Response: Diagnostic utility of APRI, FIB-4, and FIB-5 in intrahepatic cholestasis of pregnancy</h3></div>
+      <p class="ameta" dir="ltr"><span>Cicek Sevil, Kapudere Bilge, Kaya Parspancı Yasemin Beyza, et al.</span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1728-1729</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71350" target="_blank" rel="noopener">DOI 10.1002/ijgo.71350</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42760824/" target="_blank" rel="noopener">PubMed 42760824</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">EXPRESSION OF CONCERN: Randomized controlled trial comparing ondansetron and placebo for the reduction of spinal anesthesia-induced hypotension during elective cesarean delivery in Egypt</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1730</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71386" target="_blank" rel="noopener">DOI 10.1002/ijgo.71386</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42781840/" target="_blank" rel="noopener">PubMed 42781840</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">EXPRESSION OF CONCERN: A Randomized Placebo-Controlled Trial of Preoperative Tranexamic Acid Among Women Undergoing Elective Cesarean Delivery</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1731</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71439" target="_blank" rel="noopener">DOI 10.1002/ijgo.71439</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42867213/" target="_blank" rel="noopener">PubMed 42867213</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Maged AM, Helal OM, El Sherbini MM, et al. A Randomized Placebo-Controlled Trial of Preoperative Tranexamic Acid Among Women Undergoing Elective Cesarean Delivery. Int J Gynecol Obstet. 2015;131(3): 265-268. doi: 10.1016/j.ijgo.2015.05.027 This Expression of Concern is for the above article, published online on 15 August 2015 in Wiley Online Library (wileyonlinelibrary.com), and is published by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. Concerns were raised by a third party on PubPeer [1] regarding numerical inconsistencies in Table 1. When the editorial team evaluated the published data and results, they confirmed the presence of several unusual patterns. For example: both groups ended with exactly 100 analyzed participants despite post-randomization exclusions; and multiple outcomes (including estimated blood loss, hematologic changes, platelet trends, and baseline characteristics) display improbably low variability or perfect balance.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">RETRACTION: Preliminary Uterine Artery Ligation versus Pericervical Mechanical Tourniquet in Reducing Hemorrhage During Abdominal Myomectomy</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1732</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71387" target="_blank" rel="noopener">DOI 10.1002/ijgo.71387</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42781852/" target="_blank" rel="noopener">PubMed 42781852</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A. Saad Helal, E.-S. Abdel-Hady, E. Rafaie, M. El Shamy, R. Abd El Fattah, and A. El Magied Mashaly, &quot;Preliminary Uterine Artery Ligation versus Pericervical Mechanical Tourniquet in Reducing Hemorrhage During Abdominal Myomectomy,&quot; International Journal of Gynecology &amp; Obstetrics 108, no.3 (2010): 233-235, https://doi.org/10.1016/j.ijgo.2009.09.022. The above article, published online on 27 November 2009 in Wiley Online Library (onlinelibrary.wiley.com), has been retracted by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. UK. Concerns were raised by a third party regarding the reported statistical methods and data irregularities. When asked to provide the raw data and copies of ethical approval, the authors stated that the raw data were no longer available. Additionally, the institutional approval was questioned. The authors reported that approval came from a local ethical research committee. Because the study was conducted before 2015, ethical approval should have been obtained from the Mansoura Medical Research Ethics Committee.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">RETRACTION: Reproductive Outcome after Letrozole versus Laparoscopic Ovarian Drilling for Clomiphene-Resistant Polycystic Ovary Syndrome</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1733</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71388" target="_blank" rel="noopener">DOI 10.1002/ijgo.71388</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42781860/" target="_blank" rel="noopener">PubMed 42781860</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">M.S. Abdellah, &quot;Reproductive Outcome after Letrozole versus Laparoscopic Ovarian Drilling for Clomiphene-Resistant Polycystic Ovary Syndrome,&quot; International Journal of Gynecology &amp; Obstetrics 113, no. 3 (2011): 218-221, https://doi.org/10.1016/j.ijgo.2010.11.026. The above article, published online on 01 April 2011 in Wiley Online Library (onlinelibrary.wiley.com), has been retracted by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. UK. Concerns were raised by a third party regarding the center at which this study&#x27;s randomized controlled trial took place, as six similar RCTs with overlapping authors were conducted concurrently with no reference to each other. When the editorial team assessed the article, they found issues with the statistical methods and the reported data results. The tests used to analyze the different variables were not consistent throughout the study. The investigators also found the inappropriate use of one-tailed p-values. Furthermore, the methods section referred to &quot;biochemical pregnancy,&quot; but this was not further discussed within the study.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">RETRACTION: Short-Term Metformin Treatment for Clomiphene Citrate-Resistant Women with Polycystic Ovary Syndrome</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1734</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71389" target="_blank" rel="noopener">DOI 10.1002/ijgo.71389</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42781833/" target="_blank" rel="noopener">PubMed 42781833</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">T. Kazerooni, F. Ghaffarpasand, Y. Kazerooni, M. Kazerooni, and S. Setoodeh, &quot;Short-Term Metformin Treatment for Clomiphene Citrate-Resistant Women with Polycystic Ovary Syndrome,&quot; International Journal of Gynecology &amp; Obstetrics 107, no. 1 (2009): 50-53, https://doi.org/10.1016/j.ijgo.2009.04.022. This retraction has been issued for the above article, published online on 23 June 2009 in Wiley Online Library (wileyonlinelibrary.com), by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. Concerns were raised by a third party regarding potentially duplicated baseline data in Table 1. Upon review by the editorial team, clear anomalies in Table 1 were confirmed, with the duplication of six mean and standard deviation values from the Metformin population group into the Placebo population group. The review of the reported data also found inconsistencies in the p-values listed in Table 3 that would be impossible given the data provided, even with accounting for decimal rounding.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">RETRACTION: Effect of Follicular Diameter at the Time of Ovulation Triggering on Pregnancy Outcomes During Intrauterine Insemination</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1735</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71441" target="_blank" rel="noopener">DOI 10.1002/ijgo.71441</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42859861/" target="_blank" rel="noopener">PubMed 42859861</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">M. A. Maher, A. Abdelaziz, and Y.A. Shehata, &quot;Effect of Follicular Diameter at the Time of Ovulation Triggering on Pregnancy Outcomes During Intrauterine Insemination,&quot; International Journal of Gynecology &amp; Obstetrics 139, no. 2(2017): 174-179, https://doi.org/10.1002/ijgo.12291. The above article, published online on 03 August 2017 in Wiley Online Library (wileyonlinelibrary.com) has been retracted by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. Concerns were raised by a third party regarding the timeline of the study, the reported statistical results, and data irregularities. When the editorial team assessed the article, they confirmed these issues by re-calculating the p-values reported in the tables. The p-value for ongoing pregnancy or for livebirth is reported as 0.013 in Table 3. However, re-calculation of the p-value results in a non-significant result (p = 0.1228), when comparing the 19-20 mm group to the other groups.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">RETRACTION: Prospective Study of the Effect of Maternal Body Mass Index on Labor Progress in Nulliparous Women in Egypt</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1736</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71442" target="_blank" rel="noopener">DOI 10.1002/ijgo.71442</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42859860/" target="_blank" rel="noopener">PubMed 42859860</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A.M. Maged, D.S. Belal, H.M. Marie, H. Rashwan, S. Abdelaziz, A. A. Gabr, and A.R. Elzayat, &quot;Prospective Study of the Effect of Maternal Body Mass Iwndex on Labor Progress in Nulliparous Women in Egypt,&quot; International Journal of Gynecology &amp; Obstetrics 139, no. 3 (2017): 329-335, 10.1002/ijgo.12322. The above article, published online on 08 September 2017 in Wiley Online Library (wileyonlinelibrary.com) has been retracted by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. Concerns were raised on PubPeer [1] that the reported p-values in Table 1 are not consistent with the reported summary statistics, including maternal age, maternal height, and pregnancy duration at admission. When the editorial team re-calculated the p-values, they showed a very high statistical significance, as opposed to the non-significance presented in the article. The publisher asked the authors to clarify these inconsistencies and provide the raw data for the study.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">RETRACTION: Combined Contraceptive Ring Versus Combined Oral Contraceptive (30-μg Ethinylestradiol and 3-mg Drospirenone</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Int J Gynaecol Obstet 2026;175(3):1737</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1002/ijgo.71443" target="_blank" rel="noopener">DOI 10.1002/ijgo.71443</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42861838/" target="_blank" rel="noopener">PubMed 42861838</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A.M.M. Mohamed, W.S.M. El-Sherbiny, and W.A.I. Mostafa, &quot;Combined Contraceptive Ring Versus Combined Oral Contraceptive (30-μg Ethinylestradiol and 3-mg Drospirenone,&quot; International Journal of Gynecology &amp; Obstetrics 114, no. 2 (2011): 145-148, https://doi.org/10.1016/j.ijgo.2011.03.008. The above article, published online on 12 June 2011 in Wiley Online Library (wileyonlinelibrary.com) has been retracted by agreement between the journal Editor-in-Chief, Michael Geary; and John Wiley &amp; Sons Ltd. Concerns were raised on PubPeer [1] of the viability of the study, which measured several features every three months for a year, including a 12 month follow up, but with only three authors and no listed funding. An unusual pattern involving the last digit of the standard deviations reported in Table 5 was also noted. A review by the editorial team, which included re-calculation of the statistical data, identified further statistical anomalies in Tables 1, 2, and 4 that are incompatible with the reported results.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://obgyn.onlinelibrary.wiley.com/journal/18793479" target="_blank" rel="noopener" dir="ltr">obgyn.onlinelibrary.wiley.com/journal/18793479</a></span><span class="l en">The journal's own site: <a href="https://obgyn.onlinelibrary.wiley.com/journal/18793479" target="_blank" rel="noopener" dir="ltr">obgyn.onlinelibrary.wiley.com/journal/18793479</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "International Journal of Gynecology & Obstetrics" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

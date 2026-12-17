@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>The American Journal of Sports Medicine · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">The American Journal of Sports Medicine</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة العظام · SAGE · Q1</span><span class="l en">Orthopaedic surgery · SAGE · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٥٤، العدد ١٤</b></span><span class="l en"><b>Volume 54, Issue 14</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٣ بند في العدد، فيهم ٢٢ بـabstract</span><span class="l en">33 items in the issue, 22 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Current Considerations for Sex and Gender in Sports Medicine Studies</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Presidential Address of the American Orthopaedic Society for Sports Medicine: LIV-Lead, Inspire, Value</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Proximal Versus Joint Line Medial Collateral Ligament Trephination (Pie-Crusting): Effects on Meniscal Extrusi…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">The Deep Medial Collateral Ligament, Part 1: Quantitative, Qualitative, and Radiographic Anatomy</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">The Deep Medial Collateral Ligament, Part 2: Structural Properties and Failure Characteristics</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Varying Lateral Extra-articular Tenodesis Femoral Fixation Points and Fixation Flexion Angles Do Not Affect AC…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Increased Lateral to Medial Posterior Tibial Slope Differential Is Associated With Increased Revision Risk Aft…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Altered Cognitive Control and Cortical Oscillatory Dynamics in Athletes With ACL Reconstruction During Decisio…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Longitudinal Serum Biomarker Profiles of Inflammation and Cartilage Matrix Metabolism During the First Year Af…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Effect of Mechanical Alignment on Clinically Significant Outcomes, Reoperation, and Failure After Osteochondra…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Is There an Association Between Abnormal Patellofemoral Morphology and Patellofemoral Osteochondritis Dissecan…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">A Single Intra-articular Injection of Autologous Stromal Vascular Fraction for Moderate-to-Severe Knee Osteoar…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">The Critical-Size Osteochondral Defect for Single-Hole Microfracture Repair in Rats: A Center-Initiated, Perfo…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Blockade of the Succinate-SUCNR1 Metabolic Axis Helps Restore Mitochondrial Homeostasis and Prevents Structura…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Microfracture at the Acetabular Rim as Biological Augmentation of Labral Reconstruction Improves Autograft Vas…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Clinical Outcomes of Arthroscopic Femoroacetabular Impingement Surgery for Adolescent Patients With Borderline…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Evaluation of Global Track in Patients With Anterior Shoulder Instability and Glenohumeral Bone Loss</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Isotension Versus Low-Tension Fixation in Arthroscopic Biceps Tenodesis: A Comparative Study of Clinical Outco…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Association of Changes in Game Pitch Count, Pitching Velocity, and Arm Injuries in Collegiate Pitchers</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Return to Play After Hook of Hamate Excision in Baseball Players: A Systematic Review</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Arthroscopic Labral Repair Versus Debridement for Femoroacetabular Impingement: A Systematic Review and Meta-a…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Mid- to Long-term Outcomes of Coracoclavicular Ligament Reconstruction for Acromioclavicular Joint Dislocation…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Nerve Blocks for Shoulder Arthroscopy: A Systematic Review of Randomized Controlled Trials With a Network Meta…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Peptide Supplements and Their Therapeutic Applications in Sports Medicine</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Short-term Patient-Reported Outcomes After Primary Anterior Cruciate Ligament Reconstruction With and Without …</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Short-term Patient-Reported Outcomes After Primary Anterior Cruciate Ligament Reconstruction With and Without …</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Spinopelvic Parameters and Femoroacetabular Impingement: Distinguishing Static Morphology From Dynamic Functio…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Prevalence of Medial Meniscus Injury After Delayed ACL Reconstruction: Response</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Patient-Reported Knee Function and Return-to-Sport Rates After Nonsurgical and Surgical Treatment of an Acute …</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Effect of Inflammatory Biomarkers on Patient Symptomatic State at Time of Knee Chondroplasty: Response</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Effect of Inflammatory Biomarkers on Patient Symptomatic State at Time of Knee Chondroplasty: Letter to the Ed…</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Prevalence of Medial Meniscus Injury After Delayed ACL Reconstruction: Letter to the Editor</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">Patient-Reported Knee Function and Return-to-Sport Rates After Nonsurgical and Surgical Treatment of an Acute …</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Current Considerations for Sex and Gender in Sports Medicine Studies</h3></div>
+      <p class="ameta" dir="ltr"><span>Tanaka Miho J</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3371-3373</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261505805" target="_blank" rel="noopener">DOI 10.1177/03635465261505805</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114941/" target="_blank" rel="noopener">PubMed 43114941</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Presidential Address of the American Orthopaedic Society for Sports Medicine: LIV-Lead, Inspire, Value</h3></div>
+      <p class="ameta" dir="ltr"><span>McCarty Eric C</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3374-3379</span><span class="abadge">Editorial</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261492335" target="_blank" rel="noopener">DOI 10.1177/03635465261492335</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114952/" target="_blank" rel="noopener">PubMed 43114952</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">افتتاحية — رأي الكاتب، مش بحث.</span><span class="l en">Editorial.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Proximal Versus Joint Line Medial Collateral Ligament Trephination (Pie-Crusting): Effects on Meniscal Extrusion and Tibiofemoral Contact Mechanics in a Cadaveric Model</h3></div>
+      <p class="ameta" dir="ltr"><span>Abbasian Mohammadreza, Partan Matthew, Korabelnikov Tomer, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3387-3396</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261485706" target="_blank" rel="noopener">DOI 10.1177/03635465261485706</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42989880/" target="_blank" rel="noopener">PubMed 42989880</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">When comparing joint line and proximal MCL trephination in a cadaveric model, both techniques increased the medial joint opening and ME; however, joint line trephination caused greater extrusion and less favorable contact mechanics than proximal trephination. Further in vivo studies are needed to determine the clinical relevance of these findings.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">The Deep Medial Collateral Ligament, Part 1: Quantitative, Qualitative, and Radiographic Anatomy</h3></div>
+      <p class="ameta" dir="ltr"><span>LaPrade Robert F, Wilebski Benjiman J, Sawyer Ethan R, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3397-3406</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261492535" target="_blank" rel="noopener">DOI 10.1177/03635465261492535</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42929523/" target="_blank" rel="noopener">PubMed 42929523</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The dMCL demonstrated a broad and consistent anatomic footprint. Substantial anteromedial capsular expansion was consistently identified, extending anteriorly beyond the historically described narrow midthird capsular ligament deep to the sMCL.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">The Deep Medial Collateral Ligament, Part 2: Structural Properties and Failure Characteristics</h3></div>
+      <p class="ameta" dir="ltr"><span>Super Jonathan T, Murray Iain R, Wilebski Benjiman J, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3407-3412</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261497503" target="_blank" rel="noopener">DOI 10.1177/03635465261497503</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42975047/" target="_blank" rel="noopener">PubMed 42975047</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">When the expanded anteromedial course of the dMCL is included, its measured load to failure was higher than values previously reported using more restricted anatomic definitions. Failure occurred predominantly within the meniscotibial portion. These findings characterize the isolated structural properties and predominant failure pattern of the dMCL and may provide reference data for future biomechanical evaluation of medial knee reconstruction techniques.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Varying Lateral Extra-articular Tenodesis Femoral Fixation Points and Fixation Flexion Angles Do Not Affect ACL Graft Force and Tibiofemoral Motion After ACL Reconstruction</h3></div>
+      <p class="ameta" dir="ltr"><span>Kruckeberg Bradley M, Brady Alex W, Cinque Mark E, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3413-3418</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261491029" target="_blank" rel="noopener">DOI 10.1177/03635465261491029</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42934217/" target="_blank" rel="noopener">PubMed 42934217</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Variations in LET fixation location and fixation flexion angle did not alter its effect on ACL graft force reduction or tibiofemoral motion in the cadaveric knee. The addition of LET had a protective effect on the ACL graft in internal rotation while demonstrating overconstraint compared to the native knee.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Increased Lateral to Medial Posterior Tibial Slope Differential Is Associated With Increased Revision Risk After Acute ACL Reconstruction</h3></div>
+      <p class="ameta" dir="ltr"><span>Beauchamp-Chalifour Philippe, Giannakis Periklis E, Retzky Julia S, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3419-3430</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261494245" target="_blank" rel="noopener">DOI 10.1177/03635465261494245</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43076610/" target="_blank" rel="noopener">PubMed 43076610</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">An increased lateral to medial delta PTS is associated with a higher risk of revision ACLR.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Altered Cognitive Control and Cortical Oscillatory Dynamics in Athletes With ACL Reconstruction During Decision-Making Under Uncertainty</h3></div>
+      <p class="ameta" dir="ltr"><span>Jiménez-Martínez Jesús, Gutiérrez-Capote Alejandro, Alarcón-López Francisco, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3431-3443</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261494772" target="_blank" rel="noopener">DOI 10.1177/03635465261494772</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42975142/" target="_blank" rel="noopener">PubMed 42975142</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Athletes with ACLR showed persistent alterations in the cortical oscillatory mechanisms associated with conflict monitoring, motor preparation, and attentional allocation under uncertainty. These neurocognitive alterations may compromise adaptive motor responses in sport contexts characterized by high uncertainty and cognitive mental demand, potentially increasing reinjury risk. These findings support the integration of neurocognitive assessment into return-to-sport protocols.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Longitudinal Serum Biomarker Profiles of Inflammation and Cartilage Matrix Metabolism During the First Year After Anterior Cruciate Ligament Reconstruction</h3></div>
+      <p class="ameta" dir="ltr"><span>Lemus Sergio A, Spang Jeffrey T, Longobardi Lara, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3444-3453</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261493224" target="_blank" rel="noopener">DOI 10.1177/03635465261493224</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42929659/" target="_blank" rel="noopener">PubMed 42929659</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Inflammatory and cartilage-related biomarkers remain altered throughout the first year after ACLR, suggesting that the biological response is not fully resolved by reconstruction and standard rehabilitation but extends beyond the early postoperative period.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Effect of Mechanical Alignment on Clinically Significant Outcomes, Reoperation, and Failure After Osteochondral Allograft Transplantation of the Knee</h3></div>
+      <p class="ameta" dir="ltr"><span>Sardesai Krish S, Ackermann Jakob, Vega Tomas, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3454-3461</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261500856" target="_blank" rel="noopener">DOI 10.1177/03635465261500856</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43006815/" target="_blank" rel="noopener">PubMed 43006815</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this small, heterogeneous cohort, preoperative mechanical alignment measures were not statistically associated with clinically significant outcome achievement or all-cause reoperation after OCA transplantation. These hypothesis-generating findings do not establish the absence of an alignment effect or define a threshold for realignment because most patients with severe preoperative malalignment underwent concomitant realignment, which may have contributed to the favorable overall outcomes, and failure events were infrequent.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Is There an Association Between Abnormal Patellofemoral Morphology and Patellofemoral Osteochondritis Dissecans in Pediatric Patients?</h3></div>
+      <p class="ameta" dir="ltr"><span>Kuka Casey C, Syed Akbar N, Landrum Kevin, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3462-3466</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261502201" target="_blank" rel="noopener">DOI 10.1177/03635465261502201</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43042767/" target="_blank" rel="noopener">PubMed 43042767</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Morphological characteristics of PFI do not appear to be associated with patellofemoral OCD. Rather, patients with patellofemoral OCD have knee anatomy that appears to be distinct from both patients with recurrent instability and controls with normal knee anatomy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">A Single Intra-articular Injection of Autologous Stromal Vascular Fraction for Moderate-to-Severe Knee Osteoarthritis: Results of a Multicenter Randomized Placebo-Controlled Trial With 12-Month Follow-up</h3></div>
+      <p class="ameta" dir="ltr"><span>Garza Jaime R, Moorman Claude T, Baria Michael, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3467-3478</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498163" target="_blank" rel="noopener">DOI 10.1177/03635465261498163</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42989897/" target="_blank" rel="noopener">PubMed 42989897</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A single intra-articular injection of 25 million autologous adipose-derived SVF cells resulted in statistically superior and clinically meaningful improvements in pain and function at 12 months compared with placebo, with no serious investigational device-related adverse events reported.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">The Critical-Size Osteochondral Defect for Single-Hole Microfracture Repair in Rats: A Center-Initiated, Perforation-Anchored Healing Pattern With Limited Spatial Coverage</h3></div>
+      <p class="ameta" dir="ltr"><span>Lu Junxi, Yuan Ye, Zhang Weidong, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3479-3490</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261489886" target="_blank" rel="noopener">DOI 10.1177/03635465261489886</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42925020/" target="_blank" rel="noopener">PubMed 42925020</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this rat model, single-hole microfracture demonstrated a center-initiated, perforation-anchored healing pattern, supporting that approximately 1.5 mm is the critical defect gap.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Blockade of the Succinate-SUCNR1 Metabolic Axis Helps Restore Mitochondrial Homeostasis and Prevents Structural Failure in Overuse-Induced Rotator Cuff Tendinopathy in a Mouse Model</h3></div>
+      <p class="ameta" dir="ltr"><span>Yan Dongxu, Fang Dongjing, Wang Xin, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3491-3502</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261494256" target="_blank" rel="noopener">DOI 10.1177/03635465261494256</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42975033/" target="_blank" rel="noopener">PubMed 42975033</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The succinate-SUCNR1 axis is a potent driver of structural failure. Targeting this axis may help restore mitochondrial homeostasis and break the &quot;inflamm-aging&quot; cycle, potentially reducing retear rates after rotator cuff repair.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Microfracture at the Acetabular Rim as Biological Augmentation of Labral Reconstruction Improves Autograft Vascularization and Integration: A Porcine Model</h3></div>
+      <p class="ameta" dir="ltr"><span>Jun Huang, Yiling Tan, Yonglie Zhong, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3503-3514</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261489071" target="_blank" rel="noopener">DOI 10.1177/03635465261489071</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42989881/" target="_blank" rel="noopener">PubMed 42989881</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Acetabular rim microfracture enhanced early and uniform revascularization of labral autografts and was associated with more advanced fibrocartilaginous remodeling and more labrum-like integration than reconstruction alone.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Clinical Outcomes of Arthroscopic Femoroacetabular Impingement Surgery for Adolescent Patients With Borderline Hip Dysplasia With a Minimum 5-Year Follow-up</h3></div>
+      <p class="ameta" dir="ltr"><span>Nishimura Haruki, Afetse Eddie K, Brown Jarrod, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3515-3522</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261491021" target="_blank" rel="noopener">DOI 10.1177/03635465261491021</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42929514/" target="_blank" rel="noopener">PubMed 42929514</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Hip arthroscopy for FAI in growing adolescents with BDDH is safe and effective and yields equivalent achievement in PASS and MCID with clinical outcomes when compared to adolescents without BDDH.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Evaluation of Global Track in Patients With Anterior Shoulder Instability and Glenohumeral Bone Loss</h3></div>
+      <p class="ameta" dir="ltr"><span>Bulleit Clark H, Hurley Eoghan T, Lorentz Samuel G, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3523-3530</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261494287" target="_blank" rel="noopener">DOI 10.1177/03635465261494287</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42929658/" target="_blank" rel="noopener">PubMed 42929658</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The global track may provide a continuous, bone-based surrogate of engagement risk that appears to align with traditional occupancy ratio thresholds. The critical glenoid angle threshold of approximately 23° may correspond to 13.5% glenoid bone loss. In this imaging-based cohort, a global track cutoff of &lt;66° was associated with off-track lesions; however, further validation with larger cohorts and clinical outcome correlation is required before it can be considered a robust objective marker of bipolar defect severity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Isotension Versus Low-Tension Fixation in Arthroscopic Biceps Tenodesis: A Comparative Study of Clinical Outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Jin-Ming, Zhou Chuan-Hai, Hao Shao-Yun, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3531-3542</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261486095" target="_blank" rel="noopener">DOI 10.1177/03635465261486095</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42812042/" target="_blank" rel="noopener">PubMed 42812042</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Both maintained physiological tension (isotension) and reduced tension (low tension) tenodesis achieved satisfactory outcomes. However, tenodesis maintaining physiological tension demonstrated superior biceps strength recovery and functional score (LHB score) compared to tenodesis with reduced tension.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Association of Changes in Game Pitch Count, Pitching Velocity, and Arm Injuries in Collegiate Pitchers</h3></div>
+      <p class="ameta" dir="ltr"><span>Salamh Paul, Plisky Phillip, Beiting Jake, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3543-3554</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261489882" target="_blank" rel="noopener">DOI 10.1177/03635465261489882</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42925023/" target="_blank" rel="noopener">PubMed 42925023</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">There was an increased risk for shoulder and elbow injuries with an increase in pitch count as compared with a pitcher&#x27;s mean pitch count over pitch appearances. Additionally, there was an association between arm injuries and decreased pitch velocity as compared with a pitcher&#x27;s mean pitch velocity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Return to Play After Hook of Hamate Excision in Baseball Players: A Systematic Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Adio Akin A, Morato Surio Josep, Halgas Barret, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3555-3562</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261452783" target="_blank" rel="noopener">DOI 10.1177/03635465261452783</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42257401/" target="_blank" rel="noopener">PubMed 42257401</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Hook of hamate excision in baseball players is associated with high RTP rates and short RTP time, typically occurring between 5 and 7 weeks after surgery. Postoperative complications are infrequent and generally minor and temporary, and reoperations are rare.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Arthroscopic Labral Repair Versus Debridement for Femoroacetabular Impingement: A Systematic Review and Meta-analysis of 2730 Hips</h3></div>
+      <p class="ameta" dir="ltr"><span>Bohn Daniel S, Bigarella Lucas Goldmann, Gusmão Paulo David Fortis, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3563-3574</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261465092" target="_blank" rel="noopener">DOI 10.1177/03635465261465092</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42578456/" target="_blank" rel="noopener">PubMed 42578456</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Labral repair confers a significant protective benefit against conversion to THA and superior pain relief at mid- to long-term follow-up. While functional outcomes appear equivalent in observational cohorts, randomized evidence demonstrates superior activity-related scores favoring repair.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Mid- to Long-term Outcomes of Coracoclavicular Ligament Reconstruction for Acromioclavicular Joint Dislocations: A Systematic Review of Studies With Minimum 5-Year Follow-up</h3></div>
+      <p class="ameta" dir="ltr"><span>Boufadel Peter, Jayne Christopher, Hoffman Isaiah, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3575-3584</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261457302" target="_blank" rel="noopener">DOI 10.1177/03635465261457302</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42528213/" target="_blank" rel="noopener">PubMed 42528213</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">CC ligament reconstruction results in excellent functional outcomes irrespective of surgical approach or technique, with high patient satisfaction, high return to pre-injury level of sport, and low rates of recurrence and reoperation at a minimum 5-year follow-up.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Nerve Blocks for Shoulder Arthroscopy: A Systematic Review of Randomized Controlled Trials With a Network Meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Hurley Eoghan T, Goltz Daniel E, Frank Rachel M, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3585-3593</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261462708" target="_blank" rel="noopener">DOI 10.1177/03635465261462708</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42499167/" target="_blank" rel="noopener">PubMed 42499167</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">ISB remains the most consistent technique for reducing postoperative opioid requirements after shoulder arthroscopy. Alternative strategies, including SSB alone as well as combined block approaches (eg, SCB+Ax, SSB+CCB), demonstrated incremental benefits in pain control during the early and intermediate postoperative periods.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Peptide Supplements and Their Therapeutic Applications in Sports Medicine</h3></div>
+      <p class="ameta" dir="ltr"><span>Tewari Kushagra, Liu Timothy P, Im Christina, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):3594-3607</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261464420" target="_blank" rel="noopener">DOI 10.1177/03635465261464420</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42578445/" target="_blank" rel="noopener">PubMed 42578445</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Despite promising findings in animal studies, the claimed benefits of emerging peptide supplements for musculoskeletal recovery and performance remain unsubstantiated by current human trials. Documented risks include cardiovascular complications and metabolic dysfunction such as insulin resistance. Because of the lack of robust efficacy and safety data, peptide supplements should not currently be recommended as a replacement or adjunct for existing orthopaedic standard of care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Short-term Patient-Reported Outcomes After Primary Anterior Cruciate Ligament Reconstruction With and Without Lateral Extra-articular Tenodesis: Response</h3></div>
+      <p class="ameta" dir="ltr"><span>Pruneski James A, Zsidai Bálint, Öttl Felix, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP112-NP113</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261491689" target="_blank" rel="noopener">DOI 10.1177/03635465261491689</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114951/" target="_blank" rel="noopener">PubMed 43114951</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Short-term Patient-Reported Outcomes After Primary Anterior Cruciate Ligament Reconstruction With and Without Lateral Extra-articular Tenodesis: Letter to the Editor</h3></div>
+      <p class="ameta" dir="ltr"><span>Sonnery-Cottet Bertrand, Carrozzo Alessandro, Santamaria Fabio, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP110-NP111</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261491688" target="_blank" rel="noopener">DOI 10.1177/03635465261491688</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114950/" target="_blank" rel="noopener">PubMed 43114950</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Spinopelvic Parameters and Femoroacetabular Impingement: Distinguishing Static Morphology From Dynamic Function in Meta-analytic Inference: Response</h3></div>
+      <p class="ameta" dir="ltr"><span>Bourgeault-Gagnon Yoan, Maurice Corinne, Ayeni Olufemi R</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP102-NP104</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261491687" target="_blank" rel="noopener">DOI 10.1177/03635465261491687</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114949/" target="_blank" rel="noopener">PubMed 43114949</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Prevalence of Medial Meniscus Injury After Delayed ACL Reconstruction: Response</h3></div>
+      <p class="ameta" dir="ltr"><span>Nickelberry Chris, Laxson Sydney, Lapite Isaac O, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP109</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498198" target="_blank" rel="noopener">DOI 10.1177/03635465261498198</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114947/" target="_blank" rel="noopener">PubMed 43114947</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Patient-Reported Knee Function and Return-to-Sport Rates After Nonsurgical and Surgical Treatment of an Acute Anterior Cruciate Ligament Injury: Results From the NACOX Prospective Cohort Study: Letter to the Editor</h3></div>
+      <p class="ameta" dir="ltr"><span>Liu Bin, Ni Yiyun</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP114</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498199" target="_blank" rel="noopener">DOI 10.1177/03635465261498199</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114946/" target="_blank" rel="noopener">PubMed 43114946</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Effect of Inflammatory Biomarkers on Patient Symptomatic State at Time of Knee Chondroplasty: Response</h3></div>
+      <p class="ameta" dir="ltr"><span>Elias Tristan J, Haneberg Erik, Danilkowicz Richard, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP106-NP107</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498194" target="_blank" rel="noopener">DOI 10.1177/03635465261498194</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114945/" target="_blank" rel="noopener">PubMed 43114945</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Effect of Inflammatory Biomarkers on Patient Symptomatic State at Time of Knee Chondroplasty: Letter to the Editor</h3></div>
+      <p class="ameta" dir="ltr"><span>Liu Bin, Ni Yiyun</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP105</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498195" target="_blank" rel="noopener">DOI 10.1177/03635465261498195</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114944/" target="_blank" rel="noopener">PubMed 43114944</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Prevalence of Medial Meniscus Injury After Delayed ACL Reconstruction: Letter to the Editor</h3></div>
+      <p class="ameta" dir="ltr"><span>Spiezia Filippo, Oliva Francesco, Maffulli Nicola</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP108-NP109</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498197" target="_blank" rel="noopener">DOI 10.1177/03635465261498197</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114943/" target="_blank" rel="noopener">PubMed 43114943</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">Patient-Reported Knee Function and Return-to-Sport Rates After Nonsurgical and Surgical Treatment of an Acute Anterior Cruciate Ligament Injury: Results From the NACOX Prospective Cohort Study: Response</h3></div>
+      <p class="ameta" dir="ltr"><span>Croné Anna, Gauffin Håkan, Hedevik Henrik, et al.</span><span class="dot">·</span><span>Am J Sports Med 2026;54(14):NP115</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1177/03635465261498202" target="_blank" rel="noopener">DOI 10.1177/03635465261498202</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43114942/" target="_blank" rel="noopener">PubMed 43114942</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://journals.sagepub.com/home/ajs" target="_blank" rel="noopener" dir="ltr">journals.sagepub.com/home/ajs</a></span><span class="l en">The journal's own site: <a href="https://journals.sagepub.com/home/ajs" target="_blank" rel="noopener" dir="ltr">journals.sagepub.com/home/ajs</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "The American Journal of Sports Medicine" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

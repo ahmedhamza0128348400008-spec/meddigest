@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>European Journal of Pediatrics · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">European Journal of Pediatrics</h2>
+      <p class="jhero-sub"><span class="l ar">طب الأطفال · Springer Nature · Q1</span><span class="l en">Paediatrics · Springer Nature · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ١٨٦، العدد ١</b></span><span class="l en"><b>Volume 186, Issue 1</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٢٨ بند في العدد، فيهم ٢٦ بـabstract</span><span class="l en">28 items in the issue, 26 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Hemoglobin and anemia among preschool children in a high-altitude urban area of Xizang, China: a longitudinal …</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Machine learning-based early prediction of intraventricular hemorrhage in very preterm infants: a multicenter …</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Gastrointestinal phenotypes and enteric infections in children with genetically confirmed inborn errors of imm…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Hematological inflammatory indices in pediatric obesity: associations with adiposity, development, and discrim…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">VExUS in neonates and children: age-specific considerations and adaptations of the adult approach</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Measuring emotional functioning in early childhood (1-5 years): validation of PROMIS Early Childhood measures …</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Microbiome-immunity interactions in early life: a narrative review for clinicians</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Motor skills of children with juvenile idiopathic arthritis: a scoping review</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a system…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Correction to: Effect of continuous-use air sterilization on healthcare-associated infections in a neonatal in…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Pulmonary artery peak flow velocity as a bedside marker of systemic blood flow and early adverse outcomes in p…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Efficacy and safety of once-weekly PEG-rhGH versus daily GH in children with Noonan syndrome: a 52-week, rando…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Intravenous penicillin G compared with cefuroxime or ceftriaxone for community-acquired pneumonia in hospitali…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Feasibility of parent-performed smartphone-based bilirubin measurement to support home monitoring of neonatal …</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Correction to: Conservative versus conventional oxygenation target in children admitted in PICU: a randomized …</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Multiple versus single respiratory virus detection and disease severity in children hospitalized for lower res…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Nirsevimab and paediatric intermediate care activity across three RSV seasons</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Long-term trends in oral antimicrobial prescribing for pediatric upper respiratory tract infections across phy…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Caregiver&#x27;s burden and quality of life in mitochondrial disease: A national survey in China</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Beyond antibiotics: late corticosteroids for persistent host inflammation in paediatric pleural infection-a si…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Off-label use of hydrochlorothiazide in neonatology: impact of extemporaneous tablet compounding techniques on…</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Post-discharge healthcare utilisation in infants with severe bronchopulmonary dysplasia enrolled in a long-ter…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Idiopathic short stature harbours identifiable genetic anomalies that may be missed in clinical evaluation: po…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Growing up with AI: artificial intelligence use, socio-emotional difficulties and daytime sleepiness beyond sc…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Anti-TNF combination therapy with immunomodulators vs anti-TNF monotherapy in pediatric inflammatory bowel dis…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Long-term outcomes of transanal irrigation in children with functional or organic constipation and fecal incon…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 yea…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Comprehensive characterization of the clinical spectrum of lysinuric protein intolerance: insights from long-t…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Hemoglobin and anemia among preschool children in a high-altitude urban area of Xizang, China: a longitudinal study</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Ruiqi, Labasangzhu</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07689-6" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07689-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43197066/" target="_blank" rel="noopener">PubMed 43197066</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Hemoglobin (Hb) concentration and anemia status are vital for assessing child health in plateau regions. This study examined Hb concentration, anemia status, and their temporal trends among preschool children in this setting, and explored factors influencing annual Hb changes. We conducted a longitudinal study with baseline and 2-year follow-up health examinations among preschoolers in a typical high-altitude urban area of Xizang Autonomous Region, China. Demographic characteristics were collected via questionnaires. Physical examinations measured anthropometric indices and Hb concentration. Anemia was classified using a study-specific altitude-adjusted threshold (Hb &lt;126 g/L; see Materials and methods). Height and weight growth rates, as well as annual hemoglobin changes, were computed. Independent t-test, McNemar test, linear regression, and repeated-measures ANOVA were used for statistical analysis. Mean Hb concentration increased significantly, from 133.4±12.5 to 142.5±12.8 g/L (mean absolute change +9.2 g/L, 95% CI 7.7-10.6; p&lt;0.001).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Machine learning-based early prediction of intraventricular hemorrhage in very preterm infants: a multicenter study</h3></div>
+      <p class="ameta" dir="ltr"><span>Bezerra de Araujo Fernanda Gabriella, Silveira Rita C, Dantas da Silva Felipe S, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07697-6" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07697-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43193710/" target="_blank" rel="noopener">PubMed 43193710</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Published machine learning (ML) models for peri-intraventricular hemorrhage (PIVH) in very preterm infants often use postnatal predictors, include death in the outcome or omit calibration. We developed a model predicting PIVH at birth, comparing logistic regression with complex ML algorithms. Retrospective cohort from 18 Brazilian Neonatal Research Network centers (2013-2020): infants born at 22+0-32+6 weeks weighing &lt; 1500 g, admitted alive, with a recorded PIVH grade. Outcomes were severe (grades 3-4) and any-grade PIVH. Logistic regression and eleven complex algorithms using 12 birth variables were compared by grouped nested cross-validation at the observed prevalence, with a selection rule fixed in advance. Associations with postnatal and other factors were analyzed separately. Of 7760 infants, 811 (10.5%) had severe and 2640 (34.0%) any-grade PIVH. The rule selected logistic regression: area under the receiver operating characteristic curve (AUC) 0.792 (95% confidence interval [CI] 0.776-0.809) for severe and 0.703 (0.690-0.715) for any-grade PIVH (gestational age alone, 0.770 and 0.680); calibration slope 0.98.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Gastrointestinal phenotypes and enteric infections in children with genetically confirmed inborn errors of immunity: a single-center cohort</h3></div>
+      <p class="ameta" dir="ltr"><span>Halpern Yarden Nitsani, Ling Galina, Elamour Siham, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07742-4" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07742-4</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43190803/" target="_blank" rel="noopener">PubMed 43190803</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this selected cohort, symptomatic enteric infections were frequent and often recurrent, chronic, or polymicrobial, while histopathologic findings were heterogeneous. GI manifestations frequently preceded IEI recognition among patients with available timing data. These findings describe the GI phenotype of molecularly confirmed pediatric IEI but should not be interpreted as diagnostic predictors in unselected children.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Hematological inflammatory indices in pediatric obesity: associations with adiposity, development, and discriminatory performance</h3></div>
+      <p class="ameta" dir="ltr"><span>Fakou Paraskevi, Skrimizeas Stratos, Papachatzi Eleni, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07735-3" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07735-3</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43187825/" target="_blank" rel="noopener">PubMed 43187825</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Pediatric obesity was associated with higher values of all five indices after adjustment for age and pubertal stage. SIRI showed the largest between-group difference, but its modest discrimination limits its value as a standalone marker.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">VExUS in neonates and children: age-specific considerations and adaptations of the adult approach</h3></div>
+      <p class="ameta" dir="ltr"><span>Alonso-Ojembarrena Almudena, Banille Edgardo, Vazquez-Martinez Jose Luis, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07737-1" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07737-1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43184787/" target="_blank" rel="noopener">PubMed 43184787</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Age-specific adaptations and prospective validation are essential before VExUS can be routinely incorporated into neonatal and pediatric hemodynamic assessment. Further research should focus on establishing reliable reference values, standardizing acquisition protocols, and determining whether VExUS-guided interventions improve clinical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Measuring emotional functioning in early childhood (1-5 years): validation of PROMIS Early Childhood measures for anxiety, depression, anger/irritability and sleep disturbance in the Netherlands</h3></div>
+      <p class="ameta" dir="ltr"><span>Luijten Michiel A J, Egberts Marthe R, van Eldik Willemijn M, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07724-6" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07724-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43184779/" target="_blank" rel="noopener">PubMed 43184779</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Overall, the anger/irritability and anxiety item banks demonstrated adequate psychometric properties and are recommended for use in young children. The depressive symptoms item bank should be interpreted with caution due to insufficient monotonicity and reduced reliability. The sleep disturbance short form may be used to assess overall sleep disturbance, although further research is needed to investigate the dimensionality of sleep problems in early childhood and potential cross-cultural differences in item functioning.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Microbiome-immunity interactions in early life: a narrative review for clinicians</h3></div>
+      <p class="ameta" dir="ltr"><span>Hanne Delcourt, Leontien Depoorter, Siel Daelemans, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07671-2" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07671-2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181574/" target="_blank" rel="noopener">PubMed 43181574</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Overall, microbiome modulation during early life demonstrates biological potential but current evidence does not support the broad routine use of prebiotics or probiotics specifically for immune modulation in otherwise healthy infants and toddlers. Future research should focus on identifying which interventions, populations and developmental periods may yield sustained and clinically meaningful benefits.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Motor skills of children with juvenile idiopathic arthritis: a scoping review</h3></div>
+      <p class="ameta" dir="ltr"><span>Letts Elyse, Savin Keira, Barbera Lidia, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07666-z" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07666-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181544/" target="_blank" rel="noopener">PubMed 43181544</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The aim of this scoping review is to understand what is known about motor skills in children with juvenile idiopathic arthritis (JIA). We searched 8 academic and 2 grey literature databases for terms related to JIA and motor skills. Two independent raters screened all articles by title and abstract, then by full text. Two independent raters also completed extraction of included studies in Covidence. There were 92 articles included in the analyses from 2420 unique articles. Only 8 studies (9%) used a standardized direct observation motor skill assessment. Other related concepts included functional ability (n = 74, 80%) using the Childhood Health Assessment Questionnaire (CHAQ), other functional classifications (n = 25, 27%; e.g., Juvenile Arthritis Functional Assessment Report), fitness/functional performance (n = 20, 22%; e.g., cycling VO2 peak, 6-min walk test), hand function (n = 10, 11%; e.g., Duruoz Hand Index), balance (n = 8, 9%; e.g., Berg balance scale), and gait/biomechanics/posture (n = 7, 8%; e.g., S3-Check).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Alhweeshel Jasem K H, Almarri Abdulhadi, Murad Mohammad, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07716-6" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07716-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181532/" target="_blank" rel="noopener">PubMed 43181532</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Bronchodilators for children with asthma or wheezing are commonly delivered from a pressurized metered-dose inhaler through a spacer or valved holding chamber, whose construction could alter the lung dose and treatment response. We examined whether device design affects bronchodilator outcomes in children. PubMed, Scopus, Web of Science, and the Cochrane Library were searched from inception to 1 July 2026 for randomized trials comparing spacer or valved holding-chamber designs in children with asthma, wheezing, or lower-airway obstruction. Outcomes were pooled by device contrast with random-effects models as mean differences (MDs) with 95% confidence intervals (CIs). Fourteen trials (1182 children) compared homemade versus commercial spacers, valved versus non-valved chambers, coated versus uncoated devices, and different commercial chambers. No significant difference was detected in change in FEV1 percentage predicted (overall MD 3.36; 95% CI - 0.26 to 6.98), percentage change in FEV1 (overall MD 0.71; 95% CI - 1.57 to 3.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Correction to: Effect of continuous-use air sterilization on healthcare-associated infections in a neonatal intensive care unit: A quasi-experimental study</h3></div>
+      <p class="ameta" dir="ltr"><span>Kola Shourya Vijay Tej, Amuji Nalina, B Lakshmi Parvathi, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07679-8" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07679-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43167462/" target="_blank" rel="noopener">PubMed 43167462</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Pulmonary artery peak flow velocity as a bedside marker of systemic blood flow and early adverse outcomes in preterm infants: a multicenter prospective study</h3></div>
+      <p class="ameta" dir="ltr"><span>Alfarano Angela, Marzollo Roberto, Tomasi Cesare, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07728-2" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07728-2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43165083/" target="_blank" rel="noopener">PubMed 43165083</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">PPF was positively correlated with RVO both within the first 48 h and at 7-14 days of life. Lower PPF values were associated with early adverse outcomes in preterm infants, although these findings remain exploratory and require validation in larger, independent cohorts.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Efficacy and safety of once-weekly PEG-rhGH versus daily GH in children with Noonan syndrome: a 52-week, randomized controlled trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Xin, Wen Tian, Wang Wanqiao, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07730-8" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07730-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43165077/" target="_blank" rel="noopener">PubMed 43165077</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Once-weekly PEG-rhGH demonstrates comparable efficacy to conventional daily GH in promoting catch-up growth in NS, with reassuring cardiac safety in patients screened to exclude severe baseline cardiac lesions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Intravenous penicillin G compared with cefuroxime or ceftriaxone for community-acquired pneumonia in hospitalized children: a propensity score-matched cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Ehrlich Shay, Agbaria Ayat, Bilavsky Efraim, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07690-z" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07690-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43165076/" target="_blank" rel="noopener">PubMed 43165076</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In selected children hospitalized with uncomplicated CAP, penicillin G was associated with a modestly shorter hospital stay without detected differences in other clinical outcomes. These observational findings support narrow-spectrum treatment when clinically appropriate.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Feasibility of parent-performed smartphone-based bilirubin measurement to support home monitoring of neonatal jaundice</h3></div>
+      <p class="ameta" dir="ltr"><span>Dani Carlo, Fontanelli Giulia, Pepe Giuseppe, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07726-4" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07726-4</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43165067/" target="_blank" rel="noopener">PubMed 43165067</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">A commercially available smartphone application (Picterus® JP) enables non-invasive bilirubin measurement in newborn infants. Its potential role in the post-discharge management of neonatal jaundice depends on whether parents can reliably perform bilirubin measurements after appropriate training. This multicenter prospective study evaluated the feasibility of parent-performed bilirubin measurements using the smartphone application. One hundred parents of jaundiced infants (gestational age ≥ 35 weeks and birthweight ≥ 2000 g) received standardized training before discharge and performed bilirubin measurements using the smartphone application. Parents and physicians completed separate questionnaires assessing their experiences and views on the application. Parents performed bilirubin measurements at a mean infant age of 49 ± 24 h, with successful measurements in 95% of cases. Among the 92 parents who completed the questionnaire, 89% would use the application again, 86% considered it useful for home monitoring, and 91% found the results easy to understand.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Correction to: Conservative versus conventional oxygenation target in children admitted in PICU: a randomized controlled trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Verma Shubham, Sahoo Manas R, Jindal Atul, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07709-5" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07709-5</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43165055/" target="_blank" rel="noopener">PubMed 43165055</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Multiple versus single respiratory virus detection and disease severity in children hospitalized for lower respiratory tract infection: a post-pandemic cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Sanrı Emre, Aydın Nihal</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07732-6" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07732-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43164982/" target="_blank" rel="noopener">PubMed 43164982</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this post-pandemic referral cohort, multiple viral detection was not associated with advanced respiratory support or other severity outcomes, although clinically relevant differences were not excluded; comorbidity, admission C-reactive protein, and venous carbon dioxide tension were. These findings do not support interpreting the number of detected viruses, by itself, as a marker of severity.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Nirsevimab and paediatric intermediate care activity across three RSV seasons</h3></div>
+      <p class="ameta" dir="ltr"><span>Brisca Giacomo, Mariani Marcello, Strati Marina Francesca, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07722-8" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07722-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161521/" target="_blank" rel="noopener">PubMed 43161521</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">During nirsevimab implementation, infant respiratory admissions to the PIMCU fell sharply, overall PIMCU activity decreased modestly, and the case-mix shifted towards CMC and PICU step-down transfers. These single-centre ecological data do not establish causality. They support the hypothesis that RSV prevention changes how intermediate-care beds are used, which multicentre studies with data on bed availability and costs should test.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Long-term trends in oral antimicrobial prescribing for pediatric upper respiratory tract infections across physician specialties in Japan, 2015-2024</h3></div>
+      <p class="ameta" dir="ltr"><span>Uda Kazuhiro, Gemba Hisae, Hagiya Hideharu, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07705-9" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07705-9</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161517/" target="_blank" rel="noopener">PubMed 43161517</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Antimicrobial prescribing for pediatric URTIs has decreased substantially over the past decade in Japan. However, persistent specialty-specific variation and continued frequent prescribing of cephalosporins and macrolides highlight the necessity for further outpatient antimicrobial stewardship.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Caregiver&#x27;s burden and quality of life in mitochondrial disease: A national survey in China</h3></div>
+      <p class="ameta" dir="ltr"><span>Xu Chaolong, Zhao Dan, Li Tongyue, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07729-1" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07729-1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161506/" target="_blank" rel="noopener">PubMed 43161506</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Caregivers of patients with MDs in China experience substantial burden and impaired QoL. Disease-related care needs, household income, and caregiver resources are key associated factors, highlighting the need for targeted clinical, financial, and social support.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Beyond antibiotics: late corticosteroids for persistent host inflammation in paediatric pleural infection-a single-centre cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Louet-Prély R, Poirault C, Gonsard A, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07731-7" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07731-7</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161446/" target="_blank" rel="noopener">PubMed 43161446</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In children with pleural infection and persistent inflammation, late adjunctive corticosteroid initiation coincided with rapid defervescence and CRP decline. Although causality cannot be established, these findings support evaluating late corticosteroids in prospective trials.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Off-label use of hydrochlorothiazide in neonatology: impact of extemporaneous tablet compounding techniques on dose accuracy</h3></div>
+      <p class="ameta" dir="ltr"><span>da Silva Vale Katiane Mirelle, da Silva Polliana Mári Bento, Marques Daniel Paiva, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07677-w" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07677-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161434/" target="_blank" rel="noopener">PubMed 43161434</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The aim of the study is to investigate the occurrence, compounding techniques, and physicochemical characteristics of extemporaneous preparations obtained from hydrochlorothiazide tablets in neonatal intensive care units (NICUs) in northeastern Brazil, aiming to characterize clinical manipulation practices and assess their potential implications for the quality, dose accuracy, stability, and safety of off-label medicines intended for neonatal use. A three-phase study was conducted comprising: (i) a prospective cohort in a NICU to determine the frequency of extemporaneous compounding from hydrochlorothiazide tablets among hospitalized neonates; (ii) a survey with NICU healthcare professionals to characterize routine manipulation practices and preparation techniques; and (iii) laboratory simulations reproducing the reported methods, followed by physicochemical characterization to evaluate the homogeneity and dose accuracy of the extemporaneous formulations. Among 300 hospitalized neonates, frequent hydrochlorothiazide tablet manipulation was identified, highlighting the widespread use of compounded medications in neonatal care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Post-discharge healthcare utilisation in infants with severe bronchopulmonary dysplasia enrolled in a long-term ventilation programme: a single-centre retrospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Goh Li Ying, Shetty Sandeep</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07714-8" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07714-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43158758/" target="_blank" rel="noopener">PubMed 43158758</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Infants with severe bronchopulmonary dysplasia (BPD) requiring long-term ventilation (LTV) carry substantial post-discharge healthcare needs. We aimed to describe healthcare utilisation in the first two years of life among preterm infants with severe BPD enrolled in a dedicated LTV programme. Retrospective cohort study of 29 preterm infants with severe BPD born between 2016 and 2023 and enrolled in the LTV programme at St George&#x27;s Hospital, London. Post-discharge admissions to the paediatric intensive care unit (PICU), paediatric step-down unit (PSDU), general paediatric ward, and emergency department (ED) were recorded from discharge home until the second birthday. Outcomes are reported as rates per patient-year to account for variable follow-up duration. All 29 infants survived to two years of age. Median follow-up from discharge home was 14.3 months (IQR 12.1-15.8). There were 72 PICU or PSDU admission episodes across 20 infants (2.22 per patient-year), accounting for 1,045 critical care bed days; 16 infants had at least one prolonged admission exceeding five days.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Idiopathic short stature harbours identifiable genetic anomalies that may be missed in clinical evaluation: potential benefits of genetic evaluation</h3></div>
+      <p class="ameta" dir="ltr"><span>Karaman Birsen, Kardelen Asli Derya, Najafli Adam, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07712-w" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07712-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43158751/" target="_blank" rel="noopener">PubMed 43158751</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Karyotyping, particularly in girls, and SHOX dosage analysis (preferably by MLPA or chromosomal microarray with adequate PAR1 coverage) can be considered early diagnostic steps in children with ISS. Although panel-based NGS had a low yield, this likely reflects the limited scope of our GH-axis panel; broader strategies, such as whole-exome or whole-genome sequencing, may further reduce the idiopathic fraction. A precise genetic diagnosis has direct therapeutic relevance-particularly in SHOX-related short stature and partial GH insensitivity-and supports systematic genomic evaluation in ISS diagnostics.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Growing up with AI: artificial intelligence use, socio-emotional difficulties and daytime sleepiness beyond screen time in children aged 6-12 years-a multicentre cross-sectional study from Iraq</h3></div>
+      <p class="ameta" dir="ltr"><span>Mamand Himat Hussein, Murad Handren Wahid, Hama Saya Aziz, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07708-6" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07708-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43153023/" target="_blank" rel="noopener">PubMed 43153023</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">AI use is common among primary school children in this setting, is often unrecognised by caregivers, and is associated with socio-emotional difficulties and daytime sleepiness independent of screen time. Child health contacts should ask about AI use specifically.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Anti-TNF combination therapy with immunomodulators vs anti-TNF monotherapy in pediatric inflammatory bowel disease: a systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Salazar-Riaño Alexandra, Khalid Ayesha, Mohnkern Jonathan D, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07687-8" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07687-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43153018/" target="_blank" rel="noopener">PubMed 43153018</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In children with inflammatory bowel disease, anti-TNF combination therapy with immunomodulators may improve maintenance drug exposure compared with anti-TNF monotherapy, although clinical remission and durability rates were comparable. Insufficient data prevented comparison with TDM-guided monotherapy, which may represent an alternative strategy for optimizing anti-TNF exposure while limiting immunomodulator-associated risks. Although overall adverse event rates were similar between groups, the available evidence does not exclude rare or long-term complications associated with combination therapy. Further prospective studies directly comparing these strategies are warranted, particularly in children receiving adalimumab and those with ulcerative colitis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Long-term outcomes of transanal irrigation in children with functional or organic constipation and fecal incontinence: a multicenter prospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Bloem Michelle N, Borghei M, Defourny A B D M, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07706-8" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07706-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43152904/" target="_blank" rel="noopener">PubMed 43152904</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">To evaluate long-term continuation and tolerability of transanal irrigation (TAI) in children with constipation and fecal incontinence, and assess bowel management, health related quality of life (HRQoL) and adherence. A prospective multicenter cohort study at two tertiary centers (Netherlands, United States) enrolled 85 children (4-18 years) with functional or organic constipation or fecal incontinence initiating TAI. Data were collected at baseline, 1, 6, and 12 months. Primary outcomes were TAI continuation and reasons for discontinuation. Secondary outcomes included Pediatric Bowel Management Scoring Tool scores (PBMST, 0-5 fair, 6-7 moderate, 8-10 poor, ≥ 11 very poor), HRQoL (PedsQL™ 4.0), constipation symptoms (number of fulfilled Rome IV criteria), adherence (Medication Adherence Report Scale - 5), tolerability, adverse events, and predictors of continuation. Of 85 children, 80 had valid follow-up data (median age 9 years; 55% male; 88% functional constipation).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Increased risk of wheezing episodes in the first year after RSV associated hospitalization in children ≤ 2 years</h3></div>
+      <p class="ameta" dir="ltr"><span>Wildenbeest Joanne G, Bont Louis, Stellato Rebecca K, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07105-z" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07105-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149816/" target="_blank" rel="noopener">PubMed 43149816</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">RSV-associated hospitalization in children ≤ 2 years significantly increased the risk of wheezing in the 12 months following discharge, underscoring the long-term respiratory burden of RSV infection in early childhood.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Comprehensive characterization of the clinical spectrum of lysinuric protein intolerance: insights from long-term single-center experience</h3></div>
+      <p class="ameta" dir="ltr"><span>Kurt Sakina, Yazıcı Havva, Karapınar Fehime Erdem, et al.</span><span class="dot">·</span><span>Eur J Pediatr 2026;186(1)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1007/s00431-026-07704-w" target="_blank" rel="noopener">DOI 10.1007/s00431-026-07704-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149811/" target="_blank" rel="noopener">PubMed 43149811</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Standard metabolic therapies inadequately prevent LPI&#x27;s progressive organ and immune dysfunction. Highlighting 9 novel variants, HELLP-mimicking pregnancy complications, and lipemia retinalis, our findings emphasize that optimal management necessitates continuous multidisciplinary care beyond mere ammonia regulation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://link.springer.com/journal/431" target="_blank" rel="noopener" dir="ltr">link.springer.com/journal/431</a></span><span class="l en">The journal's own site: <a href="https://link.springer.com/journal/431" target="_blank" rel="noopener" dir="ltr">link.springer.com/journal/431</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "European Journal of Pediatrics" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

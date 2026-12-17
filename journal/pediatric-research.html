@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Pediatric Research · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Pediatric Research</h2>
+      <p class="jhero-sub"><span class="l ar">طب الأطفال · Springer Nature · Q1</span><span class="l en">Paediatrics · Springer Nature · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>أحدث المقالات</b> — 2026 Dec 16</span><span class="l en"><b>Latest articles</b> — 2026 Dec 16</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٠ بند في العدد، فيهم ٢٨ بـabstract</span><span class="l en">30 items in the issue, 28 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">MSX1 variants in non-syndromic cleft lip and palate: genetic evidence from Kuwait</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Age-dependent characteristics of psychiatric symptoms and long-term prognosis in pediatric anti-NMDAR encephal…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Targeting the intestinal microbiome to improve growth in preterm infants: a comprehensive narrative review</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Bilirubin neurotoxicity beyond jaundice: emerging roles in calcium homeostasis and redox signaling</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Surgical interventions and survival associated with trisomy 18 and trisomy 13 in Japan</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Sodium bicarbonate administration in asphyxiated newborn piglets</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Neurodevelopmental profiles of children born very preterm in early childhood</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Impact of perinatal asphyxia and therapeutic hypothermia on hemoglobin oxygen affinity in newborns</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Associations of prenatal air pollution exposure with cord blood STAT6/FOXP3 methylation and childhood asthma/w…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Family reflections: cerebral visual impairment (CVI) - the critical importance of characterisation at diagnosi…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Unbound bilirubin assessment and management of hyperbilirubinemia in preterm infants</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Low birth weight and childhood respiratory diseases: a nationwide birth cohort study</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Timing and age limits of pubertal onset in girls: a systematic review and meta-analysis</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Sex differences in the associations between exposure to fine particulate matter constituents and aggression</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research …</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Neurodevelopmental outcomes after randomization to early human milk fortification in infants born extremely pr…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">What might the C-reactive protein-triglyceride-glucose index tell us about inflammatory metabolic burden in cr…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Postnatal trajectories of transepidermal water loss and skin hydration in preterm infants ≤25 weeks&#x27; gestation…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Beyond the lung: what smoke exposure in juvenile rats may reveal about developmental harm</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Indole-3-carbinol attenuates ferroptosis in experimental NEC via AHR/Nrf2</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Gram-negative bacteria and antimicrobial susceptibility in early-onset sepsis evaluation: national cross-secti…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Reliability and validity of the Functional Oral Intake Scale - Pediatric (FOIS-P) in infants born preterm</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Digital lifestyle intervention to promote physical activity, nutrition and health literacy in children with co…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Leukocyte dynamics and reference values across childhood according to age, sex, body-mass-index, and puberty i…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Platelet activating factor activity exacerbates hyperoxic neonatal lung injury severity</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Choline insufficiency, lipid metabolism, and intraventricular hemorrhage: an emerging connection in preterm in…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Changing PDA management strategies in extremely preterm infants: pulmonary and neurodevelopmental outcomes</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">The core subunit NDUFS2 in mitochondrial Complex I is critical to oxygen sensing in human ductus arteriosus sm…</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Global research trends and knowledge structure of childhood physical and mental health comorbidity: a bibliome…</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">MSX1 variants in non-syndromic cleft lip and palate: genetic evidence from Kuwait</h3></div>
+      <p class="ameta" dir="ltr"><span>Alroweilly Deema, Ghuloum Fatmah I, Hamdan Hala, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05722-w" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05722-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43193579/" target="_blank" rel="noopener">PubMed 43193579</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Multiple low-frequency and rare MSX1 variants may collectively contribute to NSCL/P susceptibility. Further studies are needed to replicate this evidence and explore the functional impact of the variants.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Age-dependent characteristics of psychiatric symptoms and long-term prognosis in pediatric anti-NMDAR encephalitis: a 14-year cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Liu Peijiao, Xin Shengyang, Peng Xiaoling, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05721-x" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05721-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43193578/" target="_blank" rel="noopener">PubMed 43193578</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Psychiatric symptoms in children with anti-NMDAR encephalitis display distinct age-specific patterns, and most patients achieve a favorable long-term prognosis. Given the limited sample size and high loss to follow-up, our prognostic findings remain exploratory hypotheses and are insufficient to support changes in current clinical practice.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Targeting the intestinal microbiome to improve growth in preterm infants: a comprehensive narrative review</h3></div>
+      <p class="ameta" dir="ltr"><span>Wolfgram Payton, Curd Rilie B, Sadeghi Hananeh S, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05732-8" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05732-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43193577/" target="_blank" rel="noopener">PubMed 43193577</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Despite several advancements in neonatal care over recent decades, infants born preterm continue to experience high rates of morbidity and mortality. Postnatal growth faltering (GF) is one complication of preterm birth that is linked to several short- and long-term health outcomes. Although neonatal nutritional standards have improved outcomes in preterm infants, novel therapeutic targets may further improve postnatal growth in such patients. Recently, the gut microbiome of preterm infants has become an attractive potential target for improving postnatal growth. To date, however, a comprehensive narrative review which summarizes the current state of the gut microbiome as a potential interventional target to improve growth in preterm infants has not been pursued. As such, we performed a comprehensive narrative review to summarize the current understanding of preterm gut microbiome development in preterm infants, factors that contribute to dysbiosis, existing and emerging microbiome-targeted interventions to improve postnatal growth, and future directions for research.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Bilirubin neurotoxicity beyond jaundice: emerging roles in calcium homeostasis and redox signaling</h3></div>
+      <p class="ameta" dir="ltr"><span>Qaisiya Mohammed, Bellarosa Cristina</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05735-5" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05735-5</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43193576/" target="_blank" rel="noopener">PubMed 43193576</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Unconjugated bilirubin (UCB) is a potent endogenous signaling molecule whose excessive accumulation, particularly in the developing nervous system, can result in bilirubin-induced neurological dysfunction. Although several evidences implicate oxidative stress, mitochondrial dysfunction, endoplasmic reticulum (ER) stress, inflammation, and apoptosis in UCB-induced neurotoxicity, the molecular interactions linking these processes remain incompletely understood. Emerging studies suggest that disruption of intracellular calcium (Ca²⁺) homeostasis may represent a critical determinant of neuronal vulnerability and may interact closely with redox signaling. UCB-induced oxidative stress can impair Ca²⁺ regulatory mechanisms, while Ca²⁺ dysregulation may further promote mitochondrial reactive oxygen species generation, ER-stress, energy depletion, and activation of apoptosis, potentially establishing a self-amplifying cycle of neuronal injury.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Surgical interventions and survival associated with trisomy 18 and trisomy 13 in Japan</h3></div>
+      <p class="ameta" dir="ltr"><span>Fukui Kana, Shinjo Daisuke, Ito Yushi, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05747-1" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05747-1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43187661/" target="_blank" rel="noopener">PubMed 43187661</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Surgery was associated with longer survival and home medical device use was more common among children who underwent surgery. These findings may inform shared decision-making regarding treatment strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Sodium bicarbonate administration in asphyxiated newborn piglets</h3></div>
+      <p class="ameta" dir="ltr"><span>O&#x27;Reilly M, Lee T F, Wyckoff M H, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05759-x" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05759-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43187660/" target="_blank" rel="noopener">PubMed 43187660</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In asphyxia-induced bradycardia in neonatal piglets, SB modulates acid-base parameters but does not alter hemodynamic parameters.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Neurodevelopmental profiles of children born very preterm in early childhood</h3></div>
+      <p class="ameta" dir="ltr"><span>Camerota Marie, McGowan Elisabeth C, Carter Brian S, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05681-2" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05681-2</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43187659/" target="_blank" rel="noopener">PubMed 43187659</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Children born very preterm varied in their neurodevelopmental/behavioral profiles in early childhood. Child-centered research could be used to design tailored intervention programs to improve outcomes for preterm children.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Impact of perinatal asphyxia and therapeutic hypothermia on hemoglobin oxygen affinity in newborns</h3></div>
+      <p class="ameta" dir="ltr"><span>Winkler Ira, Woyke Simon, Mair Norbert, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05694-x" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05694-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181523/" target="_blank" rel="noopener">PubMed 43181523</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Neonates with perinatal acidosis and neonatal encephalopathy requiring therapeutic hypothermia show significant changes in the ODC, characterized by a right shift during initial acidosis and a pronounced left shift under hypothermic conditions that persists after rewarming.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Associations of prenatal air pollution exposure with cord blood STAT6/FOXP3 methylation and childhood asthma/wheezing</h3></div>
+      <p class="ameta" dir="ltr"><span>Gao Zhuoqiao, Yang Yunyan, Zhong Ying, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05691-0" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05691-0</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181522/" target="_blank" rel="noopener">PubMed 43181522</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Prenatal air pollutant exposure links to cord blood STAT6 hypomethylation but may not directly drive childhood asthma/wheezing risk, highlighting the dynamic nature of epigenetic alterations during child development.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Family reflections: cerebral visual impairment (CVI) - the critical importance of characterisation at diagnosis</h3></div>
+      <p class="ameta" dir="ltr"><span>St Clair Tracy Helen, Blaikie Andrew, McDowell Nicola, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05731-9" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05731-9</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181521/" target="_blank" rel="noopener">PubMed 43181521</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Unbound bilirubin assessment and management of hyperbilirubinemia in preterm infants</h3></div>
+      <p class="ameta" dir="ltr"><span>Fuwa Kazumasa, Iwatani Sota, Morioka Ichiro</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05784-w" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05784-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43181520/" target="_blank" rel="noopener">PubMed 43181520</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Assessment of bilirubin neurotoxicity is particularly challenging in very and extremely preterm infants because total serum bilirubin (TSB) does not fully reflect bilirubin-albumin binding or the concentration of unbound bilirubin (UB), the fraction capable of entering neural tissue. UB is influenced by albumin concentration, binding affinity, gestational age, postnatal age, and clinical factors such as acidosis and sepsis. In Japan, direct UB measurement has been incorporated into clinical practice, and the Nakamura and Morioka criteria combine TSB and UB thresholds with gestational- and postnatal-age-specific assessment. Recent Japanese studies indicate that extremely preterm infants may have persistently reduced bilirubin-albumin binding affinity and disproportionately elevated UB during the later neonatal period. Direct UB measurement may therefore provide information beyond TSB and the bilirubin-albumin molar ratio. However, current evidence is largely observational and does not establish that UB-guided management improves long-term neurodevelopmental outcomes or is superior to contemporary TSB-based strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Low birth weight and childhood respiratory diseases: a nationwide birth cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Nishiguchi Ryo, Namba Fumihiko</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05729-3" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05729-3</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43180416/" target="_blank" rel="noopener">PubMed 43180416</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Low BW, particularly extremely low BW, was associated with respiratory morbidity from infancy through school age. These findings underscore the importance of long-term respiratory follow-up and ongoing monitoring of children born with low BW.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Timing and age limits of pubertal onset in girls: a systematic review and meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Thomsen Charlotte E, Oerkild Julie H, Petersen Joergen H, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05635-8" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05635-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43173246/" target="_blank" rel="noopener">PubMed 43173246</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The timing of breast development continues to shift toward younger ages. Both the mean age and upper age limit declined, while the lower age limit showed a modest, non-significant downward trend. These findings cause concern and contribute to the ongoing discussion concerning traditional diagnostic criteria for precocious and delayed puberty.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Sex differences in the associations between exposure to fine particulate matter constituents and aggression</h3></div>
+      <p class="ameta" dir="ltr"><span>Hu Jie, Hu Wei, Wang Jiating, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05690-1" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05690-1</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43173245/" target="_blank" rel="noopener">PubMed 43173245</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">There were sex differences in exposure to PM2.5 and its constituents with aggression, and males were more sensitive. OM and SO42- were the main constituents associated with aggression. These findings may help inform emission-control priorities for constituents that show the strongest associations with aggression, and highlight the importance of considering sex-specific vulnerability.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap</h3></div>
+      <p class="ameta" dir="ltr"><span>Das Bibhuti B, Bansal Neha, Deshpande Shriprasad R</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05726-6" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05726-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43173244/" target="_blank" rel="noopener">PubMed 43173244</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The 2025 ISHLT guideline provides a foundation for addressing longstanding PHF research gaps. We propose a prioritized, actionable research roadmap with measurable milestones to accelerate pediatric-specific evidence generation and advance precision therapeutics, patient-centered care, and equitable clinical outcomes.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Neurodevelopmental outcomes after randomization to early human milk fortification in infants born extremely preterm</h3></div>
+      <p class="ameta" dir="ltr"><span>Salas Ariel A, Taparli Onur, Jeffcoat Seabrook, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05705-x" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05705-x</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43173243/" target="_blank" rel="noopener">PubMed 43173243</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Early fortification did not improve prespecified Bayley-IV outcomes at 22-26 months CA, but secondary findings suggest possible benefit for head growth and parent-reported development. Adequately powered trials modeling longitudinal nutrition-growth-neurodevelopment patterns are needed.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">What might the C-reactive protein-triglyceride-glucose index tell us about inflammatory metabolic burden in critical illness?</h3></div>
+      <p class="ameta" dir="ltr"><span>Carcillo Joseph A</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05772-0" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05772-0</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43167354/" target="_blank" rel="noopener">PubMed 43167354</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic</h3></div>
+      <p class="ameta" dir="ltr"><span>Marcovitch Liron, Dubnov-Raz Gal</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05703-z" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05703-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161392/" target="_blank" rel="noopener">PubMed 43161392</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The COVID-19 pandemic of 2020-2021 was associated with rapid and acute increases in pediatric weight and obesity rates. The study aim was to examine whether post-pandemic weight and obesity remained elevated several years after the pandemic. Data from 131,563 children aged 2-18 years (mean age 9.0 ± 4.9 years, 57% males) visiting a tertiary care pediatric emergency department at Sheba Medical Center in 2017-2025 were analyzed. Weight was transformed to standard deviation scores (SDS) using CDC charts. Due to the absence of height measurements in the emergency department setting, weight-for-age was utilized as a validated surrogate marker. Based on previous research, obesity was operationally defined for this study as weight-for-age percentile ≥90, corresponding to SDS ≥ 1.28. Mean weight-SDS was stable in 2017-2019 (pre-COVID; 0.00 ± 1.17), rose significantly to 0.06 ± 1.19 during 2020-2021 (COVID period), peaked at 0.09 ± 1.19 in 2023, and subsided slightly to 0.06 ± 1.19 in 2025 (all p &lt; 0.001 vs. pre-COVID). Obesity rates increased from 13.3% pre-COVID to 15.1% post-COVID (p &lt; 0.001), a 13.5% relative increase.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Postnatal trajectories of transepidermal water loss and skin hydration in preterm infants ≤25 weeks&#x27; gestation: a prospective cohort study</h3></div>
+      <p class="ameta" dir="ltr"><span>Stoll Caitlin, Aucoin Maggie, Magal Samarchitcha, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05679-w" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05679-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161391/" target="_blank" rel="noopener">PubMed 43161391</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Infants ≤25 weeks&#x27; gestation undergo postnatal skin barrier maturation involving rapid early declines in TEWL50% and changes in hydration. These findings provide physiologic benchmarks for skin barrier maturation and inform future studies of gestational age-specific fluid management, care environment, and skin care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Beyond the lung: what smoke exposure in juvenile rats may reveal about developmental harm</h3></div>
+      <p class="ameta" dir="ltr"><span>Lamadrid-Figueroa Hector</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05758-y" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05758-y</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161390/" target="_blank" rel="noopener">PubMed 43161390</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Repeated cigarette smoke extract exposure in young rats is accompanied by pulmonary injury, altered gut microbial communities, and lower concentrations of selected faecal short-chain fatty acids. The findings support investigation of interconnected developmental effects and gut-lung signalling, while the causal direction and relevance of specific microbial changes remain to be established. The public-health priority remains prevention of tobacco exposure during childhood and adolescence; microbiome-directed interventions should await stronger mechanistic and translational evidence.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Indole-3-carbinol attenuates ferroptosis in experimental NEC via AHR/Nrf2</h3></div>
+      <p class="ameta" dir="ltr"><span>Yuan Yan, Wu Liping, Gou Zhixian, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05363-z" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05363-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43161389/" target="_blank" rel="noopener">PubMed 43161389</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">I-3-C alleviates experimental NEC in association with AHR/Nrf2 activation, accompanied by reduced ferroptosis and inflammation, supporting the AHR/Nrf2 axis as a potential therapeutic target.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Gram-negative bacteria and antimicrobial susceptibility in early-onset sepsis evaluation: national cross-sectional analysis, Israel, 2013-2022</h3></div>
+      <p class="ameta" dir="ltr"><span>Binyaminy Binyamin, Sefty Hanna, Ekaterina Kumetz, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05609-w" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05609-w</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43155174/" target="_blank" rel="noopener">PubMed 43155174</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The non-susceptibility to EOS empirical antibiotic combinations detected in this study requires vigilant surveillance and cautious updating of empirical protocols.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Reliability and validity of the Functional Oral Intake Scale - Pediatric (FOIS-P) in infants born preterm</h3></div>
+      <p class="ameta" dir="ltr"><span>Dodrill Pamela, Carnaby Giselle, Gosa Memorie, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05650-9" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05650-9</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43155173/" target="_blank" rel="noopener">PubMed 43155173</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The FOIS-P is a valid and reliable pediatric feeding assessment tool suitable for tracking feeding outcomes in preterm infants.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Digital lifestyle intervention to promote physical activity, nutrition and health literacy in children with congenital heart disease and their guardians</h3></div>
+      <p class="ameta" dir="ltr"><span>Uphoff Isabel, Willinger Laura, Cifra Barbara, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05710-0" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05710-0</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43155172/" target="_blank" rel="noopener">PubMed 43155172</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">No significant differences in MVPA were observed between groups. High baseline activity and limited intervention uptake may have limited detectable effects.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Leukocyte dynamics and reference values across childhood according to age, sex, body-mass-index, and puberty in healthy children</h3></div>
+      <p class="ameta" dir="ltr"><span>Sommer Janika, Baber Ronny, Kiess Wieland, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05436-z" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05436-z</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149792/" target="_blank" rel="noopener">PubMed 43149792</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These findings provide updated pediatric RIs for differential blood counts, improving interpretation of hematologic parameters and highlighting the influence of BMI and pubertal development on leukocyte dynamics.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Platelet activating factor activity exacerbates hyperoxic neonatal lung injury severity</h3></div>
+      <p class="ameta" dir="ltr"><span>Kandasamy Jegen, Yee Aaron J, Ambalavanan Namasivayam, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05556-6" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05556-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149791/" target="_blank" rel="noopener">PubMed 43149791</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">These results suggest that PAF signaling may exacerbate BPD risk through altered pulmonary inflammation and metabolic reprogramming.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Choline insufficiency, lipid metabolism, and intraventricular hemorrhage: an emerging connection in preterm infants</h3></div>
+      <p class="ameta" dir="ltr"><span>Reiss Jonathan D, Shaw Gary M, Martin Camilia R, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05740-8" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05740-8</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149790/" target="_blank" rel="noopener">PubMed 43149790</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Choline and related lipid compounds have broad biologic importance yet are often relatively insufficient in preterm neonates compared to their term counterparts. Decreased levels in such compounds and related lipid classes in preterm newborns at or after birth are associated with acquired disorders of prematurity, including intraventricular hemorrhage as demonstrated in Mechnikov et al. Larger observational cohorts and dedicated mechanistic studies are needed to demonstrate whether such insufficiencies are replicable, causal to injury and ultimately targetable.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Changing PDA management strategies in extremely preterm infants: pulmonary and neurodevelopmental outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Todorova Daniela, Johansson Frida, Mellander Mats, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05699-6" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05699-6</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149789/" target="_blank" rel="noopener">PubMed 43149789</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Transition from an early surgery-oriented PDA-management strategy to a strategy emphasizing pharmacological treatment and selective surgery was not associated with worse pulmonary or survival outcomes and was associated with more favorable neurodevelopmental outcomes, supporting further evaluation of individualized, clinically guided approaches.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">The core subunit NDUFS2 in mitochondrial Complex I is critical to oxygen sensing in human ductus arteriosus smooth muscle cells</h3></div>
+      <p class="ameta" dir="ltr"><span>Bentley Rachel E T, Dunham-Snary Kimberly J, Martin Ashley Y, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05656-3" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05656-3</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43149788/" target="_blank" rel="noopener">PubMed 43149788</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">NDUFS2 regulates mROS and is a mitochondrial oxygen sensor in human DASMCs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Global research trends and knowledge structure of childhood physical and mental health comorbidity: a bibliometric study and visual analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Ahmad Tauseef, Song Peige, Lu Keyao, et al.</span><span class="dot">·</span><span>Pediatr Res 2026</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1038/s41390-026-05659-0" target="_blank" rel="noopener">DOI 10.1038/s41390-026-05659-0</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43143536/" target="_blank" rel="noopener">PubMed 43143536</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This study highlights important research gaps in childhood physical and mental health comorbidity, especially within multidisciplinary research domains. The findings also provide evidence regarding knowledge structure and evolving research themes that may support future translational research and policy-orientated conversations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.nature.com/pr/" target="_blank" rel="noopener" dir="ltr">www.nature.com/pr</a></span><span class="l en">The journal's own site: <a href="https://www.nature.com/pr/" target="_blank" rel="noopener" dir="ltr">www.nature.com/pr</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Pediatric Research" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

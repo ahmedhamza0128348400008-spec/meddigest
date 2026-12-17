@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>World Neurosurgery · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">World Neurosurgery</h2>
+      <p class="jhero-sub"><span class="l ar">جراحة المخ والأعصاب · Elsevier · Q2</span><span class="l en">Neurosurgery · Elsevier · Q2</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>أحدث المقالات</b> — 2026 Dec 10</span><span class="l en"><b>Latest articles</b> — 2026 Dec 10</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٠ بند في العدد، فيهم ٢٧ بـabstract</span><span class="l en">30 items in the issue, 27 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">The Emerging Phenomenon of Sloppy Artificial Intelligence Research: How It Poisons the Waters, Upsets Editors …</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Fencepost Technique for Insular Resection of Epileptogenic Focus</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Unilateral Biportal Endoscopic Surgery for Degenerative Lumbar Spine Disease: A Single-Institution Experience …</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Institutional factors associated with reported surgical site infection occurrence after cranioplasty following…</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Clinical and Radiographic Outcomes of Fully Covered Versus Not Fully Covered Sigmoid Sinus Diverticulum in Ven…</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Association Between Cervical Correction Parameters and Upper Airway Complications After Combined Anterior-Post…</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Frequency and Safety of Eptifibatide Use in Ruptured and Unruptured Cerebral Aneurysm Treatment</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Letter to the Editor Regarding &quot;Risk factors for postoperative intracranial infection after external ventricul…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Incidence and Characteristics of Early Postoperative Seizures After Supratentorial Meningioma Resection: A 3-Y…</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Open surgical and endovascular treatment of extracranial carotid artery aneurysms: a 7-year single-center expe…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Applying Core Surgical Indicators to Neurosurgery in Mexico: A Focus on Geographic Access, Case Volume, and Pe…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Three-dimensional fusion imaging for operative planning of superficial temporal artery-anterior cerebral arter…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Clinical Application of Radiolucent Hybrid Headholder Pins Composed of Carbon Fiber-Reinforced Plastic and Alu…</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Association of diabetes mellitus and clinical outcomes in patients with meningioma: A retrospective cohort stu…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Intraoperative Serum Cortisol Levels and Hemodynamic Stability During Pituitary Adenoma Resection: A Prospecti…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Comparison of Tailored Antiplatelet Regimen (TAR) and Standard Dual Antiplatelet Therapy (DAPT) in Patients Wi…</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Women Neurosurgeons in Leadership Positions in France : A National Analysis (2019-2024)</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Preoperative Embolization of Trigonal Intraventricular Tumors via the Anterior Choroidal Artery: Technical Con…</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Distinct Early Head CT Patterns in Civilian and Military Penetrating Brain Injury: A Comparative Clinical and …</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Early and Long-Term Outcomes of Emergent Rescue Stenting With the Neuroform Atlas for Acute Atherosclerotic La…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Age, Injury Mechanism, and Neighborhood Social Vulnerability Among Children with Traumatic Brain Injury</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Capsule-like structure in Brainstem Cavernous Malformations: Preoperative imaging predictors and surgical impl…</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Letter to the Editor Regarding &quot;Radiosurgery for Spetzler-Martin Grade III Arteriovenous Malformations of the …</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Ventricular Entry During Glioblastoma Resection: A Systematic Review and Meta-Analysis of Survival Outcomes an…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Intracerebral hemorrhage at high altitude: hematoma expansion in a three-center retrospective study</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Chronic Subdural Hematoma: An Exploratory European Survey Among Neurosurgeons on Management and Middle Meninge…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Quantitative Assessment of Intracranial Pressure Responses to Different Postural Management After Chronic Subd…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Interventional MRI-Guided DBS for Movement Disorders: Modifications to Decrease Invasiveness</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Radiographic Outcomes of 3D-Printed Porous Titanium Versus PEEK Cages After Single-Level TLIF: A Propensity Sc…</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Ventricular Entry and Configuration-Specific Resection Outcomes in Periventricular High-Grade Glioma Surgery</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">The Emerging Phenomenon of Sloppy Artificial Intelligence Research: How It Poisons the Waters, Upsets Editors and Inevitably Leads to an Almost-Guaranteed Rejection</h3></div>
+      <p class="ameta" dir="ltr"><span>Mattei Tobias A</span><span class="dot">·</span><span>World Neurosurg 2026;217:125524</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125524" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125524</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43166208/" target="_blank" rel="noopener">PubMed 43166208</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Fencepost Technique for Insular Resection of Epileptogenic Focus</h3></div>
+      <p class="ameta" dir="ltr"><span>Kata Rithvik, Carreras Angeleah, Rastegar Valid, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125558</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125558" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125558</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119290/" target="_blank" rel="noopener">PubMed 43119290</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The fencepost technique provides a novel adjunct technique that may be particularly useful in non-lesional epilepsy and in patients with previous resection adjacent to the insula.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Unilateral Biportal Endoscopic Surgery for Degenerative Lumbar Spine Disease: A Single-Institution Experience from Türkiye</h3></div>
+      <p class="ameta" dir="ltr"><span>Dogan Adem, Evleksiz Demet, Karımzada Gardashkhan</span><span class="dot">·</span><span>World Neurosurg 2026:125559</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125559" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125559</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43132237/" target="_blank" rel="noopener">PubMed 43132237</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In our study, the UBE technique for the surgical treatment of degenerative lumbar spine disease was associated with improvements in pain and functional outcomes. In our study, persistent or recurrent radicular symptoms, repeat interventional procedures, and perioperative complications were among the significant challenges we encountered.Our findings highlight the importance of patient selection and clinical-radiological evaluation, as well as the need to improve workflows.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Institutional factors associated with reported surgical site infection occurrence after cranioplasty following decompressive craniectomy: a nationwide cross-sectional survey in Japan</h3></div>
+      <p class="ameta" dir="ltr"><span>Nakayama Haruo, Hiramoto Yu, Ikawa Fusao</span><span class="dot">·</span><span>World Neurosurg 2026:125560</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125560" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125560</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43126319/" target="_blank" rel="noopener">PubMed 43126319</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Reported SSI occurrence was higher at institutions with more neurosurgeons and higher volume. Occurrence depends on case numbers, surveillance, and unmeasured patient complexity, so these exploratory associations do not show higher infection risk. Confirmation requires standardized patient-level data.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Clinical and Radiographic Outcomes of Fully Covered Versus Not Fully Covered Sigmoid Sinus Diverticulum in Venous Sinus Stenting for Pulsatile Tinnitus</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhang Zhiyuan, Qiu Xiaoyu, Deng Xin, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125561</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125561" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125561</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43126317/" target="_blank" rel="noopener">PubMed 43126317</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Anatomical diverticulum coverage may not be strictly required during VSS for VPT. Targeted dilation of the upstream stenosis effectively neutralizes the pathological pressure gradient, guaranteeing equivalent clinical resolution and promoting spontaneous temporal bone remodeling.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Association Between Cervical Correction Parameters and Upper Airway Complications After Combined Anterior-Posterior Surgery for Dropped Head Syndrome</h3></div>
+      <p class="ameta" dir="ltr"><span>Inomata Kento, Takahashi Hiroshi, Funayama Toru, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125564</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125564" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125564</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119289/" target="_blank" rel="noopener">PubMed 43119289</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Postoperative upper airway complications occurred frequently after corrective surgery for DHS. Greater C2-7 corrective angle may be associated with prolonged postoperative intubation, whereas greater cervical lengthening may be associated with postoperative upper airway complications. Although adequate deformity correction remains essential in DHS surgery, careful correction planning and perioperative airway management may help reduce postoperative airway-related complications.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Frequency and Safety of Eptifibatide Use in Ruptured and Unruptured Cerebral Aneurysm Treatment</h3></div>
+      <p class="ameta" dir="ltr"><span>Willms Jan F, Parvin Richard, Stadler Roman, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125565</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125565" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125565</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43126318/" target="_blank" rel="noopener">PubMed 43126318</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Eptifibatide administration during simple or balloon-assisted coiling did not significantly differ by rupture status. Distinguishing rescue from planned administration is important when interpreting procedural complications. The association between rescue administration and complications may reflect confounding by indication and does not establish causality.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Letter to the Editor Regarding &quot;Risk factors for postoperative intracranial infection after external ventricular drainage: a propensity score-matched cohort study.&quot;</h3></div>
+      <p class="ameta" dir="ltr"><span>Perng Pang-Shuo, Huang Yen-Ta, Chang Yu</span><span class="dot">·</span><span>World Neurosurg 2026:125566</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125566" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125566</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119288/" target="_blank" rel="noopener">PubMed 43119288</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Incidence and Characteristics of Early Postoperative Seizures After Supratentorial Meningioma Resection: A 3-Year Single-Center Experience From Iran</h3></div>
+      <p class="ameta" dir="ltr"><span>Marvast Ahmadreza Hojati, Saberi Hooshang, Nasseri Narges, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125569</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125569" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125569</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43132235/" target="_blank" rel="noopener">PubMed 43132235</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In our prospective single-institution experience, EPS affected 8.0% of patients after supratentorial meningioma resection under a broadly standardized perioperative antiseizure regimen. Observed subgroup differences and postoperative outcomes are descriptive and should not be interpreted as independent predictors or consequences of EPS. These findings provide local benchmarks for auditing postoperative surveillance, complications, and antiseizure prescribing, rather than practice-generalizable risk estimates.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Open surgical and endovascular treatment of extracranial carotid artery aneurysms: a 7-year single-center experience of 14 cases</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhao Changfa, Zhang Rui, Wang Zhenhua, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125570</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125570" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125570</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43132236/" target="_blank" rel="noopener">PubMed 43132236</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In our hands, both open repair and endovascular therapy were feasible for selected ECAA patients. A single covered-stent-related death in a tortuous ICA prompted us to favor open reconstruction or flow diversion over stent grafting in that anatomical setting. Because of the small sample, single-center design, heterogeneous treatments, and variable follow-up, these results should be regarded as our own real-world experience rather than as comparative evidence guiding treatment selection elsewhere.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Applying Core Surgical Indicators to Neurosurgery in Mexico: A Focus on Geographic Access, Case Volume, and Perioperative Mortality</h3></div>
+      <p class="ameta" dir="ltr"><span>Cure Hector W, Reddy Ramya, Wurdeman Taylor, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125571</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125571" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125571</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119285/" target="_blank" rel="noopener">PubMed 43119285</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Geographic proximity exceeded the LCoGS 80% essential-surgery threshold, though proximity overstates access in a fragmented system. Recorded Ministry of Health discharges declined, and in-hospital mortality remained high. Targeted study of neurosurgical workforce, perioperative safety, and reporting is needed to guide policy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Three-dimensional fusion imaging for operative planning of superficial temporal artery-anterior cerebral artery bypass in moyamoya disease</h3></div>
+      <p class="ameta" dir="ltr"><span>Arisawa Kei, Hara Takayuki</span><span class="dot">·</span><span>World Neurosurg 2026:125572</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125572" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125572</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119291/" target="_blank" rel="noopener">PubMed 43119291</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">High-resolution 3D fusion imaging facilitated operative planning, anatomical visualization, and patient selection for STA-ACA bypass, with favorable hemodynamic outcomes in selected patients with ACA ischemia. These findings support the use of simulation-guided operative planning for technically demanding bypass procedures.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Clinical Application of Radiolucent Hybrid Headholder Pins Composed of Carbon Fiber-Reinforced Plastic and Aluminum: A Technical Note on the First-in-Human Use and Initial Clinical Experience with Intraoperative Cone-Beam Computed Tomography</h3></div>
+      <p class="ameta" dir="ltr"><span>Koseki Hirokazu, Morita Kohei, Mori Ryosuke, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125573</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125573" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125573</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43126315/" target="_blank" rel="noopener">PubMed 43126315</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In the first-in-human experience reported herein, the hybrid CFRP/aluminum headpin provided stable head fixation and was associated with significantly fewer pin-related artifacts on intraoperative CBCT than conventional pins. Because this study included a small, non-randomized between-patient comparison, larger prospective studies are required to confirm its safety and imaging advantages.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Association of diabetes mellitus and clinical outcomes in patients with meningioma: A retrospective cohort study in a single tertiary center</h3></div>
+      <p class="ameta" dir="ltr"><span>Tantraporn Chirabhat, Ratana-Anagechai Teetawat, Visetsang Mingkhun, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125574</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125574" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125574</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119286/" target="_blank" rel="noopener">PubMed 43119286</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">DM was associated with higher age and WHO grade in meningioma patients but not OS or RFS. Advanced age and WHO grade III predicted poorer OS, whereas larger tumor size, WHO grade III, and non-gross total resection predicted shorter RFS.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Intraoperative Serum Cortisol Levels and Hemodynamic Stability During Pituitary Adenoma Resection: A Prospective Cohort Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Sarguru Praveen R, Prathapadas Unnikrishnan, Jeemon Panniyammakal, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125576</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125576" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125576</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43126316/" target="_blank" rel="noopener">PubMed 43126316</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Within a protocol of targeted hydrocortisone supplementation, higher measured intraoperative cortisol was not associated with higher blood pressure or fewer hypotensive episodes. These findings do not address patients with untreated cortisol deficiency.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Comparison of Tailored Antiplatelet Regimen (TAR) and Standard Dual Antiplatelet Therapy (DAPT) in Patients With Unruptured Intracranial Aneurysms Undergoing Stent-Assisted Coiling (SAC) or Flow Diverter (FD) Placement: Characteristics of Postprocedural Diffusion-Weighted Imaging (DWI) Lesions and Their Association With 1-Year Functional Outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhou Yangyang, Zhang Jiren, Li Wenqiang, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125577</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125577" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125577</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43119287/" target="_blank" rel="noopener">PubMed 43119287</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In conclusion, while TAR did not significantly reduce the incidence of postprocedural DWI lesions, exploratory analysis observed a lower embolic burden with FD than with SAC Hypertension was associated with these lesions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Women Neurosurgeons in Leadership Positions in France : A National Analysis (2019-2024)</h3></div>
+      <p class="ameta" dir="ltr"><span>Aouaissia Sandra, Magro Elsa, Emery Evelyne</span><span class="dot">·</span><span>World Neurosurg 2026:125578</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125578" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125578</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43144752/" target="_blank" rel="noopener">PubMed 43144752</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This first national overview shows that women remain underrepresented in senior academic, leadership, and high-visibility roles in French neurosurgery relative to their share of residency entrants. Because leadership positions are reached after long careers, this cross-sectional gap partly reflects historical cohort composition; longitudinal data are needed to determine whether differential attrition or delayed advancement also contribute.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Preoperative Embolization of Trigonal Intraventricular Tumors via the Anterior Choroidal Artery: Technical Considerations and Surgical Implications</h3></div>
+      <p class="ameta" dir="ltr"><span>Matsuyama Shinichiro, Akimoto Taisuke, Iida Yu, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125579</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125579" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125579</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43160636/" target="_blank" rel="noopener">PubMed 43160636</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Preoperative AChA embolization may be a feasible adjunct for selected trigonal intraventricular tumors when distal catheterization is possible. Careful evaluation of perforators and choroidal anastomoses remains essential because ischemic risk is not eliminated beyond the plexal point.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Distinct Early Head CT Patterns in Civilian and Military Penetrating Brain Injury: A Comparative Clinical and Radiographic Analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Alvarado-Dyer Ronald, Goicoechea Elena Badillo, Lo Elaine, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125580</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125580" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125580</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43148672/" target="_blank" rel="noopener">PubMed 43148672</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Penetrating traumatic brain injury (pTBI) is a devastating form of traumatic brain injury with heterogeneity across civilian and military settings. Civilian pTBI is most often caused by firearm-related ballistic trauma, whereas military pTBI frequently involves fragment or blast-related mechanisms and occurs within distinct treatment systems. Whether these differences produce reproducible early head computed tomography (CT) patterns remains insufficiently defined. We retrospectively compared 373 patients with pTBI: 263 civilian patients treated at the University of Chicago Medical Center and 110 military patients treated at Mechnikov Dnipropetrovsk Regional Clinical Hospital in Ukraine. Clinical characteristics, mechanism, neurosurgical intervention, survival, and early CT features were compared. Multivariable logistic regression identified imaging features associated with cohort-defined pTBI context after adjustment for age, sex, and admission Glasgow Coma Scale (GCS).</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Early and Long-Term Outcomes of Emergent Rescue Stenting With the Neuroform Atlas for Acute Atherosclerotic Large Vessel Occlusion</h3></div>
+      <p class="ameta" dir="ltr"><span>Oh SolHooy, Kim JinGu, Lee DongHoon, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125581</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125581" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125581</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43148670/" target="_blank" rel="noopener">PubMed 43148670</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this small single-center cohort, no significant differences in recanalization, safety, or clinical outcomes were detected between the Neuroform Atlas and earlier self-expanding stents. All stents imaged beyond 12 months were patent, although fewer than half of eligible patients had long-term imaging. The shorter puncture-to-stenting time with the Neuroform Atlas was not significant after adjustment for treatment period and may be confounded by secular trends. Confirmation in larger prospective studies is required.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Age, Injury Mechanism, and Neighborhood Social Vulnerability Among Children with Traumatic Brain Injury</h3></div>
+      <p class="ameta" dir="ltr"><span>Lingineni Saanya, Sharma Keshov, Faustin Vladimir, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125582</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125582" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125582</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43148671/" target="_blank" rel="noopener">PubMed 43148671</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Falls predominated among children younger than 4 years, particularly during infancy. Younger children had higher SVI, but adjusted analyses did not establish a fall-specific association. These findings support further investigation of universal caregiver-centered prevention strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Capsule-like structure in Brainstem Cavernous Malformations: Preoperative imaging predictors and surgical implications</h3></div>
+      <p class="ameta" dir="ltr"><span>Cenzato Marco, Gambatesa Enrico, Fragale Maria, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125583</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125583" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125583</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43154328/" target="_blank" rel="noopener">PubMed 43154328</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The presence of a capsule can be recognized preoperatively on MRI and may be a useful additional feature for surgical planning. Encapsulated BSCMs were associated with significantly shorter operative times; differences in residual lesions and clinical outcomes were not statistically significant. These findings require external validation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Letter to the Editor Regarding &quot;Radiosurgery for Spetzler-Martin Grade III Arteriovenous Malformations of the Brain: Comparison of the Results of a Single Institution in Finland with a Systematic Literature Review&quot;</h3></div>
+      <p class="ameta" dir="ltr"><span>Wang Li, Chen Wei</span><span class="dot">·</span><span>World Neurosurg 2026:125584</span><span class="abadge">Letter</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125584" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125584</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43160635/" target="_blank" rel="noopener">PubMed 43160635</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">رسالة للمحرر — قصيرة.</span><span class="l en">Letter.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Ventricular Entry During Glioblastoma Resection: A Systematic Review and Meta-Analysis of Survival Outcomes and Postoperative Complications</h3></div>
+      <p class="ameta" dir="ltr"><span>Tapia Borges Kelvin Brian, Agosti Edoardo, Nascimento de Medeiros Gustavo, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125585</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125585" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125585</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172625/" target="_blank" rel="noopener">PubMed 43172625</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Glioblastoma (GBM) often contacts the lateral ventricular wall, so gross total resection may require ventricular entry (VE). This PRISMA 2020 systematic review and meta-analysis (PROSPERO CRD420251265817) assessed the association between VE during GBM resection and survival, recurrence, and complications. PubMed, Embase, Cochrane, Web of Science, LILACS, and Scopus were searched from inception to May 2026. Comparative studies of adults undergoing GBM resection with versus without VE were eligible. Two reviewers independently screened records, and four extracted data; risk of bias was appraised with ROBINS-I and certainty of evidence with GRADE. Hazard ratios (HRs) and risk ratios (RRs) with 95% confidence intervals (CIs) were pooled using random-effects models. Eighteen non-randomized studies (4,513 patients; 2,160 with VE) were included. No statistically significant association was detected between VE and overall survival (HR 1.16; 95% CI 0.89-1.52; I2 = 71%) or progression-free survival (HR 1.13; 95% CI 0.92-1.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Intracerebral hemorrhage at high altitude: hematoma expansion in a three-center retrospective study</h3></div>
+      <p class="ameta" dir="ltr"><span>Ma Tianlu, Li Ji, Ma Qiang, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125586</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125586" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125586</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172628/" target="_blank" rel="noopener">PubMed 43172628</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">High-altitude ICH was more prone to hematoma expansion than plain ICH; expansion was associated with 90-day mortality, and admission blood pressure and platelet count were associated with expansion. Strategies to prevent expansion may be relevant in high-altitude patients, pending prospective confirmation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Chronic Subdural Hematoma: An Exploratory European Survey Among Neurosurgeons on Management and Middle Meningeal Artery Embolization</h3></div>
+      <p class="ameta" dir="ltr"><span>Julia de Rooij Maud, Velinov Nikolay, Torné Ramon, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125587</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125587" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125587</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172627/" target="_blank" rel="noopener">PubMed 43172627</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">- Among responding EANS members, CSDH management varied, and reported routine use of MMAe was limited despite widespread perceived efficacy. Given the low, geographically uneven response and the overrepresentation of vascular neurosurgeons, these exploratory findings cannot (yet) be generalized to European neurosurgical practice.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Quantitative Assessment of Intracranial Pressure Responses to Different Postural Management After Chronic Subdural Hematoma Surgery: A Randomized Pilot Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Chen Jiayu, Lang Lijian, Zheng Ruizhe, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125588</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125588" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125588</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172622/" target="_blank" rel="noopener">PubMed 43172622</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">IHT-BP effectively improved postoperative intracranial hypotension in our small randomized sample. This simple, cost-effective intervention may help reduce CSDH recurrence and is worthy of multicenter investigation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Interventional MRI-Guided DBS for Movement Disorders: Modifications to Decrease Invasiveness</h3></div>
+      <p class="ameta" dir="ltr"><span>Shah Jayunkumar M, Cummins Daniel D, Eray Halit Anil, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125589</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125589" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125589</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172623/" target="_blank" rel="noopener">PubMed 43172623</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The modified workflow permitted single-pass placement to target, with mean final lead radial errors of 1.0-1.2 mm. Its effects on operative time, clinical benefit, and fixation stability require comparative study.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Radiographic Outcomes of 3D-Printed Porous Titanium Versus PEEK Cages After Single-Level TLIF: A Propensity Score-Matched Analysis Stratified by MRI-Based Vertebral Bone Quality</h3></div>
+      <p class="ameta" dir="ltr"><span>Park Sang-Jun, Ryu Dal-Sung, Yoo Sun-Joon, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125590</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125590" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125590</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172626/" target="_blank" rel="noopener">PubMed 43172626</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Matched comparisons numerically favored 3D-Ti cages, but neither subsidence nor fusion differed significantly. The exploratory high-VBQ subgroup finding warrants further investigation but does not establish effect modification. VBQ should not substitute for DXA when applying published bone-density thresholds to cage selection.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Ventricular Entry and Configuration-Specific Resection Outcomes in Periventricular High-Grade Glioma Surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Rozumenko Artém V, Kliuchka Valentyn M, Rozumenko Volodymyr D, et al.</span><span class="dot">·</span><span>World Neurosurg 2026:125591</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1016/j.wneu.2026.125591" target="_blank" rel="noopener">DOI 10.1016/j.wneu.2026.125591</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/43172624/" target="_blank" rel="noopener">PubMed 43172624</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Ventricle-anchored glioma configuration was associated with greater resection extent and more frequent ventricular entry. Preoperative recognition may help define resection goals and plan for ventricular opening at the intended deep margin.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://www.worldneurosurgery.org/" target="_blank" rel="noopener" dir="ltr">www.worldneurosurgery.org</a></span><span class="l en">The journal's own site: <a href="https://www.worldneurosurgery.org/" target="_blank" rel="noopener" dir="ltr">www.worldneurosurgery.org</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "World Neurosurgery" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

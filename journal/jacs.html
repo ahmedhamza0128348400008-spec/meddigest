@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Journal of the American College of Surgeons · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Journal of the American College of Surgeons</h2>
+      <p class="jhero-sub"><span class="l ar">الجراحة العامة · Wolters Kluwer · Q1</span><span class="l en">General surgery · Wolters Kluwer · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٢٤٣، العدد ٦</b></span><span class="l en"><b>Volume 243, Issue 6</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٤٠ بند في العدد، فيهم ١٩ بـabstract</span><span class="l en">40 items in the issue, 19 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">Preventing Opioid Misuse Through Safe Opioid Use Agreements in Surgery: A Randomized Clinical Trial</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">Invited Commentary: A Signature Is Not Enough: Reconsidering Opioid Use Agreements in Surgery</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Robotic vs Laparoscopic Cholecystectomy: Preoperative and Intraoperative Severity-Adjusted Outcomes with Stras…</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">Invited Commentary: Chasing Rainbows: Can Robotics Really Reduce Bile Duct Injury in Cholecystectomy?</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Number Needed to Treat Analysis for Ground Prehospital Blood in Hemorrhagic Shock</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Invited Commentary: When the Number Needed to Transfuse Becomes the Number Needed to Treat</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Association Between School Closure and Neighborhood Firearm Violence: Evidence from Chicago and Implications f…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Invited Commentary: School Closure Within the Cycle of Cumulative Disinvestment and Firearm Violence</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Effect of Surgical Subspecialty on Time to Development of Postoperative Venous Thromboembolism</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Invited Commentary: Postoperative Venous Thromboembolism Prophylaxis: A Problem of Timing and a Problem of Imp…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Evidence-Aligned Surgical Cancer Care at Hub vs Spoke Hospitals of Multihospital Systems</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Invited Commentary: Rethinking Centralization for Common Cancer Operation: Move the Patient or Move the Expert…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">National Atlas of Surgeon Supply Across Specialty and Geographic Area</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Invited Commentary: The Specialty Physician Shortage: A Growing Access Problem</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Impact of Increased Time for Trial of Nonoperative Management in Small-Bowel Obstruction: Evidence from the Am…</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">Invited Commentary: Small-Bowel Obstruction: A Balancing Act</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Helmet Use, Clinical Outcomes, and Short-Term Direct Cost After Repeal of Nebraska&#x27;s Universal Motorcycle Helm…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Invited Commentary: Hard-Hitting Policy Change: Consequences of Repealing a Universal Helmet Law</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Coronary Calcium Screening and Incidental Lung Cancer Detection in Patients Ineligible for US Preventive Servi…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Invited Commentary: Converging on the Same Therapeutic Destination for Lung Nodules Detected Intentionally or …</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Association Between Intraoperative Cholangiogram Use and Cholecystectomy Outcomes</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Invited Commentary: Routine Intraoperative Cholangiography with Laparoscopic Cholecystectomy: Where Are We in …</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Surgical Care in Rural and Underserved Populations: National Analysis of Attending Surgeons</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Invited Commentary: Addressing the Rural Surgical Workforce Crisis: A Call for National Policy Reform</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">American College of Surgeons NSQIP Hospital Benchmarking Using Bayesian Variational Inference to Adjust for Ma…</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Posttransfusion Management of RhD-Negative Females of Childbearing Potential Who Receive RhD-Positive Low-Tite…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Rural Surgical Workforce Policy in the US: Insights from a National Symposium</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Invited Commentary: Impact of Individual Rural Surgeons on the Rural Surgical Workforce Crisis</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Advanced Automatic Crash Notification Systems: It Is Time to Adopt Potentially Lifesaving Technology</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Invited Commentary: No Time to Waste: Adopt Advanced Automatic Crash Notification Now</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Promoting Optimal Pediatric Readiness at US Trauma Centers: Understanding and Addressing Barriers</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Data-Driven Reevaluation of Hemodynamic Instability in the Pediatric Trauma Population</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">Invited Commentary: Redefining Pediatric Hemodynamic Instability: Are We Waiting Too Long to Call It Shock?</span></a></li>      <li><a class="tocrow" href="#a34"><span class="tnum">34</span><span dir="ltr">Plain Radiograph Use in Pediatric Blunt Trauma Patients with Suspicion for Cervical Spine Injury: A Prospectiv…</span></a></li>      <li><a class="tocrow" href="#a35"><span class="tnum">35</span><span dir="ltr">Invited Commentary: Diagnostic Imaging in Pediatric Trauma: Time for Reassessment</span></a></li>      <li><a class="tocrow" href="#a36"><span class="tnum">36</span><span dir="ltr">Focusing on Observable Behaviors Rather than Mental States</span></a></li>      <li><a class="tocrow" href="#a37"><span class="tnum">37</span><span dir="ltr">Intent Is Not Enough: Making Receptiveness Observable: In Reply to Oliver and Colleagues</span></a></li>      <li><a class="tocrow" href="#a38"><span class="tnum">38</span><span dir="ltr">Percutaneous Cryoneurolysis after Rib Fracture: Newly Published Data Suggest an Inadequate Freezing Protocol</span></a></li>      <li><a class="tocrow" href="#a39"><span class="tnum">39</span><span dir="ltr">Corrections</span></a></li>      <li><a class="tocrow" href="#a40"><span class="tnum">40</span><span dir="ltr">A Leg Up: Evaluating Ultramassive Transfusion after Extremity Vascular Injury: Erratum</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">Preventing Opioid Misuse Through Safe Opioid Use Agreements in Surgery: A Randomized Clinical Trial</h3></div>
+      <p class="ameta" dir="ltr"><span>Stulberg Jonah J, Truong Van Thi Thanh, Schäfer Willemijn L, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1251-1260</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002121" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002121</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42573191/" target="_blank" rel="noopener">PubMed 42573191</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this randomized trial, relatively few patients had leftover postoperative opioids, but disposal of unused medication remained rare. A structured opioid agreement did not improve opioid disposal or safe storage, suggesting that opioid agreements alone are unlikely to reduce postoperative opioid retention and that alternative strategies are needed.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">Invited Commentary: A Signature Is Not Enough: Reconsidering Opioid Use Agreements in Surgery</h3></div>
+      <p class="ameta" dir="ltr"><span>Howard Ryan</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1260-1261</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002097" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002097</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42635376/" target="_blank" rel="noopener">PubMed 42635376</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Robotic vs Laparoscopic Cholecystectomy: Preoperative and Intraoperative Severity-Adjusted Outcomes with Strasberg-Classified Bile Duct Injury</h3></div>
+      <p class="ameta" dir="ltr"><span>Kandil Omneya, Rehman Nisha, Saleeb Andrew, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1262-1272</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002118" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002118</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42566036/" target="_blank" rel="noopener">PubMed 42566036</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">After adjustment for disease severity and surgeon-related factors, robot-assisted cholecystectomy was associated with lower odds of bile duct injury in acute cholecystitis and improved perioperative outcomes, including shorter hospitalization and lower conversion rates, despite greater use in more complex cases.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">Invited Commentary: Chasing Rainbows: Can Robotics Really Reduce Bile Duct Injury in Cholecystectomy?</h3></div>
+      <p class="ameta" dir="ltr"><span>Edwards Sara B</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1272-1273</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002239" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002239</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42808924/" target="_blank" rel="noopener">PubMed 42808924</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Number Needed to Treat Analysis for Ground Prehospital Blood in Hemorrhagic Shock</h3></div>
+      <p class="ameta" dir="ltr"><span>Severance Alyscia C, Kutcher Matthew E, Taghavi Sharven, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1286-1297</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002131" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002131</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42599044/" target="_blank" rel="noopener">PubMed 42599044</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">In this prospective, multicenter observational cohort, prehospital blood resuscitation was associated with lower in-hospital mortality than crystalloid alone, with an NNT of approximately 9 to 10. These findings support implementation research and systems-level evaluation of ground EMS prehospital blood programs for hemorrhagic shock.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Invited Commentary: When the Number Needed to Transfuse Becomes the Number Needed to Treat</h3></div>
+      <p class="ameta" dir="ltr"><span>Anchan Michael G, Torres Crisanto M</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1298-1299</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002140" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002140</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42611196/" target="_blank" rel="noopener">PubMed 42611196</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Association Between School Closure and Neighborhood Firearm Violence: Evidence from Chicago and Implications for Prevention</h3></div>
+      <p class="ameta" dir="ltr"><span>Hatchimonji Justin S, Tristano Renee I, Haddad Diane N, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1300-1310</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002122" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002122</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42573145/" target="_blank" rel="noopener">PubMed 42573145</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The 2013 mass closure of Chicago public elementary schools was associated with increased neighborhood firearm violence, particularly where school buildings remained vacant. These findings suggest that long-term school vacancy may contribute to community firearm violence and should be considered in education and urban policy decisions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Invited Commentary: School Closure Within the Cycle of Cumulative Disinvestment and Firearm Violence</h3></div>
+      <p class="ameta" dir="ltr"><span>Castater Christine</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1310-1312</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002125" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002125</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42573166/" target="_blank" rel="noopener">PubMed 42573166</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Effect of Surgical Subspecialty on Time to Development of Postoperative Venous Thromboembolism</h3></div>
+      <p class="ameta" dir="ltr"><span>Campwala Insiyah, Lu Liling, Humar Pooja, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1313-1324</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002225" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002225</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42770948/" target="_blank" rel="noopener">PubMed 42770948</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Postoperative VTE risk, timing, and thromboprophylaxis practices vary substantially across surgical subspecialties. These findings support specialty-specific VTE risk assessment, prophylaxis strategies, and postoperative surveillance.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Invited Commentary: Postoperative Venous Thromboembolism Prophylaxis: A Problem of Timing and a Problem of Implementation</h3></div>
+      <p class="ameta" dir="ltr"><span>Leichtle Stefan</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1324-1325</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002170" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002170</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42775814/" target="_blank" rel="noopener">PubMed 42775814</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Evidence-Aligned Surgical Cancer Care at Hub vs Spoke Hospitals of Multihospital Systems</h3></div>
+      <p class="ameta" dir="ltr"><span>Broman Kristy K, Dai Chen, Richman Joshua, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1337-1346</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002210" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002210</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42757787/" target="_blank" rel="noopener">PubMed 42757787</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">For evidence-based practices with overall low adoption, patients treated at spoke hospitals were less likely to receive EAC than those treated at centralized hubs. Systems should consider centralizing care at hubs or disseminating hub expertise and practices to spoke sites to improve overall quality of care.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Invited Commentary: Rethinking Centralization for Common Cancer Operation: Move the Patient or Move the Expertise?</h3></div>
+      <p class="ameta" dir="ltr"><span>Oufattole Jihane, Al-Refaie Waddah B</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1346-1347</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002178" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002178</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42765651/" target="_blank" rel="noopener">PubMed 42765651</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">National Atlas of Surgeon Supply Across Specialty and Geographic Area</h3></div>
+      <p class="ameta" dir="ltr"><span>Fraher Erin, Galloway Evan, Ricketts Tom, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1348-1355</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002224" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002224</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42803394/" target="_blank" rel="noopener">PubMed 42803394</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Surgeon availability varies substantially by specialty and geographic unit, and aggregate workforce counts may mask communities and healthcare facilities without locally identified surgeons. These data provide a national framework for geographically targeted workforce planning; future benchmarks should incorporate population need, surgical capability, and appropriate regionalization.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Invited Commentary: The Specialty Physician Shortage: A Growing Access Problem</h3></div>
+      <p class="ameta" dir="ltr"><span>Ramesh Tarun</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1355-1357</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002237" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002237</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42808921/" target="_blank" rel="noopener">PubMed 42808921</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Impact of Increased Time for Trial of Nonoperative Management in Small-Bowel Obstruction: Evidence from the American College of Surgeons NSQIP Emergency General Surgery-Targeted Database</h3></div>
+      <p class="ameta" dir="ltr"><span>Remer Sarah L, Hobika Geoffrey, Murphy Patrick B, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1358-1367</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002114" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002114</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42528451/" target="_blank" rel="noopener">PubMed 42528451</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">National variation in NOM duration for SBO is substantial. Among patients ultimately requiring operative intervention, prolonged NOM was associated with increased healthcare utilization without measurable improvement in short-term postoperative outcomes, supporting efforts to optimize and standardize time-limited nonoperative management.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">Invited Commentary: Small-Bowel Obstruction: A Balancing Act</h3></div>
+      <p class="ameta" dir="ltr"><span>Jurkovich Gregory J</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1368</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002198" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002198</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42714894/" target="_blank" rel="noopener">PubMed 42714894</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Helmet Use, Clinical Outcomes, and Short-Term Direct Cost After Repeal of Nebraska&#x27;s Universal Motorcycle Helmet Law</h3></div>
+      <p class="ameta" dir="ltr"><span>Henry Reynold, White Anna E, Wade Dillon, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1369-1380</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002100" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002100</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42489413/" target="_blank" rel="noopener">PubMed 42489413</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Nebraska&#x27;s helmet-law repeal was associated with an immediate and sustained reduction in helmet use. Nonhelmeted riders had higher adjusted odds of neurosurgical intervention despite similar adjusted severe brain injury and mortality outcomes. Lower short-term institutional costs should not be interpreted as economic neutrality because they exclude downstream rehabilitation, disability, productivity losses, and societal costs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Invited Commentary: Hard-Hitting Policy Change: Consequences of Repealing a Universal Helmet Law</h3></div>
+      <p class="ameta" dir="ltr"><span>Braschi Caitlyn, Matsushima Kazuhide</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1380-1381</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002106" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002106</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42505036/" target="_blank" rel="noopener">PubMed 42505036</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Coronary Calcium Screening and Incidental Lung Cancer Detection in Patients Ineligible for US Preventive Services Task Force Screening</h3></div>
+      <p class="ameta" dir="ltr"><span>Drysch Austin, Abbott Alexandra, Barnum Trevor, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1382-1398</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002116" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002116</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42566001/" target="_blank" rel="noopener">PubMed 42566001</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Systematic assessment of thoracic structures already imaged during coronary calcium screening CT, combined with reliable guideline-concordant pulmonary nodule follow-up, may complement existing lung cancer screening by enabling earlier detection among patients outside current screening eligibility.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Invited Commentary: Converging on the Same Therapeutic Destination for Lung Nodules Detected Intentionally or Incidentally</h3></div>
+      <p class="ameta" dir="ltr"><span>Rosenberg Graeme M, Kim Anthony W</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1398-1400</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002184" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002184</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42663417/" target="_blank" rel="noopener">PubMed 42663417</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Association Between Intraoperative Cholangiogram Use and Cholecystectomy Outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Mullens Cody Lendon, Sinamo Joshua K, Levy Scott C, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1401-1410</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002095" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002095</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42474474/" target="_blank" rel="noopener">PubMed 42474474</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Greater surgeon-level IOC usage was associated with increased downstream ERCP use without measurable differences in BDI requiring operative repair. These findings suggest that variation in IOC practice may reflect differences in intervention thresholds rather than injury prevention and have implications for operative decision-making, resource usage, and surgical training.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Invited Commentary: Routine Intraoperative Cholangiography with Laparoscopic Cholecystectomy: Where Are We in 2026?</h3></div>
+      <p class="ameta" dir="ltr"><span>Dissanaike Sharmila</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1410-1411</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002115" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002115</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42544961/" target="_blank" rel="noopener">PubMed 42544961</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Surgical Care in Rural and Underserved Populations: National Analysis of Attending Surgeons</h3></div>
+      <p class="ameta" dir="ltr"><span>Alexander Vincent S, Jacobsen Nathan, Wong Ryan, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1412-1421</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002111" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002111</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42505035/" target="_blank" rel="noopener">PubMed 42505035</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Osteopathic surgeons disproportionately practice in rural and socioeconomically disadvantaged communities, identifying an important workforce component for maintaining rural surgical access. The declining likelihood of rural practice among more recent training cohorts raises concerns about the future rural surgical workforce.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Invited Commentary: Addressing the Rural Surgical Workforce Crisis: A Call for National Policy Reform</h3></div>
+      <p class="ameta" dir="ltr"><span>Shebrain Saad</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1421-1423</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002101" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002101</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42523025/" target="_blank" rel="noopener">PubMed 42523025</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">American College of Surgeons NSQIP Hospital Benchmarking Using Bayesian Variational Inference to Adjust for Many CPT Codes</h3></div>
+      <p class="ameta" dir="ltr"><span>Liu Yaoming, Cohen Mark E, Grieco Arielle, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1424-1430</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002119" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002119</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42566030/" target="_blank" rel="noopener">PubMed 42566030</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">ADVI is a computationally efficient and statistically robust alternative to CATB for incorporating multiple CPT codes into ACS NSQIP risk adjustment. Improved calibration and more stable estimation for sparse procedure combinations may enhance the reliability and scalability of procedure-based benchmarking.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Posttransfusion Management of RhD-Negative Females of Childbearing Potential Who Receive RhD-Positive Low-Titer Group O Whole Blood and RBCs During Trauma Resuscitation: A Joint Position Statement and Resource Document of the American College of Surgeons Committee on Trauma, Prehospital Blood Transfusion Coalition, National Association of Emergency Medical Services Physicians, Trauma Hemostasis and Oxygenation Research Network, and Allo Hope Foundation</h3></div>
+      <p class="ameta" dir="ltr"><span>Henry Reynold, Coleman Julia R, Holcomb John B, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1431-1436</span><span class="abadge">Guideline</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002099" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002099</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42490058/" target="_blank" rel="noopener">PubMed 42490058</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">إرشادات من جمعية علمية — توصيات مش بحث.</span><span class="l en">Guideline.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">For RhD-negative FCPs with life-threatening hemorrhage, immediate survival should take precedence over potential future reproductive risk. Standardized posttransfusion pathways may support equitable access to lifesaving transfusion while mitigating alloimmunization-related reproductive risks.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Rural Surgical Workforce Policy in the US: Insights from a National Symposium</h3></div>
+      <p class="ameta" dir="ltr"><span>Reetz Scott, Timperley Jillian, Guinn Katie, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1437-1443</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002167" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002167</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42742974/" target="_blank" rel="noopener">PubMed 42742974</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Surgical workforce shortages represent a consequential but underrecognized threat to healthcare access, hospital viability, and health system stability in rural communities across the US. Although rural health policy has historically focused on primary care shortages and hospital closures, the role of surgical care as a foundational component of rural health systems has received comparatively limited attention. Drawing on insights from the 2025 Access in Rural Surgery Symposium hosted by Creighton University and CHI Health, this policy analysis applies the Health Policy Triangle framework to examine the contextual factors, stakeholders, policy landscape, and advocacy processes shaping the rural surgical workforce. Across 3 domains (training pathways, health system stability, and workforce retention), the analysis identifies persistent deficiencies in rural surgical education, highlights the central role of surgeons in sustaining rural hospitals and regional healthcare capacity, and examines policy opportunities to strengthen recruitment, retention, and coordinated advocacy.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Invited Commentary: Impact of Individual Rural Surgeons on the Rural Surgical Workforce Crisis</h3></div>
+      <p class="ameta" dir="ltr"><span>Yang Estin</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1443-1445</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002163" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002163</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42743004/" target="_blank" rel="noopener">PubMed 42743004</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Advanced Automatic Crash Notification Systems: It Is Time to Adopt Potentially Lifesaving Technology</h3></div>
+      <p class="ameta" dir="ltr"><span>Chin Theresa L, Valenzuela Julie Y, Duncan Thomas, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1446-1455</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002168" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002168</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42627114/" target="_blank" rel="noopener">PubMed 42627114</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Since the National Highway Traffic Safety Administration started the Automatic Collision Notification project in 1995, basic Automatic Crash Notification and Advanced Automatic Crash Notification systems have been integrated into cars to notify emergency medical services by contacting 911, the national emergency number. However, despite technological advances, these systems are not standard in all vehicles. Additionally, the available vehicle telematic data are not easily transferred to public safety answering points, where public safety telecommunicators take 911 calls and coordinate the emergency response with law enforcement, fire, and medical services, and transport to a trauma center. The purpose of this article is to review the existing literature on how Automatic Crash Notification and Advanced Automatic Crash Notification benefit patient outcomes and describe challenges and opportunities for implementation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Invited Commentary: No Time to Waste: Adopt Advanced Automatic Crash Notification Now</h3></div>
+      <p class="ameta" dir="ltr"><span>Jean Raymond A, Hemmila Mark R, Benjamin Andrew J, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1455-1456</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002105" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002105</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42635381/" target="_blank" rel="noopener">PubMed 42635381</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Promoting Optimal Pediatric Readiness at US Trauma Centers: Understanding and Addressing Barriers</h3></div>
+      <p class="ameta" dir="ltr"><span>Knepprath Jill, Stoeckel Ashley, Chiu Megan, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1457-1462</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002213" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002213</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42765660/" target="_blank" rel="noopener">PubMed 42765660</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Children treated at facilities prepared to provide emergency pediatric care have improved outcomes, but access to pediatric-ready care remains inconsistent. A multidisciplinary spotlight session at the 2026 American College of Surgeons Committee on Trauma Annual Meeting examined barriers to pediatric readiness across US trauma systems and practical strategies to address them. Participants identified limited dedicated personnel, financial and equipment constraints, fragmented regional coordination, inconsistent requirements, and barriers to completing and acting on pediatric readiness assessments, particularly among rural, resource-limited, and nonverified facilities. Proposed strategies emphasized shared regional accountability, including engagement of higher-level trauma centers and regional pediatric emergency care coordinators to support smaller facilities, targeted outreach through existing trauma networks, shared or rotated resources, improved access to guidelines and tools, and local champions to facilitate readiness assessments.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Data-Driven Reevaluation of Hemodynamic Instability in the Pediatric Trauma Population</h3></div>
+      <p class="ameta" dir="ltr"><span>Annesi Chandler A, Acharya Pawan, Griffin Russell, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1475-1485</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002112" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002112</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42714053/" target="_blank" rel="noopener">PubMed 42714053</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Mortality in injured children was associated with substantially higher SBP thresholds than those currently used to define hypotension, suggesting that existing pediatric criteria may underestimate hemodynamic instability. The concordance of derived SI thresholds with SIPA provides additional validation of this metric. Adoption of higher SBP thresholds may facilitate earlier recognition of high-risk pediatric trauma patients and more timely resuscitation.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">Invited Commentary: Redefining Pediatric Hemodynamic Instability: Are We Waiting Too Long to Call It Shock?</h3></div>
+      <p class="ameta" dir="ltr"><span>Leeper Christine M</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1486-1487</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002120" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002120</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42714073/" target="_blank" rel="noopener">PubMed 42714073</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a34">
+      <div class="ahead"><span class="anum">34</span><h3 class="atitle" dir="ltr">Plain Radiograph Use in Pediatric Blunt Trauma Patients with Suspicion for Cervical Spine Injury: A Prospective Observational Analysis of the Western Pediatric Cervical Spine Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Kahan Anastasia M, Wan Hsuan-Yu, Eldredge R Scott, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1488-1502</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002117" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002117</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42566005/" target="_blank" rel="noopener">PubMed 42566005</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">XR is substantially underused in children meeting consensus criteria for XR-first imaging. In appropriately selected patients, XR demonstrated an NPV of 99.9% for clinically significant cervical spine injury, supporting broader implementation of XR-first imaging strategies to reduce CT utilization and pediatric radiation exposure.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a35">
+      <div class="ahead"><span class="anum">35</span><h3 class="atitle" dir="ltr">Invited Commentary: Diagnostic Imaging in Pediatric Trauma: Time for Reassessment</h3></div>
+      <p class="ameta" dir="ltr"><span>Haydon Kayla L, Gosain Arun K</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1503-1504</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002108" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002108</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42635359/" target="_blank" rel="noopener">PubMed 42635359</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a36">
+      <div class="ahead"><span class="anum">36</span><h3 class="atitle" dir="ltr">Focusing on Observable Behaviors Rather than Mental States</h3></div>
+      <p class="ameta" dir="ltr"><span>Oliver Ashley P, Collins Hanne K, Batten Jason N, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1505-1506</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002193" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002193</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42704091/" target="_blank" rel="noopener">PubMed 42704091</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a37">
+      <div class="ahead"><span class="anum">37</span><h3 class="atitle" dir="ltr">Intent Is Not Enough: Making Receptiveness Observable: In Reply to Oliver and Colleagues</h3></div>
+      <p class="ameta" dir="ltr"><span>Wei Helen S, Wu Fei, Pian-Smith May Cm, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1506-1507</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002194" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002194</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42704095/" target="_blank" rel="noopener">PubMed 42704095</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a38">
+      <div class="ahead"><span class="anum">38</span><h3 class="atitle" dir="ltr">Percutaneous Cryoneurolysis after Rib Fracture: Newly Published Data Suggest an Inadequate Freezing Protocol</h3></div>
+      <p class="ameta" dir="ltr"><span>Sabouri A Sassan, Ilfeld Brian M</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1508-1509</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002165" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002165</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42611323/" target="_blank" rel="noopener">PubMed 42611323</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a39">
+      <div class="ahead"><span class="anum">39</span><h3 class="atitle" dir="ltr">Corrections</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1510</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002228" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002228</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42775812/" target="_blank" rel="noopener">PubMed 42775812</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a40">
+      <div class="ahead"><span class="anum">40</span><h3 class="atitle" dir="ltr">A Leg Up: Evaluating Ultramassive Transfusion after Extremity Vascular Injury: Erratum</h3></div>
+      <p class="ameta" dir="ltr"><span>Grady Zachary J, Harfouche Melike N, Greiffenstein Patrick, et al.</span><span class="dot">·</span><span>J Am Coll Surg 2026;243(6):1510</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1097/XCS.0000000000002191" target="_blank" rel="noopener">DOI 10.1097/XCS.0000000000002191</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42714061/" target="_blank" rel="noopener">PubMed 42714061</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://journals.lww.com/journalacs/" target="_blank" rel="noopener" dir="ltr">journals.lww.com/journalacs</a></span><span class="l en">The journal's own site: <a href="https://journals.lww.com/journalacs/" target="_blank" rel="noopener" dir="ltr">journals.lww.com/journalacs</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Journal of the American College of Surgeons" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0f">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الديجست الطبي">
+<meta name="application-name" content="الديجست الطبي">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>Schizophrenia Bulletin · ملخصات أبحاث الجورنال</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nOCcgZmlsbD0nIzBiMTAxNycvPjxwYXRoIGQ9J00xNiA4LjUgMjMgMTYgMTYgMjMuNSA5IDE2eicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhODZhJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=18">
+<style>
+/* صفحة جورنال: نفس لغة تصميم الموقع، مبنية على متغيرات style.css */
+.l{display:inline}
+body[data-lang="ar"] .en{display:none}
+body[data-lang="en"] .ar{display:none}
+
+.jhero{position:relative;display:flex;align-items:center;gap:14px;padding:2px 0 16px}
+.jhero::before{content:"";position:absolute;inset:-60px 0 auto;height:200px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 0%,rgba(201,168,106,.20),transparent 72%);opacity:.55}
+.jhero-icon{position:relative;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  color:var(--gold-lt);background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.30)}
+.jhero-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.jhero-name{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.3;letter-spacing:.01em}
+.jhero-sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+
+.jmeta{display:grid;gap:8px;margin:0 0 14px;padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.jmeta .mrow{display:flex;gap:8px;font-size:12.5px;color:var(--text-2);line-height:1.65}
+.jmeta .mk{color:var(--gold);opacity:.85;flex:none;min-width:74px}
+.jmeta b{font-weight:600;color:var(--text)}
+
+.jwarn{margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-sm);font-size:12.5px;line-height:1.75;
+  color:var(--text-2);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.06)}
+
+.jsec-name{margin:26px 0 10px;font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--text)}
+.jsec-name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+.toc{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.tocrow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:11px;font-size:13px;
+  color:var(--text-2);border:1px solid var(--line);background:rgba(255,255,255,.02);line-height:1.5}
+.tocrow:hover{text-decoration:none;color:var(--gold-lt);border-color:var(--line-hi)}
+.tnum{flex:none;font-size:11px;color:var(--gold);opacity:.75;padding-top:2px;font-variant-numeric:tabular-nums}
+
+.acard{margin:0 0 14px;padding:16px 15px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);scroll-margin-top:78px}
+.ahead{display:flex;gap:10px;align-items:flex-start}
+.anum{flex:none;font-size:12px;color:var(--gold);opacity:.8;padding-top:5px;font-variant-numeric:tabular-nums}
+.atitle{margin:0;font-size:16.5px;line-height:1.5;font-weight:600;color:var(--text);font-family:var(--font-body)}
+.ameta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:left}
+.ameta .dot{opacity:.5}
+.abadge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;
+  color:var(--gold-lt);border:1px solid rgba(201,168,106,.28);background:rgba(201,168,106,.08)}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.alnk{font-size:11px;padding:5px 10px;border-radius:999px;color:var(--gold-lt);
+  border:1px solid var(--line-hi);background:rgba(201,168,106,.07)}
+.alnk:hover{text-decoration:none;background:rgba(201,168,106,.14)}
+.agist{margin:12px 0 0;padding:10px 12px;border-radius:11px;font-size:13px;line-height:1.85;
+  color:var(--text-2);background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.glabel{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;margin-bottom:3px}
+
+.secs{margin:12px 0 0;padding:0}
+.sec{margin:0 0 10px}
+.sec dt{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);opacity:.9;margin-bottom:2px}
+.sec dd{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2)}
+.sec.s-thesis dd{color:var(--text);font-size:14px}
+.sec.s-results dd{color:var(--text)}
+.asrc{margin:10px 0 0;font-size:10.5px;color:var(--muted);line-height:1.7;opacity:.9}
+
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.orow{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 11px;border-radius:10px;
+  font-size:12px;color:var(--muted);border:1px solid var(--line);line-height:1.6}
+.orow:hover{text-decoration:none;color:var(--text-2);border-color:var(--line-hi)}
+.opg{flex:none;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+
+.jfoot{margin:22px 0 30px;font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+@media (max-width:430px){
+  .jhero-name{font-size:21px}
+  .acard{padding:14px 12px}
+  .atitle{font-size:15.5px}
+  .sec dd{font-size:13px}
+}
+
+/* أيقونات الشرح: مقفولة افتراضيًا وبتتفتح باللمس */
+.sinfo{position:relative;display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:17px;height:17px;padding:0;margin-inline-start:6px;border-radius:50%;cursor:pointer;
+  font:italic 700 10.5px/1 "Cormorant Garamond",Georgia,serif;text-transform:none;letter-spacing:0;
+  color:var(--gold-lt);background:rgba(201,168,106,.10);border:1px solid rgba(201,168,106,.42);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sinfo::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.sinfo:active{transform:scale(.94)}
+.sinfo[aria-expanded="true"]{color:#080b10;background:var(--gold);border-color:var(--gold)}
+.ginfo{width:21px;height:21px;margin-inline-start:0;margin-inline-end:2px}
+.shint{margin:7px 0 3px;padding:9px 11px;border-radius:10px;font-size:11.5px;line-height:1.8;
+  color:var(--text-2);text-align:right;
+  background:rgba(201,168,106,.06);border:1px solid rgba(201,168,106,.22)}
+.shint[hidden],.gistp[hidden]{display:none}
+.gbeats{list-style:none;margin:10px 0 0;padding:10px 0 0;display:grid;gap:5px;
+  border-top:1px solid rgba(201,168,106,.16)}
+.gbeats li{font-size:12px;line-height:1.9;color:var(--text-2)}
+.gbeats b{display:inline-block;margin-inline-end:5px;color:var(--gold-lt);font-weight:600}
+
+/* إضافات صفحات الجورنال المؤقتة */
+.aone{margin:11px 0 0;font-size:13px;line-height:1.9;color:var(--text-2)}
+.aone .lab{display:block;font-size:11px;letter-spacing:.02em;color:var(--gold);opacity:.85;margin-bottom:2px}
+.aconc{margin:10px 0 0;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+ background:rgba(255,255,255,.022);font-size:12.5px;line-height:1.75;color:var(--text-2)}
+.aconc .lab{display:block;font-size:11px;color:var(--gold);opacity:.8;margin-bottom:5px}
+.pend{display:inline-block;margin:10px 0 0;font-size:11px;padding:3px 9px;border-radius:999px;
+ border:1px solid rgba(201,168,106,.32);color:var(--gold-lt);background:rgba(201,168,106,.07)}
+</style>
+<body data-lang="ar">
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.4v11.2M6.4 12h11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <div class="brand-text">
+        <p class="kicker" id="kicker">ديجست طبي · يومي</p>
+        <h1 id="title">الديجست الطبي</h1>
+      </div>
+    </div>
+    <button class="lang-btn" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <a class="back" href="../journals.html"><span class="l ar">كل الجورنالز</span><span class="l en">All journals</span></a>
+
+  <div class="jhero">
+    <span class="jhero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5c-1.7-1.2-3.8-1.7-5.7-1.4-.5.1-.9.5-.9 1v11.2c0 .6.6 1.1 1.2 1 1.6-.3 3.4 0 5.4 1.2"/><path d="M12 6.5c1.7-1.2 3.8-1.7 5.7-1.4.5.1.9.5.9 1v11.2c0 .6-.6 1.1-1.2 1-1.6-.3-3.4 0-5.4 1.2"/></svg></span>
+    <div>
+      <h2 class="jhero-name" dir="ltr">Schizophrenia Bulletin</h2>
+      <p class="jhero-sub"><span class="l ar">الطب النفسي · Oxford University Press · Q1</span><span class="l en">Psychiatry · Oxford University Press · Q1</span></p>
+    </div>
+  </div>
+
+  <div class="jmeta">
+    <div class="mrow"><span class="mk"><span class="l ar">العدد</span><span class="l en">Issue</span></span><span><span class="l ar"><b>المجلد ٥٢، العدد ٥</b></span><span class="l en"><b>Volume 52, Issue 5</b></span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">التغطية</span><span class="l en">Coverage</span></span><span><span class="l ar">٣٧ بند في العدد، فيهم ٣٣ بـabstract</span><span class="l en">37 items in the issue, 33 with an abstract</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">المصدر</span><span class="l en">Source</span></span><span><span class="l ar">بيانات البنود والـabstract من PubMed. مفيش أي حاجة من بره الورقة.</span><span class="l en">Item data and abstracts from PubMed. Nothing comes from outside the paper.</span></span></div>
+    <div class="mrow"><span class="mk"><span class="l ar">آخر تحديث</span><span class="l en">Updated</span></span><span><span class="l ar">١٧ ديسمبر ٢٠٢٦</span><span class="l en">17 December 2026</span></span></div>
+  </div>
+
+  <p class="jwarn"><span class="l ar">الصفحة دي لسه بتتبني. العدد كله موجود تحت بعنوانه ومؤلفينه واستشهاده، ومع كل بند سطر بالمصري يقول هو إيه، وخلاصة الـabstract بالإنجليزي زي ما نزلت. الملخص الكامل بالسبع خانات (زي صفحة Annals) بيتضاف جورنال جورنال.</span><span class="l en">This page is still being built. The whole issue is listed below with titles, authors and citations, an Egyptian one-liner for each item, and the abstract's own conclusion in English. The full seven-section summary (like the Annals page) is added journal by journal.</span></p>
+
+  <h2 class="jsec-name"><span class="l ar">بنود العدد</span><span class="l en">Items in the issue</span><small><span class="l ar">اضغط على أي عنوان عشان تنزل عليه</span><span class="l en">Tap a title to jump to it</span></small></h2>
+  <ul class="toc">      <li><a class="tocrow" href="#a1"><span class="tnum">01</span><span dir="ltr">From Protective Factors to Mechanisms: Charting the Neurobiology of Schizophrenia Resilience</span></a></li>      <li><a class="tocrow" href="#a2"><span class="tnum">02</span><span dir="ltr">The Relationship between Air Pollution Exposure, Genetic Liability for Schizophrenia, and Brain Outcomes in th…</span></a></li>      <li><a class="tocrow" href="#a3"><span class="tnum">03</span><span dir="ltr">Not How Fast, but to What Dose: Refocusing Antipsychotic Tapering on the Minimum Effective Dose</span></a></li>      <li><a class="tocrow" href="#a4"><span class="tnum">04</span><span dir="ltr">What Kurt Schneider Also Said: The Primacy of Subjective Experience in the Concept of First Rank Symptoms</span></a></li>      <li><a class="tocrow" href="#a5"><span class="tnum">05</span><span dir="ltr">Resilience Pathways in Psychosis</span></a></li>      <li><a class="tocrow" href="#a6"><span class="tnum">06</span><span dir="ltr">Seven Times Stronger</span></a></li>      <li><a class="tocrow" href="#a7"><span class="tnum">07</span><span dir="ltr">Real-Time Precision Psychiatry for Schizophrenia: A Microfluidic Genotyping and Super-Learner Platform for Tre…</span></a></li>      <li><a class="tocrow" href="#a8"><span class="tnum">08</span><span dir="ltr">Reconceptualizing Schizophrenia through a Patient-Oriented Perspective: a Systematic Review and Qualitative Me…</span></a></li>      <li><a class="tocrow" href="#a9"><span class="tnum">09</span><span dir="ltr">Understanding Resilience in Psychosis: An Emerging Field</span></a></li>      <li><a class="tocrow" href="#a10"><span class="tnum">10</span><span dir="ltr">Learning to Expect Less: An Ecological Momentary Assessment Study of Prediction Errors, Reward Anticipation, a…</span></a></li>      <li><a class="tocrow" href="#a11"><span class="tnum">11</span><span dir="ltr">Evaluating the Prodromal Questionnaire-16 for Screening and Prediction of Psychosis in Autistic Adults: Cross-…</span></a></li>      <li><a class="tocrow" href="#a12"><span class="tnum">12</span><span dir="ltr">Advancing Generative Artificial Intelligence for Clinical Assessment: Commentary on Chen, Horga, and Escola 20…</span></a></li>      <li><a class="tocrow" href="#a13"><span class="tnum">13</span><span dir="ltr">Mapping 20-Year Global Functioning Trajectories in Schizophrenia Spectrum Disorders</span></a></li>      <li><a class="tocrow" href="#a14"><span class="tnum">14</span><span dir="ltr">Psychiatric Hospitalization Outcomes after Enrollment in Coordinated Specialty Care for First-Episode Psychosi…</span></a></li>      <li><a class="tocrow" href="#a15"><span class="tnum">15</span><span dir="ltr">Cognitive Behavior Therapy for Psychosis in People with Intellectual Disability-A Scoping Review</span></a></li>      <li><a class="tocrow" href="#a16"><span class="tnum">16</span><span dir="ltr">A Dual Prediction Error Populations Model of Schizophrenia Spectrum Disorders: Bridging NMDA Hypofunction and …</span></a></li>      <li><a class="tocrow" href="#a17"><span class="tnum">17</span><span dir="ltr">Unsupervised Clustering of ACC and Hippocampal Metabolites Identifies Subgroups in Antipsychotic-Naïve First-E…</span></a></li>      <li><a class="tocrow" href="#a18"><span class="tnum">18</span><span dir="ltr">Stress and Sleep Dynamics in Young Adults with Psychotic-Like Experiences Across Daily Life</span></a></li>      <li><a class="tocrow" href="#a19"><span class="tnum">19</span><span dir="ltr">Positive and Negative Symptoms Changes in Schizophrenia Patients on Antipsychotic Treatment: a Systematic Revi…</span></a></li>      <li><a class="tocrow" href="#a20"><span class="tnum">20</span><span dir="ltr">Delayed Diabetes Treatment and Persistent Hyperglycemia among Individuals with Schizophrenia: a Nationwide Reg…</span></a></li>      <li><a class="tocrow" href="#a21"><span class="tnum">21</span><span dir="ltr">Longitudinal Motor Trajectories and 2-Year Cognitive and Functional Outcomes in First-Episode Psychosis</span></a></li>      <li><a class="tocrow" href="#a22"><span class="tnum">22</span><span dir="ltr">Olanzapine Dosing in Women with First-Episode Psychosis: An Age-Based Proxy for Menopausal Status</span></a></li>      <li><a class="tocrow" href="#a23"><span class="tnum">23</span><span dir="ltr">Theory of Mind and the Association with Psychotic Experiences in 11-Year-Old Children at Familial High-Risk of…</span></a></li>      <li><a class="tocrow" href="#a24"><span class="tnum">24</span><span dir="ltr">Cross-Modal Brain Network Disruptions in Schizophrenia: Insights from Multiplex Modeling and Transcriptomic As…</span></a></li>      <li><a class="tocrow" href="#a25"><span class="tnum">25</span><span dir="ltr">Beyond the At-Risk Mental State: Metastability and Hybrid States of Reality in Emerging Psychosis</span></a></li>      <li><a class="tocrow" href="#a26"><span class="tnum">26</span><span dir="ltr">Dimensional and Network Architecture of Catatonia in Schizophrenia Spectrum Disorders and Mood Disorders: Evid…</span></a></li>      <li><a class="tocrow" href="#a27"><span class="tnum">27</span><span dir="ltr">Schizophrenia Spectrum Biomarkers Consortium: Establishment of a Biorepository for the Discovery of Quantitati…</span></a></li>      <li><a class="tocrow" href="#a28"><span class="tnum">28</span><span dir="ltr">Prolonged Childhood and Adolescent Loneliness in First-Episode Psychosis: Synergistic Polygenic Effects and Fu…</span></a></li>      <li><a class="tocrow" href="#a29"><span class="tnum">29</span><span dir="ltr">Deletion of Bmal1 in the Prelimbic Cortex Glutamatergic Neurons Triggers Schizophrenia-Like Behaviors in Mice</span></a></li>      <li><a class="tocrow" href="#a30"><span class="tnum">30</span><span dir="ltr">Psychosis Polyrisk Score and Polygenic Risk Score to Improve Detection and Prognosis in Individuals at Clinica…</span></a></li>      <li><a class="tocrow" href="#a31"><span class="tnum">31</span><span dir="ltr">Using Large Language Models to Measure Symptom Severity Scores in Patients At-Risk for Schizophrenia</span></a></li>      <li><a class="tocrow" href="#a32"><span class="tnum">32</span><span dir="ltr">Suicide and Self-Harm Risk in Young People at Clinical High Risk of Psychosis: Exploring Comorbid Risk Factors…</span></a></li>      <li><a class="tocrow" href="#a33"><span class="tnum">33</span><span dir="ltr">Coping Style as a Predictor of Relapse and Functioning in First Episode Psychosis</span></a></li>      <li><a class="tocrow" href="#a34"><span class="tnum">34</span><span dir="ltr">Suicidal Ideation and Non-suicidal Self-injury Following Childhood Psychotic Experiences in Adolescents at Fam…</span></a></li>      <li><a class="tocrow" href="#a35"><span class="tnum">35</span><span dir="ltr">Exploring the Relationship between Cognitive Performance, Performance-Based Functioning, and Everyday Function…</span></a></li>      <li><a class="tocrow" href="#a36"><span class="tnum">36</span><span dir="ltr">A First-Person Account: Living with Chronic Epistemic Invalidation</span></a></li>      <li><a class="tocrow" href="#a37"><span class="tnum">37</span><span dir="ltr">Premorbid adjustment problems, negative symptoms, and cognitive impairment in a large international sample at …</span></a></li>  </ul>
+
+    <article class="acard" id="a1">
+      <div class="ahead"><span class="anum">01</span><h3 class="atitle" dir="ltr">From Protective Factors to Mechanisms: Charting the Neurobiology of Schizophrenia Resilience</h3></div>
+      <p class="ameta" dir="ltr"><span>Bittner Robert A, Barnes-Scheufler Catherine V, Reif Andreas, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag146" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag146</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42900769/" target="_blank" rel="noopener">PubMed 42900769</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Current findings suggest that common genetic variants may confer resilience to schizophrenia by enhancing neural plasticity, fluid intelligence, and visual cognition. Immune-related and obstetric pathways remain promising candidates, although direct links to resilience variants have not been established. Such mechanisms may reflect evolutionarily shaped adaptations that attenuate risk-allele penetrance and could also modify clinical expression, course, and somatic comorbidity. Their characterization may provide initial insights into the neurobiology of schizophrenia resilience and identify targets for preventive and disease-modifying interventions.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a2">
+      <div class="ahead"><span class="anum">02</span><h3 class="atitle" dir="ltr">The Relationship between Air Pollution Exposure, Genetic Liability for Schizophrenia, and Brain Outcomes in the ABCD Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Cattarinussi Giulia, Zhang Yingzhe, Sambataro Fabio, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag138" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag138</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42842776/" target="_blank" rel="noopener">PubMed 42842776</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Air pollution and its interplay with genetic risk for schizophrenia are associated with structural and functional changes in areas implicated in schizophrenia pathophysiology. This underscores the potential of lowering air pollution during critical periods of neurodevelopment and informing proactive environmental policies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a3">
+      <div class="ahead"><span class="anum">03</span><h3 class="atitle" dir="ltr">Not How Fast, but to What Dose: Refocusing Antipsychotic Tapering on the Minimum Effective Dose</h3></div>
+      <p class="ameta" dir="ltr"><span>Takeuchi Hiroyoshi</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag149" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag149</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42842775/" target="_blank" rel="noopener">PubMed 42842775</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a4">
+      <div class="ahead"><span class="anum">04</span><h3 class="atitle" dir="ltr">What Kurt Schneider Also Said: The Primacy of Subjective Experience in the Concept of First Rank Symptoms</h3></div>
+      <p class="ameta" dir="ltr"><span>Varela Luis F, López-Silva Pablo</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag123" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag123</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42842774/" target="_blank" rel="noopener">PubMed 42842774</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a5">
+      <div class="ahead"><span class="anum">05</span><h3 class="atitle" dir="ltr">Resilience Pathways in Psychosis</h3></div>
+      <p class="ameta" dir="ltr"><span>Vinogradov Sophia</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbaf190" target="_blank" rel="noopener">DOI 10.1093/schbul/sbaf190</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42842773/" target="_blank" rel="noopener">PubMed 42842773</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Neurocognitive, social cognitive, and metacognitive capacities-as experienced within an individual&#x27;s social context-can buffer the effects of stress exposure on vulnerable individuals by enabling adaptive behavioral strategies and modulating maladaptive neurophysiologic responses. Resilience-promoting interventions that target these factors include: fostering safe and supportive social contexts for individuals at risk for or experiencing psychosis; developing their cognitive health knowledge and interpersonal skills; applying scalable interventions to improve cognition and social cognition; and offering resilience training focused on metacognitive strategies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a6">
+      <div class="ahead"><span class="anum">06</span><h3 class="atitle" dir="ltr">Seven Times Stronger</h3></div>
+      <p class="ameta" dir="ltr"><span></span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbaf182" target="_blank" rel="noopener">DOI 10.1093/schbul/sbaf182</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42842772/" target="_blank" rel="noopener">PubMed 42842772</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a7">
+      <div class="ahead"><span class="anum">07</span><h3 class="atitle" dir="ltr">Real-Time Precision Psychiatry for Schizophrenia: A Microfluidic Genotyping and Super-Learner Platform for Treatment Response Prediction</h3></div>
+      <p class="ameta" dir="ltr"><span>Li Ji-Qing, Tang Tian, Yu Tian-Gui, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag044" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag044</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42789663/" target="_blank" rel="noopener">PubMed 42789663</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Microfluidic genotyping and Super Learner platform enables rapid, real-time prediction of antipsychotic treatment response in schizophrenia, providing a scalable tool for early personalized treatment selection during hospitalization.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a8">
+      <div class="ahead"><span class="anum">08</span><h3 class="atitle" dir="ltr">Reconceptualizing Schizophrenia through a Patient-Oriented Perspective: a Systematic Review and Qualitative Meta-Synthesis</h3></div>
+      <p class="ameta" dir="ltr"><span>Aprile Sofia Francesca, Rodolico Alessandro, Basic Djordje, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag122" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag122</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42786718/" target="_blank" rel="noopener">PubMed 42786718</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Lived experience highlights marked heterogeneity that extends beyond traditional symptom dichotomies and is only partly captured by current diagnostic frameworks. Incorporating patient-reported perspectives may support more nuanced, person-centered assessment and evaluation of treatment response.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a9">
+      <div class="ahead"><span class="anum">09</span><h3 class="atitle" dir="ltr">Understanding Resilience in Psychosis: An Emerging Field</h3></div>
+      <p class="ameta" dir="ltr"><span>Bittner Robert A, Holt Daphne J</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag182" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag182</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42777122/" target="_blank" rel="noopener">PubMed 42777122</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The resilience paradigm offers a complementary perspective to risk-focused models of psychosis by asking how favorable outcomes can be maintained or regained despite substantial vulnerability, adversity, or illness-related burden. Schizophrenia resilience research encompasses both processes that buffer antecedent risk and reduce the likelihood that vulnerability leads to psychotic illness, and those that support adaptation and recovery after illness onset. Drawing on clinical, psychological, social, and biological research, we consider the relationship between resilience and recovery, resilience-promoting processes, structural and societal influences, and genetic and neurobiological factors. A resilience perspective can extend current approaches by placing greater emphasis on mechanisms and conditions that support adaptation to adversity across the course of illness.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a10">
+      <div class="ahead"><span class="anum">10</span><h3 class="atitle" dir="ltr">Learning to Expect Less: An Ecological Momentary Assessment Study of Prediction Errors, Reward Anticipation, and Negative Symptoms in Daily Lives of People with Schizophrenia</h3></div>
+      <p class="ameta" dir="ltr"><span>Pillny Matthias, Durlanik Dilge N, Lincoln Tania M, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag125" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag125</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42766872/" target="_blank" rel="noopener">PubMed 42766872</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Findings indicate that in everyday life, individuals with SSD experience fewer positive surprises and show maladaptive updating of reward expectations, potentially driving negative symptoms.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a11">
+      <div class="ahead"><span class="anum">11</span><h3 class="atitle" dir="ltr">Evaluating the Prodromal Questionnaire-16 for Screening and Prediction of Psychosis in Autistic Adults: Cross-Sectional and Longitudinal Findings From a National Cohort</h3></div>
+      <p class="ameta" dir="ltr"><span>Basic Djordje, Begeer Sander, Ziermans Tim</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag160" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag160</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42755260/" target="_blank" rel="noopener">PubMed 42755260</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The PQ-16 identifies meaningful patterns of attenuated psychotic symptoms in autistic adults. Findings support brief screening as part of a 2-step assessment approach.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a12">
+      <div class="ahead"><span class="anum">12</span><h3 class="atitle" dir="ltr">Advancing Generative Artificial Intelligence for Clinical Assessment: Commentary on Chen, Horga, and Escola 2026</h3></div>
+      <p class="ameta" dir="ltr"><span>Chatzisofroniou George, Cohen Alex S</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Comment</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag174" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag174</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42725990/" target="_blank" rel="noopener">PubMed 42725990</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تعليق على بحث تاني في نفس العدد.</span><span class="l en">Comment.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Chen et al. provide proof-of-concept evidence that a general-purpose LLM, using zero-shot training, can derive clinical ratings from transcripts of semi-structured interviews in the AMP-SCZ. In this commentary, we complement this line of research with three considerations. First, the psychometric evaluation strategy would benefit from explicit &quot;use case&quot; specifications, since acceptable performance thresholds differ substantially across various uses. In the Chen et al., data, there is relatively compressed symptom-severity distribution in the data that may obscure its reliability and validity for some, but not all, use cases. Second, defining benchmarks requires consideration. The reliability benchmark used in this study are defensible but may not be ideal for CHR populations and may not fully account for information asymmetries (e.g., evaluating nonverbal behavior from transcripts) between human and LLM raters. Involving consensus or multi-rater benchmarks might better establish ground truth and help evaluate the scientific value of these technologies.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a13">
+      <div class="ahead"><span class="anum">13</span><h3 class="atitle" dir="ltr">Mapping 20-Year Global Functioning Trajectories in Schizophrenia Spectrum Disorders</h3></div>
+      <p class="ameta" dir="ltr"><span>Abella Manuel, Hansen Helene Gjervig, Hjorthøj Carsten, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">RCT</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag117" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag117</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42710093/" target="_blank" rel="noopener">PubMed 42710093</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">تجربة عشوائية — بيقارنوا علاجين على مرضى حقيقيين.</span><span class="l en">RCT.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The absence of significant improvement over 2 decades for many patients is alarming and highlights the limitations of current treatment approaches in modifying the functional course of these patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a14">
+      <div class="ahead"><span class="anum">14</span><h3 class="atitle" dir="ltr">Psychiatric Hospitalization Outcomes after Enrollment in Coordinated Specialty Care for First-Episode Psychosis: Findings from the Early Psychosis Intervention Network (EPINET) in the United States</h3></div>
+      <p class="ameta" dir="ltr"><span>Tayfur Sümeyra N, Song Zhiqian, Li Fangyong, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag101" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag101</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42710092/" target="_blank" rel="noopener">PubMed 42710092</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Hospitalizations decreased substantially after CSC admission and remained low over 2 years in this large national FEP cohort. Prior hospitalization and markers of earlier illness course (younger age and shorter DUP) were associated with higher hospitalization burden, highlighting targets for CSC care refinement.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a15">
+      <div class="ahead"><span class="anum">15</span><h3 class="atitle" dir="ltr">Cognitive Behavior Therapy for Psychosis in People with Intellectual Disability-A Scoping Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Vogels S R, Staring A B P, de Jager J</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag115" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag115</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42700400/" target="_blank" rel="noopener">PubMed 42700400</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Cognitive behavior therapy for psychosis seems feasible for people with psychosis and intellectual disabilities, with only practical adjustments necessary. Randomized controlled trials are needed to study the efficacy of CBTp for this population.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a16">
+      <div class="ahead"><span class="anum">16</span><h3 class="atitle" dir="ltr">A Dual Prediction Error Populations Model of Schizophrenia Spectrum Disorders: Bridging NMDA Hypofunction and Gain Hyperfunction</h3></div>
+      <p class="ameta" dir="ltr"><span>Sato Shunsuke, Kato Tadahumi, Toyoizumi Taro</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag095" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag095</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42691140/" target="_blank" rel="noopener">PubMed 42691140</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The model suggests that SSD heterogeneity can be understood as an interaction between sign-selective bias and abnormal precision weighting. This offers a circuit-to-symptom framework and motivates stratification by the asymmetry and overall gain of PE responses.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a17">
+      <div class="ahead"><span class="anum">17</span><h3 class="atitle" dir="ltr">Unsupervised Clustering of ACC and Hippocampal Metabolites Identifies Subgroups in Antipsychotic-Naïve First-Episode Psychosis</h3></div>
+      <p class="ameta" dir="ltr"><span>Nelson Eric A, Richman Joshua S, Bashir Adil, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag100" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag100</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42691139/" target="_blank" rel="noopener">PubMed 42691139</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Data-driven clustering of hippocampal and ACC metabolites identified subgroups with distinct cognitive profiles in antipsychotic-naïve FEP, supporting 1H-MRS-based biotyping in early psychosis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a18">
+      <div class="ahead"><span class="anum">18</span><h3 class="atitle" dir="ltr">Stress and Sleep Dynamics in Young Adults with Psychotic-Like Experiences Across Daily Life</h3></div>
+      <p class="ameta" dir="ltr"><span>Misiak Błażej, Bagrowska Paulina, Samochowiec Jerzy, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag104" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag104</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42667249/" target="_blank" rel="noopener">PubMed 42667249</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Reduced sleep duration might be a stable feature of PLEs independent of negative affect, while sleep quality is dynamically linked to momentary PLEs. Sleep disturbances in individuals with PLEs seem more closely related to symptom dynamics than to momentary stress and distal developmental risk factors.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a19">
+      <div class="ahead"><span class="anum">19</span><h3 class="atitle" dir="ltr">Positive and Negative Symptoms Changes in Schizophrenia Patients on Antipsychotic Treatment: a Systematic Review and Dose-Response Meta-analysis</h3></div>
+      <p class="ameta" dir="ltr"><span>Lin Xiao, Siafis Spyridon, Tian Jing, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Meta-analysis</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag077" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag077</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42667248/" target="_blank" rel="noopener">PubMed 42667248</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">ميتا-أناليسس — بيجمعوا نتايج دراسات كتير في رقم واحد.</span><span class="l en">Meta-analysis.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The effects of antipsychotics on negative symptoms are smaller than those on positive symptoms, at least in studies of mostly acutely exacerbated patients. Nevertheless, the dose-response curves for both types of symptoms are relatively parallel. This information can assist clinicians in dosing antipsychotics and has implications for the understanding of the antipsychotic mechanism.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a20">
+      <div class="ahead"><span class="anum">20</span><h3 class="atitle" dir="ltr">Delayed Diabetes Treatment and Persistent Hyperglycemia among Individuals with Schizophrenia: a Nationwide Register-Based Study</h3></div>
+      <p class="ameta" dir="ltr"><span>Rohde Christopher, Søeby Mette, Kølbæk Pernille, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag147" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag147</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42667247/" target="_blank" rel="noopener">PubMed 42667247</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Schizophrenia was associated with a slower rate of GLD treatment initiation and slower reductions in HbA1c following detection of elevated HbA1c, particularly among males.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a21">
+      <div class="ahead"><span class="anum">21</span><h3 class="atitle" dir="ltr">Longitudinal Motor Trajectories and 2-Year Cognitive and Functional Outcomes in First-Episode Psychosis</h3></div>
+      <p class="ameta" dir="ltr"><span>Giné-Servén Eloi, Gil-Berrozpe Gustavo J, Ballesteros Alejandro, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Observational</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag128" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag128</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42640953/" target="_blank" rel="noopener">PubMed 42640953</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">دراسة رصدية — بيتابعوا مرضى من غير ما يدخلوا علاج.</span><span class="l en">Observational.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">PANSS-derived motor dimensions capture meaningful longitudinal heterogeneity in FEP. Sustained hyperkinetic severity was consistently associated with poorer verbal memory and functional outcome over time, supporting the relevance of MAs as longitudinal correlates of cognitive and functional variability in early psychosis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a22">
+      <div class="ahead"><span class="anum">22</span><h3 class="atitle" dir="ltr">Olanzapine Dosing in Women with First-Episode Psychosis: An Age-Based Proxy for Menopausal Status</h3></div>
+      <p class="ameta" dir="ltr"><span>Burke Tara, O&#x27;Connor Karen, Sommer Iris E, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag156" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag156</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636473/" target="_blank" rel="noopener">PubMed 42636473</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Women presenting with FEP after assumed menopause were prescribed higher olanzapine doses than younger women. This finding should be interpreted cautiously due to the small sample size and inference of menopausal status from age. However, this aligns with emerging evidence suggesting antipsychotic response may reduce following menopause. If replicated, these findings may have important clinical implications for guiding psychosis treatment in mid-life women.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a23">
+      <div class="ahead"><span class="anum">23</span><h3 class="atitle" dir="ltr">Theory of Mind and the Association with Psychotic Experiences in 11-Year-Old Children at Familial High-Risk of Schizophrenia or Bipolar Disorder and Population-Based Controls: The Danish High Risk and Resilience Study, VIA 11</h3></div>
+      <p class="ameta" dir="ltr"><span>Veddum Lotte, Rohd Sinnika B, Greve Aja N, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag151" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag151</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636472/" target="_blank" rel="noopener">PubMed 42636472</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Children at FHR-SZ show impaired explicit ToM, but future studies should examine potential long-term effects of these impairments. Implicit hyper-mentalizing is associated with perceptual psychotic experiences in childhood, suggesting that this specific ToM deficit may play an important role in the development of psychosis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a24">
+      <div class="ahead"><span class="anum">24</span><h3 class="atitle" dir="ltr">Cross-Modal Brain Network Disruptions in Schizophrenia: Insights from Multiplex Modeling and Transcriptomic Associations</h3></div>
+      <p class="ameta" dir="ltr"><span>Zhao Wei, Chen Hanrui, Xiao Hairong, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag127" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag127</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636471/" target="_blank" rel="noopener">PubMed 42636471</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Multiplex network modeling uncovers cross-modal disruptions in brain organization in SCZ and links these alterations to specific molecular pathways and glial-neuronal substrates, providing multiscale insights into the disorder&#x27;s neurobiology.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a25">
+      <div class="ahead"><span class="anum">25</span><h3 class="atitle" dir="ltr">Beyond the At-Risk Mental State: Metastability and Hybrid States of Reality in Emerging Psychosis</h3></div>
+      <p class="ameta" dir="ltr"><span>Nuss Philippe, Ponnaiah Maharajah, Calhoun Vince</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag126" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag126</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636470/" target="_blank" rel="noopener">PubMed 42636470</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة — بتلخص اللي منشور في الموضوع.</span><span class="l en">Review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The ultra-high-risk (UHR) and at-risk mental state (ARMS) constructs were originally developed to identify individuals at imminent risk of transition to psychosis. However, declining transition rates, limited predictive value, and the persistence of significant non-psychotic morbidity increasingly challenge the view of ARMS as a brief, transitional stage along a linear continuum from health to illness.Here, we propose here an alternative conceptualization of ARMS/UHR as a relatively enduring clinical configuration. Clinically, this state is characterized by persistent experiences in which unusual perceptions or beliefs are layered onto ordinary reality, maintaining a sense of coherence. From this perspective, symptoms are not only markers of pathology, but can be understood as coherence-seeking responses when the self is destabilized. At the neurobiological level, we argue that this clinical configuration is paralleled by brain dynamics operating in a metastable regime. The brain is viewed as a dynamic system that flexibly reorganizes large-scale networks, balancing integration and segregation while minimizing energetic costs.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a26">
+      <div class="ahead"><span class="anum">26</span><h3 class="atitle" dir="ltr">Dimensional and Network Architecture of Catatonia in Schizophrenia Spectrum Disorders and Mood Disorders: Evidence from a Large, Deeply Phenotyped Sample</h3></div>
+      <p class="ameta" dir="ltr"><span>Fritze Stefan, Volkmer Sebastian, Lefebvre Stephanie, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag118" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag118</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636469/" target="_blank" rel="noopener">PubMed 42636469</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Catatonia emerges as a dimensional syndrome with frequent subthreshold manifestations. While syndromal catatonia aligns with ICD-11 psychomotor domains, subthreshold presentations do not, highlighting the need for systematic screening and refined dimensional models beyond categorical diagnosis.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a27">
+      <div class="ahead"><span class="anum">27</span><h3 class="atitle" dir="ltr">Schizophrenia Spectrum Biomarkers Consortium: Establishment of a Biorepository for the Discovery of Quantitative Fluid Biomarkers</h3></div>
+      <p class="ameta" dir="ltr"><span>Ranganathan Mohini, Jakob Susanne, Cerrato Felecia, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag113" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag113</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636468/" target="_blank" rel="noopener">PubMed 42636468</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">The pilot SSBC study demonstrates that a multi-site, longitudinal study with repeat CSF collection is feasible, with excellent participant acceptability and retention.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a28">
+      <div class="ahead"><span class="anum">28</span><h3 class="atitle" dir="ltr">Prolonged Childhood and Adolescent Loneliness in First-Episode Psychosis: Synergistic Polygenic Effects and Functional Outcomes</h3></div>
+      <p class="ameta" dir="ltr"><span>Andreu-Bernabeu Álvaro, González-Peñas Javier, Bernardo Miguel, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag107" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag107</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636467/" target="_blank" rel="noopener">PubMed 42636467</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Prolonged CAL is linked to higher risk of FEP, preferentially affective psychosis in females, poorer functioning, and developmental potentiation of polygenic liability.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a29">
+      <div class="ahead"><span class="anum">29</span><h3 class="atitle" dir="ltr">Deletion of Bmal1 in the Prelimbic Cortex Glutamatergic Neurons Triggers Schizophrenia-Like Behaviors in Mice</h3></div>
+      <p class="ameta" dir="ltr"><span>Yao Yi-Qin, Guo Bo-Wei, Xu Zhi-Yi, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag090" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag090</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636466/" target="_blank" rel="noopener">PubMed 42636466</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Together, these results reveal a previously unidentified role for Bmal1 deficiency in the PrL in driving SCZ-relevant negative symptoms and cognitive dysfunction. Our findings provide experimental evidence supporting a putative role for dysregulated circadian clock gene expression in the pathogenesis of SCZ.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a30">
+      <div class="ahead"><span class="anum">30</span><h3 class="atitle" dir="ltr">Psychosis Polyrisk Score and Polygenic Risk Score to Improve Detection and Prognosis in Individuals at Clinical High Risk for Psychosis: Model Development and Internal Validation</h3></div>
+      <p class="ameta" dir="ltr"><span>Oliver Dominic, Arribas Maite, Logeswaran Yanakan, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag088" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag088</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636465/" target="_blank" rel="noopener">PubMed 42636465</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">CHR-P detection may be improved by using the PPS, though evidence is needed from more representative detection settings. However, we did not find evidence that baseline clinical, environmental and/or genetic data enhanced the prediction of psychosis onset.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a31">
+      <div class="ahead"><span class="anum">31</span><h3 class="atitle" dir="ltr">Using Large Language Models to Measure Symptom Severity Scores in Patients At-Risk for Schizophrenia</h3></div>
+      <p class="ameta" dir="ltr"><span>Chen Andrew X, Horga Guillermo, Escola Sean</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag084" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag084</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636464/" target="_blank" rel="noopener">PubMed 42636464</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">LLMs may present a promising pathway to extract symptom severity scores from clinical interviews for improved monitoring of CHR patients.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a32">
+      <div class="ahead"><span class="anum">32</span><h3 class="atitle" dir="ltr">Suicide and Self-Harm Risk in Young People at Clinical High Risk of Psychosis: Exploring Comorbid Risk Factors and Potential Points for Intervention</h3></div>
+      <p class="ameta" dir="ltr"><span>McKay Samuel, Robinson Jo, McGorry Patrick, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag080" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag080</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636463/" target="_blank" rel="noopener">PubMed 42636463</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Suicidality is highly prevalent among CHR young people. This study shows that depression severity, particularly severe and ongoing depression, should be a key consideration in monitoring and treating suicide risk within CHR services.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a33">
+      <div class="ahead"><span class="anum">33</span><h3 class="atitle" dir="ltr">Coping Style as a Predictor of Relapse and Functioning in First Episode Psychosis</h3></div>
+      <p class="ameta" dir="ltr"><span>Georgiades Anna, Hammoud Ryan, Liu Shangqing, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag079" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag079</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636462/" target="_blank" rel="noopener">PubMed 42636462</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Baseline coping styles were associated with clinical and functional outcomes in FEP. These findings suggest that targeting maladaptive coping, particularly self-distraction and substance use, while promoting active problem-solving and spiritual/religious coping, may inform future intervention development aimed at improving symptom trajectories and long-term functional recovery.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a34">
+      <div class="ahead"><span class="anum">34</span><h3 class="atitle" dir="ltr">Suicidal Ideation and Non-suicidal Self-injury Following Childhood Psychotic Experiences in Adolescents at Familial High Risk of Schizophrenia or Bipolar Disorder-The Danish High Risk and Resilience Study, VIA 15</h3></div>
+      <p class="ameta" dir="ltr"><span>Gregersen Maja, Rohd Sinnika Birkehøj, Jepsen Jens Richardt Møllegaard, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag042" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag042</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42636461/" target="_blank" rel="noopener">PubMed 42636461</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Childhood PE, particularly when persistent, mark risk for adolescent SI and NSSI beyond the effects attributable to known risk factors. Persistent childhood PE are strong risk markers for incident adolescent SI. Childhood PE should be considered in suicide risk assessments in general and familial high-risk populations.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a35">
+      <div class="ahead"><span class="anum">35</span><h3 class="atitle" dir="ltr">Exploring the Relationship between Cognitive Performance, Performance-Based Functioning, and Everyday Functioning in People with Schizophrenia: a Systematic Literature Review</h3></div>
+      <p class="ameta" dir="ltr"><span>Harvey Philip D, Schooler Nina, Ahmed Anthony O</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Systematic review</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag121" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag121</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42623023/" target="_blank" rel="noopener">PubMed 42623023</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">مراجعة منظمة — بيدوروا في كل الدراسات عن سؤال واحد.</span><span class="l en">Systematic review.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">This review highlights the central role of cognition in shaping functional abilities, while reinforcing the complexity of translating these gains into meaningful improvements in everyday functioning. A multimodal, person-centered approach is needed to effectively translate cognitive improvements into meaningful real-world outcomes in people with schizophrenia.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a36">
+      <div class="ahead"><span class="anum">36</span><h3 class="atitle" dir="ltr">A First-Person Account: Living with Chronic Epistemic Invalidation</h3></div>
+      <p class="ameta" dir="ltr"><span>Vromen Joyce M G</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Item</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbag029" target="_blank" rel="noopener">DOI 10.1093/schbul/sbag029</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42623022/" target="_blank" rel="noopener">PubMed 42623022</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بند في العدد من غير abstract.</span><span class="l en">Item.</span></p>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+    <article class="acard" id="a37">
+      <div class="ahead"><span class="anum">37</span><h3 class="atitle" dir="ltr">Premorbid adjustment problems, negative symptoms, and cognitive impairment in a large international sample at clinical high risk for psychosis: Findings from the Accelerating Medicines Partnership-Schizophrenia</h3></div>
+      <p class="ameta" dir="ltr"><span>Cowan Henry R, Pratt Danielle, Shah Jai L, et al.</span><span class="dot">·</span><span>Schizophr Bull 2026;52(5)</span><span class="abadge">Research</span></p>
+      <div class="alinks"><a class="alnk" href="https://doi.org/10.1093/schbul/sbaf197" target="_blank" rel="noopener">DOI 10.1093/schbul/sbaf197</a> <a class="alnk" href="https://pubmed.ncbi.nlm.nih.gov/42113003/" target="_blank" rel="noopener">PubMed 42113003</a></div>
+      <p class="aone"><span class="lab"><span class="l ar">ده إيه</span><span class="l en">What this is</span></span><span class="l ar">بحث أصلي — فيه abstract.</span><span class="l en">Research.</span></p>
+      <div class="aconc"><span class="lab"><span class="l ar">خلاصة الـabstract زي ما هي (إنجليزي)</span><span class="l en">The abstract's own conclusion (English)</span></span><span dir="ltr">Relationships between premorbid adjustment, negative symptoms, and cognition were independent of depression/anxiety and developmental stage of CHR symptom onset. Baseline negative symptoms and cognitive impairment follow insidious and worsening functional problems originating in early clinical stages, prior to onset of APS.</span></div>
+      <span class="pend"><span class="l ar">الملخص الكامل: لسه</span><span class="l en">Full summary: pending</span></span>
+    </article>
+
+  <p class="jfoot"><span class="l ar">موقع الدورية نفسه: <a href="https://academic.oup.com/schizophreniabulletin" target="_blank" rel="noopener" dir="ltr">academic.oup.com/schizophreniabulletin</a></span><span class="l en">The journal's own site: <a href="https://academic.oup.com/schizophreniabulletin" target="_blank" rel="noopener" dir="ltr">academic.oup.com/schizophreniabulletin</a></span></p>
+</main>
+
+<noscript>
+  <div style="padding:28px 20px;text-align:center;font:16px/1.9 Tahoma,Arial,sans-serif;color:#d4cdbf">
+    الصفحة محتاجة JavaScript عشان تشتغل. فعّله أو افتحها في متصفح تاني.
+  </div>
+</noscript>
+
+<script src="../shared.js?v=18"></script>
+<script>
+(function () {
+  var MD = window.MD;
+  MD.readStoredLang();
+  function paint() {
+    MD.paintHeader({});
+    document.title = "Schizophrenia Bulletin" + ' · ' + MD.t().title;
+    var btn = document.getElementById('langBtn');
+    if (btn) { btn.onclick = null; btn.onclick = null; }
+  }
+  paint();
+  var btn = document.getElementById('langBtn');
+  if (btn) btn.addEventListener('click', function () {
+    MD.setLang(MD.lang() === 'ar' ? 'en' : 'ar');
+    paint();
+  });
+})();
+</script>
+
+<script>
+/* فتح وقفل أيقونات الشرح باللمس، من غير أي مكتبة خارجية */
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var b = (t && t.closest) ? t.closest('button.sinfo') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-toggle');
+    var p = id ? document.getElementById(id) : null;
+    if (!p) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    if (open) { p.setAttribute('hidden', ''); } else { p.removeAttribute('hidden'); }
+  }, false);
+})();
+</script>
+</body>
+</html>
