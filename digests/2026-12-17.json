@@ -1,0 +1,984 @@
+{
+ "date": "2026-12-17",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "سكورات جديدة تتوقع atrial fibrillation بعد جراحة القلب",
+     "en": "New scores predict new-onset atrial fibrillation after cardiac surgery"
+    },
+    "meta": {
+     "ar": "Lancet Digital Health · ١٦ ديسمبر ٢٠٢٦",
+     "en": "Lancet Digital Health · 16 December 2026"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ atrial fibrillation بعد جراحة القلب بيحصل في نسبة كبيرة من المرضى، وبيطوّل المبيت في المستشفى. المشكلة إن مفيش سكور مضبوط يقول مين هيحصله، لا قبل الجراحة ولا بعدها.",
+       "en": "New-onset atrial fibrillation after cardiac surgery hits a large share of patients and lengthens the hospital stay. No reliable score existed to say who will get it, before or after surgery."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "عملوا موديلين: PARADISE1 قبل الجراحة بـ ١٥ عامل، وPARADISE2 بعد الجراحة بـ ١٨ عامل. جرّبوهم على ٣٥٥٠ مريض في مستشفيات تانية (external validation)، وعملوا كمان نسختين مبسّطتين للسرير: AFACS1 وAFACS2.",
+       "en": "They built two models: PARADISE1 before surgery with 15 predictors, and PARADISE2 after surgery with 18 predictors. They tested them on 3550 patients in other hospitals (external validation), plus two simplified bedside scores, AFACS1 and AFACS2."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "PARADISE2 طلع الأقوى بـ C-statistic ٠٫٧٠١ (95% CI ٠٫٦٧٢–٠٫٧٢٨)، وبعده PARADISE1 بـ ٠٫٦٩٠ (٠٫٦٥٠–٠٫٧٢٧). في AFACS2: سكور ٦ أو أكتر كان في ٥٠٪ من المرضى، و٣٩٫٨٪ منهم عملوا AF مقابل ١٧٫٢٪ في الباقي. في AFACS1: سكور ٤ أو أكتر كان في ٤٥٫٧٪، و٣٨٫٧٪ منهم عملوا AF مقابل ١٨٫٥٪.",
+       "en": "PARADISE2 had the best discrimination with a C-statistic of 0.701 (95% CI 0.672-0.728), followed by PARADISE1 at 0.690 (0.650-0.727). For AFACS2, a score of 6 or more was seen in 50% of patients and 39.8% of them developed AF versus 17.2% of the rest. For AFACS1, a score of 4 or more was seen in 45.7% and 38.7% of them developed AF versus 18.5%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "أول مرة يبقى عندنا سكور متحقق منه في مستشفيات تانية، وقبل الجراحة كمان. النسخة المبسّطة تنفع تتقال عند السرير من غير كمبيوتر.",
+       "en": "For the first time there are validated scores, including one before surgery. The simplified version works at the bedside without a computer."
+      }
+     }
+    ],
+    "why": {
+     "ar": "السكورات دي بتخليك تعرف مين محتاج مراقبة أكتر للـ rhythm من أول ٢٤ ساعة، ومين ممكن يخرج بدري.",
+     "en": "These scores tell you who needs closer rhythm monitoring in the first 24 hours and who can go home early."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet Digital Health",
+      "en": "Lancet Digital Health"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199291/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "الخروج في نفس يوم تغيير مفصل الحوض: أرخص ومش أسوأ",
+     "en": "Outpatient versus inpatient total hip arthroplasty: a randomised cost-effectiveness trial"
+    },
+    "meta": {
+     "ar": "Journal of Arthroplasty · ١٥ ديسمبر ٢٠٢٦ · ٣٢٧ مريض",
+     "en": "Journal of Arthroplasty · 15 December 2026 · 327 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ outpatient THA بقى يتعمل أكتر، بس مفيش دليل قوي إنه يستاهل من ناحية الفلوس والنتيجة.",
+       "en": "Outpatient THA is increasingly done, but there was no strong evidence on its economic value."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية، ٣٢٧ مريض خلّصوا الدراسة: ١٦٢ خرجوا نفس يوم العملية و١٦٥ ناموا ليلة. حسبوا التكلفة من ناحية نظام الصحة الكندي ومن ناحية المجتمع، وتابعوا WOMAC وEQ-5D-5L لـ ٣ شهور.",
+       "en": "A randomised trial with 327 completers: 162 discharged the same day, 165 stayed overnight. They costed it from the Canadian public payer and societal perspectives and followed WOMAC and EQ-5D-5L for 3 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ inpatient طلع أغلى: فرق ٧٧٣٫٥٥ دولار من ناحية النظام الصحي (95% CI ٣١٠٫٢٣–١٢٣٦٫٨٦)، و١٨٨٢٫٢٣ دولار من ناحية المجتمع (95% CI ١٠٦٫٩١–٣٦٥٧٫٥٥). فرق WOMAC ٠٫٢١ (95% CI −٠٫٨٥ لـ ١٫٢٦). الـ QALY ٠٫٢١ في المجموعتين، والفرق أقل من ٠٫٠١.",
+       "en": "Inpatient care cost more: a difference of $773.55 from the payer perspective (95% CI 310.23-1236.86) and $1,882.23 from the societal perspective (95% CI 106.91-3657.55). The WOMAC difference was 0.21 (95% CI -0.85 to 1.26). QALYs were 0.21 in both groups, a difference under 0.01."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الـ outpatient غالب أكتر فايدة وأقل تكلفة، بس المرضى كانوا ASA ٣ أو أقل، وساكنين في حدود ٦٠ دقيقة من المستشفى، ومعاهم مرافق بالغ.",
+       "en": "Outpatient was likely dominant, but the patients were ASA 3 or less, lived within 60 minutes of the hospital, and had an adult caregiver."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو بتشتغل في نظام بيحسب التكلفة، ده رقم تقدر تقوله في الـ rounds بدل الكلام العام عن الخروج المبكر.",
+     "en": "If you work where cost is counted, this is a number to quote on rounds instead of vague talk about early discharge."
+    },
+    "source": {
+     "label": {
+      "ar": "Journal of Arthroplasty",
+      "en": "Journal of Arthroplasty"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43192742/"
+    }
+   },
+   {
+    "title": {
+     "ar": "فانكومايسين جوه العضم في septic arthritis للركبة: إعادة عملية أقل",
+     "en": "Intraosseous vancomycin in native knee septic arthritis"
+    },
+    "meta": {
+     "ar": "Journal of Arthroplasty · ١٦ ديسمبر ٢٠٢٦ · ٧٥ مريض",
+     "en": "Journal of Arthroplasty · 16 December 2026 · 75 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ septic arthritis في الركبة محتاجة تنظيف جراحي ومضاد حيوي. المضاد الوريدي بيوصل للمفالة بصعوبة، والـ intraosseous (جوه العضم) بيوصل تركيز أعلى مكان الإصابة.",
+       "en": "Native knee septic arthritis needs surgical washout plus antibiotics. IV drugs reach the joint poorly, while the intraosseous route delivers a higher local concentration."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة retrospective على ٧٥ مريض: ٥٠ عملوا arthrotomy لوحدها، و٢٥ عملوا arthrotomy مع IO vancomycin. تابعوا CRP وESR وWBC والكرياتينين وإعادة العملية.",
+       "en": "A retrospective study of 75 patients: 50 had arthrotomy alone, 25 had arthrotomy plus IO vancomycin. They tracked CRP, ESR, WBC, creatinine and reoperation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ CRP نزل ١٠٧٫٨ مقابل ٥١٫٠ (P=0.019)، والـ ESR نزل ١٩٫١ مقابل ٧٫٤ (P=0.030). إعادة عملية في ٩٠ يوم: ٨٪ مقابل ٣٠٪ (P=0.032). مفيش فرق في الكرياتينين (P=0.430) ولا في مراحل KDIGO، ومفيش فرق في الوفيات بعد سنة.",
+       "en": "CRP fell by 107.8 versus 51.0 (P=0.019) and ESR by 19.1 versus 7.4 (P=0.030). Reoperation within 90 days was 8% versus 30% (P=0.032). Creatinine showed no difference (P=0.430), KDIGO stages were similar, and one-year mortality did not differ."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام حلوة، بس دي دراسة صغيرة وretrospective، فخدها كإشارة مش كدليل نهائي.",
+       "en": "The numbers look good, but this is small and retrospective, so read it as a signal, not final proof."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال كويس إن مكان الدوا بيفرق زي جرعته. خد بالك من السؤال ده في أي infection جراحية.",
+     "en": "It is a good example that where a drug goes matters as much as the dose. Keep that question in mind in any surgical infection."
+    },
+    "source": {
+     "label": {
+      "ar": "Journal of Arthroplasty",
+      "en": "Journal of Arthroplasty"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43198889/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "أكسجين قليل ولا كتير في الـ TBI؟ مفيش فرق بعد سنة",
+     "en": "Restrictive versus liberal oxygen in traumatic brain injury: 12-month follow-up of TRAUMOX2"
+    },
+    "meta": {
+     "ar": "J Neurotrauma · ١٦ ديسمبر ٢٠٢٦ · ٥٦٨ مريض في التحليل",
+     "en": "J Neurotrauma · 16 December 2026 · 568 patients analysed"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأكسجين الزيادة (hyperoxia) في أول ساعات الـ TBI كان مرتبط بأذى في دراسات مشاهدة، بس مفيش تجارب كبيرة تثبت.",
+       "en": "Early hyperoxia after TBI was linked to harm in observational studies, but large randomised evidence was missing."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "متابعة مخطط لها لتجربة TRAUMOX2: مرضى TBI في الدنمارك وهولندا وسويسرا، من ديسمبر ٢٠٢١ لسبتمبر ٢٠٢٣. نصهم على هدف SpO2 ٩٤٪ (restrictive)، ونصهم على أكسجين ١٢–١٥ لتر أو FiO2 ٠٫٦–١٫٠ (liberal) لمدة ٨ ساعات.",
+       "en": "A preplanned follow-up of TRAUMOX2: TBI patients in Denmark, the Netherlands and Switzerland between December 2021 and September 2023. Half targeted an SpO2 of 94% (restrictive), half received 12-15 L/min or FiO2 0.6-1.0 (liberal) for 8 hours."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ٦٧٤ مريض، ١٠٦ خرجوا من المتابعة، فبقى ٥٦٨. نتيجة كويسة بعد ١٢ شهر (GOSE ٥–٨): ٦٥٪ مع restrictive مقابل ٧٠٪ مع liberal، فرق ٤٫٦ نقطة مئوية (95% CI −٢٫٦ لـ ١١٫٧)، p=0.21. بعد تعديل العوامل، الفرق ٤٫٣ نقطة (−٢٫١ لـ ١٠٫٧)، p=0.18.",
+       "en": "Of 674 patients, 106 were lost, leaving 568. A favourable outcome at 12 months (GOSE 5-8) was 65% with restrictive versus 70% with liberal oxygen, a difference of 4.6 percentage points (95% CI -2.6 to 11.7), p=0.21. Adjusted, the difference was 4.3 points (-2.1 to 10.7), p=0.18."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش فايدة واضحة من الأكسجين القليل، ومفيش ضرر واضح من العالي كمان. الثمان ساعات دول لوحدهم مش بيغيروا النتيجة بعد سنة.",
+       "en": "No clear benefit from restrictive oxygen and no clear harm from liberal. Those 8 hours alone do not change the one-year outcome."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسد باب كلام كتير في الـ ICU عن الـ hyperoxia. خد بالك: النتيجة مش بتقول إن SpO2 ٧٠٪ عادي.",
+     "en": "This closes a lot of ICU talk about hyperoxia. It does not say an SpO2 of 70% is fine."
+    },
+    "source": {
+     "label": {
+      "ar": "PubMed · J Neurotrauma",
+      "en": "PubMed · J Neurotrauma"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43200554/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الصوديوم الطالع في الـ severe TBI: إشارة أهم من الهبوط",
+     "en": "Hypernatremia, hyponatremia and mortality in severe traumatic brain injury: living meta-analysis"
+    },
+    "meta": {
+     "ar": "J Neurotrauma · ١٦ ديسمبر ٢٠٢٦ · ٨٥ دراسة",
+     "en": "J Neurotrauma · 16 December 2026 · 85 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اضطرابات الصوديوم شائعة بعد الـ severe TBI، والتركيز كله كان على الـ hyponatremia. الـ hypernatremia والـ diabetes insipidus واخدين اهتمام أقل.",
+       "en": "Sodium disorders are common after severe TBI, and attention has focused on hyponatremia. Hypernatremia and diabetes insipidus got less."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز بايزية: ٨٥ دراسة، ٥١ منهم دخلوا التحليل الكمي. قارنوا hyponatremia (<135) وhypernatremia (>145) والـ DI مقابل الصوديوم الطبيعي، والنتيجة وفيات أو outcome سيئ.",
+       "en": "A living systematic review and Bayesian meta-analysis: 85 studies, 51 in the quantitative synthesis. They compared hyponatremia (<135), hypernatremia (>145) and DI against normonatremia, with mortality or poor functional outcome as the endpoint."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نسبة الـ hyponatremia ٢٤٪ والـ hypernatremia ٢٥٪ والـ DI ١٣٪. الـ hypernatremia مرتبطة بوفيات أكتر: OR ١٫٧٢ (95% CI ١٫٠٣–٢٫٨٧). الـ DI أكبر رقم: OR ٥٫٧٨ (95% CrI ٢٫٢٤–١٤٫٣٠). اليقين في الدليل من low لـ very low.",
+       "en": "Hyponatremia occurred in 24%, hypernatremia in 25% and DI in 13%. Hypernatremia was associated with higher mortality: OR 1.72 (95% CI 1.03-2.87). DI carried the largest estimate: OR 5.78 (95% CrI 2.24-14.30). Certainty was low to very low."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المرضى دول بيستهدفوا صوديوم ١٤٥–١٥٥ أصلاً. الإشارة المفيدة إن الصوديوم لو طلع فوق الهدف أو من غير سبب واضح، وخصوصًا مع بوال كتير، ده وقت تقلق.",
+       "en": "These patients are already targeted to 145-155. The useful signal is a sodium that climbs past target or without a clear cause, especially with heavy polyuria."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر السؤال في الـ ICU من «الصوديوم نازل؟» لـ «الصوديوم طالع ليه؟». فرق كبير في التفكير.",
+     "en": "It moves the ICU question from \"is sodium low?\" to \"why is sodium climbing?\". That is a real shift."
+    },
+    "source": {
+     "label": {
+      "ar": "PubMed · J Neurotrauma",
+      "en": "PubMed · J Neurotrauma"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43200555/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "الوزن بعد عملية السمنة مقابل GLP-1: الفرق لسه كبير",
+     "en": "Weight loss after metabolic surgery versus GLP-1 receptor agonists"
+    },
+    "meta": {
+     "ar": "JAMA Surgery · ١٦ ديسمبر ٢٠٢٦ · ٢٫٣٥ مليون مريض",
+     "en": "JAMA Surgery · 16 December 2026 · 2.35 million patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "العملية والأدوية الجديدة (GLP-1) الاتنين بينزّلوا الوزن، بس مفيش مقارنة كبيرة بينهم في الحياة العادية.",
+       "en": "Surgery and the new GLP-1 drugs both cut weight, but there was no large comparison from routine practice."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort من بيانات Epic Cosmos لأمريكا، من ٢٠١٦ لـ ٢٠٢٥: بالغين BMI ٣٥ أو أكتر، من غير سكري، بدأوا عملية أو GLP-1. قارنوا نسبة نزول الوزن الكلي (%TBWL) كل ٦ شهور لمدة سنتين، وعدّلوا بـ inverse probability weighting.",
+       "en": "A cohort from US Epic Cosmos data, 2016 to 2025: adults with BMI 35 or more, no diabetes, starting surgery or a GLP-1. They compared percent total body weight loss every 6 months for 24 months, adjusted with inverse probability of treatment weighting."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٫٣٥ مليون مريض: ٢٣٠٫٤٦٧ عملية و٢٫١٢ مليون على GLP-1. بعد ٢٤ شهر: gastric bypass نزّل ٣٠٫٨٪، sleeve ٢٤٫٩٪، tirzepatide ١٤٫٧٪، العلاج المركّب ٩٪، semaglutide ٧٪، liraglutide ٣٫٢٪. الـ tirzepatide كان أقل من الـ sleeve بحوالي ١٠ نقط، وأقل من الـ bypass بحوالي ١٥ نقط (P<.001).",
+       "en": "2.35 million patients: 230,467 had surgery and 2.12 million started a GLP-1. At 24 months: gastric bypass 30.8%, sleeve 24.9%, tirzepatide 14.7%, combination therapy 9.0%, semaglutide 7.0%, liraglutide 3.2%. Tirzepatide stayed about 10 points below sleeve and about 15 below bypass (P<.001)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأدوية قرّبت، بس العملية لسه بتنزّل وزن أكتر بكتير. الدراسة retrospective، فمينفعش نقول إنها تجربة.",
+       "en": "The drugs closed part of the gap, but surgery still wins on total weight loss. The study is retrospective, so it is not a trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده الرقم اللي هيتسأل عليه في أي نقاش عن GLP-1 مع المرضى. خليه في دماغك.",
+     "en": "This is the number you will be asked about in any GLP-1 conversation with a patient. Keep it handy."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Surgery",
+      "en": "JAMA Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197458/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الـ NRP في متبرعين DCD: أعضاء أكتر تتزرع",
+     "en": "Normothermic regional perfusion in DCD donation: a national analysis"
+    },
+    "meta": {
+     "ar": "Annals of Surgery · ١٧ ديسمبر ٢٠٢٦ · ٨١٣٧ متبرع",
+     "en": "Annals of Surgery · 17 December 2026 · 8137 donors"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في الـ DCD، الأعضاء بتاخد حرارة نقص وأكسجين قبل الاستخراج، وده بيقلل عدد الأعضاء اللي تنفع. الـ NRP بيرجّع الدورة الدموية للأعضاء بعد وقفة القلب، بس مش كل المراكز بتستخدمه.",
+       "en": "In DCD the organs take a hit of warm ischaemia before recovery, which lowers the usable number. NRP restores circulation to the organs after circulatory arrest, but uptake is uneven."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "بيانات UNOS STAR لكل متبرعي DCD في أمريكا سنة ٢٠٢٥، وموديلات مختلطة تعدّل خصائص المتبرع ومركز الـ OPO.",
+       "en": "UNOS STAR data for every US DCD donor in 2025, with mixed-effects models adjusting for donor factors and the procurement organisation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ٨١٣٧ متبرع، الـ NRP اتعمل في ٣١٦٤ (٣٨٫٩٪). استغلال الأعضاء في المراكز اتنوع من ١٫٣٪ لـ ٨١٫١٪. الـ NRP مرتبط بزرع كبد أكتر (٦٦٫١٪ مقابل ٥٠٫١٪، aOR ٢٫١٤)، وقلب (١٥٫٦٪ مقابل ١١٫٥٪، aOR ١٫٧٠)، وكلى (٦٦٫٨٪ مقابل ٦٣٫٩٪، aOR ١٫١٩). الرئة كانت أقل: ٦٫٤٪ مقابل ٩٫٣٪ (aOR ٠٫٦٥).",
+       "en": "Of 8137 donors, NRP was used in 3164 (38.9%). Adjusted utilisation ranged from 1.3% to 81.1% across organisations. NRP was associated with more liver transplants (66.1% vs 50.1%, aOR 2.14), hearts (15.6% vs 11.5%, aOR 1.70) and kidneys (66.8% vs 63.9%, aOR 1.19). Lungs were lower: 6.4% vs 9.3% (aOR 0.65)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق بين المراكز نفسها هو المشكلة، مش التقنية. الـ NRP بينفع الكبد والقلب والكلى، ومش بينفع الرئة.",
+       "en": "The gap between organisations is the story, not the technique. NRP helps liver, heart and kidney, not lung."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو دخلت transplant rotation، ده الفرق اللي بتشوفه بين مركز ومركز على أرض الواقع.",
+     "en": "On a transplant rotation, this is the difference you actually see between one centre and the next."
+    },
+    "source": {
+     "label": {
+      "ar": "Annals of Surgery",
+      "en": "Annals of Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43200196/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "REMAP-CAP: الأوسيلتاميفير مش بينفع في الإنفلونزا الشديدة، وفيه إشارة أذى",
+     "en": "REMAP-CAP: oseltamivir in critically ill patients with influenza"
+    },
+    "meta": {
+     "ar": "Lancet · ١٦ ديسمبر ٢٠٢٦ · ٤٤٢ مريض",
+     "en": "Lancet · 16 December 2026 · 442 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأوسيلتاميفير بيتكتب لكل مريض إنفلونزا داخل الـ ICU تقريبًا. الدليل على إنه بيقلل الوفيات في الحالات الشديدة كان ضعيف.",
+       "en": "Oseltamivir is given to almost every influenza patient in the ICU. The evidence that it lowers mortality in severe disease was weak."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "منصة تجارب عشوائية تكيفية (REMAP-CAP): مرضى إنفلونزا شديدة على دعم أعضاء، في ١٣٩ مركز و١٨ بلد. عشوائية لـ ٣ مجموعات: أوسيلتاميفير ٥ أيام، أو ١٠ أيام، أو مفيش مضاد فيروسي. النتيجة الأساسية الوفيات بعد ٩٠ يوم.",
+       "en": "An adaptive randomised platform trial (REMAP-CAP): critically ill influenza patients on organ support at 139 sites in 18 countries. Randomised to oseltamivir for 5 days, 10 days, or no antiviral. The primary outcome was 90-day mortality."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوفيات بعد ٩٠ يوم: ١٤٪ (١٧ من ١٢٤) في مجموعة مفيش مضاد، ٢٠٪ (٣٢ من ١٦٢) في ٥ أيام، ١٩٪ (٣٠ من ١٥٥) في ١٠ أيام. adjusted OR ٢٫١٣ (95% CrI ١٫٠٣–٤٫٥٢) للـ ٥ أيام، و٢٫١٧ (١٫٠٥–٤٫٦٤) للـ ١٠ أيام، الاتنين في اتجاه الأذى. احتمالية الضرر ٩٨٪، والتجربة وقفت التسجيل.",
+       "en": "90-day mortality was 14% (17 of 124) with no antiviral, 20% (32 of 162) with 5 days and 19% (30 of 155) with 10 days. Adjusted ORs were 2.13 (95% CrI 1.03-4.52) for 5 days and 2.17 (1.05-4.64) for 10 days, both pointing to harm. The posterior probability of harm was 98%, and recruitment stopped."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة عكس اللي متوقع. مفيش فايدة، وفيه إشارة إن الحالة بتوحش. الكلام ده عن الحالات الشديدة في الـ ICU، مش عن الإنفلونزا العادية.",
+       "en": "The result is the opposite of what was expected: no benefit and a signal of harm. This is about severe ICU cases, not ordinary influenza."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتسأل كل شتا: ندي أوسيلتاميفير ولا لأ؟ المرة دي الإجابة من تجربة كبيرة، مش من رأي.",
+     "en": "Every winter the same question comes up: oseltamivir or not? This time the answer comes from a large trial, not opinion."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet",
+      "en": "Lancet"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43198583/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "YOBI: قطرات تحت اللسان لـ birch في الأطفال، فعالة على موسمين",
+     "en": "YOBI: birch sublingual immunotherapy in children over two pollen seasons"
+    },
+    "meta": {
+     "ar": "Lancet Child & Adolescent Health · ١٥ ديسمبر ٢٠٢٦ · ٥٥٣ طفل",
+     "en": "Lancet Child & Adolescent Health · 15 December 2026 · 553 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حساسية الأنف الموسمية للـ birch بتضايق الأطفال في الربيع، وممكن تتحول لـ asthma. الـ SLIT (قطرات تحت اللسان) بديل للأبر، بس الدليل في الأطفال كان أقل.",
+       "en": "Seasonal birch allergy bothers children every spring and can turn into asthma. Sublingual immunotherapy is an alternative to shots, but paediatric evidence was thinner."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة phase 3 عشوائية ومزدوجة العمى: ٥٥٣ طفل وشاب، ٣٦٩ خدوا 300 IR birch SLIT-liquid و١٨٤ خدوا placebo، على موسمين متتاليين. متوسط العمر ١٠٫١ سنة، و٣٥٪ عندهم asthma.",
+       "en": "A double-blind randomised phase 3 trial: 553 children and adolescents, 369 on 300 IR birch SLIT-liquid and 184 on placebo, across two consecutive seasons. Mean age was 10.1 years and 35% had asthma."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في الموسم التاني، الـ TCS0-38 (مجموع الأعراض والدوا) كان ٣٫٦٦ مقابل ٦٫٢٨، فرق −٢٫٦٢ (95% CI −٣٫٦٤ لـ −١٫٦١)، p<0.0001، يعني تحسّن ٤٢٪. أعراض جانبية متعلقة بالعلاج: ٣٠٪ مقابل ١١٪ في السنة الأولى، و١٢٪ مقابل ٤٪ في التانية. أكتر حاجة حكة في الفم واللسان. مفيش anaphylaxis ولا تفاعلات حلق شديدة.",
+       "en": "In the second season the combined symptom and medication score (TCS0-38) was 3.66 versus 6.28, a difference of -2.62 (95% CI -3.64 to -1.61), p<0.0001, a 42% relative reduction. Treatment-related adverse events were 30% versus 11% in year one and 12% versus 4% in year two, mostly oral and tongue itching. No anaphylaxis and no severe laryngopharyngeal reactions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفايدة استمرت موسمين، والسلامة كويسة. الدراسة ممولة من الشركة المصنّعة، وده خد بالك منه وأنت بتقرا.",
+       "en": "The benefit held over two seasons and safety looked good. The trial was funded by the manufacturer, worth keeping in mind as you read."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال إن الـ immunotherapy في الأطفال مش رفاهية. لو أب أو أم سألك، عندك رقم تقوله.",
+     "en": "It shows immunotherapy in children is not a luxury. If a parent asks, you now have a number to give."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet Child Adolesc Health",
+      "en": "Lancet Child Adolesc Health"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43192588/"
+    }
+   },
+   {
+    "title": {
+     "ar": "فانكومايسين في الأطفال: الـ AUC أهم من الـ trough",
+     "en": "Vancomycin in children: AUC beats trough for predicting acute kidney injury"
+    },
+    "meta": {
+     "ar": "Pediatric Infectious Disease Journal · ١٧ ديسمبر ٢٠٢٦ · ١٤٦ طفل",
+     "en": "Pediatric Infectious Disease Journal · 17 December 2026 · 146 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ vancomycin بيعمل AKI في الأطفال. في الكبار الـ AUC هو اللي بيتابعوا بيه، وفي الأطفال لسه بيمشوا على الـ trough.",
+       "en": "Vancomycin causes acute kidney injury in children. Adult practice monitors the AUC, while paediatric practice still follows the trough."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة retrospective على ١٤٦ طفل خدوا vancomycin وريدي أكتر من ٣ أيام، من ٢٠١٠ لـ ٢٠٢٤. حسبوا الـ AUC بطريقة بايزية وقارنوا قدرة الـ AUC والـ trough على توقع الـ AKI.",
+       "en": "A retrospective study of 146 children on IV vancomycin for more than 3 days, 2010 to 2024. AUCs were estimated by Bayesian software and the AUC and trough were compared for predicting AKI."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٢ طفل عملوا AKI. العتبة اللي طلعت: AUCmax ٦٥٠٫٢ mg·h/L وtrough ١٥٫٤ mg/L. الـ AKI كان ٢٦٫١٪ مقابل ٤٫٩٪ في اللي فوق العتبة (P<0.01). في التحليل المتعدد، الـ AUC كان عامل مستقل، والـ trough ووظايف الكلى والأدوية التانية مش عوامل مستقلة.",
+       "en": "Twelve children developed AKI. The thresholds were an AUCmax of 650.2 mg·h/L and a trough of 15.4 mg/L. AKI was 26.1% versus 4.9% above the AUC threshold (P<0.01). In multivariable analysis the AUC was an independent predictor, while the trough, baseline renal function and other nephrotoxic drugs were not."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الـ trough لوحده بيطمّنك غلط. الدراسة exploratory وعدد الحالات اللي عملت AKI صغير (١٢)، فخدها كإشارة.",
+       "en": "The trough alone can give false comfort. The study is exploratory and only 12 children had AKI, so treat it as a signal."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده نوع السؤال اللي بيفرق في الـ rounds: بتابع إيه بالظبط، وليه؟",
+     "en": "This is the kind of question that stands out on rounds: what exactly am I monitoring, and why?"
+    },
+    "source": {
+     "label": {
+      "ar": "PubMed · Pediatr Infect Dis J",
+      "en": "PubMed · Pediatr Infect Dis J"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43200195/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "الـ cesarean في ٢١٧ مستشفى: نفس المريضة، خطر مختلف",
+     "en": "Severe perioperative morbidity after cesarean delivery across 217 hospitals"
+    },
+    "meta": {
+     "ar": "Obstetrics & Gynecology · ١٥ ديسمبر ٢٠٢٦ · ٦٦٨٫٢٨٢ ولادة",
+     "en": "Obstetrics & Gynecology · 15 December 2026 · 668,282 deliveries"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ cesarean من أكتر العمليات في العالم. السؤال: المضاعفات الجراحية الشديدة بتختلف بين المستشفيات قد إيه بعد ما تعدّل حالة المريضة؟",
+       "en": "Cesarean delivery is one of the most common operations worldwide. The question: how much do severe surgical complications differ between hospitals once the patient is accounted for?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقطعية retrospective على كل الـ cesareans في كاليفورنيا، وربطوا شهادات الميلاد ببيانات الخروج من المستشفى. عملوا index للمضاعفات الجراحية الشديدة وحسبوا الفرق بين المستشفيات بموديل متعدد.",
+       "en": "A retrospective cross-sectional study of all California cesareans, linking vital statistics to maternal discharge data. They built a severe perioperative morbidity index and modelled hospital variation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦٦٨٫٢٨٢ ولادة في ٢١٧ مستشفى، ٩٧٥١ (١٫٥٪) حصلهم مضاعفات شديدة. قبل التعديل الفرق بين المستشفيات ٨٦ ضعف: من ٧٫٤١ لـ ٦٠١٫٠١ لكل ١٠ آلاف (median ١٢٦٫٩٦). بعد التعديل بقى من ٢٠٫٣٩ لـ ١٦٣٫٠٦ لكل ١٠ آلاف. نفس المريضة لو اتولدت في مستشفيين، الخطر أعلى ٤٨٪ في الأسوأ (median OR ١٫٤٨، 95% CI ١٫٤١–١٫٥٥). المستشفى لوحده بيفسر ٤٫٩٪ من التنوع (ICC ٤٫٩٪).",
+       "en": "668,282 cesareans at 217 hospitals, with 9,751 (1.5%) severe morbidity events. Unadjusted, hospitals varied 86-fold, from 7.41 to 601.01 per 10,000 (median 126.96). Adjusted, the range was 20.39 to 163.06 per 10,000. The same patient at two random hospitals had a 48% higher odds of severe morbidity at the higher-risk one (median OR 1.48, 95% CI 1.41-1.55). The hospital explained 4.9% of the variance (ICC 4.9%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق الكبير قبل التعديل أغلبه حالة المريضة. اللي فضل بعد التعديل صغير بس مش صفر، وده اللي المستشفى تقدر تشتغل عليه.",
+       "en": "Most of the huge gap was patient case-mix. What remained after adjustment is modest but not zero, and that is what a hospital can work on."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن الترتيب في الـ outcome مش دايماً حكم على الجراح. اتعلم تفصل بين حالة المريضة ونظام المستشفى.",
+     "en": "It shows that outcome rankings are not always a verdict on the surgeon. Learn to separate the patient from the system."
+    },
+    "source": {
+     "label": {
+      "ar": "Obstetrics & Gynecology",
+      "en": "Obstetrics & Gynecology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43191926/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تحليل سريع لدم الأم: المضاد الحيوي الصح أبدر",
+     "en": "Rapid molecular blood culture identification in maternal bloodstream infection"
+    },
+    "meta": {
+     "ar": "Obstetrics & Gynecology · ١٥ ديسمبر ٢٠٢٦ · ٩٩ مريضة",
+     "en": "Obstetrics & Gynecology · 15 December 2026 · 99 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ sepsis من أهم أسباب الوفاة عند الأمهات. كل ساعة تأخير في المضاد الحيوي الصح بتفرق، والـ blood culture العادية بتاخد يومين.",
+       "en": "Sepsis is a leading cause of maternal death. Every hour of delay in the right antibiotic matters, and standard blood cultures take days."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort retrospective في مركز واحد: ٩٩ مريضة، ٤٤ اتعملهم rapid molecular blood culture identification و٥٥ كنترول. قارنوا دقة التحليل ووقت الوصول للمضاد المناسب.",
+       "en": "A single-centre retrospective cohort: 99 patients, 44 with rapid molecular blood culture identification and 55 controls. They compared accuracy and time to targeted therapy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ PPV للميكروبات اللي على البانل ١٠٠٪، والـ sensitivity ٩٧٫٥٪. في اللي عندهم sepsis (٨٢)، وقت معرفة الميكروب ١٨٫٧ ساعة مقابل ٦٧ ساعة (P<.001)، ومن سحب الدم للمضاد الموجّه ٢٤٫٣ مقابل ٦٨٫٢ ساعة (P<.001).",
+       "en": "The positive predictive value for on-panel organisms was 100% and sensitivity 97.5%. In patients with sepsis (82), time to organism identification was 18.7 versus 67.0 hours (P<.001), and time from culture to targeted antibiotics was 24.3 versus 68.2 hours (P<.001)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الوقت اتقصّر بأكتر من يومين. ده مش تغيير في الدوا، ده تغيير في سرعة القرار.",
+       "en": "Time dropped by more than two days. This is not a change in the drug, it is a change in how fast the decision comes."
+      }
+     }
+    ],
+    "why": {
+     "ar": "في أي تخصص، السؤال «النتيجة بتيجي امتى؟» بيغير قرارك زي «النتيجة إيه؟».",
+     "en": "In any specialty, \"when does the result arrive?\" changes your decision as much as \"what is the result?\"."
+    },
+    "source": {
+     "label": {
+      "ar": "Obstetrics & Gynecology",
+      "en": "Obstetrics & Gynecology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43191939/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "بعد robot-assisted prostatectomy: قسطرة فوق العانة أريح من القسطرة العادية",
+     "en": "Suprapubic versus urethral catheter after robot-assisted radical prostatectomy"
+    },
+    "meta": {
+     "ar": "BJU International · ١٦ ديسمبر ٢٠٢٦ · ١٨٥ مريض",
+     "en": "BJU International · 16 December 2026 · 185 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "كل مريض بعد الـ RARP بيمشي بقسطرة أسبوع تقريبًا. القسطرة العادية (urethral) بتوجع وبتضايق، والـ suprapubic (فوق العانة) بديل مش مستخدم كتير.",
+       "en": "Every patient goes home with a catheter for about a week after RARP. A urethral catheter hurts and bothers, and a suprapubic one is a less used alternative."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort prospective في مركزين في أستراليا، من يناير ٢٠٢٤ لأكتوبر ٢٠٢٥: ٩٩ مريض خرجوا بقسطرة فوق العانة و٨٦ بقسطرة عادية، والاختيار كان حسب الجراح. استبيان وقت شيل القسطرة، ومتابعة continence بعد أسبوع و٦ أسابيع.",
+       "en": "A prospective cohort at two Australian institutions from January 2024 to October 2025: 99 patients discharged with a suprapubic catheter and 86 with a urethral one, chosen by the treating urologist. A questionnaire at removal and continence follow-up at 1 and 6 weeks."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوجع أقل مع فوق العانة: VAS ٢٫١٢ مقابل ٣٫٢٨ (P=0.002). أعراض مزعجة: ٤٦٪ مقابل ٧٠٪ (P=0.001). تأثير على الخروج والحركة أقل (P=0.001). مفيش فرق في الـ pad-free continence ولا في bladder neck contracture.",
+       "en": "Pain was lower with the suprapubic catheter: VAS 2.12 versus 3.28 (P=0.002). Bothersome symptoms were 46% versus 70% (P=0.001), with less impact on going out and moving (P=0.001). No difference in pad-free continence or bladder neck contracture."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق في الإحساس مش في النتيجة الوظيفية. الدراسة cohort مش تجربة، فمينفعش نقول إن السبب هو القسطرة نفسها.",
+       "en": "The difference is comfort, not function. This is a cohort, not a trial, so it cannot prove the catheter itself caused it."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده نوع التغيير الصغير اللي بيتحس في العيادة. لو المريض بيسأل عن القسطرة، عندك كلام.",
+     "en": "This is the small change patients feel in clinic. If a patient asks about the catheter, you have something to say."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU International",
+      "en": "BJU International"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199370/"
+    }
+   },
+   {
+    "title": {
+     "ar": "داتوبوتاماب ديروكستيكان في سرطان المثانة والبروستاتا المتقدم",
+     "en": "Datopotamab deruxtecan in advanced urothelial and prostate cancer"
+    },
+    "meta": {
+     "ar": "European Urology · ١٦ ديسمبر ٢٠٢٦ · phase 1",
+     "en": "European Urology · 16 December 2026 · phase 1"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المرضى اللي فشلوا في علاجات كتير في سرطان المثانة أو البروستاتا محتاجين خيارات جديدة. الـ Dato-DXd antibody-drug conjugate بيستهدف TROP2.",
+       "en": "Patients who have failed several lines in urothelial or prostate cancer need new options. Datopotamab deruxtecan is an antibody-drug conjugate against TROP2."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "ذراعين من دراسة phase 1 (TROPION-PanTumor01): ٤٠ مريض سرطان مثانة متقدم و٤٣ مريض mCRPC، كلهم خدوا ٦ mg/kg كل ٣ أسابيع.",
+       "en": "Two cohorts of the phase 1 TROPION-PanTumor01 study: 40 patients with advanced urothelial cancer and 43 with mCRPC, all on 6 mg/kg every 3 weeks."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "أعراض جانبية مرتبطة بالعلاج: ٨٨٪ في المثانة (١٠٪ منها grade ٣ أو أكتر)، و٩٥٪ في البروستاتا (٤٠٪ grade ٣ أو أكتر). استجابة موضوعية ٢٥٪ في المثانة (منهم ٢ استجابة كاملة)، و١٩٪ في البروستاتا (١ كاملة). الـ PFS ٦٫٩ شهر و٨٫٣ شهر، والـ OS ١٢ شهر و١٥٫٤ شهر. في البروستاتا ٣٨٪ نزلوا PSA بنسبة ٥٠٪ أو أكتر.",
+       "en": "Treatment-related adverse events were 88% in urothelial cancer (10% grade 3 or higher) and 95% in prostate cancer (40% grade 3 or higher). Confirmed response was 25% in urothelial cancer (including 2 complete responses) and 19% in prostate cancer (1 complete). Median PFS was 6.9 and 8.3 months, median OS 12.0 and 15.4 months. In prostate cancer 38% had a PSA50 response."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "أرقام promising بس على ٤٠ و٤٣ مريض. phase 1 معناها أسئلة أكتر من إجابات، والـ phase 2/3 لسه شغالة.",
+       "en": "Promising numbers, but on 40 and 43 patients. Phase 1 raises questions more than it answers, and phase 2/3 is ongoing."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك اتجاه أدوية الـ ADC في المسالك. مش هتوصفه، بس هتسمع عنه.",
+     "en": "It shows where antibody-drug conjugates are going in urology. You will not prescribe it, but you will hear about it."
+    },
+    "source": {
+     "label": {
+      "ar": "European Urology",
+      "en": "European Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199333/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "حقنة LPS: مرضى الاكتئاب بيردّوا على الالتهاب أقوى، والـ anhedonia بتزيد",
+     "en": "Immune challenge in major depression: stronger inflammatory and anhedonic response"
+    },
+    "meta": {
+     "ar": "JAMA Psychiatry · ١٦ ديسمبر ٢٠٢٦ · ١٩٤ تخصيص",
+     "en": "JAMA Psychiatry · 16 December 2026 · 194 allocations"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الالتهاب متورط في الاكتئاب، خصوصًا فقدان المتعة (anhedonia). بس القياسات كانت على cytokines في الدم في وقت واحد، وده مش بيوريك جهاز المناعة شغال إزاي.",
+       "en": "Inflammation is implicated in depression, especially anhedonia. But the evidence came from single resting cytokine measurements, which do not show how the immune system actually responds."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل مجمّع لتجربتين عشوائية مزدوجة العمى: ١١٦ مريض اكتئاب و٧٨ أصحّاء، كلهم خدوا جرعة صغيرة من lipopolysaccharide (LPS) أو placebo. قاسوا IL-6 وTNF وIL-10، وSHAPS للـ anhedonia وMADRS للاكتئاب.",
+       "en": "A pooled analysis of two double-blind randomised trials: 116 patients with depression and 78 healthy controls, each given a low dose of lipopolysaccharide or placebo. They measured IL-6, TNF and IL-10, plus SHAPS for anhedonia and MADRS for depression."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "بعد ساعة ونص، مرضى الاكتئاب زاد عندهم IL-6 أكتر (t164=2.4، P=.02، d=٠٫٧٥) وTNF أكتر (t167=3.61، P<.001، d=١٫١٣). الـ anhedonia زادت في مرضى الاكتئاب مش في الأصحاء، والفرق بين المجموعتين كان واضح بعد ساعة (t182=2.1، P=.04، d=٠٫٦٣). أعراض الاكتئاب نفسها مزدادتش في الساعة والنص الأولى في أي مجموعة.",
+       "en": "At 1.5 hours patients with depression had a larger rise in IL-6 (t164=2.4, P=.02, d=0.75) and TNF (t167=3.61, P<.001, d=1.13). Anhedonia rose in the depression group but not in controls, with a significant between-group difference at 1 hour (t182=2.1, P=.04, d=0.63). Depression scores themselves did not rise acutely in either group."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الالتهاب عند مرضى الاكتئاب مش مجرد رقم عالي في الدم، ده رد فعل أقوى وجهاز المناعة بيتحرك بسرعة أكتر. ده بيفتح باب لعلاج موجّه لـ anhedonia.",
+       "en": "Inflammation in depression is not just a higher resting number; the response itself is stronger and faster. That opens a route to mechanism-based treatment of anhedonia."
+      }
+     }
+    ],
+    "why": {
+     "ar": "خد بالك من الفرق بين «الرقم عالي» و«الرد أقوى». ده فرق في التفكير البحثي كله.",
+     "en": "Notice the difference between \"the level is high\" and \"the response is stronger\". That distinction is the whole research idea."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Psychiatry",
+      "en": "JAMA Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197459/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: persistence",
+   "en": "Today's tip · PPH: persistence"
+  },
+  "paragraphs": [
+   {
+    "ar": "خد ١٠ دقايق بس النهاردة، واتعلم عقدة جراحية واحدة (surgeon's knot) على شاش أو على إيدك، وكرّرها ٢٠ مرة. مش أكتر من كده.",
+    "en": "Take just 10 minutes today and learn one surgical knot (surgeon's knot) on gauze or on your own hand, and repeat it 20 times. No more than that."
+   },
+   {
+    "ar": "علّم على اليوم في نوتة على تليفونك. لو فاتك يوم، متعملش ضعف الشغل بكرة، كمّل من النقطة اللي وقفت عندها. ١٠ دقايق كل يوم أقوى من ساعة مرة في الأسبوع، ودي persistence.",
+    "en": "Mark the day in a note on your phone. If you miss a day, do not double up the next day, just pick up at the point where you stopped. Ten minutes daily beats one hour a week. That is persistence."
+   }
+  ]
+ }
+}
