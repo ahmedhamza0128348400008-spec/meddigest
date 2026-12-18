@@ -1,0 +1,1037 @@
+{
+ "date": "2026-12-18",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "استئصال بالقسطرة في الـ asymptomatic AF: التجربة ASYM",
+     "en": "Catheter ablation for asymptomatic atrial fibrillation: the ASYM randomised trial"
+    },
+    "meta": {
+     "ar": "JAMA Cardiology · ١٦ ديسمبر ٢٠٢٦ · ٦٠ مريض",
+     "en": "JAMA Cardiology · 16 December 2026 · 60 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ AF اللي من غير أعراض بيتساب من غير تدخل كتير، لأن المريض مش حاسس بحاجة. السؤال: الاستئصال بالقسطرة بيفرق في النوع ده ولا لأ؟",
+       "en": "Asymptomatic AF is often left alone because the patient feels nothing. The question is whether catheter ablation changes anything in this group."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في ٨ مراكز في اليابان، من يونيو ٢٠٢٢ ليونيو ٢٠٢٥: ٦٠ مريض، نصهم استئصال بالقسطرة (pulmonary vein isolation)، ونصهم علاج دوائي من غير استئصال. المتابعة سنة.",
+       "en": "A randomised trial at 8 centres in Japan from June 2022 to June 2025: 60 patients, half to catheter ablation with mandatory pulmonary vein isolation and half to medical management without ablation, followed for one year."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ atrial tachyarrhythmia بعد سنة حصلت في ٤٠٪ من مجموعة الاستئصال مقابل ٩٦٫٧٪ في مجموعة الدوا (HR ٠٫١٦، 95% CI ٠٫٠٨–٠٫٣٣، P<.001). مجموعة الاستئصال نزل عندها الـ AF burden أكتر (فرق −٤٤٫٤)، وقطر الأذين الشمال (−٤٫٥ مم)، والـ BNP (−٥٢٫٦ pg/mL)، وتحسّن سكور AFEQT (+٤٫٧).",
+       "en": "Atrial tachyarrhythmia at one year occurred in 40.0% of the ablation group versus 96.7% of the non-ablation group (HR 0.16, 95% CI 0.08-0.33, P<.001). The ablation group also had a larger drop in AF burden (-44.4), left atrial diameter (-4.5 mm), BNP (-52.6 pg/mL), and a bigger gain in the AFEQT score (+4.7)."
+      }
+     },
+     {
+      "label": {
+       "ar": "خد بالك",
+       "en": "Watch out"
+      },
+      "text": {
+       "ar": "٦٠ مريض بس، والنتايج التانية كلها exploratory من غير تعديل للمقارنات المتعددة. الأرقام كبيرة عشان العدد صغير.",
+       "en": "Only 60 patients, and all secondary endpoints were exploratory with no adjustment for multiple comparisons. The numbers look big partly because the sample is small."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده أول دليل عشوائي إن الـ AF اللي من غير أعراض مش حاجة تتساب. هيتكلموا عنه في الـ EP meetings.",
+     "en": "This is the first randomised evidence that asymptomatic AF is not something to leave alone. It will come up in EP meetings."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Cardiology",
+      "en": "JAMA Cardiology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197424/"
+    }
+   },
+   {
+    "title": {
+     "ar": "المشي في الستات الكبيرة: النشاط زاد، والأحداث القلبية ما نزلتش (WHISH)",
+     "en": "Walking in older women: activity rose, cardiovascular events did not fall (WHISH)"
+    },
+    "meta": {
+     "ar": "JAMA Cardiology · ١٦ ديسمبر ٢٠٢٦ · ٤٩٣٣١ ست",
+     "en": "JAMA Cardiology · 16 December 2026 · 49,331 women"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قلة الحركة مرتبطة بأمراض القلب في الدراسات المشاهدة، بس محدش عمل تجربة عشوائية تسأل: لو زوّدنا المشي في كبار السن، الأحداث القلبية بتنزل؟",
+       "en": "Physical inactivity is linked to cardiovascular disease in observational work, but no randomised trial had tested whether increasing walking in older adults lowers cardiovascular events."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة في WHI-ES: ٤٩٣٣١ ست من ٦٦ لـ ٩٩ سنة، نصهم خدوا تدخل عن بعد (نشرات كل ٣ شهور، إيميلات شهرية، ورسائل تليفون آلي) يشجع على المشي وتقليل القعدة. المتابعة ٨٫٧ سنة في المتوسط.",
+       "en": "A trial within WHI-ES: 49,331 women aged 66 to 99, half randomised to a remotely delivered intervention (quarterly newsletters, monthly emails, automated phone messages) encouraging walking and less sitting. Median follow-up was 8.7 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مجموعة التدخل مشيت ٣٫٢٪ أكتر وقعدت ١٫٥٪ أقل، وعملت تمرين مقاومة ٤٫٤٪ أكتر. بس الأحداث القلبية الكبيرة: ٢٫٨٨٪ مقابل ٢٫٩٢٪ في السنة (HR ٠٫٩٩، 95% CI ٠٫٩٥–١٫٠٢). مفيش فرق في الوفيات غير القلبية (٣٫٣٠٪ مقابل ٣٫٢٩٪) ولا كسر الحوض (٠٫٩٨٪ في المجموعتين).",
+       "en": "The intervention group walked 3.2% more, sat 1.5% less, and did 4.4% more strength training. Major cardiovascular events were 2.88% versus 2.92% per year (HR 0.99, 95% CI 0.95-1.02). No difference in non-cardiovascular death (3.30% vs 3.29%) or hip fracture (0.98% in both)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التغيير اللي حصل كان صغير، والنتيجة سلبية. ده مش معناه إن الرياضة مالهاش لازمة، معناه إن رسالة تليفون مش كفاية عشان تغيّر السلوك بالقدر المطلوب.",
+       "en": "The behaviour change achieved was small and the outcome was negative. That does not mean exercise is useless; it means phone messages alone do not move behaviour enough."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال مهم عن الفرق بين «المرتبط» و«السبب». خد بالك منه في أي نقاش عن lifestyle.",
+     "en": "A good example of the gap between association and causation. Keep it for any lifestyle discussion."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Cardiology",
+      "en": "JAMA Cardiology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197428/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "البولي إيثيلين المتشابك في تغيير الركبة: الدليل لسه ضعيف",
+     "en": "Highly cross-linked polyethylene in total knee arthroplasty: still weak evidence"
+    },
+    "meta": {
+     "ar": "Journal of Arthroplasty · ١٥ ديسمبر ٢٠٢٦ · ١٠ دراسات",
+     "en": "Journal of Arthroplasty · 15 December 2026 · 10 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "البولي التقليدي (CPE) بيتآكل مع السنين، وده من أسباب فشل تغيير الركبة. البولي المتشابك (HXLPE) اتعمل عشان يقلل التآكل، بس الفايدة السريرية عليه خلاف.",
+       "en": "Conventional polyethylene wears over time and contributes to knee replacement failure. Highly cross-linked polyethylene was made to reduce wear, but its clinical benefit is debated."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لدراسات قارنت الاتنين في تغيير الركبة الأولي، بمتابعة ٥ سنين أو أكتر. ١٠ دراسات، ١٥٢٥٠١٩ ركبة، ٩ منهم دخلوا التحليل الكمي.",
+       "en": "A systematic review and meta-analysis of studies comparing the two in primary knee replacement with at least 5 years of follow-up: 10 studies, 1,525,019 knees, 9 in the quantitative synthesis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في دراستين registry: HR ٠٫٩٣ (95% CI ٠٫٨٨–٠٫٩٨) و٠٫٤٥ (٠٫٣٢–٠٫٦٧) للـ all-cause revision. في تجربة عشوائية واحدة: HR ٠٫٧٢ (٠٫٢٩–١٫٧٧). الـ aseptic revision كان متضارب: ٠٫٩٣ (٠٫٨٨–١٫٠٠) في دراسة، و٢٫٥ (١٫٢٥–١٠٫٠) في التانية. اليقين very low.",
+       "en": "Two registry studies gave HRs of 0.93 (95% CI 0.88-0.98) and 0.45 (0.32-0.67) for all-cause revision, and one randomised trial gave 0.72 (0.29-1.77). Aseptic revision conflicted: 0.93 (0.88-1.00) in one study and 2.5 (1.25-10.0) in another. Certainty was very low."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش دليل كافي إن HXLPE أفضل في كل الحالات. واليقين الضعيف مش معناه إن الاتنين زي بعض.",
+       "en": "There is not enough evidence to say highly cross-linked polyethylene is better across the board. Very low certainty does not mean the two are equivalent."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده درس في قراءة الميتا-أناليز: الرقم الكبير مش دليل قوي لو اليقين ضعيف.",
+     "en": "A lesson in reading meta-analyses: a big number is not strong evidence when certainty is low."
+    },
+    "source": {
+     "label": {
+      "ar": "Journal of Arthroplasty",
+      "en": "Journal of Arthroplasty"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43192745/"
+    }
+   },
+   {
+    "title": {
+     "ar": "PRP في tennis elbow: نتايج ٥ سنين على الـ MRI",
+     "en": "PRP for lateral epicondylitis: five-year MRI and clinical outcomes"
+    },
+    "meta": {
+     "ar": "JBJS · ١٧ ديسمبر ٢٠٢٦ · ٣٥ مريض",
+     "en": "JBJS · 17 December 2026 · 35 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حقن الـ PRP بقت شائعة في tennis elbow، بس النتايج الطويلة قليلة. الفريق ده نشر نتيجة سنتين، وهنا كمّل ٥ سنين.",
+       "en": "PRP injections became popular for tennis elbow, but long-term outcomes are scarce. This group published two-year results and now extended to five."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٣٥ مريض خدوا حقنة PRP واحدة، ومتوسط العمر ٥٣ سنة. عملوا MRI وسكورات سريرية قبل الحقن وبعدها على ١٢ نقطة زمنية لحد ٦٠ شهر.",
+       "en": "Thirty-five patients received a single PRP injection, mean age 53. MRI and clinical scores were taken before and at 12 time points up to 60 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "سكور الـ MRI كان ٢٫٣٠ قبل الحقن، ونزل أول نزول واضح عند ٣ شهور، ووصل ٠٫٣٢ عند ٢٤ شهر، وفضل ثابت (٠٫٣٧) لحد ٦٠ شهر. الـ ١١ مريض اللي كان عندهم MRI غير طبيعي عند ٢٤ شهر فضلوا كده عند ٦٠ شهر. السكورات السريرية اتحسنت من أول شهر وثبتت بعد ١٢ شهر.",
+       "en": "The MRI score was 2.30 before injection, first fell clearly at 3 months, reached 0.32 at 24 months, and stayed stable (0.37) through 60 months. All 11 patients with an abnormal MRI at 24 months were still abnormal at 60. Clinical scores improved by one month and plateaued after 12."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "دراسة صغيرة، مفيش مجموعة كنترول، ومستوى الدليل Level IV. الفكرة المفيدة إن الـ MRI عند ٢٤ شهر بيتوقع البعيد.",
+       "en": "Small, uncontrolled, Level IV evidence. The useful idea is that MRI at 24 months predicts the long term."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن الحقنة الواحدة ممكن تكفي، وإن الـ MRI بيفرق بين اللي هيتحسن واللي لأ.",
+     "en": "It suggests one injection can be enough, and that MRI separates those who recover from those who do not."
+    },
+    "source": {
+     "label": {
+      "ar": "JBJS",
+      "en": "JBJS"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43204662/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "الـ prolactin في nonfunctioning pituitary adenoma: الرقم بيفرق بين الرجال والستات",
+     "en": "Prolactin in nonfunctioning pituitary adenomas: the threshold differs by sex"
+    },
+    "meta": {
+     "ar": "Neurosurgery · ١٧ ديسمبر ٢٠٢٦ · ٧٨٦ مريض",
+     "en": "Neurosurgery · 17 December 2026 · 786 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ adenoma اللي مش بيفرز (NFPA) بيضغط على الساق، والـ prolactin بيطلع شوية. المشكلة إن الأرقام دي بتتداخل مع أرقام الـ prolactinoma، والحدود اللي بنستخدمها واحدة للرجال والستات.",
+       "en": "A nonfunctioning pituitary adenoma compresses the stalk and prolactin rises a little. Those values overlap with prolactinoma, and the thresholds we use are the same for men and women."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort retrospective متعدد المراكز، ٧٨٦ مريض (٣٤٥ ست) بأورام مؤكدة بالباثولوجي، من غير prolactinoma ولا Cushing ولا acromegaly. حسبوا الـ prolactin مقسوم على حجم الورم.",
+       "en": "A retrospective multi-institutional cohort of 786 patients (345 women) with pathology-confirmed nonfunctioning adenomas, excluding prolactinoma, Cushing disease and acromegaly. They calculated prolactin normalised to tumour volume."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الستات كان عندهم prolactin أعلى قبل الجراحة (٢٥٫١ مقابل ١٥٫١ ng/mL، P<.001) مع ورم أصغر. الـ 95th percentile للـ stalk effect كان ١٠٨ ng/mL في الستات و٤٨ ng/mL في الرجال (95% CI ٤٣–٥٥).",
+       "en": "Women had higher preoperative prolactin (median 25.1 vs 15.1 ng/mL, P<.001) despite smaller tumours. The 95th percentile of stalk-effect hyperprolactinaemia was 108 ng/mL in women and 48 ng/mL in men (95% CI 43-55)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرجال اللي الـ prolactin بتاعهم فوق ٤٨ تقريبًا نادر يكون عندهم stalk effect بس. الأرقام دي descriptive ولازم تتأكد في دراسة تانية قبل ما تدخل الشغل اليومي.",
+       "en": "In men, a prolactin above roughly 48 is rarely just stalk effect. These ranges are descriptive and need prospective validation before daily use."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر تفسيرك لأشعة فيها ورم وprolactin مرتفع شوية. سؤال يتسأل في الـ pituitary clinic.",
+     "en": "It changes how you read imaging with a mildly raised prolactin. A real question in the pituitary clinic."
+    },
+    "source": {
+     "label": {
+      "ar": "Neurosurgery",
+      "en": "Neurosurgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43202873/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الضغط جوه المخ في FGFR2 craniosynostosis: السبب مش الحجم بس",
+     "en": "Raised intracranial pressure in FGFR2 craniosynostosis: not just skull shape"
+    },
+    "meta": {
+     "ar": "Neurosurgery · ١٧ ديسمبر ٢٠٢٦ · ٩٢ مريض",
+     "en": "Neurosurgery · 17 December 2026 · 92 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الضغط العالي جوه المخ من أهم مشاكل FGFR2 craniosynostosis، ومش واضح إيه اللي بيجيبه: الجينات، ولا حجم الـ posterior fossa، ولا ضيق الـ foramen magnum، ولا الوديان اللي بتصرف الدم.",
+       "en": "Raised intracranial pressure is a major problem in FGFR2 craniosynostosis, and it is unclear what drives it: genetics, posterior fossa volume, foramen magnum stenosis, or venous outflow."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٩٢ مريض من مستشفى Necker في باريس، من ٢٠٠٧ لـ ٢٠١٩، مع ٣٦ كنترول بنفس العمر. قاسوا حجم الـ posterior fossa وضيق الـ foramen magnum والـ jugular foramina على الـ CT والـ MRI.",
+       "en": "Ninety-two patients from Necker hospital in Paris, 2007 to 2019, with 36 age-matched controls. They measured posterior fossa volume, foramen magnum stenosis and jugular foramen stenosis on CT and MRI."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٧٪ من المرضى كان عندهم ضغط عالي، و١٤٪ hydrocephalus، و٤٦٪ tonsillar herniation، و٧٪ cloverleaf skull. أقوى ارتباط بالضغط العالي كان ضيق الـ foramen magnum (P=.008). ضيق الـ jugular foramen الشمال وحجم الـ posterior fossa الصغير زوّدوا الارتباط، وكمان تغيرات الـ cysteine (P=.02) وطفرة Ala391Glu (P=.017).",
+       "en": "77% of patients had raised intracranial pressure, 14% obstructive hydrocephalus, 46% tonsillar herniation and 7% cloverleaf skull. The strongest association was foramen magnum stenosis (P=.008). Left jugular foramen stenosis and small posterior fossa volume strengthened it, as did cysteine changes (P=.02) and Ala391Glu mutations (P=.017)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ضيق الـ foramen magnum لوحده مش كفاية. لازم تبص على تصريف الوديان والحجم مع بعض، والجين بيحدد مين في خطر أعلى.",
+       "en": "Foramen magnum stenosis alone is not the whole story. Look at venous outflow and posterior fossa volume together, and the genotype flags who is at higher risk."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيخليك تسأل عن الـ jugular foramina في كل مريض craniosynostosis، مش بس عن شكل الجمجمة.",
+     "en": "It makes you ask about the jugular foramina in every craniosynostosis patient, not just the skull shape."
+    },
+    "source": {
+     "label": {
+      "ar": "Neurosurgery",
+      "en": "Neurosurgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43202884/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "عملية السمنة ومخاطر السرطان المرتبط بالسمنة: أقل فعلاً",
+     "en": "Metabolic surgery and obesity-related cancer risk: a lower risk"
+    },
+    "meta": {
+     "ar": "JAMA Surgery · ١٦ ديسمبر ٢٠٢٦ · ٢٧٠٨٣ مريض",
+     "en": "JAMA Surgery · 16 December 2026 · 27,083 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الدراسات المشاهدة كانت بتقول إن عملية السمنة بتقلل السرطان، بس فيها تحيّز كبير. الفريق ده استخدم target trial emulation عشان يقلل التحيّز.",
+       "en": "Observational studies suggested bariatric surgery lowers cancer risk but were prone to bias. This team used target trial emulation to reduce it."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٢٧٠٨٣ بالغ عندهم سمنة وسكري ومؤهلين للعملية، من ٢٠١٠ لـ ٢٠٢٠، ومتابعة لحد يوليو ٢٠٢٥. ١٢١٢ عملوا العملية و٢٥٨٧١ لأ. عدّلوا بـ inverse probability of treatment weighting، والنتيجة سرطان مرتبط بالسمنة.",
+       "en": "27,083 adults with obesity and diabetes who were eligible for surgery, 2010 to 2020, followed to July 2025. 1212 had surgery and 25,871 did not. Inverse probability of treatment weighting was used, and the outcome was obesity-related cancer."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الخطر التراكمي المعدّل ٨٫٤٪ مع العملية مقابل ١٢٫٤٪ من غيرها (Gray test P=.02). خطر ٥ سنين: ٢٫١٪ مقابل ٣٫٢٪. فرق الخطر −١٫٦٢ نقطة مئوية (95% CI −٢٫٩٤ لـ −٠٫٢٨)، وsHR ٠٫٦٧ (٠٫٤٧–٠٫٩٦). النتيجة ثبتت في تحليلات حساسية كتير.",
+       "en": "Weighted cumulative incidence was 8.4% with surgery versus 12.4% without (Gray test P=.02). Five-year risk was 2.1% versus 3.2%. The risk difference was -1.62 percentage points (95% CI -2.94 to -0.28) and the sHR was 0.67 (0.47-0.96). The pattern held across sensitivity analyses."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام بتدعم إن العملية جزء من منع السرطان في الناس دي. بس دي بيانات ملفات، مش تجربة.",
+       "en": "The numbers support surgery as part of cancer prevention in this group. But this is record data, not a trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده أقوى دليل لحد دلوقتي على السؤال ده، ومناسب تقوله لمريض بيسأل «العملية بتنفع في إيه غير الوزن؟».",
+     "en": "It is the strongest evidence so far on that question, and it fits a patient asking what surgery does beyond weight."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Surgery",
+      "en": "JAMA Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197435/"
+    }
+   },
+   {
+    "title": {
+     "ar": "خيوط triclosan في جراحة القولون: فايدة بسيطة ويقين ضعيف",
+     "en": "Triclosan-coated sutures in colorectal surgery: small benefit, low certainty"
+    },
+    "meta": {
+     "ar": "Surgical Endoscopy · ١٦ ديسمبر ٢٠٢٦ · ٩ دراسات",
+     "en": "Surgical Endoscopy · 16 December 2026 · 9 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "عدوى الجرح بعد جراحة القولون بتطوّل المبيت وتكلّف. الخيوط المغطاة بالـ triclosan اتعملت عشان تقلل البكتيريا على الخيط نفسه.",
+       "en": "Surgical site infection after colorectal surgery lengthens the stay and costs money. Triclosan-coated sutures were designed to reduce bacteria on the suture itself."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز: ٩ دراسات، ٤٢٢٣ مريض، منهم ٦ تجارب عشوائية و٣ cohorts بمطابقة. عملوا تحليل للتجارب لوحدها، وتحليل trial sequential عشان يشوفوا هل الدليل مكتمل.",
+       "en": "A systematic review and meta-analysis: 9 studies, 4223 patients, 6 randomised trials and 3 matched cohorts. They ran an RCT-only synthesis and a trial sequential analysis to test whether the evidence is complete."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في التجارب لوحدها: OR ٠٫٥٨ (95% CI ٠٫٣٥–٠٫٩٧)، يعني حوالي ٤٠ عدوى أقل لكل ١٠٠٠ مريض. التحليل اللي فيه كل الدراسات: OR ٠٫٥٤ (٠٫٣١–٠٫٩٣) بس بتغاير عالي (I2 ٧٧٫٣٪). الـ trial sequential analysis طلع inconclusive، واليقين low.",
+       "en": "In the RCT-only synthesis the OR was 0.58 (95% CI 0.35-0.97), about 40 fewer infections per 1000 patients. The all-design synthesis gave 0.54 (0.31-0.93) with high heterogeneity (I2 77.3%). Trial sequential analysis was inconclusive and certainty was low."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستخدام مش إلزامي. ينفع في حالات الاختيار اللي خطر العدوى فيها عالي، وكجزء من باقة prevention، مش كقرار روتيني.",
+       "en": "Use is not mandatory. It can fit elective cases with high baseline infection risk and as part of a prevention bundle, not as a routine decision."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال إن الـ meta-analysis بتحسم سؤال صغير، بس مش دايماً بتحسمه لصالح التدخل.",
+     "en": "A meta-analysis settles a small question, but not always in favour of the intervention."
+    },
+    "source": {
+     "label": {
+      "ar": "Surgical Endoscopy",
+      "en": "Surgical Endoscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199615/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "COPD: الـ dual therapy بتقلل النوبات، والـ ICS بتزود الالتهاب الرئوي",
+     "en": "COPD: dual therapy cuts exacerbations, and ICS raises pneumonia risk"
+    },
+    "meta": {
+     "ar": "Cochrane Database of Systematic Reviews · ١٧ ديسمبر ٢٠٢٦",
+     "en": "Cochrane Database of Systematic Reviews · 17 December 2026"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في COPD في ٣ اختيارات شائعة: LABA لوحده، أو ICS/LABA، أو LABA/LAMA. الاختيار بيتعمل بالعادة أكتر من الدليل.",
+       "en": "In COPD there are three common choices: LABA alone, ICS/LABA, or LABA/LAMA. The choice is often made by habit more than evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة Cochrane شبكية (network meta-analysis) قارنت الأنظمة دي في مرضى COPD، وقسّمتهم حسب خطر النوبات، وبصّت على النوبات المتوسطة والشديدة والوفيات والالتهاب الرئوي وجودة الحياة.",
+       "en": "A Cochrane network meta-analysis comparing these regimens in COPD, split by exacerbation risk, looking at moderate and severe exacerbations, mortality, pneumonia and quality of life."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ dual therapy أفضل من LABA لوحده في النوبات المتوسطة والشديدة: HR ٠٫٨٥ للـ ICS/LABA و٠٫٨٣ للـ LABA/LAMA. مفيش فرق بين ICS/LABA وLABA/LAMA (HR ٠٫٩٧، 95% CrI ٠٫٩٠–١٫٠٣). الـ ICS/LABA زوّد الالتهاب الرئوي: RR ١٫٤٣ مقابل LABA، و١٫٥٩ مقابل LAMA، و١٫٦١ مقابل LABA/LAMA في مجموعة الخطر العالي. في نفس المجموعة كان فيه فايدة صغيرة في الوفيات.",
+       "en": "Dual therapy beat LABA alone for moderate-to-severe exacerbations: HR 0.85 for ICS/LABA and 0.83 for LABA/LAMA. ICS/LABA and LABA/LAMA did not differ (HR 0.97, 95% CrI 0.90-1.03). ICS/LABA raised pneumonia risk: RR 1.43 versus LABA, 1.59 versus LAMA and 1.61 versus LABA/LAMA in the high-risk group, where it also showed a small mortality benefit."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "في الخطر العالي في مقايضة واضحة: شوية فايدة في الوفيات مقابل التهاب رئوي أكتر. في الخطر القليل الـ ICS مالوش لازمة.",
+       "en": "In high-risk patients there is a real trade-off: a small mortality gain against more pneumonia. In low-risk patients the ICS adds little."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيخليك تسأل عن خطر النوبات قبل ما تختار البخاخة، مش عن العادة.",
+     "en": "It makes you ask about exacerbation risk before choosing the inhaler, not about habit."
+    },
+    "source": {
+     "label": {
+      "ar": "Cochrane",
+      "en": "Cochrane"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43203273/"
+    }
+   },
+   {
+    "title": {
+     "ar": "قياس السكر المستمر في النوع التاني: رضا أعلى، ونفس الـ HbA1c",
+     "en": "Continuous glucose monitoring in type 2 diabetes: better satisfaction, same HbA1c"
+    },
+    "meta": {
+     "ar": "JMIR Diabetes · ١٧ ديسمبر ٢٠٢٦ · ٥٠ مريض",
+     "en": "JMIR Diabetes · 17 December 2026 · 50 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قياس السكر المستمر (CGM) بقى شائع في النوع الأول، وفي النوع التاني الدليل لسه بيتجمع.",
+       "en": "Continuous glucose monitoring is standard in type 1 diabetes, and the evidence in type 2 is still building."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية صغيرة: ٥٠ مريض نوع تاني في مركز نهار واحد، ٢٥ على FreeStyle Libre 2 و٢٥ على القياس بالإصبع. النتيجة الأساسية رضا المريض عن العلاج بعد ٣ شهور.",
+       "en": "A small randomised trial: 50 patients with type 2 diabetes at a day-care centre, 25 on FreeStyle Libre 2 and 25 on fingerstick testing. The primary outcome was treatment satisfaction at 3 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "سكور الرضا ٣٥ مقابل ٢٤ (P<.001)، والفرق المعياري ١٫٦٣ (95% CI ٠٫٩٦–٢٫٣١). الـ HbA1c بعد ٣ شهور كان متقارب: ٦٫٦٪ مقابل ٦٫٤٪ (P=.54). الاتنين اتحسنوا بكتير من بداية عالية (١٠٫٧٪ و١١٫٠٪).",
+       "en": "Satisfaction scored 35 versus 24 (P<.001), standardised mean difference 1.63 (95% CI 0.96-2.31). HbA1c at 3 months was similar: 6.6% versus 6.4% (P=.54). Both improved a lot from a high baseline (10.7% and 11.0%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق في الرضا مش في السكر. الدراسة صغيرة وexploratory، فمينفعش تبني عليها قرار تغطية.",
+       "en": "The difference is in satisfaction, not glucose. The study is small and exploratory, so it cannot drive a coverage decision."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسأل سؤال مهم: لو النتيجة السريرية واحدة، هل رضا المريض سبب كافي؟",
+     "en": "It raises a good question: if the clinical result is the same, is patient satisfaction reason enough?"
+    },
+    "source": {
+     "label": {
+      "ar": "JMIR Diabetes",
+      "en": "JMIR Diabetes"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43204737/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "نقص فيتامين د في الأطفال المبتسرين جدًا: لسه موجود بعد العلاج",
+     "en": "Vitamin D deficiency in very preterm infants: still there after supplementation"
+    },
+    "meta": {
+     "ar": "JPGN · ١٧ ديسمبر ٢٠٢٦ · ١١٠ مولود",
+     "en": "JPGN · 17 December 2026 · 110 neonates"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الإرشادات الفرنسية الجديدة نصت على قياس فيتامين د بعد شهر تقريبًا في المبتسرين. السؤال: النقص موجود قد إيه، وهل الجرعة المتعارف عليها كفاية؟",
+       "en": "New French guidelines recommend measuring vitamin D at about one month in preterm infants. The questions are how common deficiency is and whether standard supplementation is enough."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort retrospective في وحدة حديثي ولادة فرنسية: ١١٠ مولود أقل من ٣٢ أسبوع و/أو أقل من ١٥٠٠ جرام، عندهم تحليل 25(OH)D واحد على الأقل.",
+       "en": "A retrospective cohort in a French neonatal unit: 110 infants born before 32 weeks and/or under 1500 g, with at least one 25(OH)D measurement."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "متوسط العمر الحملي ٢٩٫٢ أسبوع والوزن ١١٣٧ جرام. ٦٤٪ (٧٠ من ١١٠) عندهم نقص (أقل من ٢٠ µg/L) عند عمر ٣٦ يوم في المتوسط. مفيش علاقة بين النقص وصفات الأم ولا مضاعفات الولادة، ما عدا RDS وBPD. الكل خد ١٦٠٠ وحدة يوميًا، وبعد ٣٥ يوم من العلاج ٥٠٪ لسه عندهم نقص، ومفيش حالات سمية.",
+       "en": "Mean gestational age was 29.2 weeks and mean weight 1137 g. Deficiency (below 20 µg/L) was present in 64% (70 of 110) at a mean age of 36 days. It did not track with maternal or perinatal factors apart from RDS and BPD. All received 1600 IU daily, and after 35 days of supplementation 50% were still deficient, with no toxic levels."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفحص بيكشف مشكلة حقيقية، والجرعة الحالية مش كفاية لنص الأطفال. لازم متابعة المستوى، مش افتراض إن الجرعة حلت الموضوع.",
+       "en": "Screening reveals a real problem, and the current dose is not enough for half of them. The level needs follow-up rather than assuming the dose fixed it."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده نوع السؤال اللي بيتسأل في الـ NICU: الجرعة المتعارف عليها مبنية على إيه؟",
+     "en": "The kind of question that comes up in the NICU: what is the usual dose based on?"
+    },
+    "source": {
+     "label": {
+      "ar": "PubMed · JPGN",
+      "en": "PubMed · JPGN"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43202385/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تطعيم الإنفلونزا في اليونان بعد التوصية الشاملة: لسه قليل",
+     "en": "Influenza vaccination in Greece after universal recommendations: still modest"
+    },
+    "meta": {
+     "ar": "Pediatric Infectious Disease Journal · ١٧ ديسمبر ٢٠٢٦ · ٨٨٨ طفل",
+     "en": "Pediatric Infectious Disease Journal · 17 December 2026 · 888 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اليونان نصّت سنة ٢٠٢٤ على تطعيم الإنفلونزا لكل الأطفال. السؤال: التوصية لوحدها بتزوّد التطعيم؟",
+       "en": "Greece recommended influenza vaccination for all children in 2024. The question is whether a recommendation alone raises uptake."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقطعية في ٦ مراكز أطفال: ٨٨٨ طفل، وسألوا الأهل عن التطعيم والوعي بالتوصية والمصادر اللي وصلتهم منها.",
+       "en": "A cross-sectional study at 6 paediatric centres: 888 children, asking parents about vaccination, awareness of the recommendation, and where they heard it."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التطعيم كان ٧٤٫٢٪ في الأطفال اللي عندهم حالة خطر (٤٩ من ٦٦)، و٣٨٫٣٪ في الباقي (٣١٥ من ٨٢٢). ٦١٫١٪ من الأهل كانوا عارفين بالتوصية، و٢٥٫٥٪ بس عارفين بالبخاخ (LAIV). البخاخ كان ٠٫٧٦٪ من الأطفال ٢–٥ سنين. أهم عوامل التطعيم: حالة خطر، تطعيم الأهل، معلومة من طبيب، والوعي بالتوصية.",
+       "en": "Uptake was 74.2% in children with a high-risk condition (49 of 66) and 38.3% in the rest (315 of 822). 61.1% of parents knew about the recommendation and only 25.5% knew about the nasal vaccine. The nasal spray accounted for 0.76% of children aged 2-5. Uptake tracked with high-risk status, parental vaccination, information from a clinician and awareness of the recommendation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن التوصية مش كفاية، والكلام من الطبيب هو اللي بيحرّك الأهل.",
+     "en": "It shows a recommendation is not enough; the clinician's words are what move parents."
+    },
+    "source": {
+     "label": {
+      "ar": "Pediatr Infect Dis J",
+      "en": "Pediatr Infect Dis J"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43200228/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "مضاد حيوي وقائي قبل urethral bulking: مش بيقلل الـ UTI",
+     "en": "Prophylactic antibiotics before urethral bulking: no drop in UTI"
+    },
+    "meta": {
+     "ar": "International Urogynecology Journal · ١٦ ديسمبر ٢٠٢٦ · تجربة عشوائية",
+     "en": "International Urogynecology Journal · 16 December 2026 · randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ urethral bulking إجراء بسيط لعلاج سلس البول، وكتير بيدوا مضاد حيوي وقائي قبله من غير دليل واضح.",
+       "en": "Urethral bulking is a simple procedure for stress incontinence, and prophylactic antibiotics are often given without clear evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في مركز واحد، من نوفمبر ٢٠٢٣ لأكتوبر ٢٠٢٥: ٧٠ مريضة، نصهم مضاد حيوي بالفم ونصهم من غيره. الـ UTI اتعرّف كأعراض مع مزرعة ١٠٠٠ خلية أو أكتر.",
+       "en": "A single-centre randomised trial from November 2023 to October 2025: 70 women, half on oral antibiotics and half not. UTI was defined as symptoms plus a culture of at least 1000 CFU/mL."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نسبة الـ UTI عموماً ٢٫٩٪، ومفيش فرق: ٠٪ مع المضاد مقابل ٥٫٧٪ من غيره (P=.49). الوقت المتوسط لحد الـ UTI ٤ أيام. تحسّن السلس كان متقارب (٩٤٫٣٪ مقابل ٩٧٫١٪)، واحتباس البول ٨٫٦٪ مقابل ٢٫٩٪ (P=.61).",
+       "en": "Overall UTI rate was 2.9%, with no difference: 0% with antibiotics versus 5.7% without (P=.49). Median time to UTI was 4 days. Incontinence improvement was similar (94.3% vs 97.1%), and urinary retention was 8.6% versus 2.9% (P=.61)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة سلبية على عينة صغيرة، فمش دليل نهائي، بس بتدعم تقليل المضاد الوقائي في الإجراءات البسيطة.",
+       "en": "A negative result on a small sample is not definitive, but it supports cutting prophylaxis in simple procedures."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال على stewardship: إجراء بسيط، خطر قليل، ومضاد بلا فايدة.",
+     "en": "An example of stewardship: a simple procedure, low risk, and an antibiotic that adds nothing."
+    },
+    "source": {
+     "label": {
+      "ar": "Int Urogynecol J",
+      "en": "Int Urogynecol J"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197082/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "استئصال الكلى الأول في mRCC: ناس تعيش سنين من غير علاج جهازي",
+     "en": "Upfront cytoreductive nephrectomy in mRCC: years without systemic therapy"
+    },
+    "meta": {
+     "ar": "Journal of Urology · ١٧ ديسمبر ٢٠٢٦ · ٦٧٥ مريض",
+     "en": "Journal of Urology · 17 December 2026 · 675 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في سرطان الكلى المنتشر، مين يستفيد من استئصال الكلى الأول و delaying العلاج الجهازي؟ الأرقام كانت ناقصة.",
+       "en": "In metastatic kidney cancer, who benefits from upfront nephrectomy with deferred systemic therapy? The numbers were missing."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort وطني مستقبلي: ٦٧٥ مريض عملوا استئصال كلى أول، وبعدها متابعة بدون علاج جهازي لمدة ٣ شهور على الأقل. حسبوا مدة العيش بدون علاج جهازي (STFS) والعيش الخاص بالسرطان (CSS).",
+       "en": "A prospective national cohort: 675 patients had upfront nephrectomy followed by surveillance without systemic therapy for at least 3 months. They measured systemic therapy-free survival and cancer-specific survival."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٩٪ عندهم مكان انتشار واحد، و٩٤٪ عندهم انتشار محدود، و٣٥٪ عملوا علاج للانتشار. متوسط STFS ١٤ شهر، ومتوسط CSS ٧٣٫٨ شهر. بعد سنة و٥ سنين: STFS ٥٤٪ و٢٠٪، وCSS ٩١٪ و٥٦٪. الانتشار المحدود كان مرتبط بمدة أطول، والـ tumor thrombus وECOG ٢ أو أكتر بمدة أقصر.",
+       "en": "79% had a single metastatic site, 94% had low metastatic burden, and 35% had metastasis-directed therapy. Median systemic therapy-free survival was 14 months and median cancer-specific survival 73.8 months. At 1 and 5 years, STFS was 54% and 20%, and CSS 91% and 56%. Low burden predicted longer survival, while tumour thrombus and ECOG 2 or more predicted shorter."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "في اختيار صح، المريض ممكن يعيش سنين قبل ما يحتاج علاج جهازي. الاختيار بيعتمد على عدد أماكن الانتشار والحالة العامة.",
+       "en": "In well-selected patients, years can pass before systemic therapy is needed. Selection rests on metastatic burden and performance status."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر الكلام مع المريض: العملية مش تأخير للعلاج، أحيانًا هي أفضل بداية.",
+     "en": "It changes the conversation with the patient: surgery is not a delay, sometimes it is the best start."
+    },
+    "source": {
+     "label": {
+      "ar": "Journal of Urology",
+      "en": "Journal of Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43204505/"
+    }
+   },
+   {
+    "title": {
+     "ar": "إعادة بناء الإحليل في جراحة تأكيد الجنس: الجزء بيفرق",
+     "en": "Urethral reconstruction in gender-affirming surgery: the segment matters"
+    },
+    "meta": {
+     "ar": "BJU International · ١٦ ديسمبر ٢٠٢٦ · ٢٨٩ مريض",
+     "en": "BJU International · 16 December 2026 · 289 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مضاعفات الإحليل بعد الـ phalloplasty شائعة، بس التقارير بتخلط بين أجزاء مختلفة، فالنتايج مش قابلة للمقارنة.",
+       "en": "Urethral complications after phalloplasty are common, but reports mix different segments, so outcomes cannot be compared."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "كل المرضى في المملكة المتحدة من ٢٠١٤ لـ ٢٠١٨: ٢٨٩ عملية مرحلة أولى، و٢٧٦ كمّلوا تطويل الإحليل. صنّفوا المضاعفات لجزء phallic وجزء fixed، وتابعوا ٨ سنين تقريبًا.",
+       "en": "All UK patients from 2014 to 2018: 289 first-stage operations and 276 who went on to urethral lengthening. Complications were classified as phallic or fixed segment, with follow-up of about 8 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٣٫٩٪ حصلهم مضاعفة إحليل واحدة على الأقل. الجزء الـ phallic: ٣٧٫٧٪ (٤٨ stricture و٦١ fistula)، واحتمال الفشل التراكمي ٣٢٫٩٪ بعد سنتين و٣٨٫٢٪ بعد ٨ سنين. الـ RAFFFU كان أفضل من tube-in-tube: ١٥٫٨٪ مقابل ٤١٪ (log-rank P=.004). الجزء الـ fixed: ١٣٪، واحتمال الفشل ١٤٫١٪ بعد ٨ سنين.",
+       "en": "43.9% had at least one urethral complication. In the phallic segment it was 37.7% (48 strictures and 61 fistulae), with cumulative failure probability of 32.9% at 2 years and 38.2% at 8. In that segment the radial forearm free flap did better than tube-in-tube: 15.8% versus 41.0% (log-rank P=.004). The fixed segment had 13.0%, with 14.1% cumulative failure at 8 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التصنيف التشريحي بيخلي الأرقام مفهومة، وبيقول إن اختيار التقنية في الجزء الـ phallic بيفرق كتير.",
+       "en": "The anatomical classification makes the numbers readable and shows that technique choice in the phallic segment matters a lot."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن التقرير الجراحي الجيد بيبدأ من تصنيف واضح للمضاعفة.",
+     "en": "Good surgical reporting starts with a clear classification of the complication."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU International",
+      "en": "BJU International"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199077/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "LAI مقابل الدوا بالفم في الشيزوفرينيا: انتكاس أقل في الحياة العادية",
+     "en": "Long-acting injectable versus oral antipsychotics in schizophrenia: fewer relapses"
+    },
+    "meta": {
+     "ar": "Psychiatry Investigation · ١٧ ديسمبر ٢٠٢٦ · ٦٨٣ مريض",
+     "en": "Psychiatry Investigation · 17 December 2026 · 683 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التجارب بتقول إن الـ LAI بيقلل الانتكاس، بس في الحياة العادية النتايج مش واضحة عشان الاختيار مش عشوائي.",
+       "en": "Trials suggest long-acting injectables reduce relapse, but real-world results are unclear because the choice is not random."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort retrospective في مركز واحد في الصين: ٦٨٣ مريض شيزوفرينيا، ٢١٤ بدأوا بـ LAI و٤٦٩ بدوا بالدوا بالفم، من ٢٠١٢ لـ ٢٠٢١ ومتابعة لـ ٢٠٢٣. الانتكاس = دخول المستشفى أو زيادة PANSS ٢٥٪ أو أكتر. عدّلوا بـ IPTW وCox.",
+       "en": "A single-centre retrospective cohort in China: 683 patients with schizophrenia, 214 starting on a long-acting injectable and 469 on oral drugs, 2012 to 2021 with follow-up to 2023. Relapse meant rehospitalisation or a PANSS rise of 25% or more. They used IPTW and Cox models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "HR للانتكاس مع الـ LAI ٠٫٥٠٠ (95% CI ٠٫٣٩٠–٠٫٦٤١). مدة العيش بدون انتكاس ١٣٫٧ شهر مقابل ٩٫٨ شهر. معدل دخول المستشفى IRR ٠٫٢٩١ (٠٫٢٢١–٠٫٣٨٤) بعد التعديل.",
+       "en": "The relapse hazard ratio with the injectable was 0.500 (95% CI 0.390-0.641). Median relapse-free survival was 13.7 versus 9.8 months. The rehospitalisation incidence rate ratio was 0.291 (0.221-0.384) after adjustment."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة قوية، بس مركز واحد وبيانات ملفات، وفيه تحيّز اختيار محتمل. الأفضل إنك تسأل المريض عن الـ LAI بدل ما تفترض إنه رافض.",
+       "en": "The result is strong, but it is one centre with record data and possible selection bias. Better to offer the injectable than assume the patient refuses it."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر الجملة اللي بتتقال للمريض: «إبرة كل شهر» مش عقاب، دي خيار بيقلل الانتكاس.",
+     "en": "It changes what you say to the patient: a monthly injection is not a punishment, it is an option that lowers relapse."
+    },
+    "source": {
+     "label": {
+      "ar": "Psychiatry Investig",
+      "en": "Psychiatry Investig"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43194259/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: passion",
+   "en": "Today's tip · PPH: passion"
+  },
+  "paragraphs": [
+   {
+    "ar": "من ديجست النهاردة، اختار حاجة واحدة عجبتك أو صدّتك، وابدأ كلامك مع زميل بكرة بـ ٦٠ ثانية عنها. من غير مقدمة ومن غير اعتذار.",
+    "en": "From today's digest, pick one thing that caught you or surprised you, and open a conversation with a colleague tomorrow with 60 seconds about it. No preamble and no apology."
+   },
+   {
+    "ar": "لو الكلام طلع سريع ومتحمس، ده مش عيب، ده passion. سجّل في نوتتك إيه اللي حمّسك، وارجع له كل ما حسيت إن الشغل بقى روتين.",
+    "en": "If it comes out fast and excited, that is not a flaw, that is passion. Write down in your notes what fired you up, and go back to it whenever the work turns routine."
+   }
+  ]
+ }
+}
