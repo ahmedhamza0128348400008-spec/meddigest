@@ -4,8 +4,8 @@
   "cardiac": [
    {
     "title": {
-     "ar": "إغلاق زائدة الأذين الشمال الوقائي في جراحة القلب: بينفع في الميترالي بس",
-     "en": "Prophylactic left atrial appendage occlusion in cardiac surgery: benefit in mitral repair only"
+     "ar": "إغلاق زائدة الأذين الشمال الوقائي: مرتبط بجلطات أقل في إصلاح الميترالي المعزول بس",
+     "en": "Prophylactic left atrial appendage occlusion: fewer thromboembolic events with isolated mitral repair only"
     },
     "meta": {
      "ar": "Annals of Thoracic Surgery · ١٧ ديسمبر ٢٠٢٦ · ٤٦٣٥٣٩ مريض",
@@ -48,8 +48,8 @@
        "en": "The takeaway"
       },
       "text": {
-       "ar": "القرار بيفرق حسب العملية. في الميترالي فيه فايدة واضحة، وفي CABG مفيش. ده تحليل قاعدة بيانات، مش تجربة.",
-       "en": "The decision depends on the operation. There is a clear benefit in mitral repair and none in CABG. This is database work, not a trial."
+       "ar": "القرار بيفرق حسب العملية. في إصلاح الميترالي المعزول الإغلاق مرتبط بأحداث جلطية أقل، وفي CABG و AVR مفيش فرق واضح. ده تحليل قاعدة بيانات رجعي، مش تجربة، فمش بيثبت فايدة ولا بينفيها.",
+       "en": "The decision depends on the operation. With isolated mitral repair the occlusion is associated with fewer thromboembolic events, while in CABG and aortic valve replacement there is no clear difference. This is a retrospective registry analysis, not a trial, so it proves neither benefit nor its absence."
       }
      }
     ],
