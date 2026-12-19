@@ -1,0 +1,1173 @@
+{
+ "date": "2026-12-19",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "إغلاق زائدة الأذين الشمال الوقائي في جراحة القلب: بينفع في الميترالي بس",
+     "en": "Prophylactic left atrial appendage occlusion in cardiac surgery: benefit in mitral repair only"
+    },
+    "meta": {
+     "ar": "Annals of Thoracic Surgery · ١٧ ديسمبر ٢٠٢٦ · ٤٦٣٥٣٩ مريض",
+     "en": "Annals of Thoracic Surgery · 17 December 2026 · 463,539 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ناس كتير بتتعمل لها جراحة قلب من غير AF معروف، والجراح بيسأل: أغلق زائدة الأذين الشمال مع العملية ولا لأ؟",
+       "en": "Many patients have cardiac surgery without known AF, and the surgeon has to decide whether to close the left atrial appendage at the same time."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل retrospective من قاعدة STS Adult Cardiac Surgery Database، مربوط بمطالبات Medicare للمتابعة الطويلة: ٤٦٣٥٣٩ مريض فوق ٦٥ سنة، منهم ١٨٥٨٠ إصلاح ميترالي، و٣٧٧١٨٦ CABG، و٦٧٧٧٣ استبدال aortic. عدّلوا بـ stabilized inverse probability weighting.",
+       "en": "A retrospective analysis of the STS Adult Cardiac Surgery Database linked to Medicare claims: 463,539 patients over 65, including 18,580 mitral repairs, 377,186 CABG and 67,773 aortic valve replacements. They adjusted with stabilised inverse probability weighting."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "استخدام الإغلاق زاد من ٠٫٤٪ سنة ٢٠١١ لـ ١٩٫٩٪ سنة ٢٠٢٣، وفي الميترالي من ٢٫٣٪ لـ ٣٥٫٣٪. الأحداث الجلطية نزلت في الميترالي (٦٫٢٪ مقابل ٨٫٨٪، aSDHR ٠٫٧٨، 95% CI ٠٫٦٥–٠٫٩٤)، ومفيش فرق في CABG (aSDHR ١٫٠٤، ٠٫٩٦–١٫١٣)، وفي الـ AVR كان ٠٫٨٣ (٠٫٦٩–١٫٠٠). العيش كان متقارب في المجموعات التلاتة.",
+       "en": "Use rose from 0.4% in 2011 to 19.9% in 2023, and from 2.3% to 35.3% in mitral repair. Thromboembolic events fell in mitral repair (6.2% vs 8.8%, aSDHR 0.78, 95% CI 0.65-0.94), with no difference in CABG (aSDHR 1.04, 0.96-1.13) and a borderline 0.83 (0.69-1.00) in aortic replacement. Survival was similar across the three groups."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "القرار بيفرق حسب العملية. في الميترالي فيه فايدة واضحة، وفي CABG مفيش. ده تحليل قاعدة بيانات، مش تجربة.",
+       "en": "The decision depends on the operation. There is a clear benefit in mitral repair and none in CABG. This is database work, not a trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيخليك تسأل «أنهي عملية؟» قبل «أغلق ولا لأ؟»، وده سؤال بيتسأل كل يوم في الـ OR.",
+     "en": "It makes you ask \"which operation?\" before \"close or not?\", a question that comes up daily in the OR."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Thorac Surg",
+      "en": "Ann Thorac Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205693/"
+    }
+   },
+   {
+    "title": {
+     "ar": "Cox maze مع إغلاق الزائدة مقابل الإغلاق لوحده: فرق في الجلطة",
+     "en": "Cox maze plus appendage occlusion versus occlusion alone: a difference in stroke"
+    },
+    "meta": {
+     "ar": "Journal of Thoracic and Cardiovascular Surgery · ١٧ ديسمبر ٢٠٢٦ · ٢٩٨٦ مريض",
+     "en": "Journal of Thoracic and Cardiovascular Surgery · 17 December 2026 · 2,986 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "LAAOS III أثبتت إن إغلاق الزائدة وقت الجراحة بيقلل الجلطة في مرضى AF. السؤال الجديد: هل الرجوع للـ sinus rhythm بالـ maze بيضيف فايدة فوق الإغلاق؟",
+       "en": "LAAOS III showed that closing the appendage during surgery cuts stroke in AF. The new question is whether restoring sinus rhythm with a maze adds benefit beyond closure."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٢٩٨٦ مريض أول عملية قلب مفتوح وعندهم تاريخ AF، من مركزين وبيانات LAAOS III: ١٥٩٣ عملوا Cox maze مع إغلاق الزائدة، و١٣٩٣ عملوا إغلاق لوحده من غير ablation. عملوا propensity score matching وتابعوا لـ ٥ سنين.",
+       "en": "2,986 first-time on-pump cardiac surgery patients with a history of AF from two centres plus the LAAOS III cohort: 1,593 had a Cox maze with appendage occlusion and 1,393 had occlusion alone without ablation. Propensity matching was used, with follow-up to 5 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "بعد المطابقة (٨٤٤ في كل مجموعة): الجلطة الإقفارية بعد ٥ سنين ٢٫٦٪ في الـ maze مقابل ٤٫٧٪ (P=0.020)، وHR ٠٫٥٨ (P=0.042) بعد حساب الوفاة كمنافس. العيش مفيش فرق (HR ٠٫٩٣، P=0.563). الدخول بسبب هبوط القلب كان أقل في الـ maze (HR ٠٫٣٦، P=0.030).",
+       "en": "After matching (844 per group), five-year ischaemic stroke was 2.6% with the maze versus 4.7% (P=0.020), with an HR of 0.58 (P=0.042) treating death as a competing risk. Survival did not differ (HR 0.93, P=0.563). Heart failure readmission was lower with the maze (HR 0.36, P=0.030)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرجوع للـ sinus rhythm ممكن يضيف حماية فوق الإغلاق. الدراسة observational بعد المطابقة، فمش زي تجربة عشوائية.",
+       "en": "Restoring sinus rhythm may add protection beyond closure. This is a matched observational analysis, not a randomised trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسأل سؤال جراحي حقيقي: تعمل maze زيادة ولا تكتفي بالإغلاق؟",
+     "en": "It asks a real surgical question: add a maze or stop at occlusion?"
+    },
+    "source": {
+     "label": {
+      "ar": "JTCVS",
+      "en": "JTCVS"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205768/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "سيفازولين لمريض عنده حساسية penicillin مسجلة: صفر تفاعل فوري",
+     "en": "Cefazolin in patients with a reported penicillin allergy: no immediate reactions"
+    },
+    "meta": {
+     "ar": "Journal of Arthroplasty · ١٧ ديسمبر ٢٠٢٦ · ٦٣٠٥ عملية",
+     "en": "Journal of Arthroplasty · 17 December 2026 · 6,305 operations"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مريض عنده «حساسية penicillin» في الملف بيتحرم من السيفازولين، وبياخد بديل أضعف في الوقاية من عدوى الجرح.",
+       "en": "A patient with \"penicillin allergy\" on file is denied cefazolin and gets a weaker alternative for surgical site infection prevention."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort retrospective متعدد المستشفيات في نظام صحي كبير: كل عمليات تغيير الركبة والحوض الأولية والمراجعة من يناير ٢٠٢٥ لـ فبراير ٢٠٢٦، ومريض عنده حساسية penicillin مسجلة. تابعوا التفاعل الفوري وعدوى الجرح ٩٠ يوم.",
+       "en": "A multi-hospital retrospective cohort in a large health system: all primary and revision hip and knee replacements from January 2025 to February 2026 in patients with a reported penicillin allergy. They tracked immediate reactions and 90-day surgical site infection."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مفيش أي تفاعل فوري ولا anaphylaxis في ٥٥٦ عملية أخدت سيفازولين. عدوى الجرح كانت ٠٫٥٪ (٣ من ٥٥٦) مع السيفازولين مقابل ١٫٤٪ (٢ من ١٤١) مع البديل، OR ٠٫٣٨ (95% CI ٠٫٠٦–٢٫٢٨، P=0.267). الدخول تاني بعد ٩٠ يوم ١١٫٣٪ مقابل ١٤٫٢٪. القوة الإحصائية للتحليل كانت ١٦٪ بس.",
+       "en": "No immediate reaction or anaphylaxis in 556 cefazolin episodes. Surgical site infection was 0.5% (3 of 556) with cefazolin versus 1.4% (2 of 141) with the alternative, OR 0.38 (95% CI 0.06-2.28, P=0.267). Ninety-day readmission was 11.3% versus 14.2%. Post hoc power was only 16%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الغياب التام للتفاعل الفوري في ٥٥٦ حالة رقم مفيد. بس مقارنة العدوى مش دليل، عشان عدد الحالات صغير.",
+       "en": "Zero immediate reactions across 556 episodes is a useful number. The infection comparison is not evidence, because the numbers are small."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيخليك تسأل المريض «إيه اللي حصل لما خدت penicillin؟» بدل ما تقرا كلمة allergy وتعدي.",
+     "en": "It makes you ask the patient what actually happened with penicillin instead of reading the word allergy and moving on."
+    },
+    "source": {
+     "label": {
+      "ar": "Journal of Arthroplasty",
+      "en": "Journal of Arthroplasty"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205663/"
+    }
+   },
+   {
+    "title": {
+     "ar": "حفر الـ OCD في الركبة: antegrade ولا retrograde؟ نفس النتيجة",
+     "en": "Drilling for juvenile OCD of the knee: antegrade versus retrograde, same result"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ١٨ ديسمبر ٢٠٢٦ · ١٠ دراسات",
+     "en": "Arthroscopy · 18 December 2026 · 10 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ osteochondritis dissecans المستقرة في الركبة عند الأطفال بتتعالج بحفر arthroscopic. الاتجاه antegrade ولا retrograde؟ مفيش إجابة واضحة.",
+       "en": "Stable osteochondritis dissecans of the knee in children is treated with arthroscopic drilling. Antegrade or retrograde? There is no clear answer."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز: ١٠ دراسات (٩ cohorts وتجربة عشوائية واحدة)، ٣١٢ إصابة في ٢٩٧ مريض، متوسط العمر ١٢٫٧ سنة، و٨٦٪ منهم في الـ medial femoral condyle. المتابعة ٣٫٢ سنة في المتوسط.",
+       "en": "A systematic review and meta-analysis: 10 studies (9 cohorts and 1 randomised trial), 312 lesions in 297 patients, mean age 12.7, with 86% in the medial femoral condyle. Mean follow-up was 3.2 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نسبة الشفاء على الأشعة من ٦٥٪ لـ ١٠٠٪. الـ antegrade من ٦٥٪ لـ ١٠٠٪ (١٤١ مريض، متابعة ٤ سنين)، والـ retrograde من ٧١٪ لـ ١٠٠٪ (١٥٦ مريض، متابعة ٢٫٥ سنة). مفيش فرق في الشفاء (P=.723) ولا المضاعفات (P=.144) ولا إعادة العملية (P=.353).",
+       "en": "Radiographic healing ranged from 65% to 100%. Antegrade gave 65% to 100% (141 patients, 4-year follow-up) and retrograde 71% to 100% (156 patients, 2.5-year follow-up). There was no difference in healing (P=.723), complications (P=.144) or reoperation (P=.353)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاتنين شغالين، والاختيار يبقى حسب مكان الإصابة وسهولة الوصول. مستوى الدليل Level IV.",
+       "en": "Both work, and the choice comes down to lesion location and access. This is Level IV evidence."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن سؤال «أنهي تقنية» مش دايماً له إجابة واحدة، وساعات الإجابة «زي بعض».",
+     "en": "It shows that \"which technique\" does not always have one answer, and sometimes the answer is \"the same\"."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43210998/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "موديل بيتوقع النتيجة بعد جراحة الفقرات بالمنظار: أرقام حلوة، ثقة قليلة",
+     "en": "Predicting outcome after endoscopic lumbar surgery: good numbers, limited trust"
+    },
+    "meta": {
+     "ar": "World Neurosurgery · ١٧ ديسمبر ٢٠٢٦ · ١٣٩٠ مريض",
+     "en": "World Neurosurgery · 17 December 2026 · 1,390 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قبل جراحة الفقرات بالمنظار، الجراح عايز يعرف مين هيفضل عنده وجع. الموديلات اللي اتعملت قبل كده كانت ضعيفة في التحقق.",
+       "en": "Before endoscopic lumbar surgery the surgeon wants to know who will keep hurting. Earlier models validated poorly."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "إعادة تحليل لـ ١٣٩٠ مريض من ٥ مراكز (٨٤٠ للتطوير و٥٥٠ للاختبار). النتيجة السيئة بعد ١٢ شهر = VAS أكتر من ٢ و/أو ODI أكتر من ٢٠٪. جرّبوا ٥٩ عامل على ١٧ خوارزمية.",
+       "en": "A reanalysis of 1,390 patients from 5 centres (840 development, 550 evaluation). A poor 12-month outcome meant a VAS above 2 and/or an ODI above 20%. They tested 59 predictors across 17 algorithms."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "خوارزمية C5.0 طلعت أعلى ROC-AUC في التطوير (٠٫٩٠٦، 95% CI ٠٫٨٧٧–٠٫٩٣٥)، وفي الاختبار ٠٫٩٢٢ (٠٫٨٧٩–٠٫٩٦٥). الـ LightGBM والـ XGBoost كانوا أعلى شوية (٠٫٩٤٨ و٠٫٩٤٤). الـ calibration كان ضعيف، وأهم العوامل: OPLL، وتضخم الـ facet، وارتفاع القرص، ومدة المرض، وvacuum phenomenon.",
+       "en": "The C5.0 algorithm had the best development ROC-AUC (0.906, 95% CI 0.877-0.935) and 0.922 (0.879-0.965) in evaluation. LightGBM and XGBoost scored higher (0.948 and 0.944). Calibration was poor, and the leading contributors were OPLL, facet hypertrophy, disc height index, disease duration and vacuum phenomenon."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاختبار مش خارجي مستقل، والـ calibration مش مضبوط. الأرقام دي للبحث، مش للسرير.",
+       "en": "The evaluation set is not independent external validation and calibration is off. These numbers belong to research, not the bedside."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده درس في قراءة موديلات الـ AI: الـ AUC لوحده مش كفاية من غير calibration وتحقق خارجي.",
+     "en": "A lesson in reading AI models: AUC alone is not enough without calibration and external validation."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205869/"
+    }
+   },
+   {
+    "title": {
+     "ar": "نزيف النخاع بعد إصابة الحبل: الإنسان والخنزير بيتشابهوا في التوقيت",
+     "en": "Intraparenchymal hemorrhage after spinal cord injury: human and pig timelines match"
+    },
+    "meta": {
+     "ar": "Journal of Neurotrauma · ١٧ ديسمبر ٢٠٢٦ · نموذج حيواني ومرضى",
+     "en": "Journal of Neurotrauma · 17 December 2026 · animal model and patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "النزيف جوه النخاع (IPH) بيكبّر الإصابة الثانوية بعد إصابة الحبل الشوكي. عشان تدرس علاج له، محتاج موديل حيواني بيشبه الإنسان في التوقيت.",
+       "en": "Intraparenchymal haemorrhage worsens secondary injury after spinal cord injury. Studying a treatment needs an animal model that matches the human timeline."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "١٧ خنزير Yucatan صغير عملوا إصابة contusion-compression في T10 واتقتلوا على ٦ ساعات أو ٧ أو ٢٨ أو ٥٦ أو ٩٨ يوم، مع كنترول. صوروا ٧ تسلا وT2*، وصبغوا الأنسجة لكشف كرات الدم الحمراء والحديد والفايبرين، وقارنوا بأنسجة بشرية.",
+       "en": "Seventeen Yucatan minipigs had a T10 contusion-compression injury and were killed at 6 hours or 7, 28, 56 or 98 days, with laminectomy controls. They used 7 T MRI with T2* imaging and stained tissue for red cells, iron and fibrin, then compared with human tissue."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التسلسل كان متشابه: كرات دم حمراء وفايبرين في أول ساعات وأيام، وبعدها حديد بيفضل شهور. كرات الدم الحمراء اتلقت لحد ٧ أيام في الخنزير ولحد ٣٣ يوم في الإنسان. الحديد بدأ بعد أسبوع في الاتنين. النزيف على الـ MRI كان بيظهر كمناطق داكنة على T2.",
+       "en": "The sequence matched: red cells and fibrin within hours to days, then iron that persisted for months. Red cells were found up to 7 days in pigs and up to 33 days in humans, and iron appeared after about a week in both. Blood products appeared as dark areas on T2 imaging."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "موديل الخنزير صالح لدراسة الـ IPH، بس مش في كل حاجة: النزيف الأولي وحجمه مختلفين، والدراسة مقطعية.",
+       "en": "The pig model is usable for studying haemorrhage, but not for everything: initial bleeding differs, and the design is cross-sectional."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيفتح باب لتجارب على توقيت التدخل، وده اللي بيتسأل عنه في الـ spinal cord labs.",
+     "en": "It opens the door to timing studies, which is exactly what spinal cord labs ask about."
+    },
+    "source": {
+     "label": {
+      "ar": "J Neurotrauma",
+      "en": "J Neurotrauma"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43207224/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "بيبراسيلين-تازوباكتام في جراحة البنكرياس: مش أفضل من الوقاية الضيقة",
+     "en": "Piperacillin-tazobactam in pancreatic surgery: no better than narrow prophylaxis"
+    },
+    "meta": {
+     "ar": "Langenbeck's Archives of Surgery · ١٦ ديسمبر ٢٠٢٦ · ٢٦٧ مريض",
+     "en": "Langenbeck's Archives of Surgery · 16 December 2026 · 267 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في جراحة البنكرياس، بعض الجراحين بيستخدموا مضاد واسع (piperacillin-tazobactam) وقائي عشان يقللوا عدوى الجرح والناسور. الدليل على ده ضعيف.",
+       "en": "In pancreatic surgery some surgeons use broad piperacillin-tazobactam prophylaxis to reduce infection and fistula. The evidence is thin."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة before-after: ١٣٠ مريض خدوا ampicillin-sulbactam أو ceftriaxone-metronidazole (خصوصًا اللي عندهم stent مراري)، و١٣٧ خدوا piperacillin-tazobactam. النتيجة الأساسية عدوى الجرح يوم ١٠.",
+       "en": "A before-after study: 130 patients received ampicillin-sulbactam or ceftriaxone-metronidazole (mostly those with biliary stents) and 137 received piperacillin-tazobactam. The primary endpoint was surgical site infection on day 10."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "عدوى الجرح ٨٫٥٪ مقابل ٨٫٠٪ (P=0.9). في التحليل المتعدد، الـ stent المراري قبل العملية هو اللي ارتبط بالعدوى (OR ٣٫٤١، 95% CI ١٫١٩–٩٫٧٧، P=0.02)، مش نوع المضاد. الناسور البنكرياسي السريري ٢٠٪ مقابل ١٢٫١٪، وOR ٢٫١٣ (٠٫٩٢–٤٫٩٣، P=0.077).",
+       "en": "Surgical site infection was 8.5% versus 8.0% (P=0.9). In multivariable analysis, preoperative biliary stenting predicted infection (OR 3.41, 95% CI 1.19-9.77, P=0.02), not the antibiotic regimen. Clinically relevant pancreatic fistula was 20.0% versus 12.1%, OR 2.13 (0.92-4.93, P=0.077)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المضاد الأوسع مش بيقلل عدوى الجرح. الـ stent المراري هو العامل اللي يستاهل التركيز عليه.",
+       "en": "The broader antibiotic does not cut infection. The biliary stent is the factor worth attention."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال على antibiotic stewardship في الجراحة: الأوسع مش الأفضل.",
+     "en": "An example of antibiotic stewardship in surgery: broader is not better."
+    },
+    "source": {
+     "label": {
+      "ar": "Langenbecks Arch Surg",
+      "en": "Langenbecks Arch Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199664/"
+    }
+   },
+   {
+    "title": {
+     "ar": "ربط الشريان المساريقي السفلي: عالي ولا واطي؟ الدليل مش حاسم",
+     "en": "High versus low ligation of the inferior mesenteric artery: evidence still unclear"
+    },
+    "meta": {
+     "ar": "Colorectal Disease · ديسمبر ٢٠٢٦ · ٩ تجارب",
+     "en": "Colorectal Disease · December 2026 · 9 trials"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في سرطان المستقيم، مستوى ربط الشريان المساريقي السفلي ممكن يأثر على تدفق الدم للوصلة وعلى تسريبها. التحليلات القديمة خلطت سرطان القولون والمستقيم.",
+       "en": "In rectal cancer the level of inferior mesenteric artery ligation may affect anastomotic perfusion and leak. Older analyses mixed colon and rectal cancers."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لتجارب عشوائية قارنت الربط العالي والواطي في سرطان المستقيم. النتيجة الأساسية التسريب اللي محتاج تدخل (Grade B/C)، و٥ تجارب (١٠١٩ مريض) دخلوا التحليل.",
+       "en": "A systematic review and meta-analysis of randomised trials comparing high and low ligation in rectal cancer. The primary outcome was symptomatic Grade B/C leak, and five trials with 1019 patients contributed."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التسريب ٣٦ من ٥٠١ (٧٫٢٪) في الربط الواطي مقابل ٤٤ من ٥١٨ (٨٫٥٪) في العالي، OR ٠٫٨٣ (95% CI ٠٫٤٣–١٫٦١، I2 = ٠٪)، يعني ١٣ حالة أقل لكل ١٠٠٠ مريض (من ٤٦ أقل لـ ٤٥ أكتر). مفيش فرق في التسريب الكلي ولا عدد العقد ولا وقت العملية. اليقين very low.",
+       "en": "Leak occurred in 36 of 501 (7.2%) with low ligation versus 44 of 518 (8.5%) with high, OR 0.83 (95% CI 0.43-1.61, I2 = 0%), about 13 fewer per 1000 (from 46 fewer to 45 more). No difference in overall leak, node yield or operating time. Certainty was very low."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش دليل كافي يرجّح مستوى على التاني. القرار يبقى على أساس الأونكولوجي وإعادة البناء.",
+       "en": "There is not enough evidence to prefer one level. The choice rests on oncology and reconstruction."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسد نقاش طويل في الـ MDT: القرار مش من الميتا-أناليز، ده من الورقة نفسها.",
+     "en": "It closes a long MDT debate: the meta-analysis does not decide, the case does."
+    },
+    "source": {
+     "label": {
+      "ar": "Colorectal Disease",
+      "en": "Colorectal Disease"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43207117/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "كولولينتايد: دواء سمنة جديد، ونزول وزن بجرعة، وأعراض نفسية",
+     "en": "Colulintide: a new obesity drug, dose-dependent weight loss, and psychiatric effects"
+    },
+    "meta": {
+     "ar": "Journal of Clinical Endocrinology & Metabolism · ١٨ ديسمبر ٢٠٢٦ · phase 1",
+     "en": "Journal of Clinical Endocrinology & Metabolism · 18 December 2026 · phase 1"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أدوية السمنة الجديدة بقت سوق كبير، وكل واحد بيستهدف هرمون مختلف. الكولولينتايد بيأثر على مستقبلات amylin وcalcitonin مع بعض.",
+       "en": "New obesity drugs are a big market and each targets a different hormone. Colulintide hits both amylin and calcitonin receptors."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة phase 1 على ٣ أجزاء: ٤٨ و١١٣ و٤٥ مشارك، متوسط العمر ٤٣–٤٦ سنة وBMI ٢٧–٣٢. تابعوا الوزن والحركية الدوائية والأعراض الجانبية والهرمونات والعضم.",
+       "en": "A phase 1 study in three parts: 48, 113 and 45 participants, mean age 43 to 46 and BMI 27 to 32. They tracked weight, pharmacokinetics, adverse events, hormones and bone turnover."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوزن نزل بالجرعة لحد ٩٫٥٪ مقابل placebo. نص العمر الدوائي ٣–٤ أيام. حدثان خطيران: نقص صوديوم، ومزاج اكتئابي مع أفكار انتحارية، واتحلوا بالعلاج المعتاد. ٦ مشاركين عندهم أعراض نفسية، و٣ وقفوا العلاج بسببها. كمان hypercortisolism بالجرعة، وزيادة تكسير العضم وتراجع تكوينه.",
+       "en": "Weight fell dose-dependently by up to 9.5% versus placebo. Half-life was 3 to 4 days. Two serious adverse events occurred: hyponatraemia, and depressed mood with suicidal ideation, both resolving with standard care. Six participants had psychiatric events and three stopped treatment because of them. There was also dose-dependent hypercortisolism with increased bone resorption and reduced bone formation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "نزول الوزن مش مجاني. الأعراض النفسية وتأثير العضم لازم يكونوا في المراقبة من أول تجربة، مش بعد التسويق.",
+       "en": "Weight loss is not free. Psychiatric effects and bone effects belong in monitoring from the first trial, not after marketing."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن الـ phase 1 بيكشف اللي الـ trials الكبيرة ساعات بتخفيه.",
+     "en": "It shows phase 1 reveals what bigger trials sometimes hide."
+    },
+    "source": {
+     "label": {
+      "ar": "JCEM",
+      "en": "JCEM"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43209519/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الوفيات في السكري النوع التاني في إيطاليا: أقل من أوروبا، والكلى هي اللاعب",
+     "en": "Mortality in type 2 diabetes in Italy: lower than Europe, and the kidney is the driver"
+    },
+    "meta": {
+     "ar": "Lancet Regional Health Europe · ١٨ ديسمبر ٢٠٢٦ · ٤٩٦٣ مريض",
+     "en": "Lancet Regional Health Europe · 18 December 2026 · 4,963 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "معدلات الوفيات في السكري بتختلف بين البلاد، والسبب مش واضح. دراسة إيطالية كبيرة تابعت المرضى ٥ سنين.",
+       "en": "Mortality in diabetes varies between countries for unclear reasons. A large Italian cohort followed patients for five years."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "بيانات SUMMER: ٤٩٦٣ بالغ عندهم سكري نوع تاني، من ٢٠١٣ لـ ٢٠١٨، ومتابعة ٥ سنين. حسبوا معدل الوفيات لكل ١٠٠ شخص-سنة، ورتّبوا العوامل بـ Random Survival Forest.",
+       "en": "SUMMER data: 4,963 adults with type 2 diabetes, recruited 2013 to 2018 and followed for five years. They calculated deaths per 100 person-years and ranked predictors with a random survival forest."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥٠٩ وفيات من ٤٩٦٣ (١٠٫٣٪)، بمعدل ٢٫٢٠ لكل ١٠٠ شخص-سنة (95% CI ٢٫٠٢–٢٫٤٠). ده أقل بحوالي ٤٠٪ من مجموعات أوروبية معاصرة (٣٫٧٢) وأقل ٣٠٪ من مجموعات إيطالية قديمة (٣٫٢١). أقوى العوامل: eGFR وHbA1c وHDL، وبعدهم MACE سابق والألبومين في البول.",
+       "en": "509 deaths among 4,963 (10.3%), an incidence of 2.20 per 100 person-years (95% CI 2.02-2.40). That is about 40% lower than contemporary European cohorts (3.72) and 30% lower than older Italian cohorts (3.21). The strongest predictors were eGFR, HbA1c and HDL, followed by prior MACE and albuminuria."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرسالة العملية: الكلى والسكر والدهون هما اللي بيحددوا البقاء، مش السكر لوحده.",
+       "en": "The practical message: kidney function, glucose and lipids drive survival, not glucose alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر ترتيب الأولويات في عيادة السكري: الكرياتينين مش روتين، ده مؤشر بقاء.",
+     "en": "It reorders priorities in a diabetes clinic: creatinine is not routine, it is a survival marker."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet Reg Health Eur",
+      "en": "Lancet Reg Health Eur"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43201895/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "تهوية المبتسر جدًا بماسك: الفنتيلاتور أسرع من الـ T-piece",
+     "en": "Face mask ventilation in the extremely preterm: ventilator beats the T-piece"
+    },
+    "meta": {
+     "ar": "Archives of Disease in Childhood Fetal & Neonatal · ١٧ ديسمبر ٢٠٢٦ · ٢٠ ممرض",
+     "en": "Archives of Disease in Childhood Fetal & Neonatal · 17 December 2026 · 20 caregivers"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في إنعاش المبتسر جدًا، الـ T-piece resuscitator منتشر. السؤال: الفنتيلاتور بيوصل للأكسجين المطلوب أسرع ولا لأ؟",
+       "en": "In extreme preterm resuscitation the T-piece resuscitator is widely used. The question is whether a ventilator reaches the target oxygen faster."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة crossover عشوائية على موديل محاكاة عالي الدقة لمولود مبتسر جدًا عنده ضيق تنفس شديد: ٢٠ ممرض جربوا الجهازين بترتيب عشوائي، بنفس الإعدادات و٥ دقايق لكل واحد.",
+       "en": "A randomised crossover study on a high-fidelity simulated extremely preterm infant with severe respiratory distress: 20 caregivers used both devices in random order with identical settings, 5 minutes each."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوصول لـ SpO2 ٨٠٪ كان أسرع مع الفنتيلاتور: HR ٣٫٠٥ (95% CI ١٫٦١–٥٫٧٥)، والفرق ٤٥٫٣ ثانية (٦٫٩–٨٣٫٧، p=0.021). الـ SpO2 ٨٥٪ ونبض ١٠٠ كانوا أسرع كمان، والـ PEEP كان أعلى والتغيّر في الإعدادات أقل مع الفنتيلاتور.",
+       "en": "Reaching an SpO2 of 80% was faster with the ventilator: HR 3.05 (95% CI 1.61-5.75), a difference of 45.3 seconds (6.9-83.7, p=0.021). SpO2 of 85% and a heart rate of 100 were also reached faster, with higher PEEP and less variability in settings on the ventilator."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده موديل محاكاة، مش مولود حقيقي. النتيجة بتفتح سؤال في التدريب، مش تغيير بروتوكول.",
+       "en": "This is a simulation model, not a real infant. It raises a training question, not a protocol change."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن الأدوات اللي بنعتبرها مسلّمات ساعات محتاجة تتقاس من جديد.",
+     "en": "It shows that tools we take for granted sometimes need measuring again."
+    },
+    "source": {
+     "label": {
+      "ar": "Arch Dis Child Fetal Neonatal Ed",
+      "en": "Arch Dis Child Fetal Neonatal Ed"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43206105/"
+    }
+   },
+   {
+    "title": {
+     "ar": "علاج معرفي رقمي لوجع الظهر بعد جراحة الفقرات عند المراهقين",
+     "en": "Digital cognitive behavioural therapy for pain after adolescent spinal fusion"
+    },
+    "meta": {
+     "ar": "Pain · يناير ٢٠٢٧ · ٤٣٠ مراهق",
+     "en": "Pain · January 2027 · 430 adolescents"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المراهقين بعد جراحة الفقرات بيتعرضوا لوجع مزمن بعد العملية، والعلاج النفسي ممكن يقلله، بس التطبيق على نطاق واسع صعب.",
+       "en": "Adolescents after spinal fusion are at risk of chronic postsurgical pain, and psychological therapy can help but is hard to scale."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في ٣٤ مستشفى أمريكي: ٤٣٠ مراهق (متوسط العمر ١٥٫١، ٧٢٪ بنات) على ٤ مجموعات، بينهم تعليم رقمي (ED) وعلاج معرفي سلوكي رقمي (CBT) على تطبيق، قبل العملية وبعدها. تابعوا الوجع ١٤ يوم و٣ و٦ شهور.",
+       "en": "A randomised trial across 34 US hospitals: 430 adolescents (mean age 15.1, 72% female) in four arms combining digital education and app-based CBT before and after surgery. Pain was tracked for 14 days and at 3 and 6 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "شدة الوجع في أول ١٤ يوم كانت متقاربة بين الـ CBT والـ ED. بعد ٣ شهور، الـ ED/CBT كان أحسن في تأثير الوجع على الحياة (فرق −٠٫٧٠، 95% CI −١٫٢٦ لـ −٠٫١٤، P=0.04)، وفضل لحد ٦ شهور. نسبة الوجع المزمن بعد العملية ٣–١٠٪، وأقلها في مجموعة ED/CBT. مفيش فروق واضحة في النتايج التانية.",
+       "en": "Pain severity in the first 14 days was similar between CBT and education. At 3 months the education-then-CBT arm did better on pain interference (difference -0.70, 95% CI -1.26 to -0.14, P=0.04), and it held at 6 months. Chronic postsurgical pain ranged from 3% to 10%, lowest in that arm. Other outcomes did not differ clearly."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق صغير، والتوقيت هو اللي بيفرق: CBT بعد العملية أنفع من قبله. التطبيق سهل التوسع.",
+       "en": "The difference is small and timing matters: CBT after surgery helps more than before. An app scales easily."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن التوقيت في التدخل النفسي بيفرق زي المحتوى.",
+     "en": "It shows that timing in psychological intervention matters as much as content."
+    },
+    "source": {
+     "label": {
+      "ar": "Pain",
+      "en": "Pain"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211021/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "توقعات بروتينية في التوأم بتتنبأ بالـ preeclampsia من الشهر الأول",
+     "en": "Maternal plasma proteins predict preeclampsia in twins from the first trimester"
+    },
+    "meta": {
+     "ar": "American Journal of Obstetrics and Gynecology · ١٧ ديسمبر ٢٠٢٦ · حالات توأم",
+     "en": "American Journal of Obstetrics and Gynecology · 17 December 2026 · twin pregnancies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ preeclampsia في التوأم مختلفة عن الحمل الفردي، والعلامات المعروفة (sFlt-1 وPAPP-A) مش بتشتغل بنفس الكفاءة.",
+       "en": "Preeclampsia in twins differs from singleton disease, and the familiar markers (sFlt-1 and PAPP-A) do not perform the same way."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل بروتينات في بلازما الأم في حالات توأم تطور عندها preeclampsia، مع ١٤ حالة إضافية و١٠ كنترول. جرّبوا البروتينات على موديلات خلايا trophoblast وendothelial، وبنوا موديل تنبؤ مع العوامل السريرية.",
+       "en": "A maternal plasma protein analysis in twin pregnancies that developed preeclampsia, with 14 additional cases and 10 controls. Candidate proteins were tested in trophoblast and endothelial cell models, and a prediction model was built with clinical factors."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "البروتينات المختلفة كانت مرتبطة بمراحل الحمل: تغيرات مناعية وأيض دهون في الشهر الأول والتاني، ومسارات قلبية بعدين. في الشهر الأول: annexin A3 وchitotriosidase-1 وFTL أعلى، وannexin A2 أقل. الـ ELISA أعطى AUC ٠٫٩٣، ومع العوامل السريرية وصل ٠٫٩٧ (95% CI ٠٫٩٣–١٫٠٠).",
+       "en": "Protein changes were trimester-dependent: immune and lipid metabolism in the first and second trimesters, then cardiovascular pathways. In the first trimester annexin A3, chitotriosidase-1 and FTL were higher and annexin A2 lower. ELISA gave an AUC of 0.93, rising to 0.97 (95% CI 0.93-1.00) with clinical factors."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة داخلية وقوية، بس محتاجة تحقق خارجي قبل أي استخدام سريري.",
+       "en": "The internal performance is strong but needs external validation before any clinical use."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن التنبؤ في التوأم ممكن يكون بمجموعة بروتينات مختلفة، مش نفس علامات الفردي.",
+     "en": "It suggests prediction in twins may need a different protein set from singleton markers."
+    },
+    "source": {
+     "label": {
+      "ar": "AJOG",
+      "en": "AJOG"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205624/"
+    }
+   },
+   {
+    "title": {
+     "ar": "Cochrane: فحص سكري الحمل للكل ولا لصاحبات العوامل؟ الدليل ضعيف",
+     "en": "Cochrane: universal versus risk-based screening for gestational diabetes, weak evidence"
+    },
+    "meta": {
+     "ar": "Cochrane Database of Systematic Reviews · ١٨ ديسمبر ٢٠٢٦",
+     "en": "Cochrane Database of Systematic Reviews · 18 December 2026"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "كل الدول بتفحص سكري الحمل، بس مين يتفحص؟ الكل ولا اللي عندهم عوامل خطر؟",
+       "en": "Every health system screens for gestational diabetes, but who should be screened: everyone or only those with risk factors?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة Cochrane قارنت الفحص الشامل بالفحص المبني على عوامل الخطر، وبصّت على اكتشاف السكري وتنبؤات الأم والطفل والوفيات.",
+       "en": "A Cochrane review comparing universal with risk factor-based screening, looking at detection, maternal and infant outcomes and mortality."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الفحص الشامل ممكن يزود اكتشاف سكري الحمل، بس الدليل غير مؤكد جدًا. دراسة واحدة غير عشوائية عالية التحيز لقت ٢٫٢٪ مقابل ٠٫٨٪ لـ ٢٫٩٪ حسب النظام. مفيش دراسات قيّمت وفيات الأم أو الجنين، ومفيش بيانات عن اكتشاف السكري اللي مش متشخص قبل الحمل. كل الدراسات قبل تصنيف WHO سنة ٢٠١٣.",
+       "en": "Universal screening may increase detection of gestational diabetes, but the evidence is very uncertain. One non-randomised study at critical risk of bias found 2.2% versus 0.8% to 2.9% depending on the regimen. No study assessed maternal or perinatal death, and there were no data on detecting previously undiagnosed diabetes. All studies predate the 2013 WHO classification."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش إجابة قاطعة. المراجعة بتقول إننا محتاجين تجارب أكبر بالمعايير الحديثة.",
+       "en": "There is no settled answer. The review says we need larger trials using current criteria."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال إن سؤال شائع جدًا في العيادة ممكن يكون دليله ضعيف للدرجة دي.",
+     "en": "An example of a very common clinic question with surprisingly weak evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "Cochrane",
+      "en": "Cochrane"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43209158/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "بالون Optilume في ضيق الإحليل: نتايج بتفضل لحد ٥ سنين",
+     "en": "Optilume drug-coated balloon for urethral stricture: results hold to five years"
+    },
+    "meta": {
+     "ar": "Journal of Endourology · ١٧ ديسمبر ٢٠٢٦ · ٢٦ دراسة",
+     "en": "Journal of Endourology · 17 December 2026 · 26 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ضيق الإحليل عند الرجال بيرجع بعد التوسيع أو القطع في نسبة كبيرة. بالون مغطى بالباكليتاكسيل بيحاول يقلل الرجوع.",
+       "en": "Male urethral stricture recurs after dilation or incision in a large share of patients. A paclitaxel-coated balloon aims to reduce recurrence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لـ ٢٦ دراسة (تجارب ودراسات مستقبلية ورجعية وحالات أحادية)، وقسّموا النتايج على فترات: ٠–١٢ و١٢–٢٤ و٢٤–٦٠ شهر.",
+       "en": "A systematic review and meta-analysis of 26 studies (randomised, prospective, retrospective and single-arm), with outcomes split into 0-12, 12-24 and 24-60 month intervals."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نسبة الحرية من إعادة التدخل: ٨٥٪ في السنة الأولى، ٨٢٪ من ١٢ لـ ٢٤ شهر، و٧٩٪ من ٢٤ لـ ٦٠ شهر. سكور IPSS وسكور الحياة والـ postvoid residual نزلوا، والـ Qmax زاد، ووظيفة الانتصاب فضلت مستقرة.",
+       "en": "Freedom from reintervention was 85% in the first year, 82% from 12 to 24 months and 79% from 24 to 60 months. IPSS, quality-of-life score and postvoid residual fell, peak flow rose, and erectile function stayed stable."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام بتشير لثبات معقول، بس أغلب الدراسات أحادية من غير مجموعة مقارنة.",
+       "en": "The numbers suggest reasonable durability, but most studies are single-arm without a comparator."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي رقم تقدر تقوله لمريض بيسأل: «هترجع تاني امتى؟».",
+     "en": "It gives you a number for the patient asking when the stricture comes back."
+    },
+    "source": {
+     "label": {
+      "ar": "J Endourol",
+      "en": "J Endourol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43207251/"
+    }
+   },
+   {
+    "title": {
+     "ar": "PTEN في سرطان البروستاتا بعد الجراحة: مش عامل تنبؤ",
+     "en": "PTEN in prostate cancer after surgery: not a prognostic marker"
+    },
+    "meta": {
+     "ar": "European Urology · ١٧ ديسمبر ٢٠٢٦ · تحليل NRG/RTOG 96-01",
+     "en": "European Urology · 17 December 2026 · NRG/RTOG 96-01 analysis"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فقد PTEN بيتكلموا عنه كعامل تنبؤ في سرطان البروستاتا، والفكرة إنه ممكن يحدد مين يستفيد من العلاج الهرموني مع الإشعاع بعد الجراحة.",
+       "en": "PTEN loss is discussed as a prognostic marker in prostate cancer, with the idea that it might identify who benefits from hormonal therapy with postoperative radiation."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل عينات من تجربة NRG/RTOG 96-01: ٣٥٢ عينة اتقاست بالـ transcriptomic classifier و٣٣٨ بالـ immunohistochemistry، و٢٨٦ بالطريقتين. قارنوا الاتفاق، والتنبؤ، والتفاعل مع العلاج الهرموني.",
+       "en": "An analysis of specimens from NRG/RTOG 96-01: 352 assessed by transcriptomic classifier, 338 by immunohistochemistry and 286 by both. They compared agreement, prognosis and interaction with hormonal therapy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الاتفاق بين الطريقتين ٧٦٪ (Cohen's κ = ٠٫٤٣). PTEN بالطريقتين مكنش مرتبط بالعيش ولا بوفاة السرطان ولا بالانتشار (كل p > ٠٫٠٥). فيه تفاعل بين PTEN بالـ IHC والعلاج الهرموني للعيش (p=0.03) والانتشار (p=0.02)، بس مش بالطريقة التانية.",
+       "en": "Agreement between methods was 76% (Cohen's kappa 0.43). PTEN by either method was not associated with survival, cancer-specific mortality or metastasis (all p > 0.05). There was an interaction between PTEN by immunohistochemistry and hormonal therapy for survival (p=0.03) and metastasis (p=0.02), but not by the other assay."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الطريقتين مش متفقين، والنتيجة مش متسقة. PTEN لسه مش جاهز للاستخدام كعلامة.",
+       "en": "The two assays disagree and the result is inconsistent. PTEN is not ready as a marker."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده تحذير من biomarker بيلف في المؤتمرات من غير تحقق كافي.",
+     "en": "A warning about a biomarker that circulates at conferences without enough validation."
+    },
+    "source": {
+     "label": {
+      "ar": "European Urology",
+      "en": "European Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43206212/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "الاكتئاب والقلق عند المصابين بالتوحد في منتصف العمر: أعلى بكتير",
+     "en": "Depression and anxiety in autistic adults in midlife: much higher"
+    },
+    "meta": {
+     "ar": "Autism · ١٨ ديسمبر ٢٠٢٦ · ١٨ دراسة",
+     "en": "Autism · 18 December 2026 · 18 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "بنشوف قلق واكتئاب عند الأطفال والشباب المصابين بالتوحد، بس مش معروف إذا كان ده بيفضل في منتصف العمر وكبر السن.",
+       "en": "We see anxiety and depression in autistic children and young adults, but it is unclear whether this persists into midlife and older age."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز: ١٨ دراسة قارنت بالغين مصابين بالتوحد (تشخيص أو سمات عالية) بغير المصابين، بمتوسط عمر ٤٠ سنة أو أكتر. ١٠ دراسات للقلق و١٢ للاكتئاب.",
+       "en": "A systematic review and meta-analysis: 18 studies comparing autistic adults (diagnosis or elevated traits) with non-autistic adults, mean age 40 or older. Ten studies covered anxiety and 12 depression."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الفرق كبير: للقلق g = ١٫١٩ (95% CI ٠٫٩٥–١٫٤٢، p<.001، I2 ٨٨٪)، وللاكتئاب g = ١٫١٩ (١٫٠٣–١٫٤٢، p<.001، I2 ٨٠٪). النتايج فضلت ثابتة في تحليلات الحساسية.",
+       "en": "The gap is large: g = 1.19 for anxiety (95% CI 0.95-1.42, p<.001, I2 88%) and g = 1.19 for depression (1.03-1.42, p<.001, I2 80%). Sensitivity analyses kept the effect sizes large."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفروق دي مش بتقل مع العمر. في العيادة، لو فيه شك في التوحد، لازم تسأل عن القلق والاكتئاب.",
+       "en": "The gap does not shrink with age. In clinic, if autism is suspected, ask about anxiety and depression."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر سؤالك في العيادة: التوحد مش بس في الأطفال، ومضاعفاته النفسية مستمرة.",
+     "en": "It changes your clinic question: autism is not only paediatric, and its mental health burden persists."
+    },
+    "source": {
+     "label": {
+      "ar": "Autism",
+      "en": "Autism"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43209842/"
+    }
+   },
+   {
+    "title": {
+     "ar": "CBT للأرق في مرضى HIV: النوم بيتحسن، والالتهاب مش بيتغير",
+     "en": "CBT for insomnia in people with HIV: sleep improves, inflammation does not"
+    },
+    "meta": {
+     "ar": "AIDS · ١٨ ديسمبر ٢٠٢٦ · ٣٠ مشارك",
+     "en": "AIDS · 18 December 2026 · 30 participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأرق شائع في مرضى HIV، والالتهاب المزمن مرتبط بمضاعفات. السؤال: لو عالجنا الأرق، الالتهاب بيقل؟",
+       "en": "Insomnia is common in people with HIV and chronic inflammation is linked to complications. The question is whether treating insomnia lowers inflammation."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة pilot عشوائية ٢٤ أسبوع: ١٦ مريض على HIV منضبط فيروسيًا خدوا CBT رقمي للأرق (SHUTi)، و١٤ في مجموعة كنترول نشطة. قاسوا hsCRP وباقي علامات الالتهاب.",
+       "en": "A 24-week pilot randomised trial: 16 virologically suppressed people with HIV received digital CBT for insomnia (SHUTi) and 14 an active control. They measured hsCRP and other inflammatory markers."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ SHUTi مقللش hsCRP ولا أي علامة التهاب تانية. المجموعتين اتحسن عندهم الأرق بوضوح، ومجموعة الـ SHUTi كان عندها زيادة متوسطة في CD4.",
+       "en": "SHUTi did not lower hsCRP or any other inflammatory marker. Both groups improved meaningfully on insomnia, and the SHUTi group had a moderate rise in CD4 count."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "دراسة صغيرة جدًا (٣٠ مشارك)، فمينفعش نستنتج إن الالتهاب مش بيتأثر. النتيجة سلبية على عينة صغيرة.",
+       "en": "With 30 participants this cannot rule out an effect on inflammation. It is a negative result on a small sample."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن العلاج النفسي بيفيد النوم، بس مينفعش نفترض إنه بيغير الالتهاب من غير دليل.",
+     "en": "Psychological treatment helps sleep, but we cannot assume it changes inflammation without evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "AIDS",
+      "en": "AIDS"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43209101/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: humility",
+   "en": "Today's tip · PPH: humility"
+  },
+  "paragraphs": [
+   {
+    "ar": "قبل ما تنام النهاردة، خد ١٠ دقايق واكتب في نوتة على تليفونك ٣ حاجات مش فاهمها من يومك. متدوّرش عليها دلوقتي، اكتبهم وبس.",
+    "en": "Before you sleep tonight, take 10 minutes and write three things you did not understand from your day in a note on your phone. Do not look them up now, just write them."
+   },
+   {
+    "ar": "بكرة الصبح اختار واحدة منهم بس، ودوّر عليها في ٥ دقايق. الفكرة إنك تسجّل حدود اللي فاهمه قبل ما تعدي عليها، ودي humility.",
+    "en": "Tomorrow morning pick just one of them and spend 5 minutes on it. The point is to record the edge of what you understand before walking past it. That is humility."
+   }
+  ]
+ }
+}
