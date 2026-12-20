@@ -1,0 +1,1110 @@
+{
+ "date": "2026-12-20",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "حاسبة مخاطر جديدة لجراحة قلب المواليد: أرقام لكل عملية",
+     "en": "A new mortality calculator for newborn cardiac surgery: numbers per operation"
+    },
+    "meta": {
+     "ar": "Journal of Thoracic and Cardiovascular Surgery · ١٨ ديسمبر ٢٠٢٦ · ١٨٠٣ مولود",
+     "en": "Journal of Thoracic and Cardiovascular Surgery · 18 December 2026 · 1,803 newborns"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جراحة قلب المواليد فيها عمليات مختلفة جدًا، ومخاطرها مختلفة. الأهل والفريق محتاجين رقم لكل عملية، مش رقم عام.",
+       "en": "Newborn cardiac surgery covers very different operations with very different risks. Families and teams need a number per operation, not one general figure."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "بيانات من ٩ مراكز في AATS Quality Gateway: عمليات arterial switch، وNorwood أو hybrid، وإصلاح القوس مع VSD، وإصلاح truncus. قسّموا البيانات ٨٠/٢٠ للتطوير والاختبار، وعملوا موديل random forest للوفيات حول العملية.",
+       "en": "Data from 9 centres in the AATS Quality Gateway: arterial switch, Norwood or hybrid palliation, arch repair with VSD, and truncus repair. Data were split 80/20 for training and testing, and a random forest model estimated perioperative mortality."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٨٠٣ مولود، والوفيات ٥٫٨٪. الـ AUC في مجموعة الاختبار: ٠٫٨٦٨ للـ ASO وASO-VSD وtruncus وCoA-VSD (95% CI ٠٫٧٥٤–١٫٠)، و٠٫٧٨٣ للـ Norwood (٠٫٦٥٠–٠٫٨٩٧)، و٠٫٧٩٤ للـ hybrid (٠٫٥٤٠–١٫٠).",
+       "en": "There were 1,803 newborns and mortality was 5.8%. Test-set AUC was 0.868 for ASO, ASO-VSD, truncus and CoA-VSD (95% CI 0.754-1.0), 0.783 for the Norwood (0.650-0.897) and 0.794 for hybrid palliation (0.540-1.0)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الموديل متاح على ويب، والأرقام أحسن في العمليات اللي عندها حالات أكتر. الـ Norwood أضعف، وده متوقع.",
+       "en": "The model is on the web, and it performs better where there are more cases. The Norwood is weakest, which is expected."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيخليك تدخل الـ heart team وأنت عارف رقمك، مش بتتكلم كلام عام.",
+     "en": "It lets you walk into the heart team with a number instead of general talk."
+    },
+    "source": {
+     "label": {
+      "ar": "JTCVS",
+      "en": "JTCVS"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211870/"
+    }
+   },
+   {
+    "title": {
+     "ar": "جراحة صمامين مع بعض: الوفيات أقل من المتوقع، والعيش على المدى المتوسط بيتحدد بالمخاطر",
+     "en": "Combined aortic and mitral surgery: mortality below predicted, mid-term survival tracks risk"
+    },
+    "meta": {
+     "ar": "Journal of Thoracic and Cardiovascular Surgery · ١٨ ديسمبر ٢٠٢٦ · ٥٧٥ مريض",
+     "en": "Journal of Thoracic and Cardiovascular Surgery · 18 December 2026 · 575 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جراحة الصمام الميترالي والأورطي مع بعض عملية كبيرة، ومخاطرها في الواقع مش واضحة، وموديلات المخاطر بتقلل أو بتزيد تقديرها.",
+       "en": "Combined mitral and aortic surgery is a big operation with uncertain real-world risk, and risk models can overestimate or underestimate it."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٥٧٥ مريض في مركز واحد من ٢٠١١ لـ ٢٠٢٥، متقسمين على تلتات حسب STS predicted risk of mortality. قارنوا الوفيات الملاحظة بالمتوقعة (O:E)، وتابعوا العيش لـ ٧ سنين.",
+       "en": "575 patients at one centre from 2011 to 2025, split into tertiles of the STS predicted risk of mortality. They compared observed with expected mortality (O:E) and followed survival for 7 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوفيات الجراحية ٥٫٦٪ (95% CI ٣٫٨–٧٫٨) مقابل توقع ٨٫٨٪، يعني O:E ٠٫٦٣. في التلتات: ١٫٠٪ و٣٫١٪ و١٢٫٦٪ (O:E ٠٫٤٠ و٠٫٤٨ و٠٫٧٢). الـ PROM فرّق بين المرضى (AUC ٠٫٧٥). العيش ٧ سنين ٤٧٫٥٪، وفي التلتات ٧١٫١٪ و٤٣٫٩٪ و٣١٫١٪ (p<0.001).",
+       "en": "Operative mortality was 5.6% (95% CI 3.8-7.8) against a predicted 8.8%, an O:E of 0.63. By tertile it was 1.0%, 3.1% and 12.6% (O:E 0.40, 0.48 and 0.72). PROM discriminated between patients (AUC 0.75). Seven-year survival was 47.5%, and 71.1%, 43.9% and 31.1% across tertiles (p<0.001)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج أحسن من المتوقع في مركز واحد، والفرق بين التلتات كبير. ده مركز واحد، فمينفعش يتعمم على كل المستشفيات.",
+       "en": "Outcomes beat the prediction at one centre, and the gap between tertiles is large. This is a single centre and cannot be generalised to every hospital."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن موديل المخاطر أداة للنقاش، مش حكم نهائي، وإن الفرق بين المريض والمريض ضخم.",
+     "en": "It shows a risk model is a discussion tool, not a verdict, and that the spread between patients is huge."
+    },
+    "source": {
+     "label": {
+      "ar": "JTCVS",
+      "en": "JTCVS"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211869/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "tip-apex distance المحسوب من الكالار: مش أدق من العادي في توقع الـ cut-out",
+     "en": "Calcar-referenced tip-apex distance: no better than standard TAD for predicting cut-out"
+    },
+    "meta": {
+     "ar": "Orthopaedics & Traumatology: Surgery & Research · ١٨ ديسمبر ٢٠٢٦ · مراجعة مع بيانات فردية",
+     "en": "Orthopaedics & Traumatology: Surgery & Research · 18 December 2026 · IPD meta-analysis"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ cut-out بعد تثبيت كسر الفخذ بالـ DHS مشكلة معروفة، والـ tip-apex distance (TAD) مؤشر شائع. الفكرة إن حسابه من الكالار (calTAD) أدق.",
+       "en": "Cut-out after DHS fixation of a hip fracture is a known problem, and the tip-apex distance is a familiar measure. The claim is that measuring it from the calcar is more accurate."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز على بيانات المرضى الفردية: قارنوا TAD وcalTAD في توقع الـ cut-out، وبصّوا على القدرة التمييزية والعتبات وقابلية نقلها لمجموعات تانية.",
+       "en": "A systematic review and individual patient data meta-analysis comparing TAD and calTAD for predicting cut-out, looking at discrimination, thresholds and whether they transport to other cohorts."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ pooled OR ١٫٧٨ (95% CI ٠٫٨٣–٣٫٨٤)، وبعد تعديل السن والجنس ١٫٨٣ (٠٫٨٦–٣٫٩٣). بعض الموديلات (one-stage وFirth وBayesian) طلعت فوق ١. مفيش فرق في التمييز بين calTAD وTAD (فرق C-statistic +٠٫٠٥، 95% CI −٠٫٠٣ لـ +٠٫١٣). العتبات في البيانات الفردية من ٢٤ لـ ٣٨ مم، ومعدّتش كويس على مجموعات تانية.",
+       "en": "The pooled OR was 1.78 (95% CI 0.83-3.84) and 1.83 (0.86-3.93) after age and sex adjustment, with some models (one-stage, Firth, Bayesian) above 1. There was no difference in discrimination between calTAD and TAD (C-statistic difference +0.05, 95% CI -0.03 to +0.13). Thresholds in the individual data ranged from 24 to 38 mm and did not transport well."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المرضى اللي عملوا cut-out كان عندهم calTAD أعلى، بس القيمة المضافة على TAD مش واضحة. اليقين متوسط للارتباط وضعيف للعتبة.",
+       "en": "Patients with cut-out had higher calTAD, but the added value over TAD is not clear. Certainty is moderate for the association and low for the threshold."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن مؤشر جديد مش دايماً أحسن، والقياس الأبسط ممكن يكفي.",
+     "en": "It shows a newer measure is not always better, and the simpler one may be enough."
+    },
+    "source": {
+     "label": {
+      "ar": "OTSR",
+      "en": "OTSR"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211773/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الرضاعة على مدى الحياة وفيتامين د والعضم: مفيش زيادة في الهشاشة",
+     "en": "Lifetime breastfeeding and bone health: no rise in osteoporosis or fracture"
+    },
+    "meta": {
+     "ar": "Osteoporosis International · ١٨ ديسمبر ٢٠٢٦ · متابعة ٢١ سنة",
+     "en": "Osteoporosis International · 18 December 2026 · 21-year follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فيه قلق شائع إن الرضاعة بتسحب الكالسيوم من عضم الأم، وإنها تزيد خطر الهشاشة بعدين. البيانات الطويلة كانت قليلة.",
+       "en": "There is a common worry that breastfeeding draws calcium from the mother's bone and raises later osteoporosis risk. Long-term data were thin."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل cohort من بيانات صحية إدارية في ألبرتا: نساء متابعين ٢١ سنة في المتوسط، وحسبوا hazard ratios مع تعديل سنة الميلاد والتعليم والتدخين وعدد الولادات ومؤشر كتلة الجسم المتغير مع الوقت واستئصال المبيض والرحم.",
+       "en": "A cohort analysis of Alberta administrative health data: women followed for a median of 21 years, with hazard ratios adjusted for birth year, education, smoking, parity, time-varying BMI, oophorectomy and hysterectomy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مفيش ارتباط بين مدة الرضاعة على مدى الحياة وهشاشة العضم أو الكسور: ٣٫٧ لكل ١٠٠ شخص-سنة في اللي رضعوا أقل من شهر، مقابل ٣٫٦ في اللي رضعوا ٢٤ شهر، وaHR ١٫٠٠ (95% CI ٠٫٩٣–١٫٠٧). النتيجة ثابتة في تحليلات عدد الولادات والسن وحالة انقطاع الطمث.",
+       "en": "There was no association between lifetime breastfeeding and osteoporosis or fracture: 3.7 per 100 person-years with under a month of breastfeeding versus 3.6 with 24 months, aHR 1.00 (95% CI 0.93-1.07). Results held across parity, age and menopausal status."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرضاعة مش بتزيد هشاشة العضم، وده بيشيل قلق بيتقال للأمهات كتير.",
+       "en": "Breastfeeding does not raise osteoporosis risk, which removes a worry often told to mothers."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده رقم ينفع تقوله لأم بترضع وبتسأل عن عضمها.",
+     "en": "It is a number you can give a breastfeeding mother asking about her bones."
+    },
+    "source": {
+     "label": {
+      "ar": "Osteoporos Int",
+      "en": "Osteoporos Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43210323/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "أورام البطينات فوق الخيمة: مين بياخد استئصال كامل ومين بيحتاج shunt",
+     "en": "Supratentorial intraventricular tumours: who gets gross total resection and who needs a shunt"
+    },
+    "meta": {
+     "ar": "World Neurosurgery · ١٨ ديسمبر ٢٠٢٦ · ١٧٠ مريض",
+     "en": "World Neurosurgery · 18 December 2026 · 170 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أورام جوه البطينات فوق الخيمة نادرة، والجراح بيواجه سؤالين: أقدر أشيل الورم كله؟ والمريض هيحتاج shunt بعد العملية؟",
+       "en": "Tumours inside the supratentorial ventricles are rare, and the surgeon faces two questions: can the tumour come out completely, and will the patient need a shunt afterwards?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "سلسلة من مركز واحد في كراتشي: ١٧٠ مريض (٣١ طفل)، متوسط العمر ٣٢ سنة. قارنوا النتائج الوظيفية بـ modified Rankin Scale، وحللوا عوامل الاستئصال الكامل والاعتماد على shunt.",
+       "en": "A single-centre series in Karachi: 170 patients (31 children), mean age 32. They measured functional outcome with the modified Rankin Scale and analysed predictors of gross total resection and shunt dependence."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٨٪ كانوا بحالة كويسة قبل العملية (mRS ٠–١)، و٥٦٪ الأورام في البطين الجانبي. الاستئصال الكامل حصل في ٥٩٪ (٨٧ من ١٤٧). المضاعفات ٣٦٪. الاستئصال الكامل ارتبط بالـ temporal transcortical-transventricular approach (OR ٩٫٠٤، p=0.041) وبالأورام منخفضة الدرجة (OR ٩٫٤٨، p=0.006). الاستسقاء قبل العملية كان قريب من الدلالة للـ shunt (OR ٧٫٦٨، p=0.054). الرجوع ٢٣٪، والوفيات في أول ٣٠ يوم ٤٫٢٪.",
+       "en": "78% had a good preoperative status (mRS 0-1) and 56% of tumours were in the lateral ventricle. Gross total resection was achieved in 59% (87 of 147). Complications occurred in 36%. Complete resection was associated with the temporal transcortical-transventricular approach (OR 9.04, p=0.041) and low-grade tumours (OR 9.48, p=0.006). Preoperative hydrocephalus trended towards shunt dependence (OR 7.68, p=0.054). Recurrence was 23% and 30-day mortality 4.2%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المدخل الجراحي ودرجة الورم هما اللي بيحددوا الاستئصال الكامل. الاستسقاء قبل العملية إشارة للـ shunt، بس النتيجة مش حاسمة.",
+       "en": "Approach and tumour grade drove complete resection. Preoperative hydrocephalus flags shunt risk, but the result was not conclusive."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيديك كلام محدد تقوله للأسرة قبل العملية عن احتمالات الاستئصال والـ shunt.",
+     "en": "It gives you specific numbers for the family conversation about resection and shunts."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211871/"
+    }
+   },
+   {
+    "title": {
+     "ar": "شوانوما جوه المخ والبطينات: استئصال كامل ونسبة رجوع قليلة",
+     "en": "Intraparenchymal and intraventricular schwannomas: high resection rates, low recurrence"
+    },
+    "meta": {
+     "ar": "World Neurosurgery · ١٨ ديسمبر ٢٠٢٦ · ١٥٨ حالة",
+     "en": "World Neurosurgery · 18 December 2026 · 158 cases"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الشوانوما بتتوجد عادة على الأعصاب، لكن ساعات بتطلع جوه المخ أو البطينات، وده نادر والتشخيص قبل العملية صعب.",
+       "en": "Schwannomas usually sit on nerves, but occasionally appear inside the brain or ventricles, which is rare and hard to diagnose before surgery."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "١٦ مريض في مستشفى Xiangya من ٢٠١٠ لـ ٢٠٢٥، زائد ١٤٢ حالة منشورة، والمجموع ١٥٨ حالة. وصفوا الأعراض والصور ونتايج الجراحة.",
+       "en": "Sixteen patients at Xiangya Hospital from 2010 to 2025 plus 142 published cases, 158 in total. They described symptoms, imaging and surgical outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الصداع في ٤٣٪ والتشنجات في ٤٣٪ من الحالات المحلية، وفي الحالات المنشورة ٤٦٪ و٣٥٪. ٩٤٪ من الحالات المحلية كانت جوه النسيج. الاستئصال الكامل ١٥ من ١٥ في الحالات المحلية، و٩٠٪ في المنشورة. الرجوع ١٫٢٪ (حالة من ٨٥).",
+       "en": "Headache and seizures each occurred in 43% of the local cases, and in 46% and 35% of published cases. 94% of local lesions were intraparenchymal. Gross total resection was 15 of 15 locally and 90% in published cases. Recurrence was 1.2% (1 of 85)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ورم نادر بس استئصاله بينفع، والرجوع قليل. التحليل وصفي، فمفيش مقارنة بين طرق علاج.",
+       "en": "It is a rare tumour that resects well with low recurrence. The analysis is descriptive, with no comparison between treatments."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوسّع تشخيصك التفريقي لأي ورم جوه المخ مش شبه اللي متوقع.",
+     "en": "It widens the differential for an intraparenchymal lesion that does not look like the usual tumour."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211873/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "فتق الحجاب الحاجز المنسد: ٥٪ وفيات داخل المستشفى، والإصلاح مرتبط برجوع أقل",
+     "en": "Obstructed diaphragmatic hernia: 5% inpatient mortality, and repair linked to less recurrence"
+    },
+    "meta": {
+     "ar": "Journal of Gastrointestinal Surgery · ١٨ ديسمبر ٢٠٢٦ · ١٤٨٧٥ مريض",
+     "en": "Journal of Gastrointestinal Surgery · 18 December 2026 · 14,875 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فتق الحجاب الحاجز لما بيتسد بيمثل طارئة، والدليل على أفضل توقيت للجراحة قليل.",
+       "en": "An obstructed diaphragmatic hernia is an emergency, and evidence on the best timing of repair is thin."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "بيانات وطنية فرنسية: كل حالات الدخول الأولى بفتق حجاب حاجز منسد أو متغرر من ٢٠١٤ لـ ٢٠٢٣. قارنوا الإصلاح في نفس الدخلة بالإصلاح الاختياري المتأخر، وحسبوا الرجوع بـ Fine-Gray مع الوفاة كمنافس.",
+       "en": "French national data: all first admissions for obstructed or gangrenous diaphragmatic hernia from 2014 to 2023. They compared repair during the index admission with delayed elective repair, using Fine-Gray models with death as a competing event."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٤٨٧٥ مريض، ١٧٫١٪ اتعمل لهم إصلاح في نفس الدخلة. الوفيات داخل المستشفى ٥٫٢٪، وبعد ٩٠ يوم ٩٫٨٪. الإصلاح الفوري كان مرتبط بوفيات أقل (٤٫٤٪ مقابل ٥٫٤٪ داخل المستشفى، و٧٫٠٪ مقابل ١٠٫٤٪ بعد ٩٠ يوم). الرجوع بعد ٥ سنين ٤٫٧٪ مع الإصلاح مقابل ٩٫١٪ من غيره (aSDHR ٠٫٤٩، 95% CI ٠٫٤–٠٫٦). ٤٧٧ مريض عملوا إصلاح اختياري متأخر بوفيات ١٫٧٪، والرجوع ٣٫٩٪.",
+       "en": "Of 14,875 patients, 17.1% had an index repair. In-hospital mortality was 5.2% and 90-day mortality 9.8%. Index repair was associated with lower mortality (4.4% versus 5.4% in hospital, and 7.0% versus 10.4% at 90 days). Five-year recurrence was 4.7% with repair versus 9.1% without (aSDHR 0.49, 95% CI 0.4-0.6). 477 patients had delayed elective repair with 1.7% mortality and 3.9% recurrence."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الإصلاح مرتبط برجوع أقل، والتأخير الاختياري ليه وفيات أقل. القرار بيفرق حسب حالة المريض في الطارئة.",
+       "en": "Repair is associated with less recurrence, and delayed elective repair has lower mortality. The choice depends on how the patient is doing in the emergency."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده رقم ينفع في نقاش الـ on-call: تنزل تعمل الإصلاح في نفس الدخلة ولا تأجله؟",
+     "en": "A number for the on-call discussion: repair now or plan it later?"
+    },
+    "source": {
+     "label": {
+      "ar": "J Gastrointest Surg",
+      "en": "J Gastrointest Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211919/"
+    }
+   },
+   {
+    "title": {
+     "ar": "CADx في تنظير القولون: حساسية عالية ونوعية ضعيفة، وواحد من كل خمسة «مش عارف»",
+     "en": "CADx in colonoscopy: high sensitivity, poor specificity, and one in five reads as no prediction"
+    },
+    "meta": {
+     "ar": "Scandinavian Journal of Gastroenterology · ١٨ ديسمبر ٢٠٢٦ · ٤٨٤ زائدة",
+     "en": "Scandinavian Journal of Gastroenterology · 18 December 2026 · 484 polyps"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ CADx بيتوقع نوع الزائدة وقت التنظير، وده بيسمح بترك الزوائد الصغيرة في مكانها. السؤال: بيشتغل في الحياة العادية بكفاءة قد إيه؟",
+       "en": "CADx predicts polyp type during colonoscopy, which can allow small polyps to be left in place. The question is how well it works in routine practice."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة retrospective: كل المرضى اللي عملوا تنظير بمساعدة CADx مع استئصال زوائد من مايو ٢٠٢٢ لأغسطس ٢٠٢٣، والباثولوجي هو المرجع. ٤٨٤ زائدة.",
+       "en": "A retrospective study: all patients who had CADx-assisted colonoscopy with polypectomy from May 2022 to August 2023, with histology as the reference. 484 polyps."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الحساسية ٩٧٫٣٪ والنوعية ٢٩٫٦٪، والـ PPV ٦٧٫٨٪ والـ NPV ٨٧٫٦٪. في الزوائد الصغيرة في المستقيم والسيني: الحساسية ٩٤٫٥٪ والنوعية ٣٨٫٥٪ والـ NPV ٩٠٫٨٪، وده ممكن يمنع ٢٢٫٦٪ من الاستئصال غير الضروري. الـ «no prediction» حصل في ١٧٫٦٪ من الزوائد، و٥٢٫٩٪ منها كانت adenoma.",
+       "en": "Sensitivity was 97.3% and specificity 29.6%, with a PPV of 67.8% and an NPV of 87.6%. For diminutive rectosigmoid polyps, sensitivity was 94.5%, specificity 38.5% and NPV 90.8%, potentially avoiding 22.6% of unnecessary polypectomies. A no-prediction result occurred in 17.6% of polyps, and 52.9% of those were adenomas."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الـ CADx بينفي الأورام بكفاءة، بس مش بيأكدها. استراتيجية الترك في المكان تنفع للصغيرة في المستقيم والسيني بس، ولازم تستثني الـ no prediction.",
+       "en": "CADx is good at ruling tumours out and weak at confirming them. Leave-in-situ works only for small rectosigmoid polyps and must exclude no-prediction cases."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيغيّر قرارك في التنظير: مين تسيبه ومين تستأصله، وإيه اللي تعمله لما الجهاز يقول مش عارف.",
+     "en": "It changes the decision in the scope: what to leave, what to resect, and what to do when the machine says it does not know."
+    },
+    "source": {
+     "label": {
+      "ar": "Scand J Gastroenterol",
+      "en": "Scand J Gastroenterol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43210059/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "ريبوباتايد بالفم للسمنة: نزول وزن قريب من ١٠٪ في تجربة صينية",
+     "en": "Oral ribupatide for obesity: about 10% weight loss in a Chinese trial"
+    },
+    "meta": {
+     "ar": "Lancet Diabetes & Endocrinology · ١٨ ديسمبر ٢٠٢٦ · تجربة عشوائية",
+     "en": "Lancet Diabetes & Endocrinology · 18 December 2026 · randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أدوية السمنة الفموية بتتطور بسرعة، وأغلبها لسه في مراحل مبكرة. الريبوباتايد دواء فموي جديد، والبيانات الأولى كانت من الصين.",
+       "en": "Oral obesity drugs are moving fast and most are early in development. Ribupatide is a new oral agent and the first data came from China."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية متعددة المراكز على بالغين صينيين عندهم سمنة: placebo مقابل ١٠ و٢٥ و٥٠ مجم، وتابعوا نزول الوزن والأعراض الجانبية.",
+       "en": "A multicentre randomised trial in Chinese adults with obesity: placebo versus 10, 25 and 50 mg, tracking weight loss and adverse events."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نزول الوزن كان ٩٫٧٪ في مجموعة ٢٥ مجم (95% CI −١٢٫٦ لـ −٦٫٨) و٩٫٢٪ في ٥٠ مجم (−١٢٫٢ لـ −٦٫٣)، وp<0.0001 في الاتنين. الأعراض الجانبية ٨٠–٨٤٪ في كل المجموعات، وأغلبها هضمية خفيفة أو متوسطة، ومفيش حالات وقفت العلاج بسببها. ٤ أحداث خطيرة، وواحد منها بس ممكن يكون مرتبط بالدواء.",
+       "en": "Weight loss was 9.7% in the 25 mg group (95% CI -12.6 to -6.8) and 9.2% in the 50 mg group (-12.2 to -6.3), both p<0.0001. Adverse events occurred in 80-84% across groups, mostly mild to moderate gastrointestinal events, with no discontinuations because of them. There were four serious events, only one possibly related to treatment."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام أقل من جراحات السمنة وأعلى من semaglutide في تجارب مشابهة، بس المقارنة مش من نفس التجربة. التجربة صغيرة وممولة من الشركة.",
+       "en": "The numbers are below bariatric surgery and above semaglutide in similar trials, but that comparison is not from the same study. The trial is small and industry funded."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوسّع الصورة اللي بتقولها لمريض بيسأل عن حبوب للسمنة.",
+     "en": "It widens what you can tell a patient asking about weight-loss pills."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet D&E",
+      "en": "Lancet D&E"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211659/"
+    }
+   },
+   {
+    "title": {
+     "ar": "closed loop ثنائي الهرمون في النوع الأول: أحسن من الحقن، مش أحسن من hybrid",
+     "en": "Dual-hormone closed loop in type 1 diabetes: better than injections, not better than hybrid"
+    },
+    "meta": {
+     "ar": "Lancet Regional Health Europe · ١٨ ديسمبر ٢٠٢٦ · تجربة عشوائية",
+     "en": "Lancet Regional Health Europe · 18 December 2026 · randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأنظمة المغلقة بتحقن الأنسولين تلقائيًا، والأنظمة ثنائية الهرمون بتضيف الجلوكاجون كمان. السؤال: بتضيف فايدة على الأنظمة المتاحة؟",
+       "en": "Closed-loop systems deliver insulin automatically, and dual-hormone systems add glucagon. The question is whether they add benefit over available systems."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية على بالغين عندهم سكري نوع أول: نظام مغلق ثنائي الهرمون مقابل حقن متعددة يوميًا أو نظام hybrid مغلق. قاسوا الوقت في المدى المطلوب.",
+       "en": "A randomised trial in adults with type 1 diabetes: dual-hormone fully closed loop versus multiple daily injections or hybrid closed loop. They measured time in range."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوقت في المدى اتحسن مع النظام الثنائي مقابل الحقن المتعددة، لكن مقابل الـ hybrid المغلق مفيش فرق (فرق معدل −٠٫٤٪، 95% CI −٣٫٧ لـ ٢٫٩، P=0.80). ٥٩ من ١١٩ (٥٠٪) وقفوا التدخل أثناء التجربة. ٩ أحداث هبوط شديد في مجموعة النظام الثنائي مقابل ٢ في المعتاد.",
+       "en": "Time in range improved with the dual-hormone system versus multiple injections, but not versus the hybrid closed loop (adjusted mean difference -0.4%, 95% CI -3.7 to 2.9, P=0.80). 59 of 119 participants (50%) stopped the intervention during the trial. Nine severe hypoglycaemia events occurred in the dual-hormone group versus two in usual care."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة في التعقيد مش بتضيف فايدة على الـ hybrid، ونص المشاركين وقفوا. ده مهم قبل ما تفكر في نظام أغلى.",
+       "en": "Extra complexity adds nothing over hybrid, and half the participants stopped. That matters before considering a more expensive system."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال إن التقنية الأعقد مش دايماً أحسن للمريض.",
+     "en": "An example of more complex technology not always being better for the patient."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet Reg Health Eur",
+      "en": "Lancet Reg Health Eur"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43207695/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "رضيع ساخن أقل من ٩٠ يوم: عدوى بكتيرية خطيرة في ١٢٪، والخطورة بتقل بالعمر",
+     "en": "Febrile infants under 90 days: serious bacterial infection in 12%, falling sharply with age"
+    },
+    "meta": {
+     "ar": "Journal of Infection and Chemotherapy · ١٨ ديسمبر ٢٠٢٦ · ١٠٠٢ رضيع",
+     "en": "Journal of Infection and Chemotherapy · 18 December 2026 · 1,002 infants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الرضيع الساخن أقل من ٣ شهور معضلة في الطوارئ: تحجزه ولا ترجّعه؟ الأرقام اليابانية بعد التطعيمات كانت قليلة.",
+       "en": "A febrile infant under three months is an emergency department dilemma: admit or send home? Japanese numbers after vaccination programmes were thin."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort في مركز واحد (٣٤٣ نوبة حرارة) وتحليل مجمّع لست مجموعات يابانية. العدوى البكتيرية الخطيرة = UTI أو bacteremia أو التهاب سحايا، والـ invasive = bacteremia أو سحايا أو UTI مع bacteremia.",
+       "en": "A single-centre cohort (343 febrile episodes) plus a pooled analysis of six Japanese cohorts. Serious bacterial infection meant UTI, bacteraemia or meningitis, and invasive disease meant bacteraemia, meningitis or bacteraemic UTI."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في المركز الواحد: العدوى الخطيرة ١٢٫٢٪ والـ invasive ٢٫٩٪، وأغلبها group B streptococcus. في التحليل المجمّع (١٠٠٢ رضيع): ١٢٫٤٪ (95% CI ١٠٫٥–١٤٫٦) و٢٫٨٪ (١٫٩–٤٫٠). الـ invasive نزل من ٧٫٨٪ في أول ٢٨ يوم لـ ٤٫٢٪ من ٢٩ لـ ٦٠ يوم، ولـ ٠٫٩٪ من ٦١ لـ ٩٠ يوم.",
+       "en": "At the single centre, serious infection was 12.2% and invasive disease 2.9%, mostly group B streptococcus. In the pooled analysis of 1,002 infants it was 12.4% (95% CI 10.5-14.6) and 2.8% (1.9-4.0). Invasive disease fell from 7.8% in the first 28 days to 4.2% at 29-60 days and 0.9% at 61-90 days."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "العمر هو المتغير الأهم، والفرق بين حديث الولادة ورضيع شهرين ضخم. البيانات من اليابان، فلازم تحط في حسبانك التطعيمات والسياق المحلي.",
+       "en": "Age is the key variable, and the gap between a newborn and a two-month-old is large. The data are Japanese, so vaccination and local context matter."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي رقم واضح في قرار الحجز بدل الإحساس العام بالخطر.",
+     "en": "It gives a clear number for the admission decision instead of a general sense of risk."
+    },
+    "source": {
+     "label": {
+      "ar": "J Infect Chemother",
+      "en": "J Infect Chemother"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211902/"
+    }
+   },
+   {
+    "title": {
+     "ar": "أكياس العنكبوتية جوه المخ عند الأطفال: الجراحة ممكنة والاختيار حسب المكان",
+     "en": "Intracranial arachnoid cysts in children: surgery is feasible and selection depends on location"
+    },
+    "meta": {
+     "ar": "Neuroscience · ١٨ ديسمبر ٢٠٢٦ · ٩٥ طفل",
+     "en": "Neuroscience · 18 December 2026 · 95 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أكياس العنكبوتية جوه المخ بتتشخص أكتر مع تطور الصور، ومفيش اتفاق على مين يتعمل له جراحة ولا إزاي.",
+       "en": "Intracranial arachnoid cysts are picked up more often with better imaging, and there is no agreement on who should have surgery or how."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة retrospective على ٩٥ طفل ≤١٤ سنة اتعملت لهم جراحة من سبتمبر ٢٠٢١ ليونيو ٢٠٢٤: استئصال كامل، أو استئصال جزئي مع فتح للـ cistern بالمنظار أو الميكروسكوب، أو shunt للكيس.",
+       "en": "A retrospective study of 95 children aged 14 or under operated between September 2021 and June 2024: total resection, partial resection with cystocisternostomy by microscope or endoscope, or cystoperitoneal shunt."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "كل المجموعات كان عندها انكماش واضح في الكيس وتحسن في الأعراض بدرجات مختلفة. المضاعفات البسيطة (subdural effusion وchronic subdural hematoma) مكنش فيها فرق بين الميكروسكوب والمنظار.",
+       "en": "All groups showed clear cyst shrinkage and varying symptom improvement. Minor complications (subdural effusion and chronic subdural haematoma) did not differ between the microscope and endoscope groups."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدراسة وصفية من غير أرقام تفصيلية ولا مجموعة مقارنة، فمينفعش تبنى عليها بروتوكول. الفكرة إن الاختيار يبقى حسب مكان الكيس وحجمه.",
+       "en": "The study is descriptive without detailed numbers or a comparison group, so it cannot drive a protocol. The idea is to choose by cyst location and size."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسأل سؤال بيتكرر في العيادة: نتدخل ولا نتابع؟ الدراسة مش بتحسمه، بس بتوريك الخيارات.",
+     "en": "It raises the question that repeats in clinic: operate or observe? The study does not settle it, but shows the options."
+    },
+    "source": {
+     "label": {
+      "ar": "Neuroscience",
+      "en": "Neuroscience"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211821/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "كورتيزون الحمل ونتايج المدرسة: ارتباط باحتياج أعلى لدعم تعليمي",
+     "en": "Antenatal corticosteroids and school outcomes: a link to more special education"
+    },
+    "meta": {
+     "ar": "BJOG · ١٨ ديسمبر ٢٠٢٦ · مواليد ٢٠٠٣–٢٠١٧",
+     "en": "BJOG · 18 December 2026 · births 2003-2017"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الكورتيزون قبل الولادة المبتسرة بينقذ الرئة، والسؤال القديم: هل له أثر على نمو المخ والتحصيل الدراسي بعدين؟",
+       "en": "Antenatal corticosteroids save preterm lungs, and the old question is whether they affect later brain development and school performance."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort دنماركي: كل الأطفال المولودين من ٢٠٠٣ لـ ٢٠١٧ في ٧ مستشفيات، ومقارنة نتايج المدرسة بين المعرضين للكورتيزون وغيرهم، مع تفاعل مع تعريفات العمر الحملي.",
+       "en": "A Danish cohort: all children born 2003 to 2017 at seven hospitals, comparing school outcomes between exposed and unexposed children, with interaction by gestational age definitions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الكورتيزون كان مرتبط بزيادة احتمال التعليم الخاص: RR ١٫٥٤ (95% CI ١٫٢٦–١٫٨٩) في المولودين في التمام، و١٫٤٦ (١٫٢٨–١٫٦٧) في المبتسرين. مفيش فرق في المعدل التراكمي ولا في نتايج الاختبارات الوطنية. احتمال عدم إكمال التعليم الأساسي كان أعلى في المولودين ٢٣–٣٦ أسبوع: OR ١٫٧٢ (١٫٤٣–٢٫٠٤)، وعدم دخول الاختبار OR ١٫٥٢ (١٫٣٧–١٫٦٩).",
+       "en": "Corticosteroids were associated with more special education: RR 1.54 (95% CI 1.26-1.89) in term-born children and 1.46 (1.28-1.67) in preterm. Grades and national test scores did not differ. Not completing basic education was more likely in children born at 23 to 36 weeks (OR 1.72, 1.43-2.04) and not sitting the national test (OR 1.52, 1.37-1.69)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الارتباط موجود بس التفسير مش واضح: ممكن أثر على النمو، وممكن اختيار في مين بيتعمله اختبار. ده cohort مش تجربة.",
+       "en": "The association is there but the explanation is unclear: it could be an effect on development or selection into testing. This is a cohort, not a trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده سؤال بيتسأل في العيادة: الكورتيزون آمن على المدى الطويل؟ الإجابة أدق من نعم أو لأ.",
+     "en": "A clinic question: is antenatal steroid safe long term? The answer is more precise than yes or no."
+    },
+    "source": {
+     "label": {
+      "ar": "BJOG",
+      "en": "BJOG"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43212717/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "تيليمديسين في المسالك للريف: الاستشارة أسرع ٢١ يوم وأرخص",
+     "en": "Telemedicine in rural urology: consultation 21 days sooner and cheaper"
+    },
+    "meta": {
+     "ar": "Urology · ١٨ ديسمبر ٢٠٢٦ · ٢٢٠ مريض",
+     "en": "Urology · 18 December 2026 · 220 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الوصول لأخصائي مسالك في المناطق الريفية صعب، والمريض بيسافر وبيستنى. التيليمديسين بديل، بس الدليل من تجارب قليل.",
+       "en": "Access to a urologist in rural areas is hard, and patients travel and wait. Telemedicine is an alternative, but trial evidence is limited."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في نيجيريا: ٢٢٠ مريض من الريف اتحولوا لتقييم مسالك، نصهم استشارة تيليمديسين ونصهم زيارة شخصية. النتيجة الأساسية الوقت من التحويل للاستشارة.",
+       "en": "A randomised trial in Nigeria: 220 rural patients referred for urology assessment, half to telemedicine and half to in-person. The primary outcome was time from referral to consultation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوقت ٧ أيام (IQR ٦–١٤) مع التيليمديسين مقابل ٢٨ يوم (٢١–٣٠) مع الزيارة (p<0.001)، والمتوسط ١٠٫١٩ مقابل ٢٧ يوم. تكلفة الاستشارة والمواصلات أقل مع التيليمديسين (p<0.001 في الاتنين)، والرضا متقارب.",
+       "en": "Time was 7 days (IQR 6-14) with telemedicine versus 28 days (21-30) in person (p<0.001), with means of 10.19 versus 27 days. Consultation and transport costs were lower with telemedicine (p<0.001 for both), and satisfaction was similar."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة على نظام صحي مختلف عن مصر، بس الفكرة قابلة للنقل: الاستشارة عن بعد بتقصّر الانتظار وتقلل التكلفة.",
+       "en": "The result comes from a different health system, but the idea transfers: remote consultation shortens the wait and cuts cost."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي حجة عملية لو حد بيسأل عن تيليمديسين في المسالك.",
+     "en": "It gives a practical argument when someone asks about telemedicine in urology."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211741/"
+    }
+   },
+   {
+    "title": {
+     "ar": "استئصال البروستاتا بالروبوت بطريقة Madigan: حفظ القذف في ٦٠٪",
+     "en": "Robotic Madigan prostatectomy: ejaculation preserved in 60%"
+    },
+    "meta": {
+     "ar": "Urology · ١٨ ديسمبر ٢٠٢٦ · ٣١ مريض",
+     "en": "Urology · 18 December 2026 · 31 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "استئصال البروستاتا الكامل بيسيب جزء كبير من المرضى من غير قذف. طريقة Madigan بتحافظ على المسالك التناسلية، والتطبيق بالروبوت جديد.",
+       "en": "Full prostatectomy leaves many patients without ejaculation. The Madigan technique spares the ejaculatory structures, and the robotic version is new."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "سلسلة من ٣١ مريض، متوسط العمر ٦٤ سنة وحجم البروستاتا ١١٠ مل. قاسوا حفظ القذف بعد ١٢ شهر، ووظيفة التبول والانتصاب والمضاعفات.",
+       "en": "A series of 31 patients, median age 64 and median prostate volume 110 mL. They measured ejaculation preservation at 12 months, plus voiding, erectile function and complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "وقت العملية ١١٩ دقيقة، وفقد الدم ٢٠٠ مل، والقسطرة ٥ أيام، والمبيت ٤ أيام. إصابات مجهرية في الإحليل ٩٫٧٪، ومضاعفات ٦٫٥٪. بعد ١٢ شهر: الـ Qmax من ٩٫٢ لـ ٢١ مل/ث، والـ IPSS من ٢١ لـ ٤، والـ PSA من ٧٫٢ لـ ١٫٠ (كلهم p<0.001). حفظ القذف ٦٠٫٧٪ بالـ intention to treat، و٧٧٫٣٪ في اللي اتقيّموا. سرطان بروستاتا غير متوقع في ٩٫٧٪، كلهم grade group ١.",
+       "en": "Operative time was 119 minutes, blood loss 200 mL, catheterisation 5 days and hospital stay 4 days. Urethral micro-injuries occurred in 9.7% and complications in 6.5%. At 12 months peak flow rose from 9.2 to 21 mL/s, IPSS fell from 21 to 4 and PSA from 7.2 to 1.0 (all p<0.001). Ejaculation was preserved in 60.7% by intention to treat and 77.3% in those evaluated. Incidental prostate cancer was found in 9.7%, all grade group 1."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "أرقام أولية على ٣١ مريض من غير مجموعة مقارنة. الفايدة الحقيقية في القذف، بس لازم مقارنة مع الاستئصال التقليدي.",
+       "en": "Early numbers on 31 patients without a comparison group. The real gain is ejaculation, but it needs comparison with standard prostatectomy."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوسّع الخيارات لمريض صغير عايز يحافظ على القذف، بس متوعدوش بأرقام لسه مش مؤكدة.",
+     "en": "It widens options for a younger patient who wants to keep ejaculation, without promising numbers that are not yet confirmed."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211744/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "أنماط صدمة الطفولة وعلاج الاكتئاب: الفروق صغيرة ومش حاسمة",
+     "en": "Childhood trauma patterns and antidepressant outcomes: small, inconclusive differences"
+    },
+    "meta": {
+     "ar": "Journal of Affective Disorders · ١٨ ديسمبر ٢٠٢٦ · تحليل أنماط",
+     "en": "Journal of Affective Disorders · 18 December 2026 · pattern analysis"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "صدمة الطفولة بترتبط بنتايج أسوأ في علاج الاكتئاب، بس هل نوع الصدمة بيحدد نوع الدواء؟",
+       "en": "Childhood trauma is linked to worse depression treatment outcomes, but does the type of trauma point to a particular drug?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل أنماط (latent class) لمرضى اكتئاب عندهم صدمة طفولة، وربطوا الأنماط بالاستمرار على الدواء وبأعراض الاكتئاب والإعاقة الوظيفية على ١٢ أسبوع، مع تصحيح FDR.",
+       "en": "A latent class analysis of patients with depression and childhood trauma, linking patterns to antidepressant persistence, depressive symptoms and functional disability over 12 weeks, with FDR correction."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦ أنماط. في النمط ٦، الـ SNRI كان مرتبط بفرص أعلى للاستمرار من الـ SSRI (OR ١٢٫١٢، 95% CI ٢٫٦٥–٥٥٫٤٢، P-FDR ٠٫٠٠٨). في اللي كمّلوا ١٢ أسبوع، كان فيه تفاعل ثلاثي بين الوقت ونوع الدواء والنمط (P=0.047 للأعراض وP=0.004 للإعاقة)، والفرق بين الأنواع فضل في النمط ٢ عند الأسبوع ٨ و١٢. مفيش فروق في الاستجابة أو الهدأة بعد التصحيح.",
+       "en": "There were six patterns. In pattern 6, SNRI was associated with higher odds of persistence than SSRI (OR 12.12, 95% CI 2.65-55.42, P-FDR 0.008). Among 12-week continuers there was a three-way interaction between time, drug class and pattern (P=0.047 for symptoms and P=0.004 for disability), and the class difference held in pattern 2 at weeks 8 and 12. No differences in response or remission survived correction."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج exploratory، والـ CI واسع جدًا. مفيش دليل كافي تختار الدواء بنوع الصدمة، بس فيه إشارة تستاهل دراسة.",
+       "en": "The findings are exploratory and the CI is very wide. There is no evidence to pick a drug by trauma type, only a signal worth studying."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك الفرق بين نتيجة إحصائية وإشارة قابلة للتطبيق.",
+     "en": "It shows the difference between a statistical result and an actionable signal."
+    },
+    "source": {
+     "label": {
+      "ar": "J Affect Disord",
+      "en": "J Affect Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211844/"
+    }
+   },
+   {
+    "title": {
+     "ar": "بالغين عندهم ADHD في الطفولة: أدوية أكتر بعد سنين",
+     "en": "Adults with childhood ADHD: more medication use years later"
+    },
+    "meta": {
+     "ar": "Psychological Medicine · ١٨ ديسمبر ٢٠٢٦ · ٣٣٥ مشارك",
+     "en": "Psychological Medicine · 18 December 2026 · 335 participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ADHD في الطفولة بيكمل مع نسبة من الناس، والسؤال: هل بيغيّر نمط استخدام الأدوية بعدين، ولا ده مجرد أثر عائلي؟",
+       "en": "Childhood ADHD continues into adulthood for some people, and the question is whether it changes later medication use or whether that is just a family effect."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مقارنة ١٢٥ بالغ عندهم ADHD في الطفولة بـ ١٠٩ من إخوتهم و١٠١ كنترول، من غير ADHD في بداية الدراسة. قارنوا وصفات الأدوية النفسية والجسدية، وعدّلوا للحالة النفسية الحالية.",
+       "en": "Compared 125 adults with childhood ADHD with 109 siblings and 101 controls without childhood ADHD at entry. They compared psychotropic and somatic prescriptions and adjusted for current psychiatric status."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مجموعة ADHD كانوا أكتر وصفًا لأدوية ADHD وللـ NSAIDs وللمسكنات من الإخوة والكنترول (OR من ٣٫٢٥ لـ ٨٫٣٥). برضه أكتر في الأدوية النفسية التانية (OR ٣٫٨٢). الإخوة والكنترول مكنش بينهم فرق. النتايج فضلت بعد تعديل الحالة النفسية، ما عدا المسكنات.",
+       "en": "The ADHD group had more prescriptions for ADHD drugs, NSAIDs and analgesics than siblings and controls (OR 3.25 to 8.35). They also had more other psychotropic prescriptions (OR 3.82). Siblings and controls did not differ. Findings held after adjusting for psychiatric status, except for analgesics."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأمر مش بس وراثة عائلية، الحالة النفسية الحالية بتفسر جزء. النتيجة على ٣٣٥ شخص، فمينفعش تتعمم على كل الحالات.",
+       "en": "It is not just shared family factors, and current psychiatric status explains part of it. The sample is 335 people, so it cannot be generalised to everyone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسأل سؤال متابعة: البالغ اللي عنده تاريخ ADHD محتاج مراجعة أدويته كلها، مش أدوية ADHD بس.",
+     "en": "It raises a follow-up question: an adult with childhood ADHD needs all their medications reviewed, not just the ADHD drugs."
+    },
+    "source": {
+     "label": {
+      "ar": "Psychol Med",
+      "en": "Psychol Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43208900/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: passion",
+   "en": "Today's tip · PPH: passion"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح الورقة اللي عجبتك في ديجست النهاردة، واقرا الـ abstract تاني قبل ما تنام، وطلّع منها رقم واحد بس. اكتب الرقم في نوتتك وجنبه اسم الورقة.",
+    "en": "Open the paper from today's digest that caught you, read the abstract again before you sleep, and pull out one number. Write the number in your notes with the paper's name next to it."
+   },
+   {
+    "ar": "لو الرقم مش موجود في الـ abstract، اكتب «مش موجود» ومتخمّنش. الفكرة إنك تفضل قريب من اللي حمّسك، ودي passion.",
+    "en": "If the number is not in the abstract, write \"not there\" and do not guess. The point is to stay close to what fired you up. That is passion."
+   }
+  ]
+ }
+}
