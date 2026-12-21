@@ -1,0 +1,921 @@
+{
+ "date": "2026-12-21",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "كولشيسين بعد استئصال AF بالقسطرة: إشارة ضعيفة وأعراض هضمية",
+     "en": "Colchicine after AF ablation: a weak signal and gastrointestinal harms"
+    },
+    "meta": {
+     "ar": "Frontiers in Cardiovascular Medicine · ١٩ ديسمبر ٢٠٢٦ · مراجعة منهجية",
+     "en": "Frontiers in Cardiovascular Medicine · 19 December 2026 · systematic review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الكولشيسين مضاد التهاب قديم، وفيه كلام إنه يقلل رجوع الـ AF بعد الاستئصال بالقسطرة، وإنه يقلل التهاب التامور بعد الإجراء.",
+       "en": "Colchicine is an old anti-inflammatory, and there is talk that it reduces AF recurrence after ablation and pericarditis afterwards."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز جمعت التجارب والدراسات المشاهدة اللي قارنت الكولشيسين بالكنترول بعد استئصال AF، وبصّت على رجوع الإيقاع والتهاب التامور والأعراض الجانبية.",
+       "en": "A systematic review and meta-analysis of randomised and observational studies comparing colchicine with control after AF ablation, looking at rhythm recurrence, pericarditis and adverse events."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ pooled OR لرجوع الإيقاع ٠٫٦٧ (95% CI ٠٫٤٢–١٫٠٥، P=0.066)، وفاصل الثقة بيشمل عدم الفرق. في تحليلات الحساسية (Hartung-Knapp، والتجارب لوحدها OR ٠٫٦٢، والمشاهدة لوحدها ٠٫٧٥) النتيجة مش حاسمة. التهاب التامور OR ٠٫٤٧ (٠٫٢٠–١٫٠٩). الأعراض الهضمية OR ٢٫٩٦ (١٫١٥–٧٫٥٧)، ووقف الدواء OR ٣٫٣٥ (١٫٤٧–٧٫٦٦).",
+       "en": "The pooled OR for rhythm recurrence was 0.67 (95% CI 0.42-1.05, P=0.066), with a confidence interval that includes no effect. Sensitivity analyses (Hartung-Knapp, randomised-only OR 0.62, observational-only 0.75) were inconclusive. Pericarditis was OR 0.47 (0.20-1.09). Gastrointestinal events were OR 2.96 (1.15-7.57) and drug discontinuation OR 3.35 (1.47-7.66)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدليل مش بيدعم استخدام روتيني للكولشيسين بعد الاستئصال. الفايدة المحتملة صغيرة، والضرر الهضمي واضح، واليقين low.",
+       "en": "The evidence does not support routine colchicine after ablation. Any benefit is small, the gastrointestinal harm is clear, and certainty is low."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال على إشارة في ميتا-أناليز مش بتصمد في تحليلات الحساسية، وده فرق مهم في القراءة.",
+     "en": "An example of a meta-analysis signal that does not survive sensitivity analyses, which matters when you read one."
+    },
+    "source": {
+     "label": {
+      "ar": "Front Cardiovasc Med",
+      "en": "Front Cardiovasc Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43213775/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "تغيير الحوض الاختياري بعد الثمانين: وفيات ٩٠ يوم كمرجع",
+     "en": "Elective hip replacement over 80: 90-day mortality as a benchmark"
+    },
+    "meta": {
+     "ar": "JBJS Open Access · ٢٠٢٦ · مراجعة منهجية",
+     "en": "JBJS Open Access · 2026 · systematic review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الجراح بيسأل: أعمل تغيير حوض لمريض عنده ٨٥ أو ٩٠ سنة؟ الأرقام اللي بيقولها للأهل غالبًا تقديرات شخصية.",
+       "en": "The surgeon asks whether to replace a hip in an 85 or 90 year old. The numbers given to families are often personal estimates."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لدراسات مشاهدة عن الوفيات بعد ٩٠ يوم في تغيير الحوض الاختياري لمن فوق ٨٠ سنة، مع تحليل تحت المجموعات للـ octogenarians والـ nonagenarians.",
+       "en": "A systematic review and meta-analysis of observational studies on 90-day mortality after elective hip replacement in people over 80, with subgroup analysis for octogenarians and nonagenarians."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوفيات المجمّعة ١٫٥٣٪ (95% CI ٠٫٩٩–٢٫٣٥). الـ nonagenarians ٢٫١٧٪ (١٫٧٦–٢٫٦٨) والـ octogenarians ٠٫٩٤٪ (٠٫٤٦–١٫٩١). الـ meta-regression بيقول إن فرق العمر بيفسر جزء كبير من التغاير بين الدراسات.",
+       "en": "Pooled mortality was 1.53% (95% CI 0.99-2.35). Nonagenarians were at 2.17% (1.76-2.68) and octogenarians at 0.94% (0.46-1.91). Meta-regression suggested age group explains a substantial part of the between-study heterogeneity."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام مرجع وصفي، مش موديل تنبؤ، ومينفعش تبقى سبب لاستبعاد مريض بسبب سنة. مستوى الدليل Level III.",
+       "en": "These are descriptive reference values, not a prediction model, and they should not become a reason to exclude a patient by age. Level III evidence."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي رقم محترم في نقاش الموافقة المستنيرة مع أسرة مريض كبير.",
+     "en": "It gives a decent number for the informed-consent conversation with an elderly patient's family."
+    },
+    "source": {
+     "label": {
+      "ar": "JBJS Open Access",
+      "en": "JBJS Open Access"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43215030/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تقوية الجنب في الرباط الصليبي عند لاعبي الرجبي: ارتبطت بتمزق أقل",
+     "en": "Lateral extra-articular augmentation in rugby players: associated with fewer graft ruptures"
+    },
+    "meta": {
+     "ar": "KSSTA · ١٩ ديسمبر ٢٠٢٦ · ٧٤٢ ركبة",
+     "en": "KSSTA · 19 December 2026 · 742 knees"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تمزق الرباط الصليبي بعد الترميم بيحصل في نسبة من الرياضيين، خصوصًا اللي بيرجعوا للرياضة العنيفة. الإضافة الجانبية (LEAP) اتعملت عشان تقلل ده.",
+       "en": "Graft rupture after ACL reconstruction happens in a share of athletes, especially those returning to pivoting sport. Lateral extra-articular augmentation was added to reduce it."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة cohort رجعية على لاعبي رجبي: ٤٢٢ ركبة اتعملها ترميم مع LEAP و٣٢٠ ترميم لوحده. تابعوا ٩٦ شهر بـ Kaplan-Meier وCox، وقيّدوا التحليل على فترة استخدام واحدة وأنواع الأوتار.",
+       "en": "A retrospective cohort in rugby players: 422 knees with reconstruction plus lateral augmentation and 320 with reconstruction alone. Follow-up was censored at 96 months with Kaplan-Meier and Cox models, restricted to one treatment era and to graft types."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "تمزق الوتر ٤٫٧٪ مع الإضافة مقابل ١٥٫٩٪ من غيرها، ونسبة عدم التمزق بعد ٨ سنين ٩٤٫٨٪ مقابل ٨٤٫٠٪ (p<0.001). الترميم لوحده كان مرتبط بتمزق أكتر (aHR ٣٫١٠، 95% CI ١٫٨٤–٥٫٤٤)، والسن أقل من ٢٥ سنة كمان (HR ٤٫٠٩). إعادة العملية ٦٫٤٪ مقابل ١١٫٩٪ (HR ٢٫٣٧، ١٫٤١–٤٫٠٦).",
+       "en": "Graft rupture occurred in 4.7% with augmentation versus 15.9% without, with an 8-year rupture-free rate of 94.8% versus 84.0% (p<0.001). Isolated reconstruction was associated with rupture (aHR 3.10, 95% CI 1.84-5.44), as was age under 25 (HR 4.09). Reoperation was 6.4% versus 11.9% (HR 2.37, 1.41-4.06)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الارتباط قوي وثابت في تحليلات كتير، بس ده cohort مش تجربة، والقرار بيتأثر باختيار الجراح.",
+       "en": "The association is strong and held in several analyses, but this is a cohort, not a trial, and surgeon selection plays a role."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده رقم ينفع تقوله لمريض شاب بيلعب كورة وعايز يرجع بسرعة.",
+     "en": "It is a number for a young athlete who wants to return to sport."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216149/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "تخفيض الضغط أقل من ١٢٠ في مرضى aneurysms غير منفجرة: مفيش فايدة على استقرار الورم",
+     "en": "Lowering systolic pressure below 120 in unruptured aneurysms: no effect on stability"
+    },
+    "meta": {
+     "ar": "EClinicalMedicine · ديسمبر ٢٠٢٦ · تجربة عشوائية · ٥٩٠ مريض",
+     "en": "EClinicalMedicine · December 2026 · randomised trial · 590 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ضغط الدم العالي من عوامل خطر نمو الـ aneurysm غير المنفجر. السؤال: لو نزّلنا الضغط أقوى من الهدف المعتاد، الورم بيستقر أكتر؟",
+       "en": "High blood pressure is a risk factor for growth of unruptured aneurysms. The question is whether pushing pressure lower than the usual target stabilises them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في الصين: مرضى ضغط عالي عندهم aneurysms غير منفجرة صغيرة، بيتابعوا محافظين. مجموعة على هدف ضغط أقل من ١٢٠ (enhanced) ومجموعة أقل من ١٤٠ (standard)، ومتابعة سنتين.",
+       "en": "A randomised trial in China: hypertensive patients with small unruptured aneurysms managed conservatively. One group targeted a systolic below 120 and the other below 140, with 24-month follow-up."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "بعد سنة، متوسط الضغط ١١٥٫٦ في المجموعة المكثفة مقابل ١٣٤٫٧ في العادية. عدم استقرار الورم حصل في ١٠٫٧٪ مقابل ١١٫٧٪ (HR ٠٫٩١، 95% CI ٠٫٥٦–١٫٤٨). الأحداث الإقفارية في المخ أو القلب ٦٫١٪ مقابل ٥٫٢٪ (HR ١٫١٢، ٠٫٥٥–٢٫٣٠). هبوط الضغط العرضي ٥٫٩٪ مقابل ٢٫١٪ (RR ٢٫٨٢، ١٫١٣–٧٫٠٦).",
+       "en": "At one year mean systolic pressure was 115.6 in the intensive group versus 134.7. Aneurysm instability occurred in 10.7% versus 11.7% (HR 0.91, 95% CI 0.56-1.48). Ischaemic brain or cardiac events were 6.1% versus 5.2% (HR 1.12, 0.55-2.30). Symptomatic hypotension was 5.9% versus 2.1% (RR 2.82, 1.13-7.06)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الضغط الأقل من ١٢٠ مقللش عدم الاستقرار وزوّد الهبوط العرضي. الهدف المعتاد كفاية في النوع ده من المرضى.",
+       "en": "Targeting below 120 did not reduce instability and increased symptomatic hypotension. The usual target is enough in this group."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيحميك من قرار «ننزل الضغط أكتر أحسن» من غير دليل، وبيوريك تكلفة الهدف الأقوى.",
+     "en": "It protects you from the \"lower is better\" reflex and shows the cost of the stronger target."
+    },
+    "source": {
+     "label": {
+      "ar": "EClinicalMedicine",
+      "en": "EClinicalMedicine"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43217416/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "منظار المستقيم الصلب ولا المرن؟ تجربة عشوائية على ٤٨ مريض",
+     "en": "Rigid versus flexible rectoscopy: a randomised trial in 48 patients"
+    },
+    "meta": {
+     "ar": "International Journal of Colorectal Disease · ١٩ ديسمبر ٢٠٢٦ · ٤٨ مريض",
+     "en": "International Journal of Colorectal Disease · 19 December 2026 · 48 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فحص المستقيم في العيادة بيتعمل بمنظار صلب أو مرن، والاختيار غالبًا حسب الجهاز الموجود مش حسب المريض.",
+       "en": "Rectal examination in clinic uses a rigid or a flexible scope, and the choice often follows the equipment rather than the patient."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في مركز واحد: ٤٨ مريض، نصهم منظار صلب ونصهم مرن. قاسوا الوجع والقبول وعمق الإدخال ومدة الفحص وجودة الرؤية.",
+       "en": "A single-centre randomised trial: 48 patients, half rigid and half flexible. They measured pain, acceptability, insertion depth, examination time and view quality."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوجع المتوسط ١ في المجموعتين، وفرق ٠٫١٣ نقطة (95% CI −٠٫٧٨ لـ ١٫٠٣). المرن وصل أعمق (١٥ مقابل ١٢ سم، p=0.003) والصلب كان أسرع (٨٦ مقابل ١٣٧ ثانية، p=0.004). جودة الرؤية متقاربة، والكل وافق يعيد الفحص. وجع الفحص بالإصبع توقّع وجع المنظار (OR ١٠٫١٤، ٢٫٥٤–٤٠٫٥٣).",
+       "en": "Median pain was 1 in both groups, a difference of 0.13 points (95% CI -0.78 to 1.03). The flexible scope reached deeper (15 versus 12 cm, p=0.003) and the rigid one was faster (86 versus 137 seconds, p=0.004). View quality was similar and every patient would repeat the test. Pain on digital examination predicted scope pain (OR 10.14, 2.54-40.53)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش فرق في الوجع، والفرق في العمق والسرعة. العدد صغير والتكافؤ مش متقاس رسميًا.",
+       "en": "There was no difference in pain, only in depth and speed. The sample is small and equivalence was not formally tested."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيديك مؤشر بسيط قبل الفحص: لو الإصبع وجّع، توقع منظار مؤلم وجهّز المريض.",
+     "en": "It gives a simple bedside cue: if the finger hurt, expect a painful scope and prepare the patient."
+    },
+    "source": {
+     "label": {
+      "ar": "Int J Colorectal Dis",
+      "en": "Int J Colorectal Dis"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216054/"
+    }
+   },
+   {
+    "title": {
+     "ar": "استئصال ثانوي في رجوع سرطان القولون على الغشاء البريتوني: ناس مختارة بتكسب سنين",
+     "en": "Secondary cytoreduction for recurrent colorectal peritoneal metastases: selected patients gain years"
+    },
+    "meta": {
+     "ar": "Surgical Oncology · ١٧ ديسمبر ٢٠٢٦ · ٣٥ مريض",
+     "en": "Surgical Oncology · 17 December 2026 · 35 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "رجوع سرطان القولون على الغشاء البريتوني بعد الاستئصال الأول سؤال صعب: نعيد الجراحة ولا نكتفي بالعلاج الدوائي؟",
+       "en": "Peritoneal recurrence of colorectal cancer after the first cytoreduction is a hard question: operate again or continue systemic treatment?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة رجعية في مركز واحد في الهند من ٢٠١٦ لـ ٢٠٢٥: ٣٦٢ مريض عملوا استئصال بريتوني، ٢٤٦ رجع عندهم المرض، و٣٥ (١٤٫٢٪) عملوا استئصال ثانوي. الاختيار كان حسب فترة المرض بدون رجوع، والاستسقاء، وتوزيع الرجوع، والاستجابة للعلاج.",
+       "en": "A retrospective review at one centre in India from 2016 to 2025: 362 patients had cytoreduction, 246 recurred, and 35 (14.2%) had a second operation. Selection used disease-free interval, ascites, recurrence distribution and response to chemotherapy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الـ PCI نزل من ٨ لـ ٦، والاستئصال الكامل (CC-0/1) حصل في ٨٩٪ في العمليتين. مضاعفات كبيرة ١٤٪، ومفيش وفيات بعد العملية. بعد متابعة ٣٥٫١ شهر: متوسط العيش ٤٦٫٣ شهر، ومتوسط العيش بدون مرض ٢٥ شهر. في اللي رجعوا تاني (١٨)، متوسط التغير في فترة المرض بدون رجوع +٠٫٥ شهر.",
+       "en": "PCI fell from 8 to 6 and complete cytoreduction was achieved in 89% at both operations. Major complications were 14% with no postoperative mortality. At a median follow-up of 35.1 months, median overall survival was 46.3 months and disease-free survival 25 months. Among the 18 who relapsed again, the median change in disease-free interval was +0.5 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده اختيار عالي التحديد في مجموعة صغيرة، والنتايج أحسن من المتوقع. مفيش مجموعة مقارنة، فمينفعش نقول إن الجراحة هي السبب.",
+       "en": "This is highly selected work in a small group with better-than-expected results. Without a comparison group, surgery cannot be called the cause."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك إن الجراحة التانية مش عبث، بس مين يختارها هو اللي بيفرق.",
+     "en": "It shows a second operation is not futile, but who gets selected is what matters."
+    },
+    "source": {
+     "label": {
+      "ar": "Surg Oncol",
+      "en": "Surg Oncol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216477/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "أبيكسابان مع أسبرين بعد توسيع شرايين الرجل: مفيش فرق واضح، والتجربة وقفت بدري",
+     "en": "Apixaban plus aspirin after leg revascularisation: no clear difference, and the trial stopped early"
+    },
+    "meta": {
+     "ar": "Journal of Endovascular Therapy · ١٩ ديسمبر ٢٠٢٦ · ١١٠١ مريض",
+     "en": "Journal of Endovascular Therapy · 19 December 2026 · 1,101 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مرضى الشرايين الطرفية بعد التوسيع معرضين لأحداث في الرجل والقلب. هل أبيكسابان مع أسبرين أحسن من كلوبيدوجريل مع أسبرين؟",
+       "en": "Patients with peripheral artery disease after revascularisation are at risk of limb and cardiac events. Is apixaban plus aspirin better than clopidogrel plus aspirin?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية على ١١٠١ مريض بعد توسيع شرايين الرجل، بمتابعة ٢٨ شهر في المتوسط. النتايج: أحداث الرجل الكبيرة، والأحداث القلبية، والنزيف الكبير.",
+       "en": "A randomised trial in 1,101 patients after lower limb revascularisation, with mean follow-up of 28 months. Outcomes were major adverse limb events, major cardiovascular events and major bleeding."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مفيش فروق ذات دلالة إحصائية بين المجموعتين في النتايج التلاتة. التجربة اتوقفت بدري، والقوة الإحصائية كانت محدودة (مثال: HR ٢٫١٤، 95% CI ٠٫٨٧–٥٫٢٦، P=0.096 لأحد النتايج).",
+       "en": "There were no statistically significant differences between groups in the three outcomes. The trial was terminated early and power was limited (for example HR 2.14, 95% CI 0.87-5.26, P=0.096 for one outcome)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة مش دليل على عدم الفرق، هي نتيجة تجربة مش مكتملة. المؤلفين نفسهم بيقولوا exploratory.",
+       "en": "This is not evidence of no difference, it is an incomplete trial. The authors themselves call it exploratory."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيوريك الفرق بين «مفيش فرق» و«معرفناش نلاقي فرق».",
+     "en": "It shows the difference between no difference and failing to find one."
+    },
+    "source": {
+     "label": {
+      "ar": "J Endovasc Ther",
+      "en": "J Endovasc Ther"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216953/"
+    }
+   },
+   {
+    "title": {
+     "ar": "SGLT2 inhibitors وأمراض المناعة الذاتية: ارتباط أقل في التهاب الأوعية والقولون",
+     "en": "SGLT2 inhibitors and autoimmune disease: a lower association in vasculitis and colitis"
+    },
+    "meta": {
+     "ar": "Journal of Autoimmunity · ١٩ ديسمبر ٢٠٢٦ · تحليل محاكاة تجربة",
+     "en": "Journal of Autoimmunity · 19 December 2026 · target trial emulation"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أدوية SGLT2 بقت تتصرف لملايين المرضى، وفيها كلام عن تأثير على المناعة. السؤال: هل بترفع أو بتقلل أمراض المناعة الذاتية؟",
+       "en": "SGLT2 inhibitors are prescribed to millions, and there is talk about immune effects. The question is whether they raise or lower autoimmune disease."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "محاكاة تجربة على بيانات كبيرة: قارنوا بدء SGLT2 inhibitor ببدء GLP-1 receptor agonist، ومطابقة ١:١ بـ propensity score. ٢٤٦٦٦٩ مريض في كل مجموعة بعد المطابقة، مع تصحيح لتعدد المقارنات.",
+       "en": "A target trial emulation on large data: they compared starting an SGLT2 inhibitor with starting a GLP-1 receptor agonist, matched 1:1 by propensity score. 246,669 patients per group after matching, with correction for multiple comparisons."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "قبل التصحيح، الـ SGLT2 كان مرتبط بأقل في التهاب الفقار اللاصق (HR ٠٫٨١)، والتصلب المتعدد (٠٫٧٧)، والتهاب الأوعية (٠٫٨١)، وأكواد التهاب القولون (٠٫٩٤). بعد تصحيح Bonferroni، التهاب الأوعية والتهاب القولون فضلوا (فرق خطر ٥ سنين −٠٫٠٩ و−٠٫٣٥ نقطة مئوية)، والتصلب المتعدد والتهاب الفقار لأ.",
+       "en": "Before correction the SGLT2 group had lower ankylosing spondylitis (HR 0.81), multiple sclerosis (0.77), vasculitis (0.81) and colitis codes (0.94). After Bonferroni correction only vasculitis and colitis remained (five-year risk differences -0.09 and -0.35 percentage points), while multiple sclerosis and ankylosing spondylitis did not."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفروق صغيرة جدًا عدديًا حتى لو إحصائيًا واضحة. ده فرضية للبحث، مش سبب تختار دواء عشانه.",
+       "en": "The differences are numerically tiny even where statistically clear. This is a research hypothesis, not a reason to choose a drug."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيسأل سؤال في العيادة: مريض بيسأل لو الدوا بيأثر على المناعة. الإجابة دلوقتي: مفيش دليل كافي.",
+     "en": "A clinic question: does this drug affect immunity? For now the answer is that there is not enough evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "J Autoimmun",
+      "en": "J Autoimmun"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216318/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "جرعة الأدرينالين في هبوط الضغط عند الأطفال: تجربة صغيرة اتوقفت بدري",
+     "en": "Epinephrine bolus dose for low blood pressure in children: a small trial stopped early"
+    },
+    "meta": {
+     "ar": "Annals of Intensive Care · يناير ٢٠٢٧ · ١٥ طفل",
+     "en": "Annals of Intensive Care · January 2027 · 15 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأدرينالين بالوريد بيستخدم لهبوط الضغط عند الأطفال في الـ PICU، والجرعة الشائعة بين ٠٫٥ و١ ميكروجرام/كجم من غير دليل واضح.",
+       "en": "IV epinephrine is used for low blood pressure in the PICU, and the common dose sits between 0.5 and 1 microgram per kg without clear evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في مركز واحد قارنت ١٫٠ ميكروجرام/كجم بـ ٠٫٥، والنتيجة الأساسية تغير الضغط الانقباضي بعد ٥ دقايق.",
+       "en": "A single-centre randomised trial comparing 1.0 with 0.5 micrograms per kg, with the change in systolic pressure at five minutes as the primary outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التجربة اتوقفت بدري بسبب صعوبة التسجيل والتمويل. ١٥ مريض: ٦ في مجموعة ١٫٠ و٩ في ٠٫٥. تغير الضغط ٤٨ مم زئبق مقابل ٤٠ (فرق ١٩، 95% CI −٧ لـ ١٢٥، p=0.14). ارتفاع ضغط مرحلة تانية أو أكتر ٦٧٪ مقابل ٢٢٪ (RR ٣٫٠٠، ٠٫٧٨–٢٠٫٧٤). الكل عاش بعد الحدث.",
+       "en": "The trial stopped early for slow recruitment and funding. Fifteen patients: 6 at 1.0 and 9 at 0.5. The pressure change was 48 mmHg versus 40 (difference 19, 95% CI -7 to 125, p=0.14). Stage II hypertension or higher occurred in 67% versus 22% (RR 3.00, 0.78-20.74). All patients survived the event."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش نتيجة قابلة للتطبيق على ١٥ مريض. القيمة الحقيقية إنها بتوريك إن السؤال مفتوح وإن الاستجابة بتختلف جدًا.",
+       "en": "Nothing usable comes from 15 patients. The real value is showing the question is open and the response varies widely."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال صريح على إن تجربة صغيرة مش بتجاوب، ولازم تتقال كده.",
+     "en": "A clear example of a small trial that does not answer the question, and should be described that way."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Intensive Care",
+      "en": "Ann Intensive Care"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43214519/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تحليل الفيروسات في الرضيع الساخن: بيقلل احتمال العدوى البكتيرية بكتير",
+     "en": "Respiratory viral testing in febrile infants: it lowers the odds of bacterial infection a lot"
+    },
+    "meta": {
+     "ar": "EClinicalMedicine · ديسمبر ٢٠٢٦ · ٢٦٦٨٣ رضيع",
+     "en": "EClinicalMedicine · December 2026 · 26,683 infants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الرضيع الساخن بيتعمله تحاليل ومضادات حيوية كتير. السؤال: لو التحليل الفيروسي طلع إيجابي، ده بيقلل احتمال العدوى البكتيرية الخطيرة؟",
+       "en": "Febrile infants get a lot of tests and antibiotics. The question is whether a positive viral test lowers the probability of serious bacterial infection."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز: ١٥ دراسة و٢٦٦٨٣ رضيع، كلهم من بلاد عالية الدخل. قارنوا نسبة العدوى البكتيرية الخطيرة في الإيجابيين والفيروسيين.",
+       "en": "A systematic review and meta-analysis: 15 studies and 26,683 febrile infants, all from high-income settings. They compared invasive bacterial infection rates between viral-positive and viral-negative infants."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نسبة العدوى البكتيرية الخطيرة ٢٫٣٧٪ (95% CI ١٫٦٨–٣٫٣٤). في الإيجابيين للفيروس ٠٫٥٠٪ مقابل ٣٫١٩٪ في السلبيين (DOR ٥٫٠٧، ٣٫٦١–٧٫١٣). في الرضع أكبر من ٢٨ يوم: ٠٫٢٩٪ مقابل ٢٫٧٦٪. في حديثي الولادة أقل من ٢٩ يوم: ١٫١٨٪ مقابل ٥٫٣١٪.",
+       "en": "Invasive bacterial infection was 2.37% overall (95% CI 1.68-3.34). In viral-positive infants it was 0.50% versus 3.19% in viral-negative (DOR 5.07, 3.61-7.13). In infants over 28 days it was 0.29% versus 2.76%, and in neonates under 29 days 1.18% versus 5.31%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفيروس بيقلل الخطر بكتير بعد الشهر الأول، لكن في حديث الولادة الخطر الباقي لسه مهم. البيانات من بلاد عالية الدخل، فخد بالك من السياق.",
+       "en": "A virus lowers risk a lot after the first month, but in newborns the residual risk stays important. The data come from high-income settings."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي رقم في قرار «نحجز ولا نتابع» للرضيع الساخن، وبيوضح إن العمر هو اللي بيحكم.",
+     "en": "It gives a number for the admit-or-follow decision in a febrile infant, and shows age decides."
+    },
+    "source": {
+     "label": {
+      "ar": "EClinicalMedicine",
+      "en": "EClinicalMedicine"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43217397/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "حقن الهيدروجيل في سلس البول: ٧ من ١٠ بيتحسنوا، والرجوع للجراحة بيزيد بالوقت",
+     "en": "Polyacrylamide hydrogel for stress incontinence: seven in ten improve, and surgery rates rise with time"
+    },
+    "meta": {
+     "ar": "American Journal of Obstetrics and Gynecology · ١٩ ديسمبر ٢٠٢٦ · ٥٤٢٣ ست",
+     "en": "American Journal of Obstetrics and Gynecology · 19 December 2026 · 5,423 women"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حقن الهيدروجيل تحت الإحليل إجراء بسيط لسلس البول، بس النتايج طويلة المدى ومعدل الرجوع للجراحة مش واضحين.",
+       "en": "Urethral hydrogel injection is a simple procedure for stress incontinence, but long-term results and the rate of later surgery are unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز: ٤٤ دراسة cohort و٥٤٢٣ ست، منهم تجربتين عشوائيتين. قيّموا النجاح الشخصي والحاجة لجراحة تانية وإعادة الحقن والمضاعفات، مع تحليل تأثير مدة المتابعة.",
+       "en": "A systematic review and meta-analysis: 44 cohort studies and 5,423 women, including two randomised trials. They assessed subjective success, later surgery, repeat injection and complications, with meta-regression on follow-up time."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النجاح الشخصي ٦٨٫٧٪ (95% CI ٦٤٫٠–٧٣٫٢)، و٧٨٫٣٪ في الدراسات اللي تابعتها أقل من ٦ شهور مقابل ٥٨٫٨٪ في اللي أكتر من ٢٤ شهر. جراحة تانية ٩٫٤٪ خلال ١٢ شهر و٢٦٫٣٪ بعد ٣٦ شهر. إعادة حقن ١٩٫٣٪، التهاب بولي ٥٫٦٪، احتباس بول ٥٫٧٪، إلحاح جديد ٤٫٨٪. مفيش تآكل ولا هجرة في ١٦٩٧ ست.",
+       "en": "Subjective success was 68.7% (95% CI 64.0-73.2), 78.3% in studies under 6 months and 58.8% beyond 24 months. Later surgery was 9.4% within 12 months and 26.3% beyond 36 months. Repeat injection was 19.3%, urinary infection 5.6%, retention 5.7% and de novo urgency 4.8%. No erosion or migration occurred in 1,697 women."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الإجراء آمن نسبيًا بس الفايدة بتقل مع الوقت والحاجة لجراحة بتزيد. اليقين في النتايج very low.",
+       "en": "The procedure is relatively safe, but benefit fades with time and surgery rates climb. Certainty for the efficacy outcomes is very low."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي كلام واقعي لمريضة بتسأل: «هستغنى عن العملية؟» الإجابة: غالبًا لأ بعد سنين.",
+     "en": "It gives a realistic answer to a patient asking whether this replaces surgery: probably not after a few years."
+    },
+    "source": {
+     "label": {
+      "ar": "AJOG",
+      "en": "AJOG"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216673/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "إغلاق شريان البروستاتا بالغراء: تقليل الحجم وتوقف النزيف",
+     "en": "Glue-based prostate artery embolization: volume reduction and bleeding control"
+    },
+    "meta": {
+     "ar": "Journal of Vascular and Interventional Radiology · ١٩ ديسمبر ٢٠٢٦ · ٧١ مريض",
+     "en": "Journal of Vascular and Interventional Radiology · 19 December 2026 · 71 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "إغلاق شريان البروستاتا بديل بسيط لتخفيف أعراض التضخم، والغراء (nBCA) تقنية أحدث من الجزيئات، بس النتايج الواقعية قليلة.",
+       "en": "Prostate artery embolization is a minimally invasive option for benign prostatic enlargement, and glue is newer than particles, with little real-world data."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة رجعية في مركز واحد: ٧١ مريض متتابع، بثلاث تقنيات للغراء (بالون، قسطرة مسدودة، وقسطرة مع غراء وجزيئات). ثلاث مجموعات: تضخم مع أعراض، واحتباس بولي، ونزيف بولي.",
+       "en": "A single-centre retrospective study: 71 consecutive patients, with three glue techniques (balloon microcatheter, wedged catheter, and catheter with glue plus particles). Three groups: benign enlargement with symptoms, urinary retention and gross haematuria."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النجاح التقني ١٠٠٪. الـ IPSS نزل ١٣٫٥ نقطة في أول ٣ شهور، و١٦ نقطة من ٣ لـ ١٢ شهر. ١٩ من ٢٤ بقوا من غير قسطرة، والنزيف وقف في ١١ من ١١. حجم الغدة نزل ٣٥٪ والـ PSA ٥٢٫١٪. البالون كان أسرع في وقت الفلوروسكوبي بنتايج متقاربة.",
+       "en": "Technical success was 100%. IPSS fell by 13.5 points within 3 months and 16 points from 3 to 12 months. 19 of 24 became catheter-free and bleeding stopped in 11 of 11. Gland volume fell 35% and PSA 52.1%. The balloon technique had shorter fluoroscopy time with comparable outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج كويسة على ٧١ مريض في مركز واحد من غير مجموعة مقارنة. الفايدة في الاحتباس والنزيف أهم من الأعراض.",
+       "en": "Good results in 71 patients at one centre without a comparison group. The retention and bleeding results matter more than the symptom scores."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي خيار لمريض كبير مش مناسب للتخدير، خصوصًا لو عنده قسطرة أو نزيف.",
+     "en": "It gives an option for an older patient unfit for anaesthesia, especially with a catheter or bleeding."
+    },
+    "source": {
+     "label": {
+      "ar": "JVIR",
+      "en": "JVIR"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216740/"
+    }
+   },
+   {
+    "title": {
+     "ar": "PSA screening والوفيات من أي سبب: إعادة تحليل بتقول فيه فايدة",
+     "en": "PSA screening and all-cause mortality: a reanalysis finds a benefit"
+    },
+    "meta": {
+     "ar": "Journal of the National Cancer Institute · ١٨ ديسمبر ٢٠٢٦ · إعادة تحليل ERSPC",
+     "en": "Journal of the National Cancer Institute · 18 December 2026 · ERSPC reanalysis"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "النقاش القديم: PSA screening بيقلل وفيات سرطان البروستاتا، بس هل بيقلل الوفيات من أي سبب؟ التحليلات العادية بتقول لأ.",
+       "en": "The old debate: PSA screening lowers prostate cancer deaths, but does it lower deaths from any cause? Standard analyses say no."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "إعادة تحليل تجربة ERSPC بإطار counterfactual: الوفاة بتتحسب بس لو ماكانتش هتحصل لو المريض كان في المجموعة التانية، مع تحديد أسباب الوفاة التانية اللي ممكن تتأثر بالعلاج.",
+       "en": "A reanalysis of the ERSPC trial using a counterfactual framework: a death counts only if it would not have happened had the patient been in the other arm, with causes of death that treatment can influence specified."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "عدد الوفيات الزيادة في الكنترول كان ١١ حالة، وسببها الأكبر هرمونات أكتر ومخاطر قلبية أعلى. مع ١٣١٣ وفاة من سرطان البروستاتا في التحليل الأصلي، فرق الخطر للوفيات من أي سبب بقى ١٣ وفاة أقل لكل ١٠٠ ألف شخص-سنة (95% CI ٧–٢٠)، والنتيجة ثبتت في تحليل حساسية قوي.",
+       "en": "There were 11 net extra deaths in controls, driven largely by more hormonal therapy and higher cardiovascular risk. Against 1,313 prostate cancer deaths in the main analysis, the all-cause risk difference became 13 fewer deaths per 100,000 person-years (95% CI 7-20), and it held in extreme sensitivity analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة بتغيّر صيغة السؤال من «فيه فايدة؟» لـ «الفايدة أكبر من الضرر؟». ده إطار تحليلي، مش تجربة جديدة.",
+       "en": "It moves the question from whether there is benefit to whether benefit outweighs harm. This is an analytic framework, not a new trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال على إعادة تحليل بتغيّر التفسير من غير بيانات جديدة.",
+     "en": "An example of a reanalysis that changes the interpretation without new data."
+    },
+    "source": {
+     "label": {
+      "ar": "JNCI",
+      "en": "JNCI"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43212760/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "بروبيوتيك نفسي للقلق والاكتئاب: فرق صغير على القلق، ومش واضح على الاكتئاب",
+     "en": "Psychobiotics for anxiety and depression: a small anxiety effect, unclear for depression"
+    },
+    "meta": {
+     "ar": "Brain, Behavior, and Immunity · ١٩ ديسمبر ٢٠٢٦ · ٤٦ تجربة",
+     "en": "Brain, Behavior, and Immunity · 19 December 2026 · 46 trials"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "البروبيوتيك اللي بيأثر على المزاج (psychobiotics) انتشر كعلاج مساعد للقلق والاكتئاب، والدراسات نتايجها متضاربة.",
+       "en": "Psychobiotics are marketed as add-on treatment for anxiety and depression, and the trials disagree."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز: ٤٦ تجربة عشوائية، ٢٧ منهم دخلوا التحليل الكمي. اشترطوا إن أعراض القلق أو الاكتئاب تكون نتيجة أساسية، وقيّموا اليقين بـ GRADE.",
+       "en": "A systematic review and meta-analysis: 46 randomised trials, 27 in the quantitative synthesis. Anxiety or depressive symptoms had to be primary outcomes, and certainty was rated with GRADE."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "القلق: g = −٠٫٤٣ (95% CI −٠٫٧٣ لـ −٠٫١٢)، يعني حوالي ١٫٥ نقطة على HADS-A، قريب من أقل فرق مهم، واليقين low. الاكتئاب: g = −٠٫٢٩ (−٠٫٦٠ لـ ٠٫٠١)، واليقين very low. التغاير كبير ومش متفسر بنوع التدخل ولا المدة.",
+       "en": "Anxiety: g = -0.43 (95% CI -0.73 to -0.12), about 1.5 HADS-A points, close to the minimal important difference, with low certainty. Depression: g = -0.29 (-0.60 to 0.01) with very low certainty. Heterogeneity was large and unexplained by intervention type or duration."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفايدة على القلق صغيرة، وعلى الاكتئاب مش مؤكدة. مفيش داعي توصي بها كعلاج أساسي.",
+       "en": "The anxiety effect is small and the depression effect is unconfirmed. There is no case for recommending it as primary treatment."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده بيدي إجابة واضحة لمريض بيسأل عن البروبيوتيك للمزاج.",
+     "en": "It gives a clear answer to a patient asking about probiotics for mood."
+    },
+    "source": {
+     "label": {
+      "ar": "Brain Behav Immun",
+      "en": "Brain Behav Immun"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216746/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: persistence",
+   "en": "Today's tip · PPH: persistence"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح ديجست النهاردة واختار الورقة اللي في تخصص مش بتاعك، واقرا الـ abstract مرة واحدة بس. بعدها اكتب في نوتتك سطر واحد يربطها بحاجة شفتها في الشيفت.",
+    "en": "Open today's digest and pick the paper from a specialty that is not yours, and read the abstract once. Then write one line in your notes linking it to something you saw on shift."
+   },
+   {
+    "ar": "لو ملقيتش رابط، اكتب «مفيش رابط» ومتخترعش واحد. ٥ دقايق كل يوم على كده أقوى من قراية يوم كامل مرة في الشهر، ودي persistence.",
+    "en": "If you cannot find a link, write \"no link\" and do not invent one. Five minutes a day beats one full reading day a month. That is persistence."
+   }
+  ]
+ }
+}
