@@ -1,0 +1,1110 @@
+{
+ "date": "2026-12-22",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "الاستئصال بالقسطرة مقابل إجراء وهمي في AF: فرق واضح في الحمل والرجوع",
+     "en": "Catheter ablation versus a sham procedure in AF: a clear difference in burden and relapse"
+    },
+    "meta": {
+     "ar": "Europace · ١٩ ديسمبر ٢٠٢٦ · ٤ تجارب عشوائية، ٤٦٨ مريض",
+     "en": "Europace · 19 December 2026 · 4 randomised trials, 468 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فيه شك قديم إن جزء من تحسن AF بعد الاستئصال بالقسطرة راجع لتأثير نفسي، عشان كده اتعملت تجارب بتقارن مع إجراء وهمي.",
+       "en": "There is an old doubt that part of the improvement after catheter ablation for AF comes from a placebo effect, which is why sham-controlled trials were done."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لأربع تجارب عشوائية قارنت الاستئصال بإجراء وهمي، متابعة من ٦ لـ ١٢ شهر، مع تقييم GRADE وتحليل الحساسية.",
+       "en": "A systematic review and meta-analysis of four randomised trials comparing ablation with a sham procedure, with 6 to 12 months of follow-up, GRADE appraisal and sensitivity analyses."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "حمل الـ AF نزل بفرق متوسط −١٥٫٩٣٪ (95% CI −٢٥٫٥٢ لـ −٦٫٣٤، يقين high). رجوع AF حصل في ١٠٫٥٪ مقابل ٣٨٫٢٪ (RR ٠٫٢٤، ٠٫٠٧–٠٫٨٠، يقين moderate). AFEQT اتحسن ١٧٫١ نقطة (٢٫٣٢–٣١٫٨٧) بس بتغاير كبير I² ٩١٪ ويقين low. مفيش فرق في الوفيات ولا في الدخول للمستشفى أو الكارديوفرجن (١٨٫١٪ مقابل ٢٣٫٦٪، RR ٠٫٨٤، ٠٫٦٠–١٫١٧).",
+       "en": "AF burden fell by a mean difference of -15.93% (95% CI -25.52 to -6.34, high certainty). AF relapse was 10.5% versus 38.2% (RR 0.24, 0.07-0.80, moderate certainty). AFEQT improved by 17.1 points (2.32-31.87) but with large heterogeneity, I2 91%, and low certainty. There was no difference in death, hospitalisation or cardioversion (18.1% versus 23.6%, RR 0.84, 0.60-1.17)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستئصال بيعمل أكتر من الوهمي في الحمل والرجوع، والجزء الخاص بالجودة أقل ثقة عشان التغاير بين التجارب.",
+       "en": "Ablation does more than a sham procedure on burden and relapse, and the quality-of-life part is less certain because the trials differ."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده أقوى نوع دليل إن الاستئصال بيفرق فعلًا، ومفيد لما مريض متردد يسأل عن الفايدة الحقيقية.",
+     "en": "It is the strongest kind of evidence that ablation really makes a difference, useful when a hesitant patient asks about the real benefit."
+    },
+    "source": {
+     "label": {
+      "ar": "Europace",
+      "en": "Europace"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43220046/"
+    }
+   },
+   {
+    "title": {
+     "ar": "إيفولوكوماب في قصور الكلى بدون جلطة سابقة: فايدة مطلقة أكبر من الكلى السليمة",
+     "en": "Evolocumab in reduced kidney function without prior MI or stroke: a larger absolute benefit"
+    },
+    "meta": {
+     "ar": "J Am Coll Cardiol · ٩ نوفمبر ٢٠٢٦ · تحليل مسبق التحديد لـ VESALIUS-CV",
+     "en": "J Am Coll Cardiol · 9 November 2026 · prespecified VESALIUS-CV analysis"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مريض قصور الكلى خطره القلبي عالي، وبيعمل جلطات قبل ما حد يبدأ له علاج مكثف للكوليسترول.",
+       "en": "People with reduced kidney function carry high cardiovascular risk and often have events before anyone intensifies lipid treatment."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "VESALIUS-CV عشوّمت ١٢٢٥٧ مريض عندهم تصلب شرايين أو سكري عالي الخطورة، بدون جلطة قلبية أو دماغية سابقة، وLDL ٩٠ أو أكتر، على إيفولوكوماب أو placebo. التحليل ده على ٢١٤٠ مريض eGFR من ١٥ لأقل من ٦٠.",
+       "en": "VESALIUS-CV randomised 12,257 patients with atherosclerosis or high-risk diabetes, no prior myocardial infarction or stroke, and LDL of 90 mg/dL or more, to evolocumab or placebo. This analysis covers 2,140 patients with eGFR 15 to under 60."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "متابعة وسيطة ٤٫٦ سنة: الأحداث القلبية الوعائية الكبرى (وفاة قلبية أو جلطة قلبية أو دماغية) نزلت ٣٩٪ (HR ٠٫٦١، ٠٫٤٦–٠٫٨١)، والمركّب مع إعادة التوعية ٢٣٪ (٠٫٧٧، ٠٫٦٣–٠٫٩٥). النقص المطلق في ٥ سنين ٤٫٠٪ و٤٫١٪، مقابل ١٫٣٪ و٢٫٤٪ في الكلى السليمة. الوفيات ١٢٫٠٪ مقابل ١٦٫٧٪ (HR ٠٫٧١، ٠٫٥٦–٠٫٩٠). LDL الوسيط ٤٤ مقابل ١١١ mg/dL في الأسبوع ٤٨.",
+       "en": "Over a median 4.6 years, the three-point composite fell by 39% (HR 0.61, 0.46-0.81) and the four-point composite by 23% (0.77, 0.63-0.95). Five-year absolute risk reductions were 4.0% and 4.1%, versus 1.3% and 2.4% without reduced kidney function. Death was 12.0% versus 16.7% (HR 0.71, 0.56-0.90). Median LDL at week 48 was 44 versus 111 mg/dL."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفايدة المطلقة في قصور الكلى أكبر، والمجموعة دي هي اللي المفروض تاخد علاج مكثف بسرعة، مش تتأخر.",
+       "en": "The absolute benefit is larger in reduced kidney function, and this is the group that should get intensive treatment early rather than late."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيحول كلام «الستاتين المكثف» لرقم تقوله لمريض قصور كلى: ٤٪ نقص مطلق في ٥ سنين.",
+     "en": "It turns intensive lipid lowering into a number you can say to a patient with reduced kidney function: a 4% absolute reduction at five years."
+    },
+    "source": {
+     "label": {
+      "ar": "J Am Coll Cardiol",
+      "en": "J Am Coll Cardiol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222017/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "ACEi/ARB وقت ترميم الرباط الصليبي: ارتبطت بمعدل أقل لالتصاق المفصل",
+     "en": "ACE inhibitors or ARBs at ACL reconstruction: associated with less arthrofibrosis"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٠ ديسمبر ٢٠٢٦ · cohort رجعي متطابق، Level III",
+     "en": "Arthroscopy · 20 December 2026 · matched retrospective cohort, Level III"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التصاق المفصل بعد ترميم الرباط الصليبي بيحتاج أحيانًا manipulation تحت التخدير، ومفيش طريقة وقاية متفق عليها.",
+       "en": "Arthrofibrosis after ACL reconstruction sometimes needs manipulation under anaesthesia, and there is no agreed way to prevent it."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٣١٢٣ عملية ترميم في مركز واحد؛ ١٠٠ مريض كانوا بياخدوا ACEi أو ARB وقت الجراحة اتطابقوا ١:٢ مع ٢٠٠ مريض مش بياخدوا. النتيجة الأساسية كانت الحاجة لـ manipulation أو تحرير التصاقات.",
+       "en": "3,123 reconstructions at one institution; 100 patients taking an ACE inhibitor or ARB at surgery were matched 1:2 with 200 patients not taking them. The main outcome was the need for manipulation under anaesthesia or lysis of adhesions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "صفر من ١٠٠ في مجموعة الدوا احتاجوا الإجراء مقابل ٩ من ٢٠٠ (٤٫٥٪)، P=0.032. النقص المطلق ٤٫٥٪ ورقم الحاجة للعلاج ٢٣. جوه الكنترول: ٣ من ١٤٠ (٢٫١٪) في الترميم الأول و٦ من ٦٠ (١٠٪) في الترميم التاني.",
+       "en": "None of the 100 patients on the medication needed the procedure versus 9 of 200 (4.5%), P=0.032. Absolute risk reduction was 4.5% and the number needed to treat 23. Within controls, 3 of 140 (2.1%) primary reconstructions and 6 of 60 (10%) revisions needed it."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط في دراسة رجعية، مش دليل إن الدوا بيمنع الالتصاق، ومينفعش نبدأ ACEi/ARB لمجرد ده.",
+       "en": "This is an association in a retrospective study, not proof that the drug prevents arthrofibrosis, and it is no reason to start an ACE inhibitor or ARB."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتكرر في العيادة بعد الترميم، والرقم المطلق صغير، فمهم تعرف حجم الفايدة قبل ما تحكي عنها.",
+     "en": "A question that comes up after reconstruction, and the absolute number is small, so it helps to know the size of the effect before discussing it."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43218930/"
+    }
+   },
+   {
+    "title": {
+     "ar": "التصاق عظام الرسل مش بياخد شكل قدم واحد: الأغلبية مش planovalgus",
+     "en": "Tarsal coalition does not have one foot shape: most are not planovalgus"
+    },
+    "meta": {
+     "ar": "Clin Orthop Relat Res · ٢١ ديسمبر ٢٠٢٦ · ١٣٧ مريض، ١٥٣ قدم",
+     "en": "Clin Orthop Relat Res · 21 December 2026 · 137 patients, 153 feet"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فيه افتراض إن التصاق عظام الرسل بيعمل planovalgus مميز، والافتراض ده بيخلي الجراح يضيف realignment لعملية الاستئصال.",
+       "en": "There is an assumption that tarsal coalition produces a characteristic planovalgus deformity, and that assumption pushes surgeons to add realignment to excision."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة رجعية مقارنة، ١٥٣ قدم عند ١٣٧ مريض متوسط عمرهم ١٢٫٥ سنة، مع equivalence testing للأشعة ضد قيم مرجعية للأطفال، وpedobarography ديناميكي مقارنة بكنترول بنفس السن والجنس.",
+       "en": "A retrospective comparative study of 153 feet in 137 patients of mean age 12.5 years, using equivalence testing of radiographs against paediatric reference values and dynamic pedobarography against age- and sex-matched controls."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "كل قياسات الأشعة ما عدا lateral talus-first metatarsal angle طلعت equivalent للمرجع، والزاوية دي كانت −٠٫٩٣ SD (98% CI −١٫١٧ لـ −٠٫٦٩) يعني ميل بسيط لـ plantarflexion للشعاع الأول. مفيش نمط واحد بيغطي أكتر من تلت الحالات؛ الأشهر arch عالي مع adduction ٣١٪، والـ planovalgus الحقيقي ٥٪ بس (٨ من ١٥٣). الألم نزل من ٥ لـ ١ على VAS بعد الاستئصال.",
+       "en": "All radiographic parameters except the lateral talus-first metatarsal angle met equivalence with reference values; that angle was -0.93 SD (98% CI -1.17 to -0.69), a mild tendency to first-ray plantarflexion. No single pattern covered more than a third of the cohort; the commonest was high arch with transverse adduction at 31%, and true planovalgus in only 5% (8 of 153). Pain fell from 5 to 1 on VAS after excision."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش شكل قدم مميز للتصاق الرسل، فإضافة realignment مش قرار بيتاخد من التشخيص لوحده.",
+       "en": "There is no characteristic foot shape in tarsal coalition, so adding realignment is not a decision that follows from the diagnosis alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنع عملية زيادة في طفل لمجرد إن الأشعة مكتوب فيها coalition.",
+     "en": "It prevents extra surgery in a child just because the imaging report says coalition."
+    },
+    "source": {
+     "label": {
+      "ar": "Clin Orthop Relat Res",
+      "en": "Clin Orthop Relat Res"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43221846/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "NSAID في أول أسبوع بعد craniotomy: مفيش زيادة واضحة في النزف الدماغي",
+     "en": "NSAIDs in the first week after craniotomy: no clear rise in intracranial haemorrhage"
+    },
+    "meta": {
+     "ar": "Neurosurgery · ٢١ ديسمبر ٢٠٢٦ · ٤١٣٠ مريض في كل مجموعة",
+     "en": "Neurosurgery · 21 December 2026 · 4,130 patients per cohort"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ألم ما بعد الـ craniotomy بيتعالج بأفيونات، والـ NSAID بتتجنب في جراحة المخ خوفًا من النزف.",
+       "en": "Pain after craniotomy is managed with opioids, and NSAIDs are avoided in brain surgery for fear of bleeding."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي متعدد المراكز من قاعدة TriNetX، بالغين عملوا craniotomy اختياري من ٢٠١٦ لـ ٢٠٢٦. التعرض كان NSAID في أول ٧ أيام، ومقارنة مع مجموعة متطابقة بالـ propensity ١:١. النتيجة نزف داخل الجمجمة في ٣٠ يوم.",
+       "en": "A retrospective multi-institutional TriNetX cohort of adults having elective craniotomy from 2016 to 2026. Exposure was an NSAID in the first seven days, compared with a 1:1 propensity-matched group. The outcome was intracranial haemorrhage within 30 days."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٫٩٠٪ مقابل ٣٫٣٥٪، RR ١٫١٦ (0.93–1.46)، P=0.187. الكيتورولاك لوحده ٢٫٩٦٪ مقابل ٣٫٣٢٪ (RR ٠٫٨٩، ٠٫٦١–١٫٢٩). إعادة العملية لنزف كانت نادرة جدًا فمقدرناش نحسب تقدير موثوق.",
+       "en": "3.90% versus 3.35%, RR 1.16 (0.93-1.46), P=0.187. Ketorolac alone was 2.96% versus 3.32% (RR 0.89, 0.61-1.29). Reoperation for haemorrhage was too rare to give a reliable estimate."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش إشارة لزيادة النزف في قاعدة بيانات كبيرة، لكن ده ارتباط من بيانات إدارية ومش تجربة، فالقرار لسه سريري لكل مريض.",
+       "en": "There is no signal of more bleeding in a large database, but this is an association from administrative data rather than a trial, so the decision stays clinical for each patient."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم تستخدمه لما الأفيونات مش كفاية والـ NSAID مطروحة كخيار.",
+     "en": "It gives you a number for when opioids are not enough and an NSAID is on the table."
+    },
+    "source": {
+     "label": {
+      "ar": "Neurosurgery",
+      "en": "Neurosurgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43221648/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تدفق السائل في الأكيدكت: مش بيفرق بين اللي هيستفيد من الشنت واللي مش هيستفيد",
+     "en": "Aqueductal CSF flow does not separate shunt responders from non-responders"
+    },
+    "meta": {
+     "ar": "Acta Neurochir (Wien) · ١٨ ديسمبر ٢٠٢٦ · ٩٢ مريض و٤٢ كنترول",
+     "en": "Acta Neurochir (Wien) · 18 December 2026 · 92 patients, 42 controls"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "زيادة تدفق السائل في الأكيدكت على MRI بقت جزء من تشخيص iNPH، والسؤال هل بتقول مين هيتحسن بعد الشنت.",
+       "en": "Increased aqueductal CSF flow on MRI has become part of the iNPH workup, and the question is whether it predicts who improves after shunting."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٩٢ مريض iNPH اتعملهم شنت وعندهم PC-MRI قبل الجراحة وقياس سرعة المشي قبل وبعد، مقارنة بـ٤٢ شخص بنفس العمر. ربطوا معاملات التدفق بالاستجابة وبسرعة المشي.",
+       "en": "92 shunted iNPH patients with preoperative phase-contrast MRI and gait speed before and after surgery, compared with 42 age-matched controls. Flow parameters were related to response and to gait speed."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مفيش فرق بين اللي استفادوا واللي ماستفادوش: stroke volume ١٣٠±٩٠ مقابل ١٥٠±١٠٠ ميكرولتر (p=0.32)، وnet flow ٠٫٠٦ مقابل −٠٫٠٧ (p=0.56). مساحة تحت المنحنى من ٠٫٤٩ لـ ٠٫٦٢. مفيش ارتباط بسرعة المشي ولا بتغيرها. المرضى كانوا أعلى من الكنترول في stroke volume (١٤٠±١٠٠ مقابل ٨٠±٤١، p<0.001).",
+       "en": "Responders and non-responders did not differ: stroke volume 130±90 versus 150±100 microlitres (p=0.32) and net flow 0.06 versus -0.07 (p=0.56). Areas under the curve ran from 0.49 to 0.62. There was no correlation with baseline gait or gait change. Patients had higher stroke volume than controls (140±100 versus 80±41, p<0.001)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التدفق بيدعم التشخيص بس مش أداة لاختيار مين هيتعمل له شنت، ومينفعش تبني القرار عليه لوحده.",
+       "en": "Flow supports the diagnosis but is not a tool for choosing who gets a shunt, and the decision cannot rest on it alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنع قرار شنت مبني على رقم في MRI بدل اختبار سريري زي tap test.",
+     "en": "It stops a shunt decision resting on an MRI number instead of a clinical test such as a tap test."
+    },
+    "source": {
+     "label": {
+      "ar": "Acta Neurochir (Wien)",
+      "en": "Acta Neurochir (Wien)"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216057/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "يوم واحد غير طبيعي في pH المتابعة مش سبب لرفض عملية الارتجاع",
+     "en": "One abnormal pH day should not rule out antireflux surgery"
+    },
+    "meta": {
+     "ar": "J Am Coll Surg · ٢١ ديسمبر ٢٠٢٦ · ١٢٦٤ مريض",
+     "en": "J Am Coll Surg · 21 December 2026 · 1,264 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "هل لازم الحموضة غير الطبيعية تتكرر في اليومين قبل ما نعتمد المريض لعملية ارتجاع؟",
+       "en": "Does abnormal acid exposure need to repeat on both monitoring days before a patient is accepted for antireflux surgery?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي من ٢٠١٣ لـ ٢٠٢٤: fundoplication أولي أو magnetic sphincter augmentation، مقارنة مريض عنده DeMeester أعلى من ١٤٫٧ في يوم واحد مقابل اليومين، ومتابعة سنة بتحليل متعدد.",
+       "en": "A retrospective cohort from 2013 to 2024 of primary fundoplication or magnetic sphincter augmentation, comparing patients with a DeMeester score above 14.7 on one day versus both days, with one-year follow-up and multivariable analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٠٤ من ١٢٦٤ (٢٤٫١٪) عندهم يوم واحد بس. الرضا بعد سنة ٨٧٫٧٪ مقابل ٨٦٫١٪ (P=0.570)، ونقص GERD-HRQL بنسبة ٥٠٪ أو أكتر ٧٤٫٤٪ مقابل ٧٨٫٠٪ (P=0.445). لكن الوصول لدرجة أقل من ١٥ كان ٦٥٫٩٪ مقابل ٨٠٫٠٪ (P=0.003). تقلب الـ DeMeester بين اليومين ارتبط بفرصة أقل للرضا (aOR ٠٫٨٢٩ لكل ٢٠ نقطة، ٠٫٧١٠–٠٫٩٦٨).",
+       "en": "304 of 1,264 (24.1%) had one abnormal day only. One-year satisfaction was 87.7% versus 86.1% (P=0.570) and a 50% or greater GERD-HRQL drop 74.4% versus 78.0% (P=0.445). Reaching a total score under 15 was less common, 65.9% versus 80.0% (P=0.003). Between-day DeMeester variability was associated with lower odds of satisfaction (aOR 0.829 per 20 points, 0.710-0.968)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "يوم واحد مش مانع للعملية، مع تحذير إن الأعراض المتبقية ممكن تكون أكتر، والتقلب بين اليومين مفيد في الكلام قبل الجراحة.",
+       "en": "One abnormal day is not a bar to surgery, with a caution that residual symptoms may be greater, and between-day variability is useful in the preoperative conversation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "قرار شائع في عيادة الارتجاع، والنتيجة بتمنع رفض مرضى مناسبين بسبب يوم واحد.",
+     "en": "A common decision in the reflux clinic, and the result stops suitable patients being turned down over a single day."
+    },
+    "source": {
+     "label": {
+      "ar": "J Am Coll Surg",
+      "en": "J Am Coll Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43221257/"
+    }
+   },
+   {
+    "title": {
+     "ar": "حجم الجراح بيفرق في الـ RYGB بالمنظار، ومش واضح في الروبوت",
+     "en": "Surgeon volume matters in laparoscopic RYGB, not clearly in robotic"
+    },
+    "meta": {
+     "ar": "J Am Coll Surg · ٢١ ديسمبر ٢٠٢٦ · ٣٨٩٨٩ عملية",
+     "en": "J Am Coll Surg · 21 December 2026 · 38,989 operations"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "هل الروبوت بيقلل منحنى التعلم وعلاقة الحجم بالنتيجة اللي بنشوفها في تحويل المعدة بالمنظار؟",
+       "en": "Does robotics flatten the learning curve and the volume-outcome link seen in laparoscopic gastric bypass?"
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في ٤١ مستشفى في ميشيجان من ٢٠٠٦ لـ ٢٠٢٦: ٤٣٥٩ روبوت و٣٤٦٣٠ منظار. النتيجة أي مضاعفة في ٣٠ يوم، مع تحليل منحنى التعلم برقم الحالة ومقارنة شرائح الحجم بعد عتبة الإتقان.",
+       "en": "A retrospective cohort across 41 Michigan hospitals from 2006 to 2026: 4,359 robotic and 34,630 laparoscopic cases. The outcome was any 30-day complication, with learning curves by case number and volume terciles compared after proficiency thresholds."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في المنظار: ٩٫١٪ مضاعفات عند أعلى شريحة حجم مقابل ١٣٫٣٪ عند أقل شريحة (فرق −٤٫٢ نقطة، aOR ٠٫٨٢، ٠٫٧١–٠٫٩٥). في الروبوت: ١١٫٣٪ مقابل ٩٫١٪ (aOR ١٫٢٠، ٠٫٨٢–١٫٧٥، p=0.34). بعد ١٥٠ حالة مفيش تحسن إضافي في الطريقتين، ووقت العملية اتحسن بالخبرة في الاتنين.",
+       "en": "Laparoscopic: 9.1% complications in the highest volume tercile versus 13.3% in the lowest (risk difference -4.2 points, aOR 0.82, 0.71-0.95). Robotic: 11.3% versus 9.1% (aOR 1.20, 0.82-1.75, p=0.34). Beyond 150 cases neither approach showed further improvement, and operative time improved with experience in both."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج مشاهدة ومش تجربة، ومش دليل إن الروبوت أحسن ولا إن معايير الحجم اتلغت.",
+       "en": "These are observational findings, not a trial, and they are no evidence that robotics is better or that volume standards should go."
+      }
+     }
+    ],
+    "why": {
+     "ar": "موضوع credentialing بيتناقش في القسم، والأرقام دي بتحدد إيه اللي الدليل بيقوله فعلًا.",
+     "en": "Credentialing gets debated in the department, and these numbers set out what the evidence actually says."
+    },
+    "source": {
+     "label": {
+      "ar": "J Am Coll Surg",
+      "en": "J Am Coll Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43221240/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "تنبيهات في الملف مع التزام معلن: قللت وصف الأفيونات في الرعاية الأولية",
+     "en": "EHR prompts plus stated commitments cut opioid prescribing in primary care"
+    },
+    "meta": {
+     "ar": "JAMA Intern Med · ٢١ ديسمبر ٢٠٢٦ · ٨٦ عيادة، تجربة عنقودية",
+     "en": "JAMA Intern Med · 21 December 2026 · 86 clinics, cluster randomised"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأفيونات اللي بتتصرف في الرعاية الأولية مصدر ضرر، والسؤال هل تدخل نظامي بسيط بيغير سلوك الوصف.",
+       "en": "Opioids prescribed in primary care cause harm, and the question is whether a simple system-level intervention changes prescribing."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عنقودية عشوائية في عيادات بكاليفورنيا وإلينوي، ٤٩٣ طبيب و١٥١٢٧٦ روشتة. التدخل: تنبيهات في الملف الإلكتروني بتوري تاريخ الأفيون وتطلب تبرير والتزام معلن بالتقليل، والكنترول خد تعليم إرشادات بس.",
+       "en": "A cluster randomised trial in California and Illinois clinics with 493 clinicians and 151,276 prescriptions. The intervention used electronic record prompts showing opioid history and asking for justification and a stated taper commitment; controls received guideline education only."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في المرضى الجدد أو اللي اتعرّضوا حديثًا: الجرعة اليومية بالـ MME قلّت ١٠٫٧٦ (95% CI −١٣٫٩٣ لـ −٥٫٩٤) خلال التدخل و١٢٫٠٨ في المتابعة، يعني حبتين هيدروكودون ٥ مجم أقل لكل طبيب في الأسبوع. في الجرعات العالية المزمنة: −٥٧٫٦ MME (يعني ١٢ حبة أقل)، و−٥١٫٤ في المتابعة.",
+       "en": "For opioid-naive or recently exposed patients the clinician-week morphine milligram equivalents fell by 10.76 (95% CI -13.93 to -5.94) during the intervention and 12.08 in follow-up, about two fewer 5 mg hydrocodone tablets per clinician-week. In long-term high-dose patients the change was -57.60 MME, about 12 fewer tablets, and -51.43 in follow-up."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التدخل بيقلل الوصف وبيفضل شغال بعد ما يوقف، والفايدة الأكبر في الجرعات العالية، وده تغيير في النظام مش محاضرة لكل طبيب.",
+       "en": "The intervention lowers prescribing and keeps working after it stops, with the biggest gain in high-dose patients, and it is a system change rather than a lecture to each clinician."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال إن تعديل في الـ workflow بيغيّر الرقم من غير ما تقنع كل طبيب لوحده.",
+     "en": "An example of a workflow change moving the number without persuading each clinician one by one."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Intern Med",
+      "en": "JAMA Intern Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222218/"
+    }
+   },
+   {
+    "title": {
+     "ar": "ديسيتابين مع ديكساميثازون كخط أول في ITP: استجابة مستمرة أعلى",
+     "en": "Decitabine with dexamethasone first-line in ITP: more sustained responses"
+    },
+    "meta": {
+     "ar": "JAMA Intern Med · ٢١ ديسمبر ٢٠٢٦ · ١٣٢ مريض، مرحلة ٣",
+     "en": "JAMA Intern Med · 21 December 2026 · 132 patients, phase 3"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الانتكاس شائع بعد الكورتيزون في ITP الجديد، والسؤال هل إضافة ديسيتابين بجرعة صغيرة بتطوّل الاستجابة.",
+       "en": "Relapse is common after steroids in newly diagnosed ITP, and the question is whether low-dose decitabine lengthens the response."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية مفتوحة في ١٩ مركز: ١٣٢ بالغ عندهم ITP جديد وصفيحات أقل من ٣٠ ألف. ديسيتابين ٣٫٥ mg/m² أربع أيام في ثلاث دورات مع ديكساميثازون، مقابل ديكساميثازون لوحده. النتيجة استجابة مستمرة في الأسبوع ٢٤.",
+       "en": "An open-label randomised trial at 19 centres: 132 adults with newly diagnosed ITP and platelets under 30,000. Decitabine 3.5 mg/m2 for four days over three cycles plus dexamethasone, versus dexamethasone alone. The outcome was sustained response at week 24."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦٨٫٣٪ مقابل ٣٩٫١٪ (فرق ٢٩٫٢ نقطة، 95% CI ١٢٫٦–٤٥٫٨، P=0.001). في الأسبوع ٤٨: ٥٥٫٦٪ مقابل ٣٤٫٤٪ (فرق ٢١٫٢ نقطة، ٤٫٣–٣٨٫١). ٨٦ من ١٢٧ (٦٧٫٧٪) كانوا ستات، والوسيط العمري ٥١ سنة.",
+       "en": "68.3% versus 39.1% (risk difference 29.2 points, 95% CI 12.6-45.8, P=0.001). At week 48 it was 55.6% versus 34.4% (21.2 points, 4.3-38.1). Of 127 analysed patients, 86 (67.7%) were women and the median age was 51."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق كبير، بس الدراسة مفتوحة وفيها ١٣٢ مريض في بلد واحد، فالنتيجة قوية ومحتاجة تكرار قبل ما تبقى روتين.",
+       "en": "The difference is large, but the trial is open-label with 132 patients in one country, so the result is strong yet needs replication before it becomes routine."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال جيد على إزاي نقرا تجربة إيجابية صغيرة من غير تعمية بحذر.",
+     "en": "A good example of reading a small positive open-label trial with care."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Intern Med",
+      "en": "JAMA Intern Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222217/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "فيتامين C مع هيدروكورتيزون في صدمة septic عند الأطفال: مفيش فرق واضح",
+     "en": "Vitamin C with hydrocortisone in paediatric septic shock: no clear difference"
+    },
+    "meta": {
+     "ar": "JAMA Pediatr · ٢١ ديسمبر ٢٠٢٦ · ٣٨٦ طفل في ١٥ وحدة",
+     "en": "JAMA Pediatr · 21 December 2026 · 386 children in 15 units"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "فيتامين C مع الهيدروكورتيزون انتشر كخطوة سريعة في صدمة الأطفال، والدليل على إنه بيسرّع الخروج من الدعم بالأدوية كان ضعيف.",
+       "en": "Vitamin C with hydrocortisone spread as a quick step in paediatric shock, and the evidence that it speeds weaning off support was thin."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية مفتوحة من ٢٠٢١ لـ ٢٠٢٦ في ١٥ وحدة عناية بأستراليا ونيوزيلندا والهند والبرازيل: فيتامين C مع هيدروكورتيزون، أو هيدروكورتيزون لوحده، أو رعاية عادية، لمدة ٧٢ ساعة. النتيجة أيام حية بدون inotropes في ٧ أيام.",
+       "en": "An open-label randomised trial from 2021 to 2026 across 15 PICUs in Australia, New Zealand, India and Brazil: vitamin C with hydrocortisone, hydrocortisone alone, or standard care for 72 hours. The outcome was days alive and free of inotropes or vasopressors at seven days."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥٫٢ يوم مع الكومبو، ٥٫٣ مع الهيدروكورتيزون لوحده، ٤٫٩ مع الرعاية العادية. الفرق ٠٫٣٩ يوم (95% CI −٠٫٤٩ لـ ١٫٢٧، P=0.52) و٠٫٧١ يوم (P=0.14). مفيش فروق في النتايج التانية. في مجموعة الرعاية العادية ٤٧٫١٪ خدوا ستيرويد بعد العشوائية.",
+       "en": "5.2 days with the combination, 5.3 with hydrocortisone alone and 4.9 with standard care. The adjusted differences were 0.39 days (95% CI -0.49 to 1.27, P=0.52) and 0.71 days (P=0.14). No secondary outcome differed. In the standard care group 47.1% received steroids after randomisation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الكومبو مش بيسرّع الخروج من الدعم بالأدوية، ومفيش داعي لاستخدامه روتيني، وده بيوفر تعرض لدوا من غير فايدة.",
+       "en": "The combination does not speed weaning off support, so there is no case for routine use, which saves exposure to a drug with no benefit."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنع بروتوكول مبني على حماس مش على أرقام، وده سؤال بيتسأل كل أسبوع في العناية.",
+     "en": "It stops a protocol built on enthusiasm rather than numbers, a question asked every week in intensive care."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Pediatr",
+      "en": "JAMA Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222190/"
+    }
+   },
+   {
+    "title": {
+     "ar": "استئصال الزايدة في الطفولة: مرتبط بزيادة خطر IBD بعدين",
+     "en": "Childhood appendectomy: associated with a higher later risk of IBD"
+    },
+    "meta": {
+     "ar": "JAMA Pediatr · ٢١ ديسمبر ٢٠٢٦ · ١١٥٣٠٠ طفل",
+     "en": "JAMA Pediatr · 21 December 2026 · 115,300 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الاستئصال مرتبط بحماية من ulcerative colitis في دراسات، والسؤال عن علاقته بباقي أمراض الأمعاء الالتهابية.",
+       "en": "Appendectomy has been linked to protection from ulcerative colitis in some studies, and the question is its link to inflammatory bowel disease overall."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort وطني متطابق من قاعدة التأمين الصحي التايوانية ٢٠٠٠–٢٠٢٣: ٢٣٠٦٠ طفل عملوا استئصال و٩٢٢٤٠ متطابقين ١:٤ بالسن والجنس. النتيجة IBD، والثانوية كرون وكوليت.",
+       "en": "A nationwide matched cohort from Taiwan's national insurance database, 2000 to 2023: 23,060 children with appendectomy and 92,240 matched 1:4 by age and sex. The outcome was IBD, with Crohn disease and ulcerative colitis as secondary outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "IBD حصل في ٤٢ من مجموعة الاستئصال و٧٤ من غيرها؛ المعدل ٢٫٢٣ مقابل ٠٫٩٨ لكل ١٠٠٠٠ شخص-سنة، وaHR ١٫٨٥ (١٫٢٥–٢٫٧٤، P=0.002). كرون aHR ١٫٩٤ (١٫٢٢–٣٫٠٩)، والكوليت مفيش فرق واضح (١٫٦٤، ٠٫٧٩–٣٫٤١).",
+       "en": "IBD occurred in 42 children with appendectomy and 74 without; incidence was 2.23 versus 0.98 per 10,000 person-years, adjusted HR 1.85 (1.25-2.74, P=0.002). Crohn disease was HR 1.94 (1.22-3.09), and ulcerative colitis showed no clear difference (1.64, 0.79-3.41)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط من سجلات، والأرقام المطلقة صغيرة، ومينفعش يغير قرار عملية زايدة لازم.",
+       "en": "This is an association from records, the absolute numbers are small, and it cannot change a decision about an appendicectomy that is needed."
+      }
+     }
+    ],
+    "why": {
+     "ar": "أول ما حد يسأل «الاستئصال بيحمي من الكوليت؟» الأرقام دي بتحط السؤال في مكانه.",
+     "en": "When someone asks whether appendectomy protects against colitis, these numbers put the question in its place."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Pediatr",
+      "en": "JAMA Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222229/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "حقن الهيدروجيل للـ SUI: سبعة من عشرة بيتحسنوا، والفايدة بتقل مع الوقت",
+     "en": "Hydrogel injection for stress incontinence: seven in ten improve, less over time"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol · ١٩ ديسمبر ٢٠٢٦ · ٤٤ cohort و٥٤٢٣ امرأة",
+     "en": "Am J Obstet Gynecol · 19 December 2026 · 44 cohorts, 5,423 women"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حقن الهيدروجيل بديل أقل تدخلًا من العملية في سلس البول المجهدي، والسؤال عن حجم الفايدة وثباتها مع السنين.",
+       "en": "Hydrogel injection is a less invasive alternative to surgery for stress incontinence, and the question is the size and durability of the benefit."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز من أول النشأة لحد أغسطس ٢٠٢٦: تجارب عشوائية وكوهورت وتحليلات سجلات، مع meta-regression على مدة المتابعة وتقييم GRADE وتقييم تحيز.",
+       "en": "A systematic review and meta-analysis from inception to August 2026 of randomised trials, cohorts and registry analyses, with meta-regression on follow-up time, GRADE certainty and risk-of-bias appraisal."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النجاح الذاتي ٦٨٫٧٪ (95% CI ٦٤٫٠–٧٣٫٢، I² ٨٤٫٩٪)، و٧٨٫٣٪ في المتابعة أقل من ٦ شهور مقابل ٥٨٫٨٪ بعد ٢٤ شهر. جراحة تانية للسلس ٩٫٤٪ خلال ١٢ شهر و٢٦٫٣٪ بعد ٣٦ شهر. إعادة حقن ١٩٫٣٪، التهاب بولي ٥٫٦٪، احتباس ٥٫٧٪، وurgency جديدة ٤٫٨٪. مفيش erosion أو migration في ١٦٩٧ امرأة اتقيّموا.",
+       "en": "Subjective success was 68.7% (95% CI 64.0-73.2, I2 84.9%), 78.3% in cohorts followed under six months and 58.8% beyond 24 months. Further anti-incontinence surgery was 9.4% within 12 months and 26.3% beyond 36 months. Reinjection was 19.3%, urinary tract infection 5.6%, retention 5.7% and de novo urgency 4.8%. No erosion or migration occurred among 1,697 women assessed."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "خيار معقول لمريضة عايزة تتجنب العملية، بس لازم تعرف إن الاحتياج لعملية بيزيد مع الوقت، واليقين في الأرقام very low.",
+       "en": "A reasonable option for a woman avoiding surgery, provided she knows the need for later surgery rises with time and the certainty of these numbers is very low."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي أرقام للنقاش مع مريضة بتسأل عن بديل غير جراحي قبل ما تحجز عملية.",
+     "en": "It gives numbers for the conversation with a patient asking about a non-surgical option before booking surgery."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol",
+      "en": "Am J Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216673/"
+    }
+   },
+   {
+    "title": {
+     "ar": "GLP-1 وقت استئصال الرحم بالمنظار: إقامة وقراءة أقل، وسكر منخفض أكتر",
+     "en": "GLP-1 therapy at laparoscopic hysterectomy: shorter stay, fewer readmissions, more hypoglycaemia"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol · ١٩ ديسمبر ٢٠٢٦ · ٤٢٨٢٥٧ مريضة",
+     "en": "Am J Obstet Gynecol · 19 December 2026 · 428,257 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أدوية GLP-1 بقت شائعة قبل الجراحة، وأثرها على نتايج جراحة النساء كان غير معروف.",
+       "en": "GLP-1 drugs became common before surgery, and their effect on gynaecologic surgery outcomes was unknown."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي من Epic Cosmos من ٢٠٢١ لـ ٢٠٢٥ لمريضات بزيادة وزن أو سمنة عملوا استئصال رحم بالمنظار. التعرض روشتة GLP-1 شغالة يوم الجراحة، مع أوزان بالـ propensity وdoubly robust.",
+       "en": "A retrospective Epic Cosmos cohort from 2021 to 2025 of patients with overweight or obesity having minimally invasive hysterectomy. Exposure was an active GLP-1 prescription on the day of surgery, with propensity weighting and doubly robust estimation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٫٨٪ من ٤٢٨٢٥٧ كانوا متعرضين. الإقامة الطويلة أقل (RR ٠٫٨٣، ٠٫٧٧–٠٫٨٩) والقراءة في ٣٠ يوم أقل (RR ٠٫٨٥، ٠٫٧٦–٠٫٩٤)، بنقص مطلق ١٫٠ و٠٫٤ لكل ١٠٠ مريضة. نقص السكر أعلى (RR ١٫٦٦، ١٫٢٤–٢٫٢٢)، ١٫٣ لكل ١٠٠٠، ومحصورة في غير المصابات بالسكري. وقت العملية الطويل أقل (RR ٠٫٨٧) بس الفرق في المتوسط ٣ دقايق بس.",
+       "en": "7.8% of 428,257 were exposed. Prolonged stay was less likely (RR 0.83, 0.77-0.89) and 30-day readmission too (RR 0.85, 0.76-0.94), with absolute reductions of 1.0 and 0.4 per 100 patients. Hypoglycaemia was higher (RR 1.66, 1.24-2.22), 1.3 per 1,000, confined to patients without diabetes. Prolonged operative time was less frequent (RR 0.87) but the mean difference was only three minutes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط من سجلات مش سببية، وأهم حاجة عملية إن نقص السكر حصل في غير مرضى السكري، فده اللي تراقبه.",
+       "en": "This is an association from records rather than causation, and the practical point is that hypoglycaemia occurred in patients without diabetes, so that is what to watch."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال perioperative بيتكرر، والنتيجة بتحدد إيه اللي نراقبه مش إيه اللي نعمله.",
+     "en": "A recurring perioperative question, and the result says what to monitor rather than what to do."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol",
+      "en": "Am J Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216668/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "التحفيز العصبي العجزي في رجال BPH اللي رفضوا عملية: ارتبط بتحسن في المثانة والتخرج",
+     "en": "Sacral neuromodulation in men with BPH who declined surgery: associated with bladder and voiding improvement"
+    },
+    "meta": {
+     "ar": "Urology · ١٩ ديسمبر ٢٠٢٦ · ٦٦ رجل، متابعة ٣٦ شهر",
+     "en": "Urology · 19 December 2026 · 66 men, 36-month follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "رجل عنده BPH وأعراض مثانة عصبية مقاومة ورفض عملية outlet، الخيارات قدامه قليلة.",
+       "en": "A man with BPH, refractory overactive bladder symptoms and a refusal of outlet surgery has few options left."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة رجعية في مركز واحد من ٢٠١٤ لـ ٢٠٢٤: ١٧٦ رجل اتعملهم تحفيز عصبي عجزي كامل، ٦٦ منهم دخلوا التحليل. النتايج: تحسن ذاتي ٥٠٪ أو أكتر، وIPSS، والباقي بعد التبول، والفوط اليومية.",
+       "en": "A single-centre retrospective review from 2014 to 2024: 176 men had full sacral neuromodulation implants and 66 met inclusion. Outcomes were 50% or greater subjective improvement, IPSS, post-void residual and daily pad use."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "IPSS نزل ٨ نقاط (median paired)، والباقي بعد التبول ٣٠ مل، والفوط ٠ يوم، كلهم p<0.05. تحسن ذاتي حصل في ٨٦٫٢٪. مفيش مضاعفات كبيرة. متوسط حجم البروستاتا ٤٣٫٥ مل، و٧٠٫٦٪ من اللي عملوا urodynamics كان عندهم detrusor overactivity.",
+       "en": "IPSS fell by a median paired 8 points, post-void residual by 30 mL and pad use by 0 pads per day, all p<0.05. Subjective improvement occurred in 86.2%. There were no major complications. Mean prostate volume was 43.5 mL, and 70.6% of those with urodynamics had detrusor overactivity."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة مشاهدة قبل-بعد من غير مجموعة مقارنة، فبتقول إن الخيار ممكن ومحتاج دراسة مقارنة قبل ما يبقى توصية.",
+       "en": "These are before-and-after observations without a comparison group, so they say the option is plausible and needs a comparative study before it becomes a recommendation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مسار بيتسأل عنه لما الجراح يأجل TURP، والنتيجة بتدي رقم للنقاش.",
+     "en": "A pathway that comes up when the surgeon defers a TURP, and the result gives a number for the discussion."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216658/"
+    }
+   },
+   {
+    "title": {
+     "ar": "HALP قبل استئصال المثانة: مرتبط بالبقاء والمضاعفات",
+     "en": "Preoperative HALP score before cystectomy: associated with survival and complications"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٠ ديسمبر ٢٠٢٦ · ١٠٩٨ مريض",
+     "en": "BJU Int · 20 December 2026 · 1,098 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "استئصال المثانة عملية كبيرة، ومحتاجين مؤشر بسيط يجمع الحالة الغذائية والالتهاب قبل الجراحة.",
+       "en": "Cystectomy is a large operation, and a simple marker combining nutritional state and inflammation before surgery would help."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة رجعية لـ١٠٩٨ مريض استئصال مثانة علاجي، مع تحليل دم كامل قبل الجراحة. حسبوا HALP وقسموهم لربيعات، وحللوا البقاء بـCox متعدد ومضاعفات ٣٠ و٩٠ يوم.",
+       "en": "A retrospective review of 1,098 patients having curative cystectomy with a preoperative blood count. HALP was calculated, patients split into quartiles, and survival analysed with multivariable Cox models alongside 30- and 90-day complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "البقاء ٥ سنين من ٥٠٪ في Q1 لـ٧١٪ في Q4، والبقاء بدون رجوع من ٦٠٪ لـ٧٥٪ (log-rank p<0.001). Q3 ارتبط ببقاء بدون رجوع أحسن (HR ٠٫٦٥) وبقاء كلي (٠٫٥٨)، وQ4 ببقاء كلي (٠٫٦٧). Q1 كان مرتبط بنقل دم أكتر وإقامة أطول ومضاعفات ٣٠ و٩٠ يوم أكتر.",
+       "en": "Five-year overall survival ran from 50% in Q1 to 71% in Q4, and recurrence-free survival from 60% to 75% (log-rank p<0.001). Q3 was associated with better recurrence-free survival (HR 0.65) and overall survival (0.58), and Q4 with overall survival (0.67). Q1 was associated with more transfusion, longer stay and more 30- and 90-day complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مؤشر رخيص ومتكرر، بس ده ارتباط في مركز واحد ومش أداة قرار لوحدها.",
+       "en": "A cheap, repeatable marker, but this is a single-centre association and not a decision tool on its own."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ممكن يضيف بُعد في تقييم قبل العملية الكبيرة، ومفيد تعرف إنه مش بديل عن التقييم السريري.",
+     "en": "It may add a dimension to preoperative assessment, and it is useful to know it is no substitute for clinical assessment."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43219235/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "مستوى مضادات الاكتئاب في الدم: أعلى عند النساء في كل الـ SSRI",
+     "en": "Antidepressant serum levels are higher in women across the SSRIs"
+    },
+    "meta": {
+     "ar": "Br J Psychiatry · ٢١ ديسمبر ٢٠٢٦ · ٣٨٢٩٨ عينة من ١٠٥٠٠ شخص",
+     "en": "Br J Psychiatry · 21 December 2026 · 38,298 samples from 10,500 people"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "إرشادات الجرعات مش بتفرق بين الرجل والمرأة، رغم إن حركية الدوا في الجسم بتفرق بينهم.",
+       "en": "Dosing guidelines do not distinguish men from women, although drug pharmacokinetics differ between them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل ٣٨٢٩٨ عينة دم اتسحبت من ٢٠١٦ لـ ٢٠٢٤ من ١٠٥٠٠ بالغ على ١١ مضاد اكتئاب شائع، مع المستقلبات النشطة، ونماذج mixed-effects لتأثير الجنس على التركيز.",
+       "en": "An analysis of 38,298 serum samples drawn from 2016 to 2024 from 10,500 adults on 11 common antidepressants, with active metabolites, using mixed-effects models for the effect of sex on concentration."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النساء أعلى في كل الـ SSRI: سيتالوبرام +٣٠٪ (19–42)، فلوكستين +١٩٪ (7–33)، فلوفوكسامين +٧٨٪ (33–139)، باروكستين +٥٧٪ (33–84)، سيرترالين +١٥٪ (4–26). وفينلافاكسين +١٩٪ (12–26)، ميرتازابين +٢٥٪ (9–43)، وثلاثة من الـ TCA: كلوميبرامين +١٨٪، إيميبرامين +٢٦٪، نورتريبتيلين +١٠٪. أميتريبتيلين كان اتجاه مش دال.",
+       "en": "Women had higher concentrations for every SSRI: citalopram +30% (19-42), fluoxetine +19% (7-33), fluvoxamine +78% (33-139), paroxetine +57% (33-84) and sertraline +15% (4-26). Venlafaxine was +19% (12-26), mirtazapine +25% (9-43), and three tricyclics: clomipramine +18%, imipramine +26% and nortriptyline +10%. Amitriptyline showed a non-significant trend."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق كبير خصوصًا في SSRI، وده بيدعم مراجعة الجرعة حسب الجنس، ومحتاج تجربة قبل ما يبقى قاعدة.",
+       "en": "The difference is substantial, especially for SSRIs, which supports reviewing dose by sex, and a trial is needed before it becomes a rule."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي تفسير محتمل لآثار جانبية عند مريضة على SSRI بجرعة «عادية».",
+     "en": "It offers a plausible explanation for side effects in a patient on an SSRI at a standard dose."
+    },
+    "source": {
+     "label": {
+      "ar": "Br J Psychiatry",
+      "en": "Br J Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43219131/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: accuracy",
+   "en": "Today's tip · PPH: accuracy"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح نوتة الموبايل واكتب فيها ٣ أدوية شفتها النهاردة وانت مش متأكد من جرعتها بالظبط.",
+    "en": "Open the notes app on your phone and write down three drugs you saw today whose dose you are not sure about."
+   },
+   {
+    "ar": "بعدين افتح كل واحد في UpToDate أو BNF واكتب الجرعة الصح جنبه في نفس السطر، واللي ملقيتلهوش مصدر اكتب جنبه «مش متأكد» وسيبه.",
+    "en": "Then look each one up in UpToDate or the BNF and write the correct dose on the same line, and for any you cannot source write \"not sure\" next to it and leave it."
+   }
+  ]
+ }
+}
