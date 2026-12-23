@@ -1093,17 +1093,17 @@
  },
  "tip": {
   "title": {
-   "ar": "نصيحة اليوم · PPH: privacy",
-   "en": "Today's tip · PPH: privacy"
+   "ar": "نصيحة اليوم · PPH: recall",
+   "en": "Today's tip · PPH: recall"
   },
   "paragraphs": [
    {
-    "ar": "افتح جاليري الموبايل ودوّر على أي صورة لروشتة أو تحليل أو ورقة فيها اسم مريض، وامسحها.",
-    "en": "Open the gallery on your phone and look for any photo of a prescription, lab result or sheet with a patient's name on it, and delete it."
+    "ar": "افتح تقويم الموبايل وحط تذكير بعد أسبوع لموضوع صغير واحد قريته النهاردة، زي مضاعفات دوا أو معيار تشخيص، واكتب في التذكير سؤال واحد تجاوب عليه وقتها.",
+    "en": "Open the calendar on your phone and set a reminder for one week from now about a small thing you read today, such as a drug's side effects or a diagnostic criterion, and put one question in the reminder to answer then."
    },
    {
-    "ar": "لو محتاج تحتفظ بالمعلومة، صوّر الجزء الطبي بس من غير الاسم والرقم، وخلي دي عادة من النهاردة.",
-    "en": "If you need to keep the information, photograph only the clinical part without the name or number, and make that the habit from today."
+    "ar": "لما التذكير ييجي، اقفل الإشعار وافتح المصدر تاني وجاوب السؤال في سطر واحد قبل ما تعمل أي حاجة تانية.",
+    "en": "When it arrives, close the notification, reopen the source and answer the question in one line before doing anything else."
    }
   ]
  }
