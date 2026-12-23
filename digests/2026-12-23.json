@@ -1,0 +1,1110 @@
+{
+ "date": "2026-12-23",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "تقييم الضيقات المتوسطة من الأنجيو بدون سلك: مش أسوأ في النتايج، بس بيزود إعادة التوعية",
+     "en": "Angiography-derived physiology without a wire: not worse on outcomes, but more revascularisation"
+    },
+    "meta": {
+     "ar": "Front Cardiovasc Med · ٧ ديسمبر ٢٠٢٦ · ٥ تجارب عشوائية، ٧٥٩٥ مريض",
+     "en": "Front Cardiovasc Med · 7 December 2026 · 5 randomised trials, 7,595 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تقييم الضيق المتوسط في الشريان التاجي محتاج سلك ضغط، وفيه بديل بيحسب الـ FFR من صورة الأنجيو نفسها بدون سلك. التجارب اللي قارنت الاتنين طلعت نتايج متضاربة.",
+       "en": "Assessing an intermediate coronary stenosis needs a pressure wire, and there is an alternative that derives FFR from the angiogram itself without a wire. The trials comparing them gave conflicting results."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لتجارب عشوائية قارنت التقييم من الأنجيو بالتقييم بالسلك، مع حد عدم أفضلية محدد مسبقًا ٣٪ للنتيجة المركبة في ١٢ شهر، وتقييم GRADE.",
+       "en": "A systematic review and meta-analysis of randomised trials comparing angiography-derived with wire-based physiology, with a prespecified 3% non-inferiority margin for the 12-month composite and GRADE appraisal."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ٥ تجارب و٧٥٩٥ مريض: النتيجة المركبة ٦٫٤٪ مقابل ٦٫٠٪، فرق مطلق +٠٫٢٩٪ (95% CI −١٫١٩ لـ +١٫٧٦)، فحققت حد عدم الأفضلية، والنتيجة ثابتة في leave-one-out ما عدا QFR في FAVOR III Europe. اليقين low. التقييم من الأنجيو بيزود إعادة التوعية بحوالي ٨ مرضى لكل ١٠٠ (يقين moderate)، وبيقلل وقت الفلوروسكوبي ٢٫٣ دقيقة وحجم الصبغة ٧ مل.",
+       "en": "In five trials and 7,595 patients the composite was 6.4% versus 6.0%, an absolute difference of +0.29% (95% CI -1.19 to +1.76), meeting the non-inferiority margin and robust to leave-one-out analyses except for QFR in FAVOR III Europe. Certainty was low. Angiography-derived guidance probably increases revascularisation by about 8 per 100 patients (moderate certainty) and reduces fluoroscopy time by 2.3 minutes and contrast volume by 7 mL."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش فرق واضح في الأحداث، بس التقييم من الأنجيو بيوصل لعملية أكتر من غير فايدة سريرية مثبتة، فده اللي تراقبه في القرار.",
+       "en": "There is no clear difference in events, but angiography-derived assessment leads to more procedures without demonstrated clinical benefit, and that is what to watch in the decision."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوضح إن أداة أسهل من غير سلك مش معناها قرار أحسن، والفرق الحقيقي في عدد العمليات.",
+     "en": "It shows that an easier wire-free tool does not mean a better decision, and the real difference is in how many procedures get done."
+    },
+    "source": {
+     "label": {
+      "ar": "Front Cardiovasc Med",
+      "en": "Front Cardiovasc Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43225131/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "تصلب العظم تحت الغضروف في كيسة الكاحل: مرتبط بنتايج أضعف بعد bone marrow stimulation",
+     "en": "Subchondral bone sclerosis in talar cysts: associated with poorer outcomes after bone marrow stimulation"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٢ ديسمبر ٢٠٢٦ · ٧٨ مريض، متابعة سنتين",
+     "en": "Arthroscopy · 22 December 2026 · 78 patients, 2-year follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الكيسة العظمية في الكاحل بتتعالج بـbone marrow stimulation، ومش واضح ليه بعض المرضى بيتحسنوا وبعضهم لأ.",
+       "en": "Talar cystic lesions are treated with bone marrow stimulation, and it is unclear why some patients improve and others do not."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٧٨ مريض اتعملهم bone marrow stimulation لكيسة عظمية في الكاحل من ٢٠٢١ لـ ٢٠٢٣، مع متابعة سنتين على الأقل. التصلب تحت الغضروف اتحدد من الـ CT قبل الجراحة، وقسموهم لمجموعتين وقارنوا النتايج والأشعة.",
+       "en": "78 patients had bone marrow stimulation for a cystic talar lesion between 2021 and 2023 with at least two years of follow-up. Subchondral sclerosis was defined on preoperative CT, and the two groups were compared on outcomes and imaging."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المجموعة اللي عندها تصلب (٣٨ مريض) كان عندها AOFAS أقل ٧٩٫٧ مقابل ٨٩٫٩، وFAOS ٧٥٫٠ مقابل ٨٨٫٧، وMOCART ٧٦٫٠ مقابل ٨٤٫٨، وكلهم P<0.01. رجوع الكيسة ٦٣٫٢٪ مقابل ١٥٫٠٪. التفاعل بين عمق الكيسة وعمق التصلب ارتبط بالنتيجة النهائية (β −٠٫٨٥٩، 0.116–1.603).",
+       "en": "The group with sclerosis (38 patients) had lower AOFAS at 79.7 versus 89.9, FAOS at 75.0 versus 88.7 and MOCART at 76.0 versus 84.8, all P<0.01. Cyst recurrence was 63.2% versus 15.0%. The interaction between cyst depth and sclerosis depth was associated with the final score (beta -0.859)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط في دراسة مشاهدة، بس بيقول إن التصلب علامة على مسار أضعف، ويفضل ينزل في الكلام قبل الجراحة عن التوقعات.",
+       "en": "This is an association in an observational study, but it marks a weaker course and belongs in the preoperative conversation about expectations."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير توقعك قبل ما تشرح للمريض نسبة النجاح، خصوصًا لو التصلب واضح في الـ CT.",
+     "en": "It changes your expectation before you quote a success rate, especially when sclerosis is obvious on CT."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43226470/"
+    }
+   },
+   {
+    "title": {
+     "ar": "ترميم الكفة المدورة: الشفا في الرنين مرتبط بالنتيجة، والقوة بتفرق بين الرجال والنساء",
+     "en": "Rotator cuff repair: healing on MRI is associated with outcome, and scores differ by sex"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٢ ديسمبر ٢٠٢٦ · ٣٥٧ مريض، حتى ٥ سنين",
+     "en": "Arthroscopy · 22 December 2026 · 357 patients, up to 5 years"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الشفا في الرنين بعد ترميم الكفة مش دايمًا بيمشي مع تحسن المريض، والسؤال عن أي وتر شفاه بيفرق في النتيجة.",
+       "en": "Healing on MRI after cuff repair does not always track with patient improvement, and the question is which tendon's healing drives the score."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي، ٣٥٧ مريض ترميم كفة كامل من ٢٠١٠ لـ ٢٠١٤، مع رنين بعد الجراحة وتصنيف Sugaya للشفا، ومتابعة سريرية حتى ٦٦ شهر، ومقارنة بالـ WORC وConstant-Murley.",
+       "en": "A retrospective cohort of 357 complete cuff repairs from 2010 to 2014 with postoperative MRI graded by Sugaya, clinical follow-up to 66 months, and comparison on the WORC index and Constant-Murley score."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ترميم الـ supraspinatus لوحده، درجة Constant-Murley كانت أعلى في Sugaya 2 منها في 5 (P=0.05). في الترميم المركب، شفا الـ infraspinatus ارتبط بدرجة أعلى في WORC وConstant (P=0.05 و0.04). المجموعة كلها اتحسنت من ٤٣٫٧٪ لـ٨١٫٧٪ في WORC، ومن ٢٤٫٢ لـ٥٩٫٩ في Constant، والرجال أعلى ٧٫٦٪ في Constant.",
+       "en": "In isolated supraspinatus repair the Constant-Murley score was higher in Sugaya 2 than in 5 (P=0.05). In combined repairs, infraspinatus healing was associated with higher WORC and Constant scores (P=0.05 and 0.04). The whole cohort improved from 43.7% to 81.7% on WORC and from 24.2 to 59.9 on Constant, and men scored 7.6% higher on Constant."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الشفا مرتبط بالنتيجة بس العلاقة مش واحدة لكل وتر، والدرجة بتفرق بين الرجال والنساء، فمتحكمش على النتيجة من الرنين لوحده.",
+       "en": "Healing is associated with outcome but the link differs by tendon, and scores differ between men and women, so do not judge the result from the MRI alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنع تفسير رنين فيه شفا جزئي على إنه فشل، وبيوضح أي وتر يستاهل المتابعة.",
+     "en": "It stops a partial-healing MRI being read as failure and shows which tendon deserves the attention."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43226452/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "الورم الشفاني الدهليزي في بريطانيا: تشخيص أصغر وسن أكبر للورم، ومعظم الحالات بتتعالج خلال ٥ سنين",
+     "en": "Vestibular schwannoma in the UK: younger patients, smaller tumours, and most treated within five years"
+    },
+    "meta": {
+     "ar": "Acta Neurochir (Wien) · ١١ ديسمبر ٢٠٢٦ · ١٩٠٩٢ مريض في ٢٢ مركز",
+     "en": "Acta Neurochir (Wien) · 11 December 2026 · 19,092 patients at 22 centres"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "بيانات كبيرة عن وبائيات الورم الشفاني الدهليزي ونموه محدودة، والقرار بين المراقبة والجراحة أو الإشعاع محتاج أرقام.",
+       "en": "Large longitudinal data on vestibular schwannoma incidence, growth and treatment are limited, and the choice between observation, surgery and radiation needs numbers."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لبيانات متجمعة مقدمًا في السجل البريطاني للورم الشفاني من ٢٢ مركز (٢٠٠٣–٢٠٢٤)، لحالات sporadic فقط، مع incidence معيّر للعمر وKaplan-Meier للنمو والوقت للتدخل.",
+       "en": "A retrospective analysis of prospectively collected UK registry data from 22 centres (2003-2024) for sporadic cases, with age-standardised incidence and Kaplan-Meier estimates of growth and time to intervention."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٩٠٩٢ مريض، والحالات السنوية وصلت ٢٦٨٠ في ٢٠١٦ وبعدها نزلت. الوسيط العمري عند التشخيص نزل من ٧٥ سنة في ٢٠٠٦ لـ٦٢ سنة في ٢٠٢٣، ونسبة الأورام داخل القناة السمعية زادت من ٢٩٫٤٪ لـ٣٤٫٦٪. احتمال عدم النمو ٠٫٥٦ في ٥ سنين و٠٫٤٤ في ١٠ سنين، والوسيط للنمو ٧٫١ سنة. ٤٧٪ اتعالجوا خلال ٥ سنين، واحتمال عدم الجراحة ٠٫٩٦ للأورام داخل القناة مقابل ٠٫٢٠ للأورام أكبر من ٣٠ مم.",
+       "en": "There were 19,092 patients, with annual cases peaking at 2,680 in 2016 and falling after. Median age at diagnosis fell from 75 in 2006 to 62 in 2023, and the share of intracanalicular tumours rose from 29.4% to 34.6%. Growth-free probability was 0.56 at five years and 0.44 at ten, with a median time to growth of 7.1 years. About 47% were treated within five years, and five-year surgery-free probability was 0.96 for intracanalicular tumours versus 0.20 for tumours over 30 mm."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام بتدعم المراقبة الأولية في الأورام الصغيرة داخل القناة، وبتقول إن الأورام الكبيرة احتمال التدخل فيها عالي جدًا.",
+       "en": "The numbers support initial observation for small intracanalicular tumours and show that large tumours very often need intervention."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي أرقام حقيقية تناقشها مع مريض عنده ورم صغير وقرر يستنى.",
+     "en": "It gives real numbers to discuss with a patient who has a small tumour and decides to wait."
+    },
+    "source": {
+     "label": {
+      "ar": "Acta Neurochir (Wien)",
+      "en": "Acta Neurochir (Wien)"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43224089/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الورم الوبائي في زاوية المخيخ: الاستئصال الكامل مش مرتبط بزيادة العجز العصبي المبكر",
+     "en": "CPA epidermoid: gross-total resection is not associated with more early cranial nerve deficits"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢١ ديسمبر ٢٠٢٦ · ٢١٤ مريض",
+     "en": "World Neurosurg · 21 December 2026 · 214 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الاستئصال الكامل للورم الوبائي في زاوية المخيخ بيتوازن مع خطر إصابة الأعصاب القحفية، والسؤال هل الكمال بيستاهل الخطر.",
+       "en": "Gross-total resection of a cerebellopontine angle epidermoid is weighed against cranial nerve injury, and the question is whether completeness is worth the risk."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة ٢١٤ مريض اتعملهم جراحة ورم وبائي في زاوية المخيخ في مركز واحد من ٢٠١٣ لـ ٢٠٢٥، مع تصنيف العجز قبل الجراحة وعند الخروج، ونموذج لوجستي لتوقع الاستئصال الكامل والعجز.",
+       "en": "A review of 214 patients operated for a CPA epidermoid at one centre from 2013 to 2025, classifying deficits before surgery and at discharge, with logistic models for gross-total resection and deficits."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الاستئصال الكامل في ١٣٤ مريض (٦٣٪). عجز قبل الجراحة في ٧٤٪، وعند الخروج في ٣٢٪، وجديد أو أسوأ في ٢١٪، وأغلبه في العصب السابع (١٢٪). العجز الجديد كان ٢٠٪ مع الاستئصال الكامل و٢٢٪ من غيره، والاستئصال الكامل مش مرتبط بالنتيجة المبكرة. العصب السابع الجديد ارتبط بضعف الوجه قبل الجراحة (OR ٧٫٩٢)، واختراق العصب الخامس (٤٫٢٤)، والالتصاقات (٣٫١٠).",
+       "en": "Gross-total resection was achieved in 134 patients (63%). Deficits were present before surgery in 74%, at discharge in 32% and new or worse in 21%, mostly facial nerve (12%). New deficits occurred in 20% with gross-total resection and 22% without, and completeness was not associated with early outcome. New facial weakness was associated with preoperative facial weakness (OR 7.92), trigeminal invasion (4.24) and adhesions (3.10)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "محاولة الاستئصال الكامل ما زادتش العجز المبكر في السلسلة دي، والعامل الحقيقي هو حالة العصب قبل الجراحة والالتصاقات.",
+       "en": "Attempting gross-total resection did not increase early deficits in this series, and the real determinants are the nerve's preoperative state and adhesions."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير طريقة كلامك مع المريض: الخطر الأكبر في العصب اللي متأثر أصلًا مش في درجة الاستئصال.",
+     "en": "It changes the consent conversation: the bigger risk sits with a nerve already affected, not with how complete the resection is."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43223522/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "استئصال كظر واحد في hyperplasia كظري ثنائي: بيرجع الكورتيزول، والقصور غالبًا مؤقت",
+     "en": "Unilateral adrenalectomy in bilateral macronodular hyperplasia: cortisol falls and insufficiency is usually temporary"
+    },
+    "meta": {
+     "ar": "Surgery · ١٨ نوفمبر ٢٠٢٦ · ٥٨ مريض",
+     "en": "Surgery · 18 November 2026 · 58 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في hyperplasia كظري عقدي ثنائي، مفيش معيار واضح لاختيار ناحية الاستئصال، والخوف إن المريض يفضل على ستيرويد مدى الحياة.",
+       "en": "In bilateral macronodular adrenal hyperplasia there is no agreed way to choose which side to resect, and the worry is lifelong steroid dependence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركز واحد: بالغين اتعملهم استئصال كظر واحد للـ hyperplasia الثنائي، مع قياس الكورتيزول الصباحي أو cosyntropin في اليوم الأول، وإعادة اختبار الكبت بالديكساميثازون في المتابعة، وربط حجم الغدة الباقية بالقصور.",
+       "en": "A single-centre retrospective cohort of adults having unilateral adrenalectomy for bilateral hyperplasia, with morning cortisol or a cosyntropin test on day one, repeat dexamethasone suppression at follow-up, and remnant volume related to insufficiency."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "القصور الكظري حصل في ٣٤ من ٥٨ (٥٩٪)، و٨٨٪ منهم رجعوا لوضعهم بعد وسيط ٢٫٩ شهر، و٤ بس فضلوا على ستيرويد. الكورتيزول نزل من ٣٫١ لـ١٫١ ميكروجرام/دل، والاختبار اتظبط في ٢١ من ٢٧ (٧٨٪). عدم التماثل بنسبة حجم ٢ أو أكتر ارتبط بقصور أعلى (٧٤٪ مقابل ٤٥٪، OR ٣٫٤٧).",
+       "en": "Adrenal insufficiency occurred in 34 of 58 (59%), and 88% of them recovered after a median of 2.9 months, with only 4 remaining steroid dependent. Cortisol fell from 3.1 to 1.1 micrograms/dL and the suppression test normalised in 21 of 27 (78%). A resected-to-remnant volume ratio of 2 or more was associated with more insufficiency (74% versus 45%, OR 3.47)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستئصال من ناحية واحدة بيرجع الكورتيزول في أغلب الحالات والقصور مؤقت في الغالب، وعدم التماثل الكبير هو اللي بيزود خطر القصور.",
+       "en": "Resecting one side brings cortisol down in most cases and the insufficiency is usually temporary, with marked asymmetry raising the risk."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيطمن المريض إن فكرة «هفضل على الكورتيزون للأبد» مش القاعدة، وبيحدد مين يحتاج متابعة أقرب.",
+     "en": "It reassures the patient that lifelong steroids are not the rule and shows who needs closer follow-up."
+    },
+    "source": {
+     "label": {
+      "ar": "Surgery",
+      "en": "Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222957/"
+    }
+   },
+   {
+    "title": {
+     "ar": "التحويل من القسطرة الوريدية لوصلة شريانية وريدية: مرتبط بمضاعفات عدوى أقل",
+     "en": "Switching from a central venous catheter to an arteriovenous access: associated with fewer infection hospitalisations"
+    },
+    "meta": {
+     "ar": "Surgery · ١٢ نوفمبر ٢٠٢٦ · ٢١٥٩ مريض غسيل كلوي",
+     "en": "Surgery · 12 November 2026 · 2,159 dialysis patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "كتير من مرضى الغسيل بيبدأوا بقسطرة وريدية مركزية رغم إن الوصلة الشريانية الوريدية أقل عدوى، والسؤال عن حجم الفايدة.",
+       "en": "Many dialysis patients still start with a central venous catheter although an arteriovenous access carries less infection, and the size of the benefit is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي لـ٢١٥٩ مريض بدأوا غسيل مزمن من ٢٠١٥ لـ ٢٠٢٢ في نظام صحي في نورث كارولينا، مع متغيرات متغيرة بالوقت للتحويل ونوع الوصلة، وتحليل أحداث متكررة بنماذج frailty.",
+       "en": "A retrospective cohort of 2,159 patients starting chronic dialysis between 2015 and 2022 in a North Carolina health system, with time-varying covariates for conversion and access type and recurrent-event frailty models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ٧٩٠٦ دخول للمستشفى، ٥٠٣ (٦٫٤٪) كانت عدوى مرتبطة بالقسطرة. التحويل للوصلة ارتبط بخطر أقل (HR ٠٫٦٥، 0.48–0.87)، واستخدام الوصلة خلال المتابعة ارتبط بانخفاض ٤٩٪ في الخطر اللحظي (HR ٠٫٥١، ٠٫٤٠–٠٫٦٥). السكري وصغر السن وهيموجلوبين أقل ارتبطوا بخطر أعلى.",
+       "en": "Of 7,906 hospitalisations, 503 (6.4%) were catheter-related infections. Conversion to an arteriovenous access was associated with lower risk (HR 0.65, 0.48-0.87), and using such an access during follow-up with a 49% lower instantaneous risk (HR 0.51, 0.40-0.65). Diabetes, younger age and lower haemoglobin were associated with higher risk."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفايدة كبيرة ومتسقة، بس دي مشاهدة من نظام واحد، فالرسالة إن تأخير التحويل ليه تمن.",
+       "en": "The benefit is large and consistent, but this is an observation from one system, and the message is that delaying conversion has a cost."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم تقوله لزميل بيأجل الوصلة الدائمة لمريض على قسطرة.",
+     "en": "It gives a number for the colleague who keeps postponing a permanent access for a patient on a catheter."
+    },
+    "source": {
+     "label": {
+      "ar": "Surgery",
+      "en": "Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222956/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "ستاتين في سن ١٨–٣٩ عالي الخطورة: مرتبط بخطر أقل للأحداث، والفايدة المطلقة صغيرة",
+     "en": "Statins at ages 18 to 39 with high risk: associated with fewer events, with a small absolute gain"
+    },
+    "meta": {
+     "ar": "Ann Intern Med · ٢٢ ديسمبر ٢٠٢٦ · محاكاة تجربة، ٣٥١٩٩٤ شخص-تجربة",
+     "en": "Ann Intern Med · 22 December 2026 · target trial emulation, 351,994 person-trials"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الدليل على الستاتين للوقاية الأولية في الشباب محدود، والقرار بيتاخد غالبًا على أساس خطر محسوب من دراسات أكبر سنًا.",
+       "en": "Evidence for primary-prevention statins in young adults is limited, and decisions are often based on risk estimated from older populations."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "محاكاة تجربة متتابعة (target trial emulation) على سجلات إلكترونية في هونج كونج، لبالغين ١٨–٣٩ سنة بخطر ASCVD عالي، بمقارنة استخدام ستاتين مستمر مقابل عدمه، مع تحليل per-protocol.",
+       "en": "A sequential target trial emulation on Hong Kong electronic records for adults aged 18 to 39 at high ASCVD risk, comparing sustained statin use with non-use under a per-protocol analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٣٨٣ بدأوا ستاتين مقابل ٣٤٤٦١١ لم يبدأوا. النقص المطلق في ٥ سنين للأحداث كان ٠٫٥٢ نقطة مئوية (95% CI ٠٫٠٥–١٫٠٠)، RR ٠٫٧٤ (٠٫٥١–٠٫٩٧). الوفيات: فرق −٠٫٤٨ نقطة (−٠٫٩٨ لـ ٠٫٢١)، RR ٠٫٧٥ (٠٫٤٩–١٫١١) يعني مش دال. الميوباثي: فرق ٠٫٤٤ نقطة (RR ١٫٣٤، ٠٫٩٠–٢٫١٤).",
+       "en": "7,383 started a statin versus 344,611 who did not. The five-year absolute reduction in ASCVD events was 0.52 percentage points (95% CI 0.05 to 1.00), RR 0.74 (0.51-0.97). Mortality showed a difference of -0.48 points (-0.98 to 0.21), RR 0.75 (0.49-1.11), not significant. Myopathy was 0.44 points higher (RR 1.34, 0.90-2.14)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفايدة المطلقة صغيرة جدًا في السن ده، والدراسة مشاهدة فيها confounding محتمل، فالالتزام أهم من التوسع في الوصف.",
+       "en": "The absolute benefit at this age is very small and the study is observational with likely confounding, so adherence matters more than widening prescribing."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتكرر مع مريض شاب عنده LDL عالي وعايز يعرف لو الدوا يستاهل.",
+     "en": "A question that recurs with a young patient with high LDL asking whether the drug is worth it."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Intern Med",
+      "en": "Ann Intern Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222715/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تطعيم RSV: فعالية ٦٠٪ في أول موسم وبتقل بعد سنة",
+     "en": "RSV vaccination: about 60% effectiveness in the first season, falling after a year"
+    },
+    "meta": {
+     "ar": "Ann Intern Med · ٢٢ ديسمبر ٢٠٢٦ · دراسة حالة-شاهد سلبية",
+     "en": "Ann Intern Med · 22 December 2026 · test-negative case-control"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تطعيم RSV متاح لكبار السن، والسؤال عن مدة الحماية وتأثير التوصيات المحدثة قبل موسم ٢٠٢٤–٢٠٢٥.",
+       "en": "RSV vaccines are available for older adults, and the question is how long protection lasts and what the updated recommendations changed before the 2024-2025 season."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة حالة-شاهد سلبية على بيانات السجلات من ٦ مواقع في ٨ ولايات أمريكية، لموسمين متتاليين، مع قياس الفعالية ضد زيارة الطوارئ والدخول للمستشفى والمرض الحرج.",
+       "en": "A test-negative case-control study on records from six sites in eight US states across two consecutive seasons, measuring effectiveness against emergency visits, hospitalisation and critical illness."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ١٠١٦٧١ زيارة طوارئ و٨٣٧٦٠ دخول للمستشفى: الفعالية ٦٠٪ (95% CI ٥٥–٦٤) ضد الطوارئ، و٦١٪ (٥٦–٦٦) ضد الدخول، و٧٠٪ (٥٨–٧٩) ضد المرض الحرج، بمتوسط ٣٠٠ يوم من التطعيم. اللي اتطعموا من أكتر من ٣٦٥ يوم: ٣٨٪ ضد الطوارئ و٤٢٪ ضد الدخول. في موسم ٢٠٢٤–٢٠٢٥ الفعالية ٨١٪ (٦٩–٨٨) ضد الدخول بمتوسط ٨٤ يوم.",
+       "en": "Among 101,671 emergency visits and 83,760 hospitalisations, effectiveness was 60% (95% CI 55-64) against emergency visits, 61% (56-66) against hospitalisation and 70% (58-79) against critical illness, at a median 300 days since vaccination. Beyond 365 days it was 38% against emergency visits and 42% against hospitalisation. In the 2024-2025 season effectiveness was 81% (69-88) against hospitalisation at a median 84 days."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الحماية معقولة في أول موسم وبتقل بعد سنة، وده بيدعم إعادة التطعيم في الموسم الجديد لمين ينطبق عليه.",
+       "en": "Protection is reasonable in the first season and falls after a year, which supports re-vaccination in the new season for those who qualify."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم تقوله لمريض مسن بيسأل لو التطعيم لسه بيفرق بعد سنة.",
+     "en": "It gives a number for an older patient asking whether the vaccine still helps a year later."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Intern Med",
+      "en": "Ann Intern Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222711/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "تيديزوليد في الأطفال أقل من سنتين: الجرعة الوريدية والفموية بتوصل لنفس المستوى",
+     "en": "Tedizolid in children under two: oral and intravenous doses reach similar exposure"
+    },
+    "meta": {
+     "ar": "Pediatr Infect Dis J · ٢٢ ديسمبر ٢٠٢٦ · ٤٧ طفل، دراسة مرحلة أولى",
+     "en": "Pediatr Infect Dis J · 22 December 2026 · 47 children, phase 1 study"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تيديزوليد معتمد للكبار في عدوى الجلد، واستخدامه في الأطفال أقل من سنتين كان محتاج بيانات حركية دوا.",
+       "en": "Tedizolid is approved for adults with skin infection, and its use under two years needed pharmacokinetic data."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مرحلة أولى مفتوحة غير عشوائية: ٤٧ طفل أقل من سنتين خدوا جرعة وريدية واحدة أو متعددة، أو جرعة فموية واحدة، مع قياس المستويات والأمان.",
+       "en": "An open-label non-randomised phase 1 study: 47 children under two received single or multiple intravenous doses or a single oral dose, with exposure and safety measured."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التيديزوليد بيتحول بسرعة من الـ prodrug بعد الوريد والفم، والتعرض (AUC وCmax) كان متقارب بين الطريقين. التوافر الحيوي الفموي ٩٥٫٢٪ (من ٥٨٫٥ لـ١٢٤٪)، ونصف العمر من ٤٫١٧ لـ٧٫٠٨ ساعة وريدي و٣٫٨٢ لـ١٣٫٤٠ فموي. المستوى في الحالة الثابتة متقارب بين مكتملي الحمل والخُدّج والمواليد. أعراض جانبية في ٨ أطفال (١٧٪).",
+       "en": "Tedizolid converted rapidly from the prodrug after both routes, and exposure was comparable. Oral bioavailability was 95.2% (range 58.5-124%), with half-life 4.17 to 7.08 hours intravenously and 3.82 to 13.40 hours orally. Steady-state exposure was similar across term, preterm and neonate subgroups. Adverse events occurred in 8 children (17%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "البيانات بتدعم استخدام الفم والوريد بنفس الجرعة في السن ده، بس دي دراسة صغيرة من غير مجموعة مقارنة.",
+       "en": "The data support oral and intravenous use at the same dose at this age, though it is a small uncontrolled study."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي بديل فموي ممكن يقلل مدة الوريد في طفل صغير، بس من غير أرقام نتائج سريرية.",
+     "en": "It offers a possible oral alternative that could shorten intravenous therapy in a small child, without clinical outcome data."
+    },
+    "source": {
+     "label": {
+      "ar": "Pediatr Infect Dis J",
+      "en": "Pediatr Infect Dis J"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43224642/"
+    }
+   },
+   {
+    "title": {
+     "ar": "دنجو شديد عند الأطفال: فينومين hyperinflammatory، وتحسن بعد ستيرويد وتوسيليزوماب في ٦ حالات",
+     "en": "Severe paediatric dengue with a hyperinflammatory phenotype: improvement after steroids and tocilizumab in six cases"
+    },
+    "meta": {
+     "ar": "Pediatr Infect Dis J · ٢٢ ديسمبر ٢٠٢٦ · ٦ حالات، سلسلة حالات",
+     "en": "Pediatr Infect Dis J · 22 December 2026 · 6 cases, case series"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "دنجو الشديد عند الأطفال بيتسمّى بترشيح بلازما وصدمة، ومفيش علاج مناعي معتمد، وفيه حالات بتشبه HLH.",
+       "en": "Severe paediatric dengue is defined by plasma leakage and shock, with no approved immune therapy, and some cases resemble HLH."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "سلسلة ٦ حالات في مستشفى إحالة في المكسيك أثناء وباء ٢٠٢٣–٢٠٢٤، عندها خلل وظائف أعضاء متعدد وعلامات التهاب عالية ونقص مكمل وIL-6 مرتفع، فخدوا ميثيلبريدنيزولون ثم توسيليزوماب كاستخدام رحيم.",
+       "en": "A series of six cases at a referral hospital in Mexico during the 2023-2024 outbreak, with multiorgan dysfunction, high inflammatory markers, complement consumption and raised IL-6, given methylprednisolone then tocilizumab on compassionate grounds."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "كل الحالات كانت في صدمة مقاومة مع إصابة كبدية وترشيح شعري. بعد العلاج حصل استقرار ديناميكي ووقف الدعم بالأدوية ونزول الفيريتين وLDH. ٥ مرضى اتعافوا وخرجوا، وواحد مات من عدوى مكتسبة في المستشفى بعد تحسن أولي.",
+       "en": "All cases had refractory shock with liver injury and capillary leak. After treatment there was haemodynamic stabilisation, withdrawal of vasoactive support and falls in ferritin and LDH. Five recovered and were discharged, and one died of a healthcare-associated infection after initial improvement."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "دي سلسلة حالات صغيرة من غير مجموعة مقارنة، فتأثير توسيليزوماب مستقل غير معروف، والمفيد فيها إن نزول الحرارة مش علامة طمأنة لو الكبد أو الصفائح بتسوء.",
+       "en": "This is a small uncontrolled series, so the independent effect of tocilizumab is unknown, and the useful part is that fever settling is not reassuring when the liver or platelets worsen."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوري نمط مرض ممكن تشوفه في طفل راجع بحمى ونقص صفائح، وبيحذرك من الطمأنة السريعة.",
+     "en": "It shows a pattern you might meet in a child returning with fever and low platelets, and warns against early reassurance."
+    },
+    "source": {
+     "label": {
+      "ar": "Pediatr Infect Dis J",
+      "en": "Pediatr Infect Dis J"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43224621/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "كشف الميكوبلازما التناسلية بجهاز سريع عند السرير: M. hominis مرتبطة بولادة مبكرة",
+     "en": "Bedside PCR for genital mycoplasmas: M. hominis associated with spontaneous preterm birth"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol Glob Rep · ١١ نوفمبر ٢٠٢٦ · ١٢١ حامل، ٥ مراكز",
+     "en": "Am J Obstet Gynecol Glob Rep · 11 November 2026 · 121 pregnancies, 5 centres"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الصعود من المهبل للرحم مسار مهم للولادة المبكرة، والسؤال عن قيمة كشف الميكوبلازما التناسلية بجهاز سريع عند السرير في الحمل عالي الخطورة.",
+       "en": "Ascending infection matters in preterm birth, and the question is the value of rapid bedside testing for genital mycoplasmas in high-risk pregnancy."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort مستقبلي متعدد المراكز في ٥ مراكز بكولومبيا من مايو ٢٠٢٤ لـمايو ٢٠٢٥: ١٢١ حامل عندها عنق قصير أو طلق مبكر أو تمزق مبكر للأغشية. مسحة مهبلية بجهاز PCR متعدد للأنواع الأربعة، والنتيجة ولادة مبكرة قبل ٣٧ أسبوع.",
+       "en": "A prospective multicentre cohort at five centres in Colombia from May 2024 to May 2025: 121 pregnant women with a short cervix, preterm labour or preterm rupture of membranes. A cervicovaginal swab was tested with a multiplex bedside PCR for four organisms, and the outcome was spontaneous birth before 37 weeks."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "ولادة مبكرة في ٨٥ (٧٠٫٢٪)، والميكوبلازما اتكشفت في ٨٥ من ١١٧ عينة (٧٢٫٦٪)، وأغلبها Ureaplasma بنسبة ٧٠٫١٪ لكل نوع. M. hominis كانت أعلى في اللي ولدوا مبكر (٣٠٫٥٪ مقابل ٥٫٧٪)، مع OR ٦٫٢٨ (95% CI ١٫٣٩–٥٨٫٦٤) من غير تعديل. Ureaplasma وM. genitalium كانوا أعلى كمان بس مش دالين.",
+       "en": "Spontaneous preterm birth occurred in 85 (70.2%), and mycoplasmas were detected in 85 of 117 samples (72.6%), mostly Ureaplasma at 70.1% each. M. hominis was more frequent in those who delivered early (30.5% versus 5.7%), with an unadjusted OR of 6.28 (95% CI 1.39-58.64). Ureaplasma species and M. genitalium were also more common but not significant."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاختبار سهل والكشف شائع جدًا، والارتباط بـM. hominis غير معدّل لبقية العوامل، فمينفعش يبقى أساس قرار علاج بالمضاد الحيوي.",
+       "en": "The test is easy and detection is very common, and the M. hominis association is unadjusted for other factors, so it cannot drive an antibiotic decision."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيحميك من قرار مبني على نتيجة PCR شائعة في الحمل عالي الخطورة.",
+     "en": "It protects you from a decision built on a very common PCR result in high-risk pregnancy."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol Glob Rep",
+      "en": "Am J Obstet Gynecol Glob Rep"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43225588/"
+    }
+   },
+   {
+    "title": {
+     "ar": "جراحة تقليل الخطر في BRCA وLynch: RRSO هي القاعدة، وسالبنغكتومي مع تأجيل الكظر لسه تحت الدراسة",
+     "en": "Risk-reducing surgery in BRCA and Lynch: RRSO stays the standard, salpingectomy with delayed oophorectomy is still investigational"
+    },
+    "meta": {
+     "ar": "Int J Gynaecol Obstet · ٢٢ ديسمبر ٢٠٢٦ · مراجعة سردية",
+     "en": "Int J Gynaecol Obstet · 22 December 2026 · narrative review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حاملة BRCA أو Lynch بتسأل: أعمل إيه وامتى، وإيه أثر الجراحة على الخصوبة والهرمونات والحياة الجنسية.",
+       "en": "A BRCA or Lynch carrier asks what to do, when, and how surgery affects fertility, hormones and sexual health."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة سردية للدليل الحالي عن دواعي جراحة تقليل الخطر وتوقيتها ومداها واستراتيجيات المشورة في الحاملات.",
+       "en": "A narrative review of current evidence on indications, timing, extent and counselling for risk-reducing surgery in carriers."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "استئصال الأنبوبة والمبيض (RRSO) لسه هو المعيار، وبيتوصى بوقت أبكر في BRCA1 منه في BRCA2 وبعد الإنجاب. استئصال الأنبوبة مع تأجيل المبيض ممكن يقلل مشاكل انقطاع الطمث بس لسه investigational لأن أمانه الأورامي مش مثبت. في Lynch، استئصال الرحم بيمنع سرطان بطانة الرحم، وقرار المبيض بيتحدد حسب الجين والعمر وحالة الطمث والتاريخ العائلي.",
+       "en": "Risk-reducing salpingo-oophorectomy remains the standard, advised earlier for BRCA1 than BRCA2 and after childbearing. Salpingectomy with delayed oophorectomy may reduce menopausal morbidity but remains investigational because its oncologic safety is unproven. In Lynch syndrome, hysterectomy prevents endometrial cancer, while the oophorectomy decision depends on the gene, age, menopausal status and family history."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المراجعة بتفصل المعيار عن التجريبي، والمشورة بتبدأ من رغبة المريضة في الإنجاب ومخاوفها قبل اسم العملية.",
+       "en": "The review separates the standard from the experimental, and counselling starts with the patient's fertility plans and concerns before the name of an operation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تفرق في العيادة بين اللي عليه دليل واللي لسه بيتجرّب، وده أهم جزء في المشورة.",
+     "en": "It lets you separate in clinic what is evidenced from what is still being tested, which is the core of the counselling."
+    },
+    "source": {
+     "label": {
+      "ar": "Int J Gynaecol Obstet",
+      "en": "Int J Gynaecol Obstet"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43226296/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "توجيه الجراحة بالفلورة في أورام المسالك العلوية: مرتبط برجوع أقل في نفس الناحية",
+     "en": "Photodynamic guidance in upper tract urothelial cancer: associated with less ipsilateral recurrence"
+    },
+    "meta": {
+     "ar": "J Urol · ٢٢ ديسمبر ٢٠٢٦ · ٢١٦ مريض، مقارنة رجعية",
+     "en": "J Urol · 22 December 2026 · 216 patients, retrospective comparison"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جراحة حفظ الكلية بالمنظار في أورام المسالك العلوية فيها رجوع متكرر في نفس الناحية، والسؤال هل التوجيه بالفلورة بيقلله.",
+       "en": "Kidney-sparing endoscopic surgery for upper tract urothelial carcinoma has frequent ipsilateral recurrence, and the question is whether fluorescence guidance lowers it."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لـ٢١٦ مريض اتعملهم جراحة منظار علاجية: ٥٥ بتوجيه photodynamic diagnosis بعد 5-ALA فموي، و١٦١ بالضوء الأبيض. النتيجة الرجوع في نفس الناحية، وتحليل Fine-Gray للتنافس على الخطر.",
+       "en": "A retrospective analysis of 216 patients having curative-intent ureteroscopy: 55 with photodynamic diagnosis after oral 5-aminolevulinic acid and 161 with white light. The endpoint was ipsilateral recurrence, analysed with Fine-Gray competing-risk models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ٢٠٥ مريض دخلوا تحليل الأورام: الرجوع في نفس الناحية أقل مع التوجيه بالفلورة (sHR ٠٫٥٤، 95% CI ٠٫٣٢–٠٫٩٣، p=0.026)، والتقدم المركب أقل (sHR ٠٫٣٤، ٠٫١٢–٠٫٩٧، p=0.044). الرجوع في موضع العلاج نفسه ٠٫٥٢ (٠٫٢٧–٠٫٩٩). وقت العملية أطول ١١٢ مقابل ٩٠ دقيقة، والمضاعفات زي بعضها.",
+       "en": "Among 205 analysed patients, ipsilateral recurrence was lower with fluorescence guidance (sHR 0.54, 95% CI 0.32-0.93, p=0.026) and composite progression lower (sHR 0.34, 0.12-0.97, p=0.044). In-field recurrence was 0.52 (0.27-0.99). Operative time was longer at 112 versus 90 minutes, and complications did not differ."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الارتباط قوي والاتجاه متسق، بس المقارنة رجعية من مركز واحد، ومحتاجة تجربة قبل ما تبقى روتين.",
+       "en": "The association is strong and consistent in direction, but this is a single-centre retrospective comparison and needs a trial before it becomes routine."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوري إن تقنية بسيطة ممكن تقلل إعادة العلاج في مريض اختار حفظ الكلية.",
+     "en": "It shows a simple technique may cut repeat treatment in a patient who chose kidney sparing."
+    },
+    "source": {
+     "label": {
+      "ar": "J Urol",
+      "en": "J Urol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43227018/"
+    }
+   },
+   {
+    "title": {
+     "ar": "منظار الحالب الجديد بالشفط المباشر: تجربة أولى على ١٨ مريض، و٩٧٪ تنظيف في ١٢",
+     "en": "New suction ureteroscope: first experience in 18 patients, 97% clearance in 12"
+    },
+    "meta": {
+     "ar": "Urology · ٢١ ديسمبر ٢٠٢٦ · ١٨ مريض",
+     "en": "Urology · 21 December 2026 · 18 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تفتيت الحصوات بالمنظار المرن بيحتاج إزالة الشظايا، وفيه منظار جديد بشفط داخل المنظار نفسه، والسؤال عن أمانه وفعاليته في الاستخدام الأول.",
+       "en": "Flexible ureteroscopy for stones needs fragment retrieval, and a new scope with in-scope suction raises questions about safety and early effectiveness."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل في مركز واحد لبيانات متجمعة مقدمًا، ١٨ مريض اتعملهم تفتيت بالليزر بالمنظار الجديد من مايو ٢٠٢٥ لـمايو ٢٠٢٦، و١٢ منهم عندهم أشعة قبل وبعد لحساب الحجم المتبقي.",
+       "en": "A single-centre analysis of a prospectively maintained database, 18 patients treated with laser lithotripsy using the new scope from May 2025 to May 2026, with pre- and postoperative imaging in 12 for residual volume."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مفيش مضاعفات داخل العملية ولا إصابات حالب ولا أعطال جهاز ولا إنتان. مضاعفات Clavien-Dindo I في ١١٪ وII (عدوى بول مثبتة بالمزرعة) في ٢٢٪. في الـ١٢: الحجم الوسيط نزل من ١٣٤ لـ٦٫٩ مم³، بنسبة تنظيف ٩٧٫٦٪. خالي تمامًا ٤١٫٧٪، وبقايا ٢ مم أو أقل ٥٨٫٣٪، و٤ مم أو أقل ٧٥٪.",
+       "en": "There were no intraoperative complications, ureteral injuries, device failures or sepsis. Clavien-Dindo I complications occurred in 11% and grade II culture-proven urinary infection in 22%. Among the 12 with imaging, median volume fell from 134 to 6.9 mm3, a 97.6% clearance. Complete stone-free status was 41.7%, with fragments of 2 mm or less in 58.3% and 4 mm or less in 75%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج الأولية بتقول إنه ممكن وآمن في أيديهم، بس ١٨ مريض من غير مجموعة مقارنة، فده مش دليل تفوق.",
+       "en": "The early results say it is feasible and safe in their hands, but 18 patients without a comparison group is not evidence of superiority."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تقرا أخبار جهاز جديد بحجم الدليل اللي وراه، مش بالانطباع.",
+     "en": "It makes you read news of a new device by the size of the evidence behind it rather than the impression."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43223302/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "صدمات الطفولة في المرض النفسي الشديد: الأثر على التنويم بيقل مع قدرة معرفية أعلى",
+     "en": "Childhood adversity in severe mental illness: the effect on admissions is smaller with higher crystallized cognition"
+    },
+    "meta": {
+     "ar": "Psychol Med · ٢٢ ديسمبر ٢٠٢٦ · ٢١٥ مريض",
+     "en": "Psychol Med · 22 December 2026 · 215 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مش كل واحد عنده مرض نفسي شديد وتعرض لصدمة في الطفولة بينتهي بمسار وحش، والسؤال عن العامل اللي بيفرق.",
+       "en": "Not everyone with severe mental illness and childhood adversity ends up with a poor course, and the question is what separates them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "عينة عبر التشخيصات من ٢١٥ مريض (اضطراب وجداني ثنائي القطب، اكتئاب كبير، طيف فصام، حلقة أولى ذهان)، مع مقياس صدمات الطفولة واختبار قراءة الكلمات للقدرة المعرفية المتبلورة، وتحليل نماذج مختلطة.",
+       "en": "A transdiagnostic sample of 215 patients (bipolar disorder, major depression, schizophrenia spectrum, first-episode psychosis) with a childhood trauma questionnaire, a word-reading test for crystallized cognition, and mixed models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "صدمات الطفولة ارتبطت بزيادة عدد التنويمات النفسية، لكن في اللي عندهم قدرة معرفية متبلورة أقل بس. مفيش تعديل للأثر على الأداء الوظيفي أو شدة الأعراض، ومفيش ارتباط مباشر بين القدرة المعرفية والنتايج. اللي عندهم قدرة أعلى كان عندهم تنويم أقل رغم نفس مستوى الصدمات.",
+       "en": "Childhood adversity was associated with more psychiatric admissions, but only in those with lower crystallized cognition. There was no moderation of the effect on functioning or symptom severity, and no direct association between cognition and outcomes. Those with higher cognition had fewer admissions despite similar adversity."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط في عينة صغيرة من مركز واحد، وبيفتح سؤال عن ليه بعض الناس بيمشوا أحسن، مش عن تفسير سببي.",
+       "en": "This is an association in a small single-centre sample, and it raises a question about why some people do better rather than offering a causal explanation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنع التعميم إن صدمة الطفولة معناها مسار محتوم، وده بيفرق في الكلام مع المريض.",
+     "en": "It blocks the generalisation that childhood trauma means a fixed course, which matters in what you say to the patient."
+    },
+    "source": {
+     "label": {
+      "ar": "Psychol Med",
+      "en": "Psychol Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43226045/"
+    }
+   },
+   {
+    "title": {
+     "ar": "أطفال اتسابوا ورا في الصين: الالتهاب وقصر التيلومير مرتبطين بضيق نفسي أكبر",
+     "en": "Left-behind children in China: inflammation and telomere shortening are associated with more distress"
+    },
+    "meta": {
+     "ar": "Psychol Med · ٢٢ ديسمبر ٢٠٢٦ · ٦٨٧ طالب",
+     "en": "Psychol Med · 22 December 2026 · 687 students"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأطفال اللي بيسيبهم أهلهم للسفر بيعانوا نفسيًا أكتر، والآلية البيولوجية مش واضحة.",
+       "en": "Children left behind when parents migrate have worse mental health, and the biological pathway is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٦٨٧ طالب من مدارس وجامعات في جنوب غرب الصين، مع مدة الغياب وعلامات الالتهاب (IL-6 وTNF-α) وطول التيلومير والنتايج النفسية، و٦٠ طالب منهم عملوا رنين لقياس free water في الجسم المخطط، وتحليل وساطة.",
+       "en": "687 students from schools and universities in southwest China, with duration of separation, inflammatory markers (IL-6 and TNF-alpha), telomere length and psychological outcomes, and MRI free-water imaging in the striatum for 60 of them, analysed with mediation models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "مدة أطول مرتبطة بعلامات التهاب أعلى، وقصر أسرع للتيلومير، وزيادة free water في الجسم المخطط، وكلهم مرتبطين بضيق نفسي أكبر. الالتهاب الطرفي والعصبي وقصر التيلومير توسطوا العلاقة، مع تأثير تراكمي مع العمر.",
+       "en": "Longer separation was associated with higher inflammatory markers, faster telomere shortening and higher striatal free water, all associated with greater distress. Peripheral and neural inflammation and telomere attrition mediated the relationship, with cumulative effects across age groups."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدراسة مقطعية بمقاييس بيولوجية، فبتقول إن فيه مسار محتمل ومش بتثبت سببية، ومينفعش تتحول لاختبار تشخيصي.",
+       "en": "This is a cross-sectional study with biological measures, so it suggests a possible pathway without proving causation and cannot become a diagnostic test."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي لغة تشرح بيها أثر الغياب على الطفل من غير ما تحوله لمرض.",
+     "en": "It gives language to explain the effect of parental absence on a child without turning it into a disease."
+    },
+    "source": {
+     "label": {
+      "ar": "Psychol Med",
+      "en": "Psychol Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43226036/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: privacy",
+   "en": "Today's tip · PPH: privacy"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح جاليري الموبايل ودوّر على أي صورة لروشتة أو تحليل أو ورقة فيها اسم مريض، وامسحها.",
+    "en": "Open the gallery on your phone and look for any photo of a prescription, lab result or sheet with a patient's name on it, and delete it."
+   },
+   {
+    "ar": "لو محتاج تحتفظ بالمعلومة، صوّر الجزء الطبي بس من غير الاسم والرقم، وخلي دي عادة من النهاردة.",
+    "en": "If you need to keep the information, photograph only the clinical part without the name or number, and make that the habit from today."
+   }
+  ]
+ }
+}
