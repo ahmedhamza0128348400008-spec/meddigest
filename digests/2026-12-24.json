@@ -1,0 +1,1047 @@
+{
+ "date": "2026-12-24",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "رجوع AF بعد قفل الـ PFO: أغلبه مبكر وبيعدّي، ومجموعة صغيرة بس بتعمل رجوع متأخر",
+     "en": "AF after PFO closure: mostly early and transient, with a small group recurring late"
+    },
+    "meta": {
+     "ar": "JAMA Cardiol · ٢٣ ديسمبر ٢٠٢٦ · ٢٣٨ مريض، متابعة ٢٤ شهر",
+     "en": "JAMA Cardiol · 23 December 2026 · 238 patients, 24-month follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الـ AF بيتكشف كتير بعد قفل الثقبة البيضاوية (PFO)، والسؤال هل ده اضطراب عابر مرتبط بالإجراء ولا بداية مرض أذيني مستمر.",
+       "en": "AF is often detected after patent foramen ovale closure, and the question is whether it is a transient procedure-related event or the start of sustained atrial disease."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort مستقبلي متعدد المراكز في ٥ مستشفيات فرنسية، ٢٤١ مريض عندهم جلطة دماغية متفسرة بالـ PFO، مع جهاز مراقبة إيقاع مزروع يبدأ شهرين قبل القفل ويكمل ٢٤ شهر بعده.",
+       "en": "A prospective multicentre cohort at five French hospitals, 241 patients with MRI-confirmed stroke attributed to a PFO, with an implantable loop recorder starting two months before closure and running 24 months after."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "AF حصل في ٦٦ مريض (٢٧٫٧٪، 95% CI ٢٢٫١–٣٣٫٩) خلال شهرين، وفي ٨١ (٣٤٫٠٪) خلال ٢٤ شهر. ٨١٫٥٪ من أول النوبات كانت في الشهرين الأولين، وبعدها الحمل والنسبة نزلوا بسرعة. أول نوبة بعد ١٢ شهر كانت نادرة (١٫٧٪)، ومفيش نوبة أولى بعد ١٨ شهر. أكتر من ٩٠٪ من اللي عندهم AF في السنة الأولى ماعملوش رجوع متأخر، و٦ من ٧٧ (٧٫٨٪) عملوا رجوع بعد السنة.",
+       "en": "AF occurred in 66 patients (27.7%, 95% CI 22.1-33.9) within two months and in 81 (34.0%) over 24 months. Most first episodes (81.5%) fell in the first two months, after which incidence and burden fell sharply. A first episode beyond 12 months was uncommon (1.7%) and none occurred beyond 18 months. Over 90% of those with AF in the first year had no late recurrence, while 6 of 77 (7.8%) recurred after one year."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "AF بعد القفل مش حالة واحدة: أغلبه مبكر وبيقف، والمراقبة الطويلة تكشف مجموعة صغيرة بتعمل رجوع متأخر ومحتاجة متابعة.",
+       "en": "Post-closure AF is not one entity: most is early and settles, and long monitoring uncovers a small group with late recurrence that needs follow-up."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير تفسيرك للـ AF اللي بيظهر بعد القفل، وبيحدد مين يستاهل مراقبة أطول.",
+     "en": "It changes how you read AF appearing after closure and shows who deserves longer monitoring."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Cardiol",
+      "en": "JAMA Cardiol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231475/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الكالسيوتونين قبل جراحة القلب: مرتبط بـ AF بعد العملية في اتجاه عكسي",
+     "en": "Preoperative calcitonin: inversely associated with atrial fibrillation after cardiac surgery"
+    },
+    "meta": {
+     "ar": "Heart Rhythm · ٢٢ ديسمبر ٢٠٢٦ · ٤٠٨ مريض",
+     "en": "Heart Rhythm · 22 December 2026 · 408 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "AF بعد جراحة القلب بيحصل في نسبة كبيرة وبيطوّل الإقامة، ومحتاجين علامة بسيطة قبل العملية تقول مين في خطر.",
+       "en": "AF after cardiac surgery is common and lengthens the stay, and a simple preoperative marker of risk would help."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort مستقبلي في مركز واحد، ٤٩١ مريض جراحة قلب اختيارية، والكالسيوتونين اتقاس في مصل محفوظ قبل العملية بـ ELISA، مع تحليل لوجستي وCox معدّل للسن والجنس.",
+       "en": "A single-centre prospective cohort of 491 elective cardiac surgery patients, with calcitonin measured by ELISA in stored preoperative serum and adjusted logistic and Cox models for age and sex."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ٤٠٨ مريض دخلوا التحليل، ١٦١ (٣٩٫٥٪) عملوا AF، والكالسيوتونين كان غير قابل للقياس في ١٦٠ (٣٩٫٢٪). كل وحدة زيادة في log2 الكالسيوتونين ارتبطت بخطر أقل (HR ٠٫٨٥، 95% CI ٠٫٧٢–٠٫٩٩، P=0.038)، والاتجاه على نسبة الحدوث كان في نفس الاتجاه بس مش دال.",
+       "en": "Of 408 analysed patients, 161 (39.5%) developed AF and calcitonin was undetectable in 160 (39.2%). Each log2 increase in calcitonin was associated with a lower hazard (HR 0.85, 95% CI 0.72-0.99, P=0.038), and the direction on incidence was the same but not significant."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط في مركز واحد ومش جاهز للاستخدام كاختبار، بس بيفتح مسار بيولوجي ممكن يبقى هدف وقاية.",
+       "en": "This is a single-centre association and not ready as a test, but it opens a biological pathway that might become a prevention target."
+      }
+     }
+    ],
+    "why": {
+     "ar": "موضوع AF بعد جراحة القلب قريب من شغلك، والنتيجة بتديك فرضية مش أداة.",
+     "en": "Postoperative AF sits close to your work, and the result gives you a hypothesis rather than a tool."
+    },
+    "source": {
+     "label": {
+      "ar": "Heart Rhythm",
+      "en": "Heart Rhythm"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228025/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "إجماع ESSKA-AFAS ٢٠٢٦ لقطع وتر أخيل: التشخيص إكلينيكي، والعلاج حسب الحالة",
+     "en": "ESSKA-AFAS 2026 Achilles rupture consensus: clinical diagnosis, individualised treatment"
+    },
+    "meta": {
+     "ar": "KSSTA · ٢٣ ديسمبر ٢٠٢٦ · إجماع ٣٦ خبير من ١٩ دولة",
+     "en": "KSSTA · 23 December 2026 · consensus of 36 experts from 19 countries"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قطع وتر أخيل بقى أشيع، والأدبيات مليانة نتايج متضاربة بتخلي القرار بين الجراحة والتحفظ مش واضح.",
+       "en": "Achilles rupture is getting commoner, and the literature is full of conflicting findings that leave the surgical versus non-surgical choice unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "إجماع رسمي بمنهجية ESSKA: ٣٦ خبير من ١٩ دولة، لجنة توجيه حددت الأسئلة وراجعت الأدبيات، ومجموعة تقييم صوتت على العبارات في ٣ دورات، ثم مراجعة أقران للتطبيق الجغرافي.",
+       "en": "A formal consensus using ESSKA methodology: 36 experts from 19 countries, a steering group that set questions and reviewed the literature, a rating group voting over three rounds, then peer review for geographical adaptability."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الورقة دي غطت ١٣ سؤال من ٣٢ وطلع منها ١٦ عبارة: ١٢ باتفاق قوي وواحدة اتفاق نسبي، ووسيط درجة الاتفاق ٩ من ٩. ٨ عبارات توصية A أو B، واثنتين C، وستة D. القطع الكامل الحاد بيتشخص غالبًا إكلينيكيًا، والتصوير لما التشخيص أو المكان أو الشدة مش واضحين. العلاج فردي حسب طبيعة القطع ومكانه والأمراض المصاحبة ومتطلبات المريض، والجراحي والتحفظ الاتنين مقبولين.",
+       "en": "The paper covers 13 of 32 questions producing 16 statements: 12 with strong agreement and one relative, median agreement 9 on a 9-point scale. Eight statements were grade A or B, two grade C and six grade D. Acute complete rupture is usually diagnosed clinically, with imaging when diagnosis, location or severity is unclear. Treatment is individualised by rupture characteristics, site, comorbidity and patient demands, and both surgical and non-surgical treatment are appropriate."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الإجماع مش بيفرض طريقة واحدة، بس بيقول إن التشخيص مش محتاج تصوير روتيني، وإن القرار بيتفصل حسب المريض مش حسب عادة القسم.",
+       "en": "The consensus does not impose one method, but it says imaging is not routine for diagnosis and the choice is patient-specific rather than department habit."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيحدد لك في العيادة إمتى تطلب تصوير وإمتى تبدأ قرار العلاج من غير انتظاره.",
+     "en": "It sets when to request imaging in clinic and when to start the treatment decision without waiting for it."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43230937/"
+    }
+   },
+   {
+    "title": {
+     "ar": "ترميم الرباط الصليبي مع LET في الرياضيين: إعادة تمزق ٤٪ وإعادة جراحة ٥٪ في ٩ سنين",
+     "en": "ACL reconstruction with LET in athletes: 4% rerupture and 5% revision at nine years"
+    },
+    "meta": {
+     "ar": "KSSTA · ٢٣ ديسمبر ٢٠٢٦ · ١٩ دراسة، متابعة ٧٫١ سنة",
+     "en": "KSSTA · 23 December 2026 · 19 studies, 7.1-year follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "إضافة التثبيت الجانبي الخارجي (LET) لترميم الرباط الصليبي اتعملت لتقليل الفشل، والسؤال عن النتايج بعيدة المدى في الرياضيين.",
+       "en": "Lateral extra-articular tenodesis is added to ACL reconstruction to reduce failure, and the question is the long-term result in athletes."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز من أول النشأة لحد أكتوبر ٢٠٢٦ لدراسات في رياضيين أو رياضات فيها دوران، بمتابعة ٥ سنين أو أكتر، مع تجميع إعادة التمزق وإعادة الجراحة والثبات.",
+       "en": "A systematic review and meta-analysis from inception to October 2026 of studies in athletes or pivoting sports with at least five years of follow-up, pooling rerupture, revision and stability."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٩ دراسة، متوسط متابعة مرجّح ٧٫١ سنة، ومتوسط العمر ٢٣٫٦ سنة. إعادة التمزق ٤٫٠٪ (95% CI ٢٫٧–٥٫٧) عند ٩٫٧ سنة، وإعادة الجراحة ٥٫٠٪ (٢٫٨–٩٫٠) عند ٩٫١ سنة. Pivot shift متبقي من الدرجة ٢ أو أكتر ١٫٦٪، والفرق الأمامي ١٫٤ مم. Lysholm ٩٢٫٢ وTegner ٦٫٤. المقارنة مع الترميم لوحده مافيهاش فرق دال (RR ٠٫٣٢، ٠٫٠٤–٢٫٧٠).",
+       "en": "Nineteen studies, weighted mean follow-up 7.1 years, mean age 23.6. Rerupture was 4.0% (95% CI 2.7-5.7) at 9.7 years and revision 5.0% (2.8-9.0) at 9.1 years. Residual grade 2 or worse pivot shift was 1.6% and side-to-side laxity 1.4 mm. Lysholm was 92.2 and Tegner 6.4. Against reconstruction alone there was no significant difference (RR 0.32, 0.04-2.70)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام كويسة في الرياضيين، بس المقارنة مع الترميم لوحده مش دالة والتغاير عالي، فمينفعش تقول إن LET بتقلل الفشل.",
+       "en": "The numbers are good in athletes, but the comparison with reconstruction alone is not significant and heterogeneity is high, so LET cannot be claimed to reduce failure."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي أرقام واقعية تقولها لرياضي بيسأل عن فرصة الرجوع للعب بعد الترميم.",
+     "en": "It gives realistic numbers for an athlete asking about returning to sport after reconstruction."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43230929/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "ناسور شرياني وريدي جلدي في العمود الفقري: نموذج توقع بتمييز متوسط للتحسن",
+     "en": "Spinal dural AV fistula: a prediction model with moderate discrimination for recovery"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٢ ديسمبر ٢٠٢٦ · ٥١٦ مريض + تحقق خارجي ١٣٢",
+     "en": "World Neurosurg · 22 December 2026 · 516 patients plus 132 external"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "عوامل التوقع في الناسور الشرياني الوريدي الجلدي بالعمود الفقري متضاربة، ومفيش أداة معتمدة للكلام مع المريض عن فرصة التحسن.",
+       "en": "Prognostic factors in spinal dural arteriovenous fistula are disputed and no accepted tool exists for discussing the chance of recovery."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٥١٦ مريض من مستشفى Xuanwu اتقسموا تدريب (٣١٠) وتحقق داخلي (٢٠٦)، مع LASSO لاختيار المتغيرات ونموذج لوجستي لبناء nomogram، ثم تحقق خارجي على ١٣٢ مريض من مستشفى تانية.",
+       "en": "516 patients from Xuanwu Hospital split into training (310) and internal validation (206), with LASSO variable selection and a logistic model to build a nomogram, then external validation in 132 patients from another hospital."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "بعد العلاج ٣٥٥ مريض (٦٩٪) اتحسنوا في مقياس mALS، والتحسن في المشي ٥٢٪ والتبول ٤٣٪ والتبرز ٣٢٪. المتغيرات المختارة: السن، ومدة المرض، والأعراض الأولى، واستخدام الستيرويد، وتصنيف mDS وmALS. مساحة تحت المنحنى ٠٫٧٢٨ في التدريب و٠٫٦٥٨ في التحقق الداخلي و٠٫٧١٦ في الخارجي، مع معايرة كويسة.",
+       "en": "After treatment 355 patients (69%) improved on the mALS, with gains in gait in 52%, urination in 43% and defecation in 32%. Selected predictors were age, disease duration, presenting symptoms, steroid use, and the mDS and mALS grades. Areas under the curve were 0.728 in training, 0.658 internally and 0.716 externally, with good calibration."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأداة بتمييز متوسط، ومفيدة في الكلام مع المريض وتخطيط المتابعة، ومش بتغير قرار العلاج نفسه.",
+       "en": "Discrimination is moderate, useful for counselling and planning follow-up, and it does not change the treatment decision itself."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوري إن نموذج توقع محترم لسه تمييزه متوسط، وده بيخليك حذر في استخدامه.",
+     "en": "It shows even a well-built model still discriminates only moderately, which keeps you careful in using it."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228319/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تشنج شقي الوجه: أفضل زوج تحفيز وتسجيل في تخطيط العضلات بدقة ٨٨٫٥٪",
+     "en": "Hemifacial spasm: the best stimulation-recording pair reaches 88.5% accuracy"
+    },
+    "meta": {
+     "ar": "Neurosurg Rev · ٢٣ ديسمبر ٢٠٢٦ · ٨٣٧ حالة",
+     "en": "Neurosurg Rev · 23 December 2026 · 837 cases"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "استجابة الانتشار الجانبي (LSR) علامة معروفة في مراقبة جراحة تشنج الوجه، ودقتها في التشخيص خارج غرفة العمليات مش متقاسة بطريقة منظمة.",
+       "en": "The lateral spread response is a known marker in intraoperative monitoring for hemifacial spasm, and its diagnostic accuracy outside the operating room has not been systematically measured."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لـ٨٣٧ حالة (٥٨٠ تشنج شقي الوجه و٢٥٧ كنترول)، مع حساب الحساسية والنوعية والدقة لثمانية أزواج تحفيز وتسجيل، وتقييم الجمع بين موقعين، والعلاقة بين شدة المرض ووجود LSR.",
+       "en": "A retrospective analysis of 837 cases (580 hemifacial spasm, 257 controls), calculating sensitivity, specificity and accuracy across eight stimulation-recording pairs, assessing two-site combinations, and relating severity to LSR presence."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "زوج تحفيز الفرع الفكي وتسجيل العضلة الدويرية العينية كان الأعلى دقة (٨٨٫٥٪، 95% CI ٨٦٫٢–٩٠٫٥)، والدقة نزلت لـ٧٨٫٥٪ لما اتضاف معيار الكمون. الجمع بين موقعين أعلى من موقع واحد في الدقة.",
+       "en": "Stimulating the mandibular branch while recording the orbicularis oculi gave the highest accuracy (88.5%, 95% CI 86.2-90.5), falling to 78.5% when a latency criterion was applied. Two-site combinations were more accurate than a single site."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدقة كويسة لكن مش كافية لوحدها، والاختبار بيفضل مساعد للتشخيص مش بديل عن الفحص السريري.",
+       "en": "Accuracy is decent but not sufficient alone, and the test stays an aid to diagnosis rather than a replacement for the clinical exam."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو حد سألك عن تخطيط العضلات في تشنج الوجه، الأرقام دي بتقول حدوده.",
+     "en": "If someone asks about electromyography in hemifacial spasm, these numbers give its limits."
+    },
+    "source": {
+     "label": {
+      "ar": "Neurosurg Rev",
+      "en": "Neurosurg Rev"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231333/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "تحديد العقدة الحارسة في سرطان الثدي: استراتيجيات التتبع المتعددة أعلى نسبة تحديد",
+     "en": "Sentinel node identification in breast cancer: multi-tracer strategies identify the most nodes"
+    },
+    "meta": {
+     "ar": "JAMA Surg · ٢٣ ديسمبر ٢٠٢٦ · ٦٢ دراسة، ١٠٥١٠ مريضة",
+     "en": "JAMA Surg · 23 December 2026 · 62 studies, 10,510 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "العقدة الحارسة بتتحدد بالصبغة الزرقاء أو النظير المشع أو الاتنين، وفيه مواد أحدث زي ICG والجزيئات المغناطيسية والموجات فوق الصوتية بالصبغة، ومفيش مقارنة واحدة بينهم.",
+       "en": "Sentinel nodes are found with blue dye, radioisotope or both, and newer tracers such as ICG, magnetic particles and contrast ultrasound exist, with no single comparison across all of them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وشبكة ميتا-أناليز لدراسات مقارنة من ٢٠٢٠ لـ٢٠٢٥، مع تقييم خطر التحيز وثقة الشبكة، ومقارنة كل الاستراتيجيات بالصبغة الزرقاء كمرجع.",
+       "en": "A systematic review and network meta-analysis of comparative studies from 2020 to 2025, with risk-of-bias and network confidence appraisal, comparing strategies against blue dye as the reference."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦٢ دراسة (٨ تجارب عشوائية) و١٠٥١٠ مريضة. بسبب عدم اتساق الشبكة، دراسات الجزيئات المغناطيسية اتشالت من التحليل الأساسي. مقارنة بالصبغة الزرقاء: الصبغة + ICG + النظير أعلى نسبة تحديد (OR ١٨٫٤٦، 95% CI ٣٫٢٢–١٠٥٫٨٤)، وبعدها ICG + النظير (٥٫٩٢)، وبعدها الصبغة + ICG (٤٫٧١). ICG لوحدها ٢٫٧٣ والنظير لوحده ٢٫٤٤. الكربون والموجات بالصبغة مافيهمش فرق. الميزة كانت محصورة في الجراحة الأولية.",
+       "en": "62 studies (8 randomised trials) with 10,510 patients. Because of network inconsistency, magnetic particle studies were excluded from the main analysis. Against blue dye, dye plus ICG plus isotope had the highest identification odds (OR 18.46, 95% CI 3.22-105.84), followed by ICG plus isotope (5.92) and dye plus ICG (4.71). ICG alone was 2.73 and isotope alone 2.44. Carbon nanoparticle and contrast ultrasound strategies showed no difference. The advantage was confined to upfront surgery."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستراتيجيات اللي بتجمع أكتر من مادة بتحدد عقد أكتر، والدليل أغلب مشاهد بثقة low، فالقرار بيفضل حسب المتاح في المستشفى.",
+       "en": "Strategies combining more than one tracer find more nodes, and most of the evidence is observational with low confidence, so the choice stays driven by what the hospital has."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيجاوب سؤال عملي في غرفة العمليات: نضيف إيه للصبغة الزرقاء لو النظير مش متاح.",
+     "en": "It answers an operating-theatre question: what to add to blue dye when the isotope is unavailable."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Surg",
+      "en": "JAMA Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231472/"
+    }
+   },
+   {
+    "title": {
+     "ar": "مسار جراحة المستقيم منخفض الكربون: ٢٠ مريض، إقامة يومين، وتوفير محسوب",
+     "en": "A low-carbon rectal cancer pathway: 20 patients, two-day stays and modelled savings"
+    },
+    "meta": {
+     "ar": "Br J Surg · ٣٠ نوفمبر ٢٠٢٦ · ٢٠ مريض، تجربة أولى",
+     "en": "Br J Surg · 30 November 2026 · 20 patients, proof of concept"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جراحة المستقيم بتستهلك موارد كتير: إقامة طويلة، وأجهزة تدبيس للاستخدام مرة واحدة، وتأجيل إغلاق الفغرة.",
+       "en": "Rectal surgery is resource intensive: long stays, single-use staplers and delayed stoma closure."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تقييم مستقبلي في مركز واحد لـ٢٠ مريض استئصال كامل للميزوريكتوم بالروبوت في مسار اسمه SMART: أجهزة طاقة انتقائية، ضغط بنيومبريتونيوم أقل من ٨ مم زئبق، مفاغرة بقطع شرجي ودرزة دائرية واحدة من غير أجهزة خطية، خروج في اليوم الثاني، وإغلاق الفغرة في اليوم الثامن.",
+       "en": "A prospective single-centre evaluation of 20 robotic total mesorectal excisions on a pathway called SMART: selective energy devices, pneumoperitoneum under 8 mmHg, transanal transection with a single-stapled anastomosis avoiding linear staplers, discharge on day two and stoma closure on day eight."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المسار اتكمّل في ١٦ من ٢٠ (٨٠٪). وسيط الإقامة ٢ يوم (٢–٤). تأجيل إغلاق الفغرة في ٤ حالات: تجمع سوائل حوضي في ٢، تسريب مفاغرة في ١، وألم شرجي في ١. بعد شهر، ١٣ من ١٦ (٨١٪) ماعندهمش LARS أو عندهم بسيط. التوفير المؤسسي المحسوب حوالي ٧٥٠٠ يورو للمريض، منها ٧٠٠–١٠٠٠ من ترشيد الأجهزة، والفايدة المجتمعية ٤٥٠٠–٥٠٠٠ يورو، وانخفاض محسوب ١٩٠–٢١٠ كجم CO2 للمريض.",
+       "en": "The full pathway was completed in 16 of 20 (80%). Median stay was 2 days (2-4). Stoma closure was delayed in 4: pelvic collection in 2, anastomotic leak in 1 and anal pain in 1. At one month, 13 of 16 (81%) had no or minor LARS. Modelled institutional savings were about 7,500 euros per patient, including 700 to 1,000 from device rationalisation, with societal benefit of 4,500 to 5,000 euros and a modelled reduction of 190 to 210 kg CO2 per patient."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده إثبات جدوى على ٢٠ مريض من مركز واحد، والأرقام المالية والبيئية محسوبة مش مقاسة، فمينفعش تتحول لمعيار قبل دراسة أوسع.",
+       "en": "This is proof of feasibility in 20 patients at one centre, and the financial and environmental figures are modelled rather than measured, so they cannot become a standard before a larger study."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوري إن تحسين المسار ممكن يقلل الإقامة من غير تقنية جديدة، وده أسهل حاجة تبدأ بيها.",
+     "en": "It shows pathway changes can shorten stays without new technology, which is the easiest place to start."
+    },
+    "source": {
+     "label": {
+      "ar": "Br J Surg",
+      "en": "Br J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43233396/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "GLP-1 مقابل أدوية اضطراب الشرب: ارتباط بخطر أقل لزيارات الطوارئ، ومحتمل يكون تحيّز مؤشر",
+     "en": "GLP-1 versus alcohol use disorder drugs: lower emergency visits, likely confounding by indication"
+    },
+    "meta": {
+     "ar": "JAMA Netw Open · ديسمبر ٢٠٢٦ · ٢٦٩٢ مريض، محاكاة تجربة",
+     "en": "JAMA Netw Open · December 2026 · 2,692 patients, target trial emulation"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "GLP-1 بقت مطروحة كعلاج محتمل لاضطراب الشرب، خصوصًا في مرضى السكري النوع التاني اللي بياخدوها أصلًا.",
+       "en": "GLP-1 drugs are proposed as a treatment for alcohol use disorder, especially in people with type 2 diabetes who already take them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "محاكاة تجربة على بيانات مطالبات من Optum من ٢٠١٧ لـ٢٠٢٤، لبالغين عندهم اضطراب شرب وسكري نوع تاني، وبدأوا GLP-1 أو دواء معتمد لاضطراب الشرب، مع موازنة بالـ overlap weighting.",
+       "en": "A target trial emulation on Optum claims data from 2017 to 2024 for adults with alcohol use disorder and type 2 diabetes starting a GLP-1 or an approved alcohol use disorder drug, balanced with overlap weighting."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٧٦ بدأوا GLP-1 و١٦١٦ بدأوا الدواء المعتمد. GLP-1 ارتبط بخطر أقل لزيارات الطوارئ أو الدخول بسبب التأثير الحاد للكحول (RR ٠٫٦٥، 95% CI ٠٫٤٢–٠٫٩٦)، ومش دال لأمراض الكحول المزمنة (RR ٠٫٥٦، ٠٫٢٣–١٫٣٦). في تحليل حساسية، أدوية السكري التانية (DPP-4 وSGLT2 وغيرها) كان عندها نفس الانخفاض (RR ٠٫٥٣، ٠٫٤١–٠٫٦٨) من غير فايدة على الأمراض المزمنة.",
+       "en": "1,076 started a GLP-1 and 1,616 an approved drug. GLP-1 was associated with a lower risk of emergency visits or admission for acute alcohol effects (RR 0.65, 95% CI 0.42-0.96) and not significantly for alcohol-attributable diseases (RR 0.56, 0.23-1.36). In sensitivity analysis, other diabetes drugs showed the same reduction (RR 0.53, 0.41-0.68) without benefit on chronic diseases."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأدوية التانية للسكري عملت نفس الشيء، وده بيقول إن الارتباط أغلب الظن تحيّز مؤشر، ومينفعش نوصي GLP-1 لاضطراب الشرب على الأساس ده.",
+       "en": "Other diabetes drugs did the same, which suggests the association is largely confounding by indication, and it is no basis for recommending GLP-1 for alcohol use disorder."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال نظيف على إزاي تحليل حساسية بيفكك نتيجة مبهرة، وده بيتكرر كتير.",
+     "en": "A clean example of a sensitivity analysis dismantling an impressive result, which happens often."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Netw Open",
+      "en": "JAMA Netw Open"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231482/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تطعيم HPV بجرعتين مقابل ٣: عدم أفضلية في التحويل المصلي، وHPV 45 مشى مختلف",
+     "en": "Two versus three HPV vaccine doses: non-inferior seroconversion, with HPV 45 an exception"
+    },
+    "meta": {
+     "ar": "JAMA Netw Open · ديسمبر ٢٠٢٦ · ٤٣٨ مشاركة، تجربة عشوائية",
+     "en": "JAMA Netw Open · December 2026 · 438 participants, randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "عدم أفضلية جرعتين مقابل ٣ من تطعيم HPV التسعافي ماتقاستش مباشرة في الإناث ١٥–٢٦ سنة في أمريكا.",
+       "en": "Non-inferiority of two versus three doses of the 9-valent HPV vaccine had not been tested directly in US females aged 15 to 26."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية أحادية التعمية لعدم الأفضلية في نظام صحي بتكساس من ٢٠١٩ لـ٢٠٢٥: جرعتين (شهر ٠ و٦) مقابل ٣ جرعات (٠ و٢ و٦)، مع قياس الأجسام المضادة قبل الجرعة الأولى وبعد شهر و٦ شهور من آخر جرعة.",
+       "en": "A single-blind non-inferiority trial in a Texas health system from 2019 to 2025: two doses (months 0 and 6) versus three (0, 2 and 6), with antibody titres measured before the first dose and one and six months after the last."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٣٨ مشاركة (٢١٧ جرعتين و٢٢١ ثلاث جرعات)، متوسط العمر ٢١٫١ سنة. بعد ٦ شهور من آخر جرعة، نسبة التحويل المصلي في جرعتين كانت غير أدنى، والحد الأدنى للفرق −٠٫٨٢ نقطة (95% CI −٤٫٩٢ لـ ٣٫٢٩) للنوع ١٨. نسبة الـ GMT كانت غير أدنى في ٨ من ٩ أنواع، لكن النوع ٤٥ كان ٠٫٦٤ (٠٫٤٨–٠٫٨٤) وفشل في معيار عدم الأفضلية.",
+       "en": "438 participants (217 two-dose, 221 three-dose) with mean age 21.1. Six months after the last dose, seroconversion with two doses was non-inferior, with a minimum difference of -0.82 points (95% CI -4.92 to 3.29) for type 18. The GMT ratio was non-inferior for 8 of 9 types, but type 45 was 0.64 (0.48-0.84) and failed the non-inferiority criterion."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الجرعتين كفاية في التحويل المصلي، بس النوع ٤٥ أقل بوضوح، والدراسة صغيرة ومش بتقيس الحماية الفعلية من العدوى.",
+       "en": "Two doses suffice for seroconversion, but type 45 is clearly lower, and the trial is small and does not measure protection against infection."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي تفصيل مهم لو حد سأل عن جرعة HPV ناقصة أو جدول متأخر.",
+     "en": "It gives a useful detail when someone asks about a missed or delayed HPV dose."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Netw Open",
+      "en": "JAMA Netw Open"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231485/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "فريق العناية المركزة لحديثي الولادة: أقل من نصفهم راضيين عن دعم الفقد",
+     "en": "NICU teams: fewer than half are satisfied with bereavement support"
+    },
+    "meta": {
+     "ar": "J Pediatr · ٢٢ ديسمبر ٢٠٢٦ · ٤٦٤ مشارك في ٤٦ وحدة",
+     "en": "J Pediatr · 22 December 2026 · 464 respondents across 46 units"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الفريق اللي بيعتني بطفل في آخر حياته بيتحمل عبء عاطفي كبير، ومش واضح إيه نوع الدعم المتاح وأثره.",
+       "en": "The team caring for an infant at the end of life carries a heavy emotional load, and what support exists and whether it helps is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مسح مختلط الطرق (Likert وأسئلة مفتوحة) في ٤٦ وحدة عناية تابعة لتحالف مستشفيات الأطفال، عن تجربة الفريق في رعاية نهاية الحياة والتدريب والدعم.",
+       "en": "A mixed-methods survey across 46 units in the Children's Hospitals Neonatal Consortium, with Likert items and open questions on end-of-life care, training and support."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٦٤ مشارك: ٥٢٪ تمريض و٢٠٪ أطباء حديثي ولادة. ٤٢٪ بس راضيين أو راضيين جدًا عن دعم الفريق في رعاية الفقد. معرفة موارد دعم محلية أكتر ارتبطت برضا أعلى. التحليل النوعي طلع ٥ محاور: عدم ثبات الدعم، والحاجة لهيكل أوضح، والعبء العاطفي، وأهمية شبكات الأقران، وتفاوت الدعم بين أدوار الفريق.",
+       "en": "464 respondents: 52% nurses and 20% neonatologists. Only 42% were satisfied or very satisfied with team support in bereavement care. Knowing more local support resources was associated with greater satisfaction. Qualitative analysis produced five themes: inconsistent support, a wish for structure, emotional burden, the value of peer networks, and unequal support across roles."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة وصفية من مسح ومش بتقيس تدخل، لكنها بتحدد فجوة واضحة في دعم الفريق ومصادر محلية.",
+       "en": "This is a descriptive survey rather than a test of an intervention, but it marks a clear gap in team support and local resources."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو انت في فريق عناية، الفجوة دي بتخصك قبل ما تخص المريض.",
+     "en": "If you are on a critical care team, this gap concerns you before it concerns the patient."
+    },
+    "source": {
+     "label": {
+      "ar": "J Pediatr",
+      "en": "J Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228292/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "قرار مبني على السائل الأمنيوسي في الطلق المبكر: كورس ستيرويد كامل أقل وإقامة أقصر",
+     "en": "Amniocentesis-informed care in preterm labour: fewer full steroid courses and shorter stays"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol · يناير ٢٠٢٧ · ٢٦١ مريضة، تجربة عشوائية",
+     "en": "Am J Obstet Gynecol · January 2027 · 261 women, randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أغلب اللي بتدخل بطلق مبكر وأغشية سليمة مش بتولد مبكر، وبرضه بتاخد كورس ستيرويد وإقامة كاملة، والسؤال هل السائل الأمنيوسي يفرز المخاطر.",
+       "en": "Most women admitted with preterm labour and intact membranes do not deliver early yet still get steroids and a full admission, and the question is whether amniocentesis refines the risk."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية عملية في ١٥ مركز بإسبانيا، حمل فردي بطلق مبكر وأغشية سليمة من ٢٣+٠ لـ٣٤+٦ أسبوع: إدارة عادية مقابل إدارة موجهة بنتائج السائل الأمنيوسي ونماذج خطر، والمنخفضة الخطر بتوقف الكورس وتخرج في ٢٤ ساعة.",
+       "en": "A pragmatic randomised trial at 15 centres in Spain in singleton pregnancies with preterm labour and intact membranes from 23+0 to 34+6 weeks: standard care versus management guided by amniotic fluid results and risk models, with low-risk women stopping the course and discharged within 24 hours."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٦١ مريضة في التحليل الأساسي (١٣٤ عادي و١٢٧ موجه). إتمام كورس الستيرويد نزل من ٩٦٫٣٪ لـ٤٤٫٩٪ (RR ٠٫٤٧، 95% CI ٠٫٣٩–٠٫٥٧). الإقامة نزلت من ٥٫١ لـ٣٫٥ يوم، والمضادات الحيوية زادت من ٣٤٫٣٪ لـ٥٥٫٦٪. التهاب المشيمة والسلى ٥٪ مقابل ٣٪. مفيش فرق في عمر الحمل عند الولادة ولا مدة الاستمرار.",
+       "en": "261 women in the principal analysis (134 standard, 127 guided). Completing a steroid course fell from 96.3% to 44.9% (RR 0.47, 95% CI 0.39-0.57). Stay fell from 5.1 to 3.5 days and antibiotic use rose from 34.3% to 55.6%. Chorioamnionitis was 5% versus 3%. Gestational age at delivery and latency did not differ."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التجربة بتقلل التعرض للستيرويد والإقامة، بس مش قوية إحصائيًا للأمان، فمينفعش تتحول لبروتوكول من غير متابعة نتايج الوليد.",
+       "en": "The trial cuts steroid exposure and hospital stay but is not powered for safety, so it cannot become a protocol without following neonatal outcomes."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال متكرر في عنبر الولادة: هل نكمل الكورس لكل مريضة طلق مبكر.",
+     "en": "A recurring question on the labour ward: whether to complete the course for every woman in preterm labour."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol",
+      "en": "Am J Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228462/"
+    }
+   },
+   {
+    "title": {
+     "ar": "اضطرابات ضغط الحمل: واحدة من كل ١٢ عندها صورة كيميائية توحي بـ primary aldosteronism",
+     "en": "Hypertensive disorders of pregnancy: one in twelve has a biochemical picture suggesting primary aldosteronism"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol · ٢٢ ديسمبر ٢٠٢٦ · ١٥٣ امرأة",
+     "en": "Am J Obstet Gynecol · 22 December 2026 · 153 women"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "primary aldosteronism أشيع سبب غدي للضغط العالي، ودوره في اضطرابات ضغط الحمل مش معروف.",
+       "en": "Primary aldosteronism is the commonest endocrine cause of hypertension, and its role in hypertensive disorders of pregnancy is unknown."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل ثانوي لدراستين مستقبليتين في مستشفى توليد بأستراليا: ١٥٣ امرأة عندها اضطراب ضغط حمل، مع قياس الألدوستيرون والرينين في دم محفوظ، ومتابعة مسار الضغط في الحمل وبعد الولادة.",
+       "en": "A secondary analysis of two prospective studies at an Australian maternity hospital: 153 women with hypertensive disorders of pregnancy, with aldosterone and renin measured in stored blood and blood pressure tracked through pregnancy and postpartum."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣ امرأة (٨٫٥٪، 95% CI ٥٫٠–١٤٫١) حققوا الحدود التلاتة للكشف الكيميائي المستخدمة في غير الحوامل. ضغطهم في آخر الحمل كان أعلى: الانقباضي ١٥١٫٢ مقابل ١٣٦٫٨ (فرق معدّل ١٤٫١ مم زئبق، ٦٫٣–٢١٫٩)، والانبساطي ٩٣٫٢ مقابل ٨١٫٩ (فرق ٨٫٦، ٢٫٣–١٤٫٩). ٧٧٪ منهم فضلوا فوق ١٤٠/٩٠ بعد الولادة مقابل ٥٥٪ من غيرهم.",
+       "en": "Thirteen women (8.5%, 95% CI 5.0-14.1) met all three non-pregnancy screening thresholds. Their blood pressure late in pregnancy was higher: systolic 151.2 versus 136.8 (adjusted difference 14.1 mmHg, 6.3-21.9) and diastolic 93.2 versus 81.9 (8.6, 2.3-14.9). 77% of them stayed above 140/90 postpartum versus 55% of the others."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الحدود المستخدمة في غير الحوامل مش معتمدة في الحمل، فده مؤشر يستاهل متابعة بعد الولادة، مش تشخيص.",
+       "en": "The non-pregnancy thresholds are not validated in pregnancy, so this is a pointer for postpartum follow-up rather than a diagnosis."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي سبب تشرح بيه ضغط ما بينزلش بعد الولادة، وده بيتنسي كتير.",
+     "en": "It gives a reason for blood pressure that does not settle after delivery, which is often missed."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol",
+      "en": "Am J Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228288/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "تضيق الحالب بعد تفتيت الحصوات: الالتهاب والانحشار وحالة المريض أهم من التقنية",
+     "en": "Ureteric stricture after stone surgery: comorbidity, impaction and mucosal oedema matter most"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٣ ديسمبر ٢٠٢٦ · ٣٠١ حالة و٣٠١ كنترول",
+     "en": "BJU Int · 23 December 2026 · 301 cases and 301 controls"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تضيق الحالب من مضاعفات جراحة الحصوات، والسؤال عن العوامل اللي بتزوده وإيه اللي بيحتاج تدخل تاني.",
+       "en": "Ureteric stricture is a complication of stone surgery, and the question is what raises the risk and what needs re-intervention."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة حالة-شاهد متعددة المراكز في ٢٢ مركز: ٣٠١ مريض عملوا تضيق بعد منظار الحالب أو RIRS، مقابل ٣٠١ كنترول مطابقين بالعمر، مع تحليل لوجستي Firth وتحليل استكشافي لإعادة التدخل.",
+       "en": "A multicentre case-control study across 22 centres: 301 patients who developed a stricture after ureteroscopy or RIRS against 301 age-matched controls, with Firth logistic analysis and an exploratory analysis of re-intervention."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التضيق ارتبط بـ Charlson ≥٢ (OR ٣٫٤٨، 95% CI ١٫٤٢–٩٫١٠)، وتاريخ حصوات سابقة في نفس الناحية (OR ٣٠٫٩٩، ١٢٫٣٣–٩٠٫٩٠)، وحصوة في الحالب العلوي (٣٫٧٢)، وانحشار الحصوة (٣٫٤٧)، ووذمة الغشاء المخاطي أثناء العملية (٦٫٥٤). من ١١٣ اتعالجوا بالمنظار، ٤٨ (٤٢٫٥٪) احتاجوا إعادة تدخل، والباقي في موضع التضيق (OR ٢٫٦٢) والمكان العلوي ارتبطوا بيه.",
+       "en": "Stricture was associated with a Charlson score of 2 or more (OR 3.48, 95% CI 1.42-9.10), prior ipsilateral stone history (OR 30.99, 12.33-90.90), proximal stone location (3.72), stone impaction (3.47) and intraoperative mucosal oedema (6.54). Of 113 treated endoscopically, 48 (42.5%) needed re-intervention, associated with residual fragments at the stricture site (OR 2.62) and proximal location."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "العوامل المريضية والحصوة بتفسر أكتر من التقنية، والوذمة أثناء العملية علامة تستاهل توثيق ومتابعة.",
+       "en": "Patient and stone factors explain more than technique, and intraoperative oedema is a sign worth documenting and following."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير إيه اللي تكتبه في التقرير وإيه اللي تتابعه بعد العملية.",
+     "en": "It changes what you write in the operative note and what you follow afterwards."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43230431/"
+    }
+   },
+   {
+    "title": {
+     "ar": "مثبطات 5-alpha في UK Biobank: مرتبطة بمجموعة أعراض ما بعد فيناسترايد",
+     "en": "5-alpha reductase inhibitors in UK Biobank: associated with a cluster of post-finasteride symptoms"
+    },
+    "meta": {
+     "ar": "Urology · ٢٢ ديسمبر ٢٠٢٦ · ٦٢٩٣١ رجل، ١٠ سنين",
+     "en": "Urology · 22 December 2026 · 62,931 men, 10 years"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "متلازمة ما بعد فيناسترايد بيتناقش وجودها، والسؤال هل فيه ارتباط حقيقي في مجموعة كبيرة متابعة.",
+       "en": "Whether post-finasteride syndrome exists is debated, and the question is whether a large followed cohort shows a real association."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل cohort من UK Biobank: ٦٢٩٣١ رجل، مع تحديد استخدام مثبطات 5-alpha من روشتات الرعاية الأولية، ونتايج في ٣ مجالات (خلل جنسي، اضطرابات نفسية عصبية، أعراض جسدية)، ونموذج Cox لعشر سنين.",
+       "en": "A UK Biobank cohort analysis of 62,931 men, with 5-alpha reductase inhibitor use identified from primary care prescriptions and outcomes in three domains (sexual dysfunction, neuropsychiatric disorders, physical symptoms), using Cox models over ten years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٥٢١ مستخدم (٢١١٦ فيناسترايد و٥٧٢ دوتاسترايد). الاستخدام ارتبط بخلل جنسي (HR ١٫٦٣، 95% CI ١٫٣٤–١٫٩٩)، واضطرابات نفسية عصبية (١٫٦٢، ١٫٣٨–١٫٩٠)، وأعراض جسدية (١٫٤٢، ١٫٢٢–١٫٦٥)، والمركب ١٫٨٣ (١٫٤٦–٢٫٢٨). الدوتاسترايد أعلى خطر من الفيناسترايد. الخطر في الرجال أقل من ٥٥ سنة كان أعلى للخلل الجنسي (p للتفاعل ٠٫٠٠٣).",
+       "en": "2,521 users (2,116 finasteride, 572 dutasteride). Use was associated with sexual dysfunction (HR 1.63, 95% CI 1.34-1.99), neuropsychiatric disorders (1.62, 1.38-1.90) and physical symptoms (1.42, 1.22-1.65), with a composite of 1.83 (1.46-2.28). Dutasteride carried a higher risk than finasteride. In men under 55 the sexual dysfunction risk was higher (interaction p=0.003)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط من سجلات روشتات، وفيه احتمال تحيّز مراقبة واضح، فبيستاهل نقاش مع المريض مش تحذير قاطع.",
+       "en": "This is an association from prescription records with likely surveillance bias, so it deserves discussion with the patient rather than a blanket warning."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتكرر من مريض بيسأل عن الفيناسترايد للشعر أو البروستاتا.",
+     "en": "A question that recurs from patients asking about finasteride for hair or prostate."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228276/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "شبكات التأمين في بنسلفانيا: ١٠٪ بس من المكالمات وصلت لموعد نفسي، و٧٤٪ من البيانات غلط",
+     "en": "Pennsylvania insurance networks: only 10% of calls reached an appointment and 74% of listings were wrong"
+    },
+    "meta": {
+     "ar": "JAMA Psychiatry · ٢٣ ديسمبر ٢٠٢٦ · ٦٥٠٠+ مكالمة",
+     "en": "JAMA Psychiatry · 23 December 2026 · 6,500+ calls"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المريض بيعتمد على دليل الشبكة في التأمين، والسؤال هل الأرقام والأطباء المذكورين فعلًا متاحين.",
+       "en": "Patients rely on insurer network directories, and the question is whether the listed clinicians and numbers are actually usable."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مريض وهمي (secret shopper) على كل شركات التأمين الثمانية في سوق التأمين الصحي ببنسلفانيا من مارس لـأغسطس ٢٠٢٣: ٣٠٦٨ مكالمة لاطباء نفسيين و٣٤٢٠ لأخصائيين نفسيين، مع تسجيل الموعد والانتظار ودقة البيانات.",
+       "en": "A simulated-patient study across all eight ACA marketplace carriers in Pennsylvania from March to August 2023: 3,068 calls to psychiatrists and 3,420 to psychologists, recording appointment offers, wait times and directory accuracy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٫٧٪ بس من المكالمات المكتملة للأطباء النفسيين و١٠٫٣٪ للأخصائيين النفسيين وصلت لعرض موعد. الانتظار ٥٢٫٢ يوم للأطباء و٤٠٫٨ يوم للأخصائيين. أخطاء في الدليل في ٧٣٫٨٪ و٧٤٫٦٪ من المكالمات، وعدم وجود سعة في ٢٨٫٢٪ و٣٢٫٧٪.",
+       "en": "Only 10.7% of evaluable calls to psychiatrists and 10.3% to psychologists produced an appointment offer. Waits were 52.2 days for psychiatrists and 40.8 days for psychologists. Directory inaccuracies affected 73.8% and 74.6% of calls, and capacity limits blocked 28.2% and 32.7%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "البيانات اللي المريض بيعتمد عليها غلط في أغلب الحالات، فالتأمين مش ضمان للوصول، وده بيتغير بالتليفون قبل الإحالة.",
+       "en": "The information patients rely on is wrong most of the time, so insurance is not access, and a phone call before referral changes the outcome."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير عادة بسيطة: اتصل قبل ما تحيل، بدل ما تسلم المريض رقم من الدليل.",
+     "en": "It changes a simple habit: call before referring instead of handing over a number from the directory."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Psychiatry",
+      "en": "JAMA Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231462/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: rehearsal",
+   "en": "Today's tip · PPH: rehearsal"
+  },
+  "paragraphs": [
+   {
+    "ar": "اقعد لوحدك ٥ دقايق واشرح بصوت عالي، لمريض افتراضي، إجراء واحد شفته النهاردة: ليه اتعمل وإيه البديل.",
+    "en": "Sit alone for five minutes and explain out loud, to an imaginary patient, one procedure you saw today: why it was done and what the alternative was."
+   },
+   {
+    "ar": "لو وقفت في نص الكلام، اكتب النقطة دي في نوتتك وارجع لها بكرة قبل الشيفت.",
+    "en": "If you get stuck halfway, write that point in your notes and come back to it tomorrow before the shift."
+   }
+  ]
+ }
+}
