@@ -1,0 +1,1110 @@
+{
+ "date": "2026-12-25",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "مؤشر الصدمة عند الدخول في الجلطة القلبية: مرتبط بـ AF جديد أثناء الإقامة",
+     "en": "Admission shock index in myocardial infarction: associated with new-onset AF in hospital"
+    },
+    "meta": {
+     "ar": "Front Cardiovasc Med · ٩ ديسمبر ٢٠٢٦ · ٣٣٤٣ مريض",
+     "en": "Front Cardiovasc Med · 9 December 2026 · 3,343 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "AF الجديد بيحصل في نسبة من مرضى الجلطة القلبية وبيزود المضاعفات، والسؤال هل مؤشر بسيط من النبض والضغط يقدر يحدد مين في خطر.",
+       "en": "New-onset AF occurs in a share of myocardial infarction patients and adds complications, and the question is whether a simple pulse and pressure index flags who is at risk."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركز قلب واحد لمرضى جلطة قلبية، مع حساب مؤشر الصدمة (النبض ÷ الضغط الانقباضي) والمؤشر المعدل (النبض ÷ متوسط الضغط)، وتحليل لوجستي ونماذج GAM وتحليل وساطة.",
+       "en": "A retrospective single-centre cohort of myocardial infarction patients, calculating the shock index (heart rate over systolic pressure) and the modified index (heart rate over mean pressure), with logistic models, GAMs and mediation analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٨٧ من ٣٣٤٣ (٨٫٦٪) عملوا AF جديد أثناء الإقامة. بعد التعديل الكامل، ارتفاع مؤشر الصدمة ارتبط بزيادة الخطر (OR ٤٫١٠١) والمعدل (OR ٢٫٧٤٧). النماذج رجحت علاقة غير خطية بنقاط تحول تقديرية عند ٠٫٥٨٦ و٠٫٨٨٠، لكن التقديرات في الجزء الأسفل مش دقيقة والنقاط دي مش حدود معتمدة. الارتباط كان أقوى فوق ٦٥ سنة وفي مرضى الضغط، وكريات الدم البيضاء فسرت ٩٫٨٪ و١١٫٩٪ من الارتباط الإحصائي.",
+       "en": "287 of 3,343 (8.6%) developed new-onset AF in hospital. After full adjustment, a higher shock index was associated with higher risk (OR 4.101) and the modified index too (OR 2.747). The models suggested a non-linear relation with exploratory turning points at 0.586 and 0.880, but lower-segment estimates were imprecise and these are not validated thresholds. The association was stronger above 65 years and in hypertensive patients, and white cell count explained 9.8% and 11.9% of the statistical association."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرقم متاح من أول دقيقة في الطوارئ، لكن ده ارتباط في مركز واحد من غير تحقق خارجي، فمينفعش يبقى أداة قرار.",
+       "en": "The number is available in the first minute in the emergency room, but this is a single-centre association without external validation, so it is not a decision tool."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي فكرة إن مؤشر بسيط من الحيوية ممكن ينبهك لمريض محتاج مراقبة إيقاع أقرب، من غير ما تعتمد عليه.",
+     "en": "It suggests a simple vital-sign index may flag a patient needing closer rhythm monitoring, without relying on it."
+    },
+    "source": {
+     "label": {
+      "ar": "Front Cardiovasc Med",
+      "en": "Front Cardiovasc Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43236186/"
+    }
+   },
+   {
+    "title": {
+     "ar": "توسع الشرايين التاجية: السن وأم الدم مرتبطان بأحداث قلبية أكبر",
+     "en": "Coronary artery ectasia: older age and aneurysm are associated with more events"
+    },
+    "meta": {
+     "ar": "Front Cardiovasc Med · ٩ ديسمبر ٢٠٢٦ · ١٦٠ مريض",
+     "en": "Front Cardiovasc Med · 9 December 2026 · 160 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "توسع الشرايين التاجية شكل نادر في الأنجيو، ومفيش اتفاق على تصنيف الخطر ولا على إدارة المرضى دول.",
+       "en": "Coronary artery ectasia is an uncommon angiographic finding, with no agreement on risk stratification or management."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركزين لـ١٦٠ مريض عندهم توسع مؤكد بالأنجيو بدون استطباب للسيولة الفموية، والنتيجة المركبة كانت جلطة أو قسطرة علاجية أو جلطة دماغية أو وفاة قلبية أو دخول قلبي.",
+       "en": "A retrospective two-centre cohort of 160 patients with angiographically confirmed ectasia and no indication for oral anticoagulation, with a composite of infarction, PCI, stroke, cardiovascular death or cardiovascular admission."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٠ مريض (٢٥٪) عملوا حدث واحد على الأقل في ٦ شهور متابعة. السن كان أعلى في اللي عملوا أحداث (٧٠٫٩ مقابل ٦٥٫٩ سنة، p=0.0066). السن الأكبر ووجود أم تاجية مصاحبة ارتبطوا بالأحداث، أما عوامل الخطر التقليدية وتوزيع التوسع على الشرايين فماظهروش ارتباط دال.",
+       "en": "40 patients (25%) had at least one event within six months of follow-up. Those with events were older (70.9 versus 65.9 years, p=0.0066). Older age and a concomitant coronary aneurysm were associated with events, while traditional risk factors and the vessel distribution showed no significant association."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الخطر في المجموعة دي عالي، والمتابعة قصيرة (٦ شهور) والعدد صغير، فالأرقام وصفية مش موديل تنبؤ.",
+       "en": "The event rate in this group is high, and with six months of follow-up and a small number these are descriptive figures, not a prediction model."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير نظرتك لمريض الأنجيو بتاعه مكتوب فيه ectasia ومفيش خطة متابعة.",
+     "en": "It changes how you see a patient whose angiogram says ectasia and who has no follow-up plan."
+    },
+    "source": {
+     "label": {
+      "ar": "Front Cardiovasc Med",
+      "en": "Front Cardiovasc Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43236074/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "قطع الحوض حول الحق (PAO) لخلل النمو: بقاء ٧١٪ في ٢٠ سنة و٥٠٪ في ٣٠",
+     "en": "Periacetabular osteotomy for dysplasia: 71% survival at 20 years and 50% at 30"
+    },
+    "meta": {
+     "ar": "Clin Orthop Relat Res · ٢٢ ديسمبر ٢٠٢٦ · ٧٧٦ مفصل",
+     "en": "Clin Orthop Relat Res · 22 December 2026 · 776 hips"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "PAO بتتعمل لمريض شاب عنده خلل نمو في الحق، والسؤال الحقيقي للمريض: هفضل بغير تغيير صناعي قد إيه.",
+       "en": "PAO is done in young patients with hip dysplasia, and the patient's real question is how long they keep the hip before a replacement."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة رجعية في مركز واحد من ١٩٨٤ لـ٢٠٢٤: ١٠٤٦ مفصل، وبعد الاستبعاد ٧٧٦ مفصل عند ٦٣٢ مريض (٦٦٣ خلل نمو و١١٣ retroversion)، مع Kaplan-Meier وتحليل عوامل التحول لتغيير صناعي.",
+       "en": "A single-centre retrospective study from 1984 to 2024: 1,046 hips, and after exclusions 776 hips in 632 patients (663 dysplasia, 113 retroversion), with Kaplan-Meier estimates and analysis of factors for conversion to replacement."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "البقاء بدون تغيير صناعي في خلل النمو: ٩١٪ في ١٠ سنين، ٧١٪ في ٢٠ سنة، و٥٠٪ في ٣٠ سنة. في الـ retroversion: ٩٤٪ في ١٠ سنين و٨٩٪ في ٢٠ سنة. الفرق بين المجموعتين مابقاش دال بعد التعديل (HR ٠٫٦، ٠٫٣–١٫٥). في خلل النمو، السن الأكبر (HR ٢٫٦ لكل ١٠ سنين) وTönnis ٢ أو أكتر قبل الجراحة (HR ٨٫٧) ارتبطوا بالتحول، والارتباط كان أقوى في العشر سنين الأولى.",
+       "en": "Survival free from conversion in dysplasia was 91% at 10 years, 71% at 20 and 50% at 30. In retroversion it was 94% at 10 years and 89% at 20. The difference between groups was not significant after adjustment (HR 0.6, 0.3-1.5). In dysplasia, older age (HR 2.6 per 10 years) and preoperative Tonnis grade 2 or more (HR 8.7) were associated with conversion, most strongly in the first decade."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام بتديك إجابة واضحة للمريض، وبتقول إن الغضروف قبل الجراحة هو اللي بيحدد العقد الأول أكتر من السن لوحده.",
+       "en": "The numbers give the patient a clear answer, and they say preoperative cartilage damage drives the first decade more than age alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تختار المريض المناسب وتشرح العمر الافتراضي للمفصل بأرقام مش تقديرات.",
+     "en": "It helps you pick the right patient and quote the joint's lifespan with numbers rather than guesses."
+    },
+    "source": {
+     "label": {
+      "ar": "Clin Orthop Relat Res",
+      "en": "Clin Orthop Relat Res"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237312/"
+    }
+   },
+   {
+    "title": {
+     "ar": "غضروف ضلعي مجزأ مع microfracture في الركبة: تحسن في الرنين مش في الدرجات السريرية",
+     "en": "Particulated costal cartilage with microfracture in the knee: better MRI, similar clinical scores"
+    },
+    "meta": {
+     "ar": "KSSTA · ٢٤ ديسمبر ٢٠٢٦ · ٥٩ مريض، تجربة عشوائية",
+     "en": "KSSTA · 24 December 2026 · 59 patients, randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "عيوب الغضروف البؤرية في الركبة بتتعالج بـmicrofracture، والسؤال هل إضافة غضروف ضلعي مجزأ بتحسن نوع الأنسجة الناتجة.",
+       "en": "Focal cartilage defects are treated with microfracture, and the question is whether adding particulated costal cartilage improves the repair tissue."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية ١:١ في مرضى ٥٠–٦٥ سنة: microfracture مع غضروف ضلعي مجزأ مقابل microfracture لوحده، والنتيجة الأساسية جودة الإصلاح بالرنين عند ٤٨ أسبوع بمقياس MOCART، مع خزعة ودرجات سريرية. ٧١٪ منهم عملوا قطع عظم الساق المصحح في نفس الوقت.",
+       "en": "A 1:1 randomised trial in patients aged 50 to 65: microfracture with particulated costal cartilage versus microfracture alone, with the primary outcome being MRI repair quality at 48 weeks on MOCART, plus biopsy and clinical scores. Seventy-one percent had a concomitant high tibial osteotomy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥٩ مريض في التحليل (٢٨ و٣١). MOCART أعلى مع الإضافة (٥٢٫٣ مقابل ٤٢٫٤، p=0.001)، والفرق فضل بعد تعديل القطع العظمي، وخصوصًا في الاندماج مع الحافة وسطح الأنسجة. درجات ICRS الجراحية والـ Oswestry مافيهمش فرق. في ٤٢ خزعة، النمط النسيجي كان غضروف زجاجي شبه طبيعي في ٥٧٫١٪ مع الإضافة مقابل ١٩٪ من غيرها.",
+       "en": "Fifty-nine patients were analysed (28 and 31). MOCART was higher with augmentation (52.3 versus 42.4, p=0.001), and the difference held after adjusting for osteotomy, especially for border integration and surface. Arthroscopic ICRS and Oswestry scores did not differ. Among 42 biopsies, hyaline-like cartilage was the predominant phenotype in 57.1% with augmentation versus 19.0% without."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق في الرنين والأنسجة واضح، ومفيش فرق سريري، والعدد صغير والمتابعة سنة، فمينفعش نعتبرها تفوق على المدى الطويل.",
+       "en": "The MRI and tissue differences are clear with no clinical difference, and the numbers are small with one-year follow-up, so it cannot be called long-term superiority."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيفرق بين حاجة بتحسن صورة الرنين وحاجة بتحسن المريض، وده سؤال بيتكرر في جراحة الغضروف.",
+     "en": "It separates something that improves the MRI from something that improves the patient, a recurring question in cartilage surgery."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43239663/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "علاج الناسور الجلدي الشرياني الوريدي بالقسطرة: التعرض الإشعاعي بيتبع مدة الفلوروسكوبي",
+     "en": "Endovascular treatment of dural AV fistulas: radiation dose follows fluoroscopy time"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٣ ديسمبر ٢٠٢٦ · ٣٠٧ إجراء في ٢٣٦ مريض",
+     "en": "World Neurosurg · 23 December 2026 · 307 procedures in 236 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "علاج الناسور الجلدي الشرياني الوريدي بالقسطرة بياخد وقت طويل، والتعرض الإشعاعي للمريض والفريق بيتحسب إزاي مش واضح.",
+       "en": "Endovascular treatment of dural arteriovenous fistulas takes a long time, and how radiation exposure falls on the patient and team is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لـ٣٠٧ إجراء في ٢٣٦ مريض من ٢٠١٣ لـ٢٠٢٤، مع ربط الـ air kerma بخصائص المريض ومكان الناسور وتصنيف Borden واستراتيجية الإجراء والمادة المستخدمة ووقت الفلوروسكوبي، بانحدار خطي بأخطاء متجمعة على المريض.",
+       "en": "A retrospective analysis of 307 procedures in 236 patients from 2013 to 2024, relating air kerma to patient characteristics, fistula location, Borden class, procedural strategy, embolic material and fluoroscopy time, using linear regression with errors clustered by patient."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "وسيط الـ air kerma ٤٣٩٣ mGy (المدى الربيعي ٢٦٧٢–٧٣٤١). وقت الفلوروسكوبي (p<0.001)، ومساحة سطح الجسم (p=0.034)، والإجراء المشترك شرياني ووريدي (p=0.021) ارتبطوا بجرعة أعلى، لكن ارتباط الإجراء المشترك بقى p=0.064 بعد تعديل المركز.",
+       "en": "Median air kerma was 4,393 mGy (interquartile range 2,672-7,341). Fluoroscopy time (p<0.001), body surface area (p=0.034) and combined transarterial and transvenous procedures (p=0.021) were associated with a higher dose, though the combined-procedure association became p=0.064 after adjusting for centre."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الجرة بتتحدد أساسًا بمدة الفلوروسكوبي وحجم المريض، وده اللي تستهدفه لو عايز تقلل التعرض للفريق.",
+       "en": "The dose is driven mainly by fluoroscopy time and patient size, which is what to target when reducing team exposure."
+      }
+     }
+    ],
+    "why": {
+     "ar": "رقم تفاوضي في غرفة القسطرة: كل دقيقة فلوروسكوبي زيادة بتتحسب على المريض والفريق.",
+     "en": "A negotiating number in the angio suite: every extra minute of fluoroscopy is charged to the patient and the team."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234183/"
+    }
+   },
+   {
+    "title": {
+     "ar": "جذر عصبي متضخم أو متصبغ في الرنين مع عرق النسا: الأسباب مش دايمًا انزلاق غضروفي",
+     "en": "Nerve root enhancement on MRI with radiculopathy: the cause is not always a disc"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٣ ديسمبر ٢٠٢٦ · ٤٣ مريض + مراجعة ٤٧٧ حالة",
+     "en": "World Neurosurg · 23 December 2026 · 43 patients plus 477 reviewed"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مريض عنده عرق نسا والرنين بيوري جذر عصبي متضخم أو متصبغ، والتفسير المعتاد انزلاق غضروفي، والسؤال إيه باقي الأسباب.",
+       "en": "A patient with sciatica whose MRI shows an enlarged or enhancing nerve root is usually assumed to have a disc, and the question is what else causes it."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لـ٤٣ مريض عندهم عرق نسا وتضخم أو تصبغ في الجذر بالرنين، مع التشخيص النهائي عند الخروج، ومراجعة أدبيات لـ٤٧٧ حالة، وبناء إطار تشخيصي.",
+       "en": "A retrospective analysis of 43 patients with radiculopathy and root enhancement or thickening on MRI, with the discharge diagnosis, plus a literature review of 477 cases and a proposed diagnostic framework."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٧ من ٤٣ (٦٣٪) وصلوا لتشخيص نهائي. الأسباب: اعتلال أعصاب محيطية التهابي مزيل للميالين في ١١ (٤١٪)، neurolymphomatosis في ٧ (٢٦٪)، التهاب جذور معدي في ٥ (١٩٪)، انتشار ورمي في ٢ (٧٫٤٪)، وأسباب أخرى في ٢. المراجعة الأدبية طلعت طيف أوسع ومتوافق مع نفس الاتجاه.",
+       "en": "Twenty-seven of 43 (63%) reached a definitive diagnosis. Causes were inflammatory demyelinating polyneuropathy in 11 (41%), neurolymphomatosis in 7 (26%), infectious radiculitis in 5 (19%), neoplastic metastasis in 2 (7.4%) and other causes in 2. The literature review showed a broader spectrum in the same direction."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التصبغ في الجذر علامة تستاهل تفكير أوسع من الغضروف، والسلسلة صغيرة من مركز واحد فبتدي اتجاه مش قاعدة.",
+       "en": "Root enhancement deserves broader thinking than a disc, and this small single-centre series gives a direction rather than a rule."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنع عملية غضروف لمريض السبب عنده التهاب أو ورم، وده خطأ مكلف.",
+     "en": "It prevents disc surgery in a patient whose cause is inflammation or tumour, an expensive error."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234182/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "البيانات الإدارية بعد جراحة القولون: نوعية عالية وحساسية ضعيفة للمضاعفات",
+     "en": "Administrative data after colon surgery: high specificity and poor sensitivity for complications"
+    },
+    "meta": {
+     "ar": "Langenbecks Arch Surg · ٢٢ ديسمبر ٢٠٢٦ · ٢٢١ مريض",
+     "en": "Langenbecks Arch Surg · 22 December 2026 · 221 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "البيانات الإدارية بقت تُستخدم في أبحاث الجراحة ومقارنة المستشفيات، والسؤال هل بتلتقط المضاعفات فعلًا.",
+       "en": "Administrative data are now used in surgical research and hospital benchmarking, and the question is whether they capture complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "٢٢١ مريض جراحة قولون أورامية في ألمانيا، مع مقارنة المضاعفات المسجلة إداريًا بمراجعة الملفات كمرجع، وحساب الحساسية والنوعية والقيم التنبؤية والدقة، وتقسيم حسب Clavien-Dindo.",
+       "en": "221 oncologic colon surgery patients in Germany, comparing complications recorded administratively against chart review as the reference, with sensitivity, specificity, predictive values and accuracy calculated and stratified by Clavien-Dindo."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النوعية كانت عالية (٠٫٩٣ أو أكتر) والدقة عالية (٠٫٨٧ أو أكتر)، لكن الحساسية تغيرت بدرجة كبيرة، وده أدى لتقدير أقل من الحقيقي لعبء المضاعفات. الوفيات كانت أعلى حساسية وأعلى قيمة تنبؤية إيجابية في البيانات الإدارية.",
+       "en": "Specificity was high (0.93 or more) and accuracy high (0.87 or more), but sensitivity varied substantially, producing a marked underestimate of the complication burden. Mortality had the highest sensitivity and positive predictive value in the administrative data."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "البيانات الإدارية كويسة لما تقول مفيش مضاعفة، وضعيفة في إثبات وجودها، فمينفعش تُستخدم لوحدها في مقارنة الجودة.",
+       "en": "Administrative data are good at saying there was no complication and weak at proving there was one, so they cannot stand alone in quality comparison."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تقرا أبحاث الجودة بحذر وتعرف اتجاه الخطأ فين.",
+     "en": "It makes you read quality research carefully and know which way the error leans."
+    },
+    "source": {
+     "label": {
+      "ar": "Langenbecks Arch Surg",
+      "en": "Langenbecks Arch Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231385/"
+    }
+   },
+   {
+    "title": {
+     "ar": "استئصال القولون الأيمن الطارئ للسرطان: تسريب ١٠٫٨٪ والتلوث البريتوني أقوى ارتباط",
+     "en": "Emergency right colectomy for cancer: 10.8% leak, peritoneal contamination the strongest correlate"
+    },
+    "meta": {
+     "ar": "Langenbecks Arch Surg · ٣ أكتوبر ٢٠٢٦ · ١٠٠ مريض",
+     "en": "Langenbecks Arch Surg · 3 October 2026 · 100 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في استئصال القولون الأيمن الطارئ للسرطان، القرار مش بس نوع المفاغرة، لكن هل نعمل مفاغرة أصلًا ولا نفغرة.",
+       "en": "In emergency right colectomy for cancer the decision is not just how to fashion the anastomosis but whether to anastomose at all or divert."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركز واحد من ٢٠١٠ لـ٢٠٢٥: ١٠٠ استئصال أيمن طارئ للسرطان، ٧٤ بمفاغرة أولية و٢٦ بتفغرة أو بدون مفاغرة، مع تحليل Firth للعوامل المرتبطة بالتسريب.",
+       "en": "A single-centre retrospective cohort from 2010 to 2025: 100 emergency right colectomies for cancer, 74 with primary anastomosis and 26 with diversion or no anastomosis, with Firth regression for factors associated with leak."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "دواعي الجراحة: انسداد في ٧٣، انثقاب في ١٩، نزيف في ٥، ونقص تروية في ٣. من ٧٤ مريض اتعملهم مفاغرة، ٨ (١٠٫٨٪) عملوا تسريب. التلوث البريتوني كان أقوى ارتباط في التحليل الأحادي والمتعدد (OR ٨٫٥٨، 95% CI ١٫٧٧–٤١٫٦٣، p=0.008)، وAPACHE II وMPI كانوا أعلى في اللي سربوا بس مش دالين.",
+       "en": "Indications were obstruction in 73, perforation in 19, bleeding in 5 and ischaemia in 3. Among the 74 with anastomosis, 8 (10.8%) developed a leak. Peritoneal contamination was the strongest correlate on univariate and multivariable analysis (OR 8.58, 95% CI 1.77-41.63, p=0.008), while APACHE II and the peritoneal malignancy index were numerically higher in those who leaked but not significant."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدراسة صغيرة ومش موديل تنبؤ، بس بتقول إن التلوث البريتوني هو اللي يميل بكفة القرار ناحية التفغرة.",
+       "en": "The study is small and not a prediction model, but it says peritoneal contamination is what tips the decision toward diversion."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي وزن نسبي لعامل واحد بتشوفه بعينك في العملية.",
+     "en": "It gives relative weight to one factor you can see with your own eyes in theatre."
+    },
+    "source": {
+     "label": {
+      "ar": "Langenbecks Arch Surg",
+      "en": "Langenbecks Arch Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228949/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "وقف GLP-1 في السكري النوع التاني: مرتبط بزيادة كبيرة في الأحداث القلبية والوفيات",
+     "en": "Stopping GLP-1 in type 2 diabetes: associated with a large rise in cardiovascular events and death"
+    },
+    "meta": {
+     "ar": "Lancet Reg Health Eur · نوفمبر ٢٠٢٦ · ٨٠٣٠٢ مريض",
+     "en": "Lancet Reg Health Eur · November 2026 · 80,302 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اللي بيوقف GLP-1 بيرجع يزيد وزنه وبيسوء الكوليسترول والضغط، والسؤال هل ده بيتحول لأحداث قلبية ووفيات.",
+       "en": "People who stop GLP-1 regain weight and their lipids and pressure worsen, and the question is whether that turns into cardiovascular events and deaths."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي على بيانات ٣٠١ عيادة سكري في إيطاليا من ٢٠٠٤ لـ٢٠٢٤: مرضى سكري نوع تاني بدون أمراض قلبية وبدأوا GLP-1، تقسيم لمستمرين ومتوقفين، مع معالجة immortal time bias وpropensity matching.",
+       "en": "A retrospective cohort on data from 301 Italian diabetes clinics from 2004 to 2024: patients with type 2 diabetes and no cardiovascular disease starting a GLP-1, split into persistent users and discontinuers, with immortal-time handling and propensity matching."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ٨٠٣٠٢، ٣١٦٨٧ (٣٩٫٥٪) كانوا مستمرين و٤٨٦١٥ (٦٠٫٥٪) وقفوا. بعد المطابقة (٢٨٧١٣ في كل مجموعة): معدل حدوث النتيجة المركبة (جلطة قلبية أو دماغية أو وفاة) ٢٫٠١ (95% CI ١٫٧٧–٢٫٢٨)، والوفيات من أي سبب ٤٫٦٧ (٤٫١١–٥٫٣٠). عوامل الخطر نفسها مافيهاش فرق كبير بعد الإيقاف بين اللي عملوا حدث واللي ما عملوش.",
+       "en": "Of 80,302, 31,687 (39.5%) persisted and 48,615 (60.5%) stopped. After matching (28,713 per group) the incidence rate ratio for the composite of myocardial infarction, stroke or death was 2.01 (95% CI 1.77-2.28) and for all-cause death 4.67 (4.11-5.30). Measured risk factors did not differ meaningfully after stopping between those with and without an event."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق ضخم لدرجة إنه مش ممكن يبقى تأثير الدوا لوحده، وفيه احتمال إن اللي بيوقفوا هم الأصحاء ظاهريًا بس بيسوءوا لسبب تاني، فالتفسير محتاج حذر.",
+       "en": "The gap is too large to be the drug alone, and it may be that those who stop are sicker in ways not measured, so the interpretation needs care."
+      }
+     }
+    ],
+    "why": {
+     "ar": "موضوع بيواجهك في العيادة كل أسبوع: مريض عايز يوقف الدوا لأنه غالي أو تعبان منه.",
+     "en": "An issue you meet weekly in clinic: a patient who wants to stop because of cost or side effects."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet Reg Health Eur",
+      "en": "Lancet Reg Health Eur"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43236098/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "بعد حمى كاواساكي: زيادة بسيطة وثابتة في الإكزيما والتهاب الأنف التحسسي",
+     "en": "After Kawasaki disease: a modest, sustained rise in eczema and allergic rhinitis"
+    },
+    "meta": {
+     "ar": "J Pediatr · ٢٣ ديسمبر ٢٠٢٦ · ٢١٢٦ طفل و١٠٦٣٠ كنترول",
+     "en": "J Pediatr · 23 December 2026 · 2,126 children and 10,630 controls"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأطفال اللي بيعملوا كاواساكي بيتابعوا للقلب، والسؤال هل عندهم خطر أعلى للأمراض التحسسية بعدين.",
+       "en": "Children after Kawasaki disease are followed for the heart, and the question is whether they carry a higher long-term risk of allergic disease."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort متطابق قائم على السكان من سجلات Clalit في إسرائيل ٢٠٠٢–٢٠٢٢: ٢١٢٦ طفل كاواساكي مقابل ١٠٦٣٠ مطابقين ١:٥ بالجنس وتاريخ الميلاد، مع Cox معدّل على ٢–٢٠ سنة متابعة.",
+       "en": "A population-based matched cohort from Clalit records in Israel, 2002 to 2022: 2,126 children with Kawasaki disease against 10,630 matched 1:5 by sex and birth date, with adjusted Cox models over 2 to 20 years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ٢٠ سنة: إكزيما تأتبية AHR ١٫٦٧ (95% CI ١٫٤٢–١٫٩٥)، التهاب أنف تحسسي ١٫٤٨ (١٫٢٨–١٫٧٠)، وربو ١٫١٥ (١٫٠٤–١٫٢٨)، يعني حوالي ٤ تشخيصات إضافية لكل ١٠٠٠ شخص-سنة. استبعاد التشخيصات في أول ٦٠ يوم ماغيرش الأرقام كتير. بعد سنتين، الزيادة فضلت للإكزيما والتهاب الأنف وماختفت للربو.",
+       "en": "At 20 years: atopic dermatitis AHR 1.67 (95% CI 1.42-1.95), allergic rhinitis 1.48 (1.28-1.70) and asthma 1.15 (1.04-1.28), about four extra diagnoses per 1,000 person-years. Excluding diagnoses in the first 60 days changed little. Beyond two years the excess persisted for eczema and rhinitis and disappeared for asthma."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة بسيطة لكن ثابتة، وده بيدعم سؤال الأهل عن الحكة أو الأنف في متابعة ما بعد كاواساكي، ومش بيثبت سببية.",
+       "en": "The increase is modest but sustained, which supports asking about itch or nasal symptoms at Kawasaki follow-up, without proving causation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيضيف سؤال واحد لمتابعة معتادة، من غير ما يحولها لفحوصات.",
+     "en": "It adds one question to a routine follow-up without turning it into a workup."
+    },
+    "source": {
+     "label": {
+      "ar": "J Pediatr",
+      "en": "J Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234273/"
+    }
+   },
+   {
+    "title": {
+     "ar": "انتقال رعاية المراهقين في NF1: برنامج منظم بيقلل الانقطاع",
+     "en": "A structured transition programme for adolescents with NF1: less discontinuity of care"
+    },
+    "meta": {
+     "ar": "J Pediatr · ٢٣ ديسمبر ٢٠٢٦ · وصف برنامج",
+     "en": "J Pediatr · 23 December 2026 · programme description"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "NF1 مرض مدى الحياة، والمراهقين معرضين لانقطاع المتابعة وقت الانتقال من طب الأطفال لطب الكبار، وده بيأخر اكتشاف الأورام.",
+       "en": "NF1 is a lifelong condition, and adolescents are at risk of dropping out of follow-up at the paediatric-to-adult handover, delaying tumour detection."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "وصف برنامج انتقال متخصص للمراهقين والشباب في NF1: الهيكل، ومسار العمل، وخطوات التنفيذ، مع تقييم الجدوى.",
+       "en": "A description of a dedicated adolescent and young adult transition programme for NF1: its structure, workflow, implementation steps and feasibility."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الورقة وصفية من غير أرقام نتايج، والهدف منها إن مراكز تانية تعمل مسار مشابه.",
+       "en": "The paper is descriptive without outcome numbers, and its aim is to help other centres build a similar pathway."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش بيانات تقول إنه بيحسن النتايج، بس بيحدد عناصر عملية لبرنامج انتقال: مسؤول واضح، ومواعيد مشتركة، وتعريف دور كل طرف.",
+       "en": "There is no outcome data showing improvement, but it sets out practical elements: a named coordinator, joint clinics and defined roles."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو اشتغلت في مركز فيه حالات وراثية، العناصر دي قابلة للتطبيق من غير موارد كبيرة.",
+     "en": "If you work in a centre with genetic conditions, these elements are applicable without big resources."
+    },
+    "source": {
+     "label": {
+      "ar": "J Pediatr",
+      "en": "J Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234274/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "ساكروكولبوبيكسي بالمنظار: ١٨٪ ألم جماع جديد، ومعدل رضا ٩٠٪ في ٩ سنين",
+     "en": "Laparoscopic sacrocolpopexy: 18% new dyspareunia and 90% satisfaction at nine years"
+    },
+    "meta": {
+     "ar": "Menopause · ٢٢ ديسمبر ٢٠٢٦ · ١٢٠ مريضة، متابعة ٩ سنين",
+     "en": "Menopause · 22 December 2026 · 120 patients, 9-year follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تدلي القبو المهبلي بيتعالج بساكروكولبوبيكسي، والسؤال عن الوظيفة الجنسية على المدى الطويل مش بس نجاح التشريح.",
+       "en": "Apical prolapse is treated with sacrocolpopexy, and the question is long-term sexual function rather than anatomy alone."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقطعية لمريضات عملوا ساكروكولبوبيكسي بالمنظار أو الروبوت من ٢٠١٠ لـ٢٠١٨ في مركز إحالة، مع استبيان PISQ-12، ومتوسط متابعة ٩ سنين.",
+       "en": "A cross-sectional study of patients having laparoscopic or robotic sacrocolpopexy from 2010 to 2018 at a referral centre, using the PISQ-12 questionnaire at a median follow-up of nine years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٠٫٩٪ فضلوا نشطين جنسيًا بعد العملية مقابل ٧٧٫١٪ قبلها. ألم جماع جديد حصل في ١٨٪ من النشطين، وكان أعلى في مستخدمات الإستروجين المهبلي (٣٤٫٦٪ مقابل ٩٫٦٪). الرضا ٨٩٫٩٪ والاستعداد للتوصية ٨٧٫٢٪.",
+       "en": "70.9% remained sexually active after surgery versus 77.1% before. New dyspareunia occurred in 18% of sexually active patients, and was higher among vaginal oestrogen users (34.6% versus 9.6%). Satisfaction was 89.9% and willingness to recommend 87.2%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة مطمّنة إجمالًا، والجزء الجديد إن الإستروجين المهبلي ارتبط بألم جماع أكتر، وده ارتباط مش سببية ومحتاج نقاش قبل الوصف.",
+       "en": "Overall the result is reassuring, and the new part is that vaginal oestrogen was associated with more dyspareunia, an association rather than causation that needs discussion before prescribing."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بتتسأله المريضة قبل العملية: هل حياتي الجنسية هتتأثر؟ الأرقام دي بتجاوب.",
+     "en": "A question patients ask before surgery: will my sex life change? These numbers answer it."
+    },
+    "source": {
+     "label": {
+      "ar": "Menopause",
+      "en": "Menopause"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237315/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تطعيم RSV في الحمل: تغطية ٢٧٪ وفعالية ٧٤٪ ضد دخول الرضع المستشفى",
+     "en": "Maternal RSV vaccination: 27% uptake and 74% effectiveness against infant hospitalisation"
+    },
+    "meta": {
+     "ar": "Lancet Reg Health Eur · نوفمبر ٢٠٢٦ · ٢١ دراسة، ١٣٠٨٤٤٧ حمل",
+     "en": "Lancet Reg Health Eur · November 2026 · 21 studies, 1,308,447 pregnancies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تطعيم RSV في الحمل بقى متاح لحماية الرضيع، والسؤال عن التغطية والفعالية والأمان في الواقع مش في التجارب.",
+       "en": "Maternal RSV vaccination is available to protect infants, and the question is real-world uptake, effectiveness and safety rather than trial results."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية شهرية من نوفمبر ٢٠٢٤ لـنوفمبر ٢٠٢٥: ٥٣٤٣ دراسة اتفرزت و٢١ دخلت، مع تحليل كمي لما فيه ٣ نقاط بيانات أو أكتر وتحليل سردي للباقي وتقييم خطر تحيز.",
+       "en": "A monthly systematic review from November 2024 to November 2025: 5,343 records screened and 21 included, with meta-analysis where three or more data points existed, narrative synthesis elsewhere and risk-of-bias assessment."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التغطية ٢٧٫١٪ (95% CI ١٩٫١–٣٧٫٠) في موسم ٢٠٢٣/٢٤ في أمريكا من ١٣ دراسة. الفعالية ضد دخول المستشفى بسبب عدوى الجهاز التنفسي السفلي في أول ٦ شهور ٧٣٫٦٪ (٦٦٫٣–٨١٫٠) من ٤ دراسات. مفيش ارتباط بين التطعيم في ٣٢–٣٥ أسبوع وولادة مبكرة (OR ٠٫٩٩، ٠٫٨٧–١٫١٠).",
+       "en": "Uptake was 27.1% (95% CI 19.1-37.0) in the 2023/24 US season across 13 studies. Effectiveness against lower respiratory tract infection hospitalisation in the first six months was 73.6% (66.3-81.0) from four studies. Vaccination at 32 to 35 weeks was not associated with preterm birth (OR 0.99, 0.87-1.10)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفعالية كويسة والأمان مطمّن للولادة المبكرة، والعائق الأساسي هو التغطية المنخفضة، والتغاير بين الدراسات عالي جدًا.",
+       "en": "Effectiveness is good and safety for preterm birth is reassuring, and the main barrier is low uptake, with very high heterogeneity between studies."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم تقوله لمريضة حامل مترددة، وبيوضح إن المشكلة في التغطية مش في الدليل.",
+     "en": "It gives a number for a hesitant pregnant patient and shows the problem is uptake, not evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet Reg Health Eur",
+      "en": "Lancet Reg Health Eur"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43236092/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "سرطان القضيب: p16 مرتبط ببقاء أحسن في أول ٣ سنين والفرق بيقل بعدها",
+     "en": "Penile cancer: p16 is associated with better survival early and the gap narrows later"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٤ ديسمبر ٢٠٢٦ · ٨٠٠ مريض، ١١ سنة",
+     "en": "BJU Int · 24 December 2026 · 800 patients, 11 years"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حالات سرطان القضيب بتزيد، وp16 معروف كعامل مسببي في النوع المرتبط بHPV، والسؤال عن قيمته في توقع البقاء.",
+       "en": "Penile cancer cases are rising, and p16 is known as a causal marker in HPV-related disease, with the question being its prognostic value."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل ٨٠٠ مريض في المملكة المتحدة من ٢٠١٣ لـ٢٠٢٣، مع اتجاهات الحالات، ونماذج بقاء بارامترية مرنة بتأثيرات متغيرة بالوقت لأن افتراض المخاطر المتناسبة اتكسر، وتحقّق بـbootstrap.",
+       "en": "An analysis of 800 UK patients from 2013 to 2023, with caseload trends and flexible parametric survival models with time-varying effects because proportional hazards was violated, cross-validated by bootstrap."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الحالات زادت بمعدل تغير سنوي +٥٫٤٪ (95% CI ٣٫٣١–٧٫٩٨). p16 إيجابي في ٣٦٤ (٤٥٫٥٪) وسلبي في ٤٠٠ (٥٠٪). في مجموعة التحليل (٥٤٦ مريض و١٥٧ وفاة)، p16 إيجابي ارتبط بخطر وفاة أقل عند ١٢ شهر (HR ٠٫٤٥، ٠٫٢٩–٠٫٧١) و٣٦ شهر (٠٫٦٤، ٠٫٤٦–٠٫٨٩)، والارتباط خف عند ٦٠ شهر (٠٫٧٤، ٠٫٥٢–١٫٠٦). إضافة p16 زودت مساحة تحت المنحنى ٠٫٠٣٢ بس.",
+       "en": "Cases rose with an annual percentage change of +5.4% (95% CI 3.31-7.98). p16 was positive in 364 (45.5%) and negative in 400 (50%). In the prognostic cohort (546 patients, 157 deaths), p16 positivity was associated with a lower hazard of death at 12 months (HR 0.45, 0.29-0.71) and 36 months (0.64, 0.46-0.89), attenuating at 60 months (0.74, 0.52-1.06). Adding p16 raised the area under the curve by only 0.032."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "p16 بيضيف معلومة قليلة فوق العوامل المعروفة، فمينفعش يبقى أساس قرار العلاج لوحده.",
+       "en": "p16 adds little beyond known factors, so it cannot drive treatment decisions alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيجاوب سؤال الأهل عن معنى p16 في التقرير من غير ما تبالغ في دلالته.",
+     "en": "It answers the family's question about what p16 in the report means without overstating it."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237119/"
+    }
+   },
+   {
+    "title": {
+     "ar": "استئصال بالليزر البؤري المبرد لسرطان البروستاتا الموضعي: نجاح ٨١٪ في موضع العلاج",
+     "en": "Cooled focal laser ablation for localised prostate cancer: 81% infield success"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٤ ديسمبر ٢٠٢٦ · ١٤٥ رجل، متابعة ١٢ شهر",
+     "en": "BJU Int · 24 December 2026 · 145 men, 12-month follow-up"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "العلاج البؤري لسرطان البروستاتا الموضعي بديل بيحفظ الوظيفة، والسؤال عن نتايج الواقع بعد التجربة المحورية.",
+       "en": "Focal therapy for localised prostate cancer is an alternative that preserves function, and the question is real-world outcomes after the pivotal trial."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort مستقبلي متعدد المراكز في ٤ مؤسسات أسترالية: ١٤٥ رجل اتعملهم ليزر بؤري مبرد بجهاز ProFocal بعد انتهاء التجربة، مع خزعة في ٣ شهور و١٢ شهر متابعة للوظيفة والإنقاذ.",
+       "en": "A prospective multicentre cohort at four Australian institutions: 145 men treated with the ProFocal cooled laser device after the pivotal trial, with biopsy at three months and 12-month follow-up of function and salvage."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "كل العمليات في نفس اليوم، ووقت العلاج الوسيط ٥٨ دقيقة. نجاح في موضع العلاج في ١١٨ من ١٤٥ (٨١٪)، ومرض دال متبقي (ISUP أعلى من ٢) في ٢٧ (١٩٪)، منهم ٩ عندهم مرض خارج الموضع. PSA نزل ٢٫٢٨ ng/mL بحلول ٣ شهور وفضل ثابت. بعد ١٢ شهر: ١٢٢ (٨٤٪) لسه على المراقبة النشطة، و١٣ (٩٪) أعادوا الليزر، و١١ (٨٪) عملوا علاج جذري. وظيفة التبول اتحفظت، والوظيفة الجنسية نزلت في الفترة الأولى.",
+       "en": "All procedures were day cases with a median treatment time of 58 minutes. Infield success was achieved in 118 of 145 (81%), with residual clinically significant disease (ISUP grade above 2) in 27 (19%), nine of them outfield. PSA fell by 2.28 ng/mL by three months and held. At 12 months, 122 (84%) remained on active surveillance, 13 (9%) had repeat ablation and 11 (8%) whole-gland or systemic salvage. Urinary function was preserved and sexual function declined early."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج من سلسلة واحدة من غير مجموعة مقارنة، و١٩٪ بمرض متبقي رقم مهم لازم يتقال للمريض قبل الاختيار.",
+       "en": "These are single-arm results without a comparison group, and the 19% residual disease figure must be part of the consent conversation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي أرقام واقعية لمريض بيسأل عن بديل أقل تدخلًا من الاستئصال.",
+     "en": "It gives realistic numbers for a patient asking about a less invasive option than removal."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237091/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "تأهيل معرفي جماعي فوق العلاج النفسي في اضطراب المزاج: تحسن في الوظائف التنفيذية مش في المعرفة الكلية",
+     "en": "Group cognitive remediation added to psychotherapy in mood disorders: executive gains, no global change"
+    },
+    "meta": {
+     "ar": "Bipolar Disord · فبراير ٢٠٢٧ · ١٠١ مريض، تجربة عشوائية",
+     "en": "Bipolar Disord · February 2027 · 101 patients, randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ضعف الإدراك في اضطرابات المزاج بيأثر على الوظيفة والتعافي، والسؤال هل إضافة تأهيل معرفي للعلاج النفسي والدوا بتحسن الإدراك.",
+       "en": "Cognitive impairment in mood disorders affects functioning and recovery, and the question is whether adding cognitive remediation to psychotherapy and medication improves cognition."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في نيوزيلندا: بالغين عندهم اضطراب وجداني ثنائي القطب أو اكتئاب كبير وشكوى معرفية بعد خروجهم من خدمات الصحة النفسية، كلهم خدوا ١٢ شهر علاج نفسي بينشخصي وإيقاع اجتماعي ودوا، واتعشوّموا بعد ٦ شهور لإضافة ٨ أسابيع تأهيل معرفي جماعي أو لا.",
+       "en": "A randomised trial in New Zealand: adults with bipolar disorder or major depression and subjective cognitive complaints after discharge from mental health services, all receiving 12 months of interpersonal and social rhythm therapy plus medication, randomised at six months to add eight weeks of group cognitive remediation or not."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠١ مريض (٥١ مع و٥٠ من غير). التغير في المعرفة الكلية مافيهوش فرق (d=٠٫٣٣). الوظائف التنفيذية اتحسنت أكتر مع الإضافة (d=٠٫٣٨ في نهاية العلاج و٠٫٣٩ بعد ١٨ شهر)، وذاكرة العمل بعد ١٨ شهر (d=٠٫٣٩). في اللي كملوا البرنامج، الإدراك الذاتي (d=٠٫٦٢) وجودة الحياة (d=٠٫٥٨) اتحسنوا أكتر.",
+       "en": "101 patients (51 with, 50 without). Global cognition did not differ (d=0.33). Executive function improved more with remediation (d=0.38 at treatment end and 0.39 at 18 months), and working memory at 18 months (d=0.39). Among completers, subjective cognition (d=0.62) and quality of life (d=0.58) improved more."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التحسن محصور في مجالات محددة وبعضه ظهر بعد نهاية العلاج، والعدد صغير، فمينفعش يبقى خدمة روتينية من غير تكرار.",
+       "en": "The gain is confined to specific domains and some appeared after treatment ended, with a small sample, so it cannot become a routine service without replication."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي توقع واقعي: مش هتحسن كل حاجة، بس ممكن تفيد في التنفيذ والذاكرة.",
+     "en": "It sets a realistic expectation: it will not fix everything but may help executive function and memory."
+    },
+    "source": {
+     "label": {
+      "ar": "Bipolar Disord",
+      "en": "Bipolar Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237520/"
+    }
+   },
+   {
+    "title": {
+     "ar": "مضادات الذهان في الحمل: الجيل التاني مرتبط بسكري حمل أكتر",
+     "en": "Antipsychotics in pregnancy: second-generation drugs associated with more gestational diabetes"
+    },
+    "meta": {
+     "ar": "Bipolar Disord · فبراير ٢٠٢٧ · ٣٢٧ حمل",
+     "en": "Bipolar Disord · February 2027 · 327 pregnancies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "استخدام مضادات الذهان في الحمل بيزيد، والبيانات عن المضاعفات التوليدية وأعراض تكيف الوليد الضعيف محدودة، خصوصًا الفرق بين الأجيال والعلاج المركب.",
+       "en": "Antipsychotic use in pregnancy is rising, and data on obstetric complications and poor neonatal adaptation are limited, especially by drug generation and polytherapy."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لملفات ٣٢٧ حمل في ٢٧٣ امرأة خدوا مضاد ذهان أثناء الحمل، مع مقارنة الجيل الأول بالتاني، والعلاج الواحد بالمركب، بانحدار log-binomial وتحليلات حساسية للحمل المكتمل.",
+       "en": "A retrospective review of records for 327 pregnancies in 273 women who used an antipsychotic during pregnancy, comparing first with second generation and monotherapy with polytherapy using log-binomial regression and sensitivity analyses for term pregnancies."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٤٩ (٥١٫٧٪) خدوا الجيل الأول و١٣٩ (٤٨٫٣٪) الجيل التاني. الجيل التاني ارتبط بزيادة سكري الحمل (١٨٫٧٪ مقابل ١٠٫١٪)، مع اختلاف في أعراض تكيف الوليد.",
+       "en": "149 (51.7%) used a first-generation and 139 (48.3%) a second-generation drug. Second-generation use was associated with more gestational diabetes (18.7% versus 10.1%), with differences also in poor neonatal adaptation symptoms."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط من ملفات مركز واحد، ومينفعش يغير قرار العلاج النفسي في الحمل لوحده، لكنه بيدعم مراقبة السكر.",
+       "en": "This is an association from single-centre records and cannot change a psychiatric treatment decision in pregnancy alone, but it supports glucose monitoring."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي سبب عملي لمراقبة سكر الحمل في مريضة على مضاد ذهان، من غير وصمة.",
+     "en": "It gives a practical reason to monitor glucose in pregnancy on an antipsychotic, without stigma."
+    },
+    "source": {
+     "label": {
+      "ar": "Bipolar Disord",
+      "en": "Bipolar Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237526/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: listening",
+   "en": "Today's tip · PPH: listening"
+  },
+  "paragraphs": [
+   {
+    "ar": "شغّل ١٠ دقايق من بودكاست أو محاضرة طبية وانت في أوضتك، وامسك ورقة واكتب أي جملة مش فاهمها بالظبط.",
+    "en": "Play ten minutes of a medical podcast or lecture in your room and keep a sheet of paper, writing down any sentence you do not fully understand."
+   },
+   {
+    "ar": "بعد ما تخلص، اختار جملة واحدة بس من اللي كتبتهم ودوّر عليها لحد ما تلاقي إجابة واضحة، واكتبها تحت الجملة.",
+    "en": "When it ends, pick just one of those sentences, search until you find a clear answer and write it under the sentence."
+   }
+  ]
+ }
+}
