@@ -1,0 +1,1047 @@
+{
+ "date": "2026-12-26",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "قطع القوس الأبهري في حديثي الولادة: بقاء ٩٣٪ في ٢٠ سنة، والضيق المتكرر هو المشكلة",
+     "en": "Interrupted aortic arch repair in neonates: 93% survival at 20 years, with recurrent obstruction the issue"
+    },
+    "meta": {
+     "ar": "Ann Thorac Surg · ٢٤ ديسمبر ٢٠٢٦ · ٨٦ مريض، ٣ عقود",
+     "en": "Ann Thorac Surg · 24 December 2026 · 86 patients over three decades"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الإصلاح ثنائي البطين لقطع القوس الأبهري بقى ممكن، والسؤال عن النتايج بعيدة المدى ومين في خطر ضيق متكرر.",
+       "en": "Biventricular repair of interrupted aortic arch is now feasible, and the question is long-term outcome and who is at risk of recurrent obstruction."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة رجعية لـ٨٦ مريض اتعملهم إصلاح أولي ثنائي البطين من ١٩٩١ لـ٢٠٢٤، مع تعريف ضيق مخرج البطين الأيسر كإعادة تدخل أو سرعة أعلى من ٣ م/ث، وقياسات مفهرسة بوزن الجسم، وتحليل CT لـ٥٣ مريض.",
+       "en": "A retrospective review of 86 patients having primary biventricular repair from 1991 to 2024, defining left ventricular outflow tract obstruction as reintervention or a peak velocity above 3 m/s, with weight-indexed measurements and CT analysis in 53."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الوسيط العمري عند الإصلاح ٩ أيام والوزن ٣٫٢ كجم، والوفيات المبكرة ٣ (٣٫٥٪). البقاء ٩٣٫٠٪ في ٢٠ سنة، والخلو من ضيق القوس المتكرر ٨١٫٥٪، والخلو من ضيق مخرج البطين ٧٨٫٠٪. عوامل الضيق: الولادة المبكرة (HR ١٣٫٧٩)، وصغر قطر الصمام الأبهري المفهرس بالوزن (HR ٠٫٣٩)، ومدة المجازة (HR ١٫٠١). قطر الصمام المفهرس كان C-index ٠٫٦٨٩ وAUC ٠٫٧٨٦ عند قطع ١٫٣٠، وفي مجموعة الـ CT كان C-index ٠٫٨٠٦ وAUC ٠٫٨٨٩ عند قطع ١٫٦٢.",
+       "en": "Median age at repair was 9 days and weight 3.2 kg, with early mortality in 3 (3.5%). Twenty-year survival was 93.0%, freedom from recurrent arch obstruction 81.5% and freedom from LVOT obstruction 78.0%. Predictors of obstruction were prematurity (HR 13.79), a smaller weight-indexed aortic annulus (HR 0.39) and longer bypass time (HR 1.01). The indexed annulus had a C-index of 0.689 and AUC 0.786 at a cutoff of 1.30, and in the CT subgroup a C-index of 0.806 and AUC 0.889 at a cutoff of 1.62."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "البقاء ممتاز، والضيق المتأخر هو اللي بيتابع، والقياس المفهرس بالوزن أقوى من الرقم الخام في توقع الضيق.",
+       "en": "Survival is excellent and late obstruction is what to watch, with weight-indexed measurements outperforming raw diameters for prediction."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم تقوله لأهل طفل هيتعمل له إصلاح، وأي قياس يتابعوا عليه.",
+     "en": "It gives a number for the family of a neonate awaiting repair and which measurement to follow."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Thorac Surg",
+      "en": "Ann Thorac Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240680/"
+    }
+   },
+   {
+    "title": {
+     "ar": "سحب الشريان الكعبري بالمنظار في الـ CABG: مرتبط بدعم قلبي أقل بعد العملية",
+     "en": "Endoscopic radial artery harvest in CABG: associated with less postoperative inotropic support"
+    },
+    "meta": {
+     "ar": "J Thorac Cardiovasc Surg · ٢٤ ديسمبر ٢٠٢٦ · ٤٧٥٢ مريض",
+     "en": "J Thorac Cardiovasc Surg · 24 December 2026 · 4,752 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "سحب الشريان الكعبري بالمنظار بيحتاج ربط على العضد، وده ممكن يشتغل كتحفيز إقفاري بعيد للقلب، والسؤال هل بيأثر على الحاجة للدعم بالأدوية.",
+       "en": "Endoscopic radial harvest needs an upper-arm tourniquet, which may act as remote ischaemic preconditioning, and the question is whether it affects the need for inotropic support."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي مشاهدي لمرضى CABG اختياري من ٢٠١٥ لـ٢٠٢٢، مع مجموعة تعرضت لنقص تروية العضد أثناء السحب، ومطابقة بالـ propensity، والنتيجة الأساسية أي دعم قلبي حول العملية.",
+       "en": "A retrospective observational cohort of elective CABG patients from 2015 to 2022, with an exposure group having upper-arm ischaemia during harvest, propensity matching, and the main outcome being any perioperative inotropic support."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٧٥٢ مريض، وبعد المطابقة ١٢٧٧ في كل مجموعة. الحاجة للدعم القلبي ٩٪ مقابل ٢٣٪ (p<0.001)، ومؤشر الدعم القلبي الوسيط ٦٫٩ مقابل ٨٫٠. بعد تعديل العوامل السريرية، اللي ماعملوش سحب بالمنظار كان عندهم أودز أعلى ٤٫٣ مرة للدعم القلبي (OR ٤٫٣١، 95% CI ٣٫١١–٥٫٩٦).",
+       "en": "4,752 patients, and after matching 1,277 per group. Inotrope dependence was 9% versus 23% (p<0.001), with a median vasoactive index of 6.9 versus 8.0. After adjustment, patients without endoscopic harvest had 4.3-fold higher odds of needing inotropic support (OR 4.31, 95% CI 3.11-5.96)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق كبير جدًا لدرجة إنه محتاج تجربة، والاحتمال الأقوى إن اختيار المرضى والتقنية هما السبب مش الإقفار البعيد.",
+       "en": "The difference is large enough to demand a trial, and patient selection and technique are the likelier explanations rather than remote preconditioning."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال على نتيجة كبيرة في دراسة مشاهدة لازم تتقري بحذر مش تتحول لبروتوكول.",
+     "en": "An example of a large observational result that must be read carefully rather than turned into a protocol."
+    },
+    "source": {
+     "label": {
+      "ar": "J Thorac Cardiovasc Surg",
+      "en": "J Thorac Cardiovasc Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240854/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "التدخين قبل جراحة الفقرات العنقية: مرتبط بتحسن أقل ورضا أقل بعد سنة",
+     "en": "Smoking before cervical spine surgery: associated with less improvement and lower satisfaction at one year"
+    },
+    "meta": {
+     "ar": "Spine · ٣٠ نوفمبر ٢٠٢٦ · ١٨٧٦ مريض من سجل DaneSpine",
+     "en": "Spine · 30 November 2026 · 1,876 patients from the DaneSpine registry"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "العلاقة بين التدخين ونتايج جراحة الفقرات العنقية مش ثابتة في الدراسات، والسؤال هل التدخين بيعدل تأثير نوع العملية.",
+       "en": "The link between smoking and outcomes after cervical spine surgery is inconsistent, and the question is whether smoking modifies the effect of procedure type."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي من سجل DaneSpine الدنماركي بنتايج مسجلة مسبقًا، مع متابعة سنة، وقياس الوصول للفرق الأدنى المهم سريريًا والرضا وتغير الألم والدرجات الوظيفية، وتحليل تعديل التأثير بنوع العملية.",
+       "en": "A retrospective cohort from the Danish DaneSpine registry with prospectively collected outcomes, one-year follow-up, measuring achievement of the minimal clinically important difference, satisfaction, pain and disability change, and testing effect modification by procedure."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٨٧٦ مريض. التدخين ارتبط بفرصة أقل للوصول للفرق المهم في مؤشر إعاقة الرقبة (OR ٠٫٦٦، 95% CI ٠٫٤٧–٠٫٩١)، ورضا أقل بعد سنة (OR ٠٫٦٧، ٠٫٥٠–٠٫٩٢)، وتحسن أقل بـ١٫٥ نقطة في المؤشر (95% CI −٢٫٧ لـ −٠٫٢). الاتجاه كان أسوأ للألم وجودة الحياة، والدليل على تعديل تأثير نوع العملية ضعيف.",
+       "en": "1,876 patients. Smoking was associated with lower odds of reaching the important difference in the neck disability index (OR 0.66, 95% CI 0.47-0.91), lower one-year satisfaction (OR 0.67, 0.50-0.92) and 1.5 points less improvement on the index (95% CI -2.7 to -0.2). Pain and quality-of-life trends were worse, and evidence that smoking modified the procedure effect was limited."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الارتباط ثابت عبر النتايج، وده بيدعم الكلام عن الإقلاع قبل العملية، ومش بيثبت إن الإقلاع بيحسن النتيجة.",
+       "en": "The association is consistent across outcomes, which supports discussing cessation before surgery, without proving that quitting improves the result."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي جملة تقولها في العيادة قبل ما تحجز العملية، بأرقام مش نصيحة عامة.",
+     "en": "It gives a sentence to say in clinic before booking surgery, with numbers rather than general advice."
+    },
+    "source": {
+     "label": {
+      "ar": "Spine",
+      "en": "Spine"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237489/"
+    }
+   },
+   {
+    "title": {
+     "ar": "أدوية الهشاشة قبل جراحة الفقرات: روموسوزوماب مرتبط بأكبر زيادة في كثافة الصفيحة الانتهائية",
+     "en": "Osteoporosis drugs before spine surgery: romosozumab associated with the largest endplate density gain"
+    },
+    "meta": {
+     "ar": "Spine · ٣٠ نوفمبر ٢٠٢٦ · ٢٥٠ مريض، قبل وبعد",
+     "en": "Spine · 30 November 2026 · 250 patients, before and after"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جودة العظم بتحدد المضاعفات الميكانيكية بعد جراحة الفقرات، والسؤال هل الصفيحة الانتهائية بتستجيب للأدوية زي العظم الإسفنجي.",
+       "en": "Bone quality drives mechanical complications after spine surgery, and the question is whether the endplate responds to drugs like trabecular bone does."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل في مؤسسة واحدة لمريضين اتعالجوا بأدوية هشاشة وعندهم أشعة مقطعية قبل وبعد، مع قياس وحدات هاونسفيلد في العظم الإسفنجي والصفيحة الانتهائية، ومقارنة الزيادة بين الأدوية بعد تعديل العوامل.",
+       "en": "Analysis at a single institution of patients treated with osteoporosis drugs who had CT before and after, measuring Hounsfield units in trabecular and endplate bone, and comparing gains between agents after adjustment."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٥٠ مريض، وسيط العمر ٧٤ سنة. الأدوية: دينوسوماب ٣٩٫٦٪، ألندرونات ٣٧٫٦٪، روموسوزوماب ١٢٪، تيريباراتيد ١٠٫٨٪، ومدة العلاج الوسيطة ١٨٫٥ شهر. زيادة العظم الإسفنجي من ١٠٣ لـ١٠٩ (p<0.001) والصفيحة من ٢٨٨ لـ٣٠٩ (p<0.001). وسيط الزيادة في الصفيحة: ٦٫٤ HU مع الألندرونات، ٥٫١ مع الدينوسوماب، ٤٤٫٨ مع الروموسوزوماب، و٢٦٫٠ مع التيريباراتيد. بعد التعديل، الروموسوزوماب فضل أعلى من الألندرونات (+٣٢٫٠ HU، p=0.004).",
+       "en": "250 patients with a median age of 74. Agents were denosumab in 39.6%, alendronate in 37.6%, romosozumab in 12% and teriparatide in 10.8%, with a median treatment of 18.5 months. Trabecular density rose from 103 to 109 (p<0.001) and endplate from 288 to 309 (p<0.001). Median endplate gains were 6.4 HU for alendronate, 5.1 for denosumab, 44.8 for romosozumab and 26.0 for teriparatide. After adjustment romosozumab remained higher than alendronate (+32.0 HU, p=0.004)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأدوية مش كلها بتعمل نفس الشيء في الصفيحة الانتهائية، وده ارتباط من أشعة قبل وبعد من غير مجموعة مقارنة عشوائية.",
+       "en": "The agents do not do the same thing at the endplate, and this is an association from before-and-after imaging without a randomised comparison."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي فرق عملي بين أدوية الهشاشة لو بتختار لمريض قبل جراحة فقرات.",
+     "en": "It gives a practical difference between osteoporosis drugs when choosing for a patient before spine surgery."
+    },
+    "source": {
+     "label": {
+      "ar": "Spine",
+      "en": "Spine"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237461/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "أم الدم داخل الجمجمة تحت ٤٠ سنة: النزف بيحصل في أحجام صغيرة والقوس الأمامي أكتر",
+     "en": "Intracranial aneurysms under 40: rupture at small sizes, and the anterior communicating artery leads"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٤ ديسمبر ٢٠٢٦ · ١٣٢ مريض، ٤ مراكز إيطالية",
+     "en": "World Neurosurg · 24 December 2026 · 132 patients, 4 Italian centres"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أم الدم عند الشباب أقل دراسة، وحدود الحجم ودرجات الخطر اتصممت من مجموعات أكبر سنًا.",
+       "en": "Aneurysms in young adults are less studied, and size thresholds and risk scores were derived from older groups."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "سلسلة متعددة المراكز لمرضى ١٨–٤٠ سنة من ٢٠١٤ لـ٢٠٢٤ في ٤ مراكز: العرض، وعوامل الخطر، والمكان والحجم، والعلاج، ودرجة mRS بعد سنة، وأشعة المتابعة، والمقارنات كلها غير معدّلة واستكشافية.",
+       "en": "A multicentre series of patients aged 18 to 40 from 2014 to 2024 at four centres: presentation, risk factors, location and size, treatment, one-year mRS, follow-up imaging, with all comparisons unadjusted and exploratory."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣٢ مريض (متوسط العمر ٣٤) و١٤٨ أم دم، منها ٨١ نازف و٦٧ غير نازف، و٦١٪ دخلوا بنزف تحت العنكبوتية. الشريان المتصل الأمامي كان أعلى نسبة نزف (٧٧٪، p غير معدّل ٠٫٠٠٧، وبعد تصحيح Bonferroni ٠٫٠٦٣). الحجم مافرقش بين النازف وغير النازف (وسيط ٥ مم في الاتنين)، و٣٩٪ من الأمهات النازفة كان حجمها أقل من ٥ مم. بعد سنة، mRS من ٠ لـ٢ في ٢٥ من ٣٥ نازف (٧١٪) و٢٣ من ٢٣ غير نازف، و٨ وفيات بين النازفين (٢٣٪). المتابعة أظهرت بقايا أو إعادة تعبئة في ١٠ من ٥٩ (١٧٪).",
+       "en": "There were 132 patients (mean age 34) with 148 aneurysms, 81 ruptured and 67 unruptured, and 61% presented with subarachnoid haemorrhage. The anterior communicating artery had the highest rupture proportion (77%, unadjusted p=0.007, Bonferroni-corrected 0.063). Size did not differ between ruptured and unruptured (median 5 mm in both), and 39% of ruptured aneurysms were under 5 mm. At one year, mRS 0 to 2 was seen in 25 of 35 ruptured (71%) and 23 of 23 unruptured, with 8 deaths among the ruptured (23%). Follow-up imaging showed residual or recanalisation in 10 of 59 (17%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "في السن ده النزف بيحصل في أحجام صغيرة، فحدود الحجم المعتادة مش كافية لوحدها، والأرقام وصفية غير معدّلة.",
+       "en": "At this age rupture happens at small sizes, so the usual size thresholds are not enough on their own, and these figures are descriptive and unadjusted."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي حجة في نقاش أم دم صغيرة عند شاب، مع تحفظ إن الدراسة وصفية.",
+     "en": "It gives an argument in the discussion of a small aneurysm in a young adult, with the caveat that the study is descriptive."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240748/"
+    }
+   },
+   {
+    "title": {
+     "ar": "التدفق الموجّه Tubridge مقابل اللف بالدعامة: مفيش فرق واضح في الإغلاق والتكلفة أعلى",
+     "en": "Tubridge flow diversion versus stent-assisted coiling: no clear difference in occlusion and a higher cost"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٤ ديسمبر ٢٠٢٦ · ٥٧ مقابل ٩٦ مريض",
+     "en": "World Neurosurg · 24 December 2026 · 57 versus 96 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أم الدم غير النازفة بتتعالج بالتدفق الموجّه أو باللف بالدعامة، والسؤال عن النتايج والتكلفة في قسم واحد.",
+       "en": "Unruptured aneurysms are treated with flow diversion or stent-assisted coiling, and the question is outcomes and cost in one practice."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي في مركز واحد بالصين من ٢٠٢٣ لـ٢٠٢٤: ٥٧ مريض بالتدفق الموجّه و٩٦ باللف بالدعامة. النتيجة الأساسية الإغلاق الكامل (Raymond-Roy I) في ٣–٦ شهور، مع تحليل حساسية أسوأ حالة.",
+       "en": "A single-centre retrospective analysis in China from 2023 to 2024: 57 patients with flow diversion and 96 with stent-assisted coiling. The primary outcome was complete occlusion (Raymond-Roy I) at three to six months, with a worst-case sensitivity analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المتابعة الوعائية متاحة في ٤٣ من ٥٧ و٥٤ من ٩٦. الإغلاق الكامل ٧٩٪ مقابل ٩١٪ (p=0.147)، وفي تحليل أسوأ حالة ٦٠٪ مقابل ٥١٪ (p=0.319). نتيجة وظيفية جيدة ١٠٠٪ مقابل ٩٨٪. تكلفة الإقامة الوسيطة أعلى مع التدفق الموجّه (١٧٧٠٨٢ مقابل ١١٣٢٠٦ يوان، p<0.001).",
+       "en": "Angiographic follow-up was available in 43 of 57 and 54 of 96. Complete occlusion was 79% versus 91% (p=0.147), and in the worst-case analysis 60% versus 51% (p=0.319). Good functional outcome was 100% versus 98%. Median index hospitalisation cost was higher with flow diversion (177,082 versus 113,206 RMB, p<0.001)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدراسة صغيرة ورجعية ومتابعتها ناقصة، فمفيش دليل تفوق لأي طرف، والتكلفة بتحسب لصالح اللف بالدعامة في النظام ده.",
+       "en": "The study is small and retrospective with incomplete follow-up, so neither device is superior and cost favours coiling in this system."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي كلام واقعي عن التكلفة، وده جزء من القرار في مستشفيات كتير.",
+     "en": "It gives a realistic note on cost, which is part of the decision in many hospitals."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240744/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "فتق الإربية بالمنظار مقابل المفتوح: عدوى أقل، لكن مضاعفات بولية وقلبية ونزف أعلى",
+     "en": "Laparoscopic versus open inguinal hernia: fewer infections but more urinary, cardiac and bleeding events"
+    },
+    "meta": {
+     "ar": "Surgery · ٣١ أكتوبر ٢٠٢٦ · ٣٤٥٤٨٦ عملية، NSQIP",
+     "en": "Surgery · 31 October 2026 · 345,486 operations, NSQIP"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الدراسات الكبيرة اللي بتقارن المضاعفات بين الفتق بالمنظار والمفتوح قليلة، والقرار بيتاخد غالبًا على أساس خبرة الجراح.",
+       "en": "Large studies comparing complications between laparoscopic and open hernia repair are few, and the choice often follows surgeon habit."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي من قاعدة NSQIP الأمريكية ٢٠٠٥–٢٠٢٠، مع مطابقة بالـ propensity ١:١ على التركيبة السكانية والأمراض المصاحبة ومتغيرات العملية وسنة الجراحة، ومقارنة ١٣ مضاعفة.",
+       "en": "A retrospective analysis of the American College of Surgeons NSQIP database from 2005 to 2020, with 1:1 propensity matching on demographics, comorbidity, operative variables and year, comparing 13 complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٤٥٤٨٦ عملية، ٣٢٫٨٤٪ بالمنظار، ونسبته زادت من ١٨٫٦١٪ في ٢٠٠٥ لـ٤٦٫٤٣٪ في ٢٠٢٠. بعد المطابقة (١١٢٣٦٤ في كل مجموعة): المنظار أقل في مضاعفات العدوى (٠٫٤٢٪ مقابل ٠٫٦٣٪) وأقصر إقامة (٠٫٢٢ مقابل ٠٫٢٦ يوم)، لكن أعلى في عدوى المسالك (٠٫٣٥٪ مقابل ٠٫٢٦٪)، والقلبية (٠٫١١٪ مقابل ٠٫٠٨٪)، والكلوية (٠٫٠٨٪ مقابل ٠٫٠٥٪)، والنزف (٠٫١٣٪ مقابل ٠٫٠٦٪)، وإعادة الدخول غير المخطط (١٫٤٤٪ مقابل ١٫٣٢٪).",
+       "en": "Of 345,486 operations, 32.84% were laparoscopic, rising from 18.61% in 2005 to 46.43% in 2020. After matching (112,364 per group), laparoscopy had fewer infectious complications (0.42% versus 0.63%) and a shorter stay (0.22 versus 0.26 days), but more urinary (0.35% versus 0.26%), cardiac (0.11% versus 0.08%), renal (0.08% versus 0.05%) and bleeding complications (0.13% versus 0.06%) and more unplanned readmissions (1.44% versus 1.32%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفروق صغيرة جدًا في الاتجاهين، والاختيار بيتحدد بحالة المريض ونوع الفتق مش بميزة عامة للطريقة.",
+       "en": "The differences are very small in both directions, and the choice follows the patient and the hernia rather than a general advantage for either method."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك ما تقولش للمريض إن المنظار أفضل في كل حاجة، وده بيتسأل كتير.",
+     "en": "It stops you telling patients that laparoscopy is better in everything, which gets asked often."
+    },
+    "source": {
+     "label": {
+      "ar": "Surgery",
+      "en": "Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240276/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تحويل سرطان الكبد غير القابل للاستئصال: ثلاثي كيميائي من الشريان الكبدي مع مناعي وموجّه",
+     "en": "Converting unresectable liver cancer: hepatic artery infusion with an immune and a targeted drug"
+    },
+    "meta": {
+     "ar": "Surgery · ١ ديسمبر ٢٠٢٦ · ٢٦ مريض، مرحلة ثانية",
+     "en": "Surgery · 1 December 2026 · 26 patients, phase 2"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أغلب مرضى سرطان الكبد بيجوا بمرض غير قابل للاستئصال، ونسب التحويل للجراحة بالاستراتيجيات الحالية محدودة.",
+       "en": "Most liver cancer patients present with unresectable disease, and current conversion strategies achieve limited resection rates."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مرحلة ثانية أحادية الذراع: مرضى جدد بسرطان كبد غير قابل للاستئصال (BCLC B أو C) خدوا لحد ٦ دورات كيميائي بالشريان الكبدي (أوكسالِبلاتين وليوكوفورين وفلورويوراسيل) مع كامريليزوماب وأباتينيب. النتيجة الأساسية نسبة التحويل ونسبة الاستئصال الكامل.",
+       "en": "A single-arm phase 2 study: treatment-naive patients with unresectable hepatocellular carcinoma (BCLC B or C) received up to six cycles of hepatic artery infusion chemotherapy (oxaliplatin, leucovorin, fluorouracil) with camrelizumab and apatinib. The primary endpoints were conversion rate and R0 resection rate."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٦ مريض. الاستجابة الموضوعية ٤٢٫٣٪ (95% CI ٢٥٫٦–٦٠٫٨) بمعيار RECIST و٦٥٫٤٪ بمعيار mRECIST، ومعدل ضبط المرض ٩٦٫٢٪. ١٥ مريض (٥٧٫٧٪) بقوا قابلين للاستئصال، و١١ (٤٢٫٣٪) عملوا استئصال كامل، و٢ (٧٫٧٪) استجابة مرضية كاملة. البقاء بدون تقدم ١٨٫٠ شهر، والبقاء الكلي مازال مش متحسب. أشيع الأعراض الجانبية الإجهاد (٥٣٫٨٪) وارتفاع إنزيمات الكبد.",
+       "en": "Twenty-six patients. Objective response was 42.3% (95% CI 25.6-60.8) by RECIST and 65.4% by mRECIST, with disease control in 96.2%. Fifteen patients (57.7%) became resectable and 11 (42.3%) had R0 resection, with pathological complete response in 2 (7.7%). Progression-free survival was 18.0 months and overall survival was not reached. The commonest adverse events were fatigue (53.8%) and raised liver enzymes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام أعلى من الاستراتيجيات المعتادة، لكنها دراسة أحادية الذراع على ٢٦ مريض في مركز واحد، فمحتاجة تجربة مقارنة.",
+       "en": "The figures are higher than usual strategies, but this is a single-arm study of 26 patients at one centre and needs a comparative trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي فكرة عن حدود التحويل للجراحة، وده بيتسأل في لجنة الأورام.",
+     "en": "It gives a sense of the limits of conversion to surgery, a question that comes up in the tumour board."
+    },
+    "source": {
+     "label": {
+      "ar": "Surgery",
+      "en": "Surgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240277/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "نوم سيئ قبل العملية: مرتبط بتوازن عصبي مختلف وتعافي أبطأ، ومش بالقئ والغثيان",
+     "en": "Poor preoperative sleep: associated with shifted autonomic balance and slower recovery, not nausea"
+    },
+    "meta": {
+     "ar": "Ann Med · ٢٥ ديسمبر ٢٠٢٦ · ٣٠٦ مرضى في مسار ERAS",
+     "en": "Ann Med · 25 December 2026 · 306 patients on an ERAS pathway"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "النوم السيئ قبل العملية بيعطل التعافي، ودور الجهاز العصبي الذاتي في الحكاية مش واضح.",
+       "en": "Poor sleep before surgery hampers recovery, and the role of autonomic function is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مشاهدة مستقبلية لـ٣٠٦ بالغين عملوا جراحة بالمنظار ساعتين أو أكتر في مسار ERAS، مع تقييم النوم بمؤشر PSQI، وتقييم الجهاز الذاتي بتغير معدل القلب، والنتيجة الأساسية الغثيان والقيء بعد العملية.",
+       "en": "A prospective observational study of 306 adults having laparoscopic surgery of two hours or more on an ERAS pathway, with sleep assessed by PSQI and autonomic function by heart rate variability, and the primary outcome being postoperative nausea and vomiting."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النوم السيئ في ١٢١ من ٣٠٦ (٣٩٫٥٪). الغثيان والقيء مافرقش (٢٣٫١٪ مقابل ٢١٫٦٪، معدل خطر معدّل ١٫٠١، 95% CI ٠٫٩٤–١٫١٠). اللي نومهم سيئ كان عندهم سيطرة ودية أعلى قبل العملية (β ٦٫٠٠) وسيطرة نظير ودية أعلى بعدها (β ٧٫٢٥)، وتأخر في نزع الأنبوبة (معامل ٨٫٥٠) وتأخر في أول غازات (معامل ١٠٫٠١).",
+       "en": "Poor sleep was present in 121 of 306 (39.5%). Nausea and vomiting did not differ (23.1% versus 21.6%, adjusted risk ratio 1.01, 95% CI 0.94-1.10). Those with poor sleep showed higher preoperative sympathetic predominance (beta 6.00) and higher postoperative parasympathetic predominance (beta 7.25), with delayed extubation (beta 8.50) and delayed first flatus (beta 10.01)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النوم السيئ مرتبط بتعافي أبطأ في مسار ERAS ومش بالغثيان، فالسؤال عنه قبل العملية بيفيد أكتر من إضافة دوا.",
+       "en": "Poor sleep is associated with slower recovery on an ERAS pathway rather than nausea, so asking about it preoperatively is more useful than adding a drug."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال واحد في تقييم ما قبل العملية ممكن يفسر تعافي بطيء بعدها.",
+     "en": "One question in the preoperative assessment may explain a slow recovery afterwards."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Med",
+      "en": "Ann Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43241501/"
+    }
+   },
+   {
+    "title": {
+     "ar": "توقع استجابة التهاب الكبد المناعي الذاتي بتحليل أيضي وتعلم آلي: دقة عالية في مركز واحد",
+     "en": "Predicting autoimmune hepatitis response with metabolomics and machine learning: high accuracy in one centre"
+    },
+    "meta": {
+     "ar": "Ann Med · ٢٥ ديسمبر ٢٠٢٦ · ١٨٠ مريض",
+     "en": "Ann Med · 25 December 2026 · 180 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التهاب الكبد المناعي الذاتي مفيش عنده مؤشر قبل العلاج يقول مين هيستجيب للكورتيزون وال immunosuppression.",
+       "en": "Autoimmune hepatitis has no pretreatment marker of who will respond to steroids and immunosuppression."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة رجعية في مركز واحد: ١٨٠ مريض جديد، ٨٣ حققوا استجابة كيميائية حيوية كاملة. تحليل أيضي للمصل قبل العلاج، مع أربع طبقات فلترة للثبات وتقليل المتغيرات لـ١٨ ثم ١٠، ومقارنة ٦ نماذج تعلم آلي.",
+       "en": "A single-centre retrospective study: 180 treatment-naive patients, 83 of whom achieved complete biochemical response. Pre-treatment serum metabolomics with four layers of stability filtering reducing to 18 then 10 metabolites, and comparison of six machine-learning models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "XGBoost كان أعلى دقة في مجموعة الاختبار (AUC ٠٫٩٤٩، 95% CI ٠٫٩٠٤–٠٫٩٩٣، وAUC متقاطع ٠٫٨٨٢)، والحساسية ٠٫٨١٨ والنوعية ٠٫٨٧٢. شجرة القرار قدمت بديل مفهوم (AUC ٠٫٩٤٨)، ونماذج تانية زي SVM والانحدار اللوجستي كان عندها AUC متقاطع ٠٫٩٢٦ و٠٫٩٢١، فالمؤلفين ماعملوش ادعاء تفوق. في مجموعة غير المعالجين بهرمون، AUC ٠٫٩٧٤ و٠٫٩٦١.",
+       "en": "XGBoost had the highest test accuracy (AUC 0.949, 95% CI 0.904-0.993, cross-validated 0.882), with sensitivity 0.818 and specificity 0.872. A decision tree gave an interpretable alternative (AUC 0.948), and other models such as SVM and logistic regression had cross-validated AUCs of 0.926 and 0.921, so the authors claim no superiority. In the non-steroid subgroup, AUC was 0.974 and 0.961."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة داخل مركز واحد وعدد صغير، ومفيش تحقق خارجي، فمينفعش تبقى اختبار جاهز للاستخدام.",
+       "en": "The result comes from one centre with a small sample and no external validation, so it cannot be a ready test."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال على دراسة تعلم آلي بتقراها بحجم التحقق الخارجي مش بالرقم الكبير.",
+     "en": "An example of reading a machine-learning study by its external validation rather than its headline number."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Med",
+      "en": "Ann Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43241490/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "أهل الأطفال المبتسرين: الرنين والمتابعة العصبية بيطمنهم حتى لو النتيجة قلقتهم",
+     "en": "Parents of preterm infants: MRI and developmental follow-up reassure them even when findings worry them"
+    },
+    "meta": {
+     "ar": "Arch Dis Child Fetal Neonatal Ed · ٢٤ ديسمبر ٢٠٢٦ · ١٨ مقابلة",
+     "en": "Arch Dis Child Fetal Neonatal Ed · 24 December 2026 · 18 interviews"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأطفال المبتسرين بدرجة متوسطة لاحقة بيتابعوا بالرنين والتقييم العصبي، والسؤال إزاي الأهل بيعيشوا التجربة دي وإيه اللي يطمنهم.",
+       "en": "Moderate-to-late preterm infants are followed with MRI and developmental assessment, and the question is how families experience it and what reassures them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة نوعية بمقابلات شبه منظمة مع أهالي أطفال في دراسة MoPED لما الطفل كان حوالي ١٢ شهر، وتحليل موضوعي للكلام.",
+       "en": "A qualitative study with semistructured interviews with caregivers in the MoPED study when the child was about 12 months old, analysed thematically."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٨ مقابلة مع ٢٢ مشارك (١٣ أم، ٤ أزواج، وخالة). طلعت ٥ محاور: التعامل مع المجهول في نمو الطفل المبتسر، والسعي للمعلومة، والتقييم من القلق للطمأنة، والرغبة في المعرفة بأي ثمن، وبناء طريق لمستقبل مطمئن. الأهل قالوا إنهم اطمنوا إن فيه متابعة، وفضلوا يعرفوا أي نتيجة غير طبيعية حتى لو قلقتهم.",
+       "en": "Eighteen interviews with 22 participants (13 mothers, 4 couples, one aunt). Five themes emerged: navigating the unknown of preterm development, the pursuit of information, assessment moving from anxiety to assurance, wanting to know either way, and building a path to a thriving future. Caregivers felt reassured that monitoring existed and preferred knowing about abnormal findings even when it worried them."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدراسة نوعية صغيرة ومش بتقيس نتايج، بس بتقول إن الشرح والمتابعة نفسهم جزء من الرعاية مش زيادة عليها.",
+       "en": "This is a small qualitative study that does not measure outcomes, but it says explanation and follow-up are part of care rather than an add-on."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير طريقة كلامك مع الأهل قبل ما تحجز رنين لطفل مبتسر.",
+     "en": "It changes how you talk to parents before booking an MRI for a preterm infant."
+    },
+    "source": {
+     "label": {
+      "ar": "Arch Dis Child Fetal Neonatal Ed",
+      "en": "Arch Dis Child Fetal Neonatal Ed"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43241098/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "إشراك المريضات في تصميم التدخلات: مفتاح لعدالة الرعاية في التوليد",
+     "en": "Engaging patients in designing interventions: a route to equity in obstetric care"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol MFM · ٢٤ ديسمبر ٢٠٢٦ · مراجعة",
+     "en": "Am J Obstet Gynecol MFM · 24 December 2026 · review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الفوارق في الرعاية التوليدية مستمرة، والمريضات من المجموعات المهمشة نادرًا ما بيدخلوا في تصميم التدخلات اللي بتتوجه لهم.",
+       "en": "Disparities in obstetric care persist, and patients from marginalised groups are rarely involved in designing the interventions aimed at them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة بتجمع أساليب إشراك المريضات في تصميم التدخلات الصحية، مع أمثلة من خدمات التوليد وإطار عملي للتنفيذ.",
+       "en": "A review gathering methods for patient engagement in intervention design, with examples from obstetric services and a practical framework."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المراجعة مافيهاش أرقام نتايج، وبتقدم خطوات: تحديد المجموعة، والتعويض عن الوقت، والتدريب، والقياس، وإعادة التغذية للمشاركات.",
+       "en": "The review has no outcome numbers and offers steps: identifying the group, compensating time, training, measurement and feeding results back to participants."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده إطار عمل مش دراسة، فمينفعش نستشهد بيه على إنه بيحسن النتايج، بس بيصلح كقائمة تحقق عند تصميم خدمة.",
+       "en": "This is a framework rather than a study, so it cannot be cited as improving outcomes, but it works as a checklist when designing a service."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو اتعرضت عليك خدمة جديدة في القسم، دي قائمة أسئلة تسألها قبل التنفيذ.",
+     "en": "If a new service is proposed in your department, this is a checklist of questions to ask before launch."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol MFM",
+      "en": "Am J Obstet Gynecol MFM"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240900/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "الروبوت الجديد في استئصال البروستاتا: تعافي وظيفي أسرع في أول ٦ أسابيع، وبيتساوى بعدها",
+     "en": "The newer robot in prostatectomy: faster early functional recovery, equalising later"
+    },
+    "meta": {
+     "ar": "Urology · ٢٤ ديسمبر ٢٠٢٦ · ٩٤٠ رجل، جراح واحد",
+     "en": "Urology · 24 December 2026 · 940 men, single surgeon"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أجهزة الروبوت بتتطور بسرعة، والسؤال هل الجيل الجديد بيدي نتايج وظيفية أحسن فعلاً ولا الفرق من خبرة الجراح.",
+       "en": "Robot platforms evolve quickly, and the question is whether the newer generation truly gives better functional outcomes or the difference is surgeon experience."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي من قاعدة جراح واحد: ٩٤٠ رجل كانوا قادرين جنسيًا قبل العملية، ١١٢ بالجهاز الجديد و٨٢٨ بالجهاز السابق، مع مقارنة إجمالية وحسب درجة حفظ الأعصاب وفي نفس الفترة الزمنية.",
+       "en": "A retrospective single-surgeon database: 940 preoperatively potent men, 112 on the newer platform and 828 on the older one, compared overall, by nerve-sparing grade and within the same time period."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الانتصاب الكافي للجماع: ٤٥٪ مقابل ٣٢٪ في ٦ أسابيع (p=0.004)، ٥٩٪ مقابل ٥٢٪ في ٣ شهور، ٧٤٪ للاتنين في ٦ شهور، و٨٤٪ مقابل ٧٥٪ في ٩ شهور. مع حفظ أعصاب درجة ١ كان ٥٨٪ مقابل ٣٧٪ في ٦ أسابيع. الوسيط للتعافي ٢٫٨٩ مقابل ٥٫٧٢ شهر، والتحكم في البول ١٫٥٨ مقابل ٢٫١٠ شهر. في نفس الفترة الزمنية مافيش فرق في أي من الاتنين (p=0.83 و0.70).",
+       "en": "Potency sufficient for intercourse was 45% versus 32% at six weeks (p=0.004), 59% versus 52% at three months, 74% for both at six months and 84% versus 75% at nine months. With grade 1 nerve sparing it was 58% versus 37% at six weeks. Median recovery was 2.89 versus 5.72 months, and continence 1.58 versus 2.10 months. Within the same period neither differed (p=0.83 and 0.70)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق بيختفي في المقارنة الزمنية، فالأرجح إنه تحسن في التقنية مع الوقت مش ميزة للجهاز.",
+       "en": "The difference disappears in the contemporaneous comparison, so it is more likely technique improving over time than a device advantage."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال على إزاي مقارنة تاريخية بتخدعك لما تيجي تقرا نتايج تقنية جديدة.",
+     "en": "An example of how a historical comparison misleads when reading results of a new technology."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240877/"
+    }
+   },
+   {
+    "title": {
+     "ar": "العقدة الحارسة بالفلورة في سرطان الخصية المرحلة الأولى: تقنية ممكنة، والفحص المجمد مش كفاية",
+     "en": "Fluorescent sentinel node biopsy in stage I testicular cancer: feasible, but frozen section is not enough"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٤ ديسمبر ٢٠٢٦ · ٣١ مريض، تجربة RAISN",
+     "en": "BJU Int · 24 December 2026 · 31 patients, RAISN trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "سرطان الخصية المرحلة الأولى بيتابع أو بيتعالج كيميائي، والسؤال هل نلاقي العقدة الحارسة في البريتون بدقة من غير جراحة كبيرة.",
+       "en": "Stage I testicular cancer is either surveilled or given chemotherapy, and the question is whether retroperitoneal sentinel nodes can be found accurately without major surgery."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تسجيل مستقبلي في تجربة RAISN: ٣١ مريض بسرطان خصية بدون دلائل انتشار، حقن ICG في الخصية المصابة، ثم تحديد واستئصال العقد الحارسة بالمنظار أو الروبوت.",
+       "en": "Prospective enrolment in the RAISN trial: 31 patients with testicular tumour and no metastatic disease, ICG injected into the affected testis, then laparoscopic or robotic identification and excision of fluorescent sentinel nodes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "التحديد والاستئصال نجحوا في كل المرضى. موقع واحد في ١٢ مريض، وموقعين في ١٣، وثلاثة في ٦، ومتوسط الوقت من الحقن للرؤية ٦ دقايق. متوسط زمن العملية مع استئصال الخصية ١٠٠ دقيقة، والإقامة يوم واحد. مضاعفات Clavien-Dindo I في حالتين ومفيش أعلى من كده. الفحص النهائي طلع نقائل في ٥ مرضى، والفحص المجمد كشف ٣ منهم بس.",
+       "en": "Identification and excision succeeded in all patients. A single site was found in 12, two sites in 13 and three in 6, with a mean six minutes from injection to visualisation. Mean operative time including orchiectomy was 100 minutes and the median stay one day. There were two Clavien-Dindo I complications and none higher. Final pathology found metastases in five patients, and frozen section detected only three of them."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التقنية ممكنة بمضاعفات قليلة، لكن الاعتماد على الفحص المجمد وحده هيخلي مريضين من خمسة يفوتوا، والعدد صغير.",
+       "en": "The technique is feasible with low morbidity, but relying on frozen section alone would miss two of five positive nodes, and the sample is small."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي فكرة عن مسار جديد ممكن يقلل العلاج الزائد، مع حدوده الواضحة.",
+     "en": "It gives a sense of a pathway that might reduce overtreatment, with clear limits."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237148/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "توقع الاستجابة للفالبروات أو اللاموتريجين في الاضطراب الوجداني الثنائي: مراجعة صغيرة",
+     "en": "Predicting valproate or lamotrigine response in bipolar disorder: a small review"
+    },
+    "meta": {
+     "ar": "Bipolar Disord · فبراير ٢٠٢٧ · ١٣ دراسة من ٢٠٩٢ سجل",
+     "en": "Bipolar Disord · February 2027 · 13 studies from 2,092 records"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اختيار مثبت المزاج طويل المدى بيتاخد بالتجربة والخطأ، والتنبؤات للليثيوم معروفة أكتر من مضادات الاختلاج.",
+       "en": "Choosing long-term mood stabiliser is trial and error, and predictors for lithium are better known than for the anticonvulsants."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية للأدبيات عن خصائص المريض المرتبطة بالاستجابة للفالبروات أو اللاموتريجين، بفرز واستخراج مزدوج، وتجميع موضوعي للنتايج.",
+       "en": "A systematic review of the literature on patient characteristics linked to valproate or lamotrigine response, with dual screening and extraction and thematic grouping."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ٢٠٩٢ سجل، ١٣ دراسة دخلت. المرضى بالثنائي القطب من النوع التاني واللي فشلوا في مثبتات سابقة بيردوا كويس على الاتنين. الغالب عليهم الاكتئاب بيردوا أحسن على اللاموتريجين، واللي عندهم rapid cycling وأعراض هوس معينة بيردوا على الفالبروات. الأمراض النفسية المصاحبة ومحاولات الانتحار ارتبطت باستجابة أسوأ للاتنين. تصميمات الدراسات وجودة البيانات مش كفاية لحسم أغلب النتايج.",
+       "en": "Of 2,092 records, 13 studies were included. Patients with bipolar II disorder and prior non-response to other mood stabilisers tend to respond to both. Predominantly depressed patients respond better to lamotrigine, and those with rapid cycling and specific manic symptoms to valproate. Psychiatric comorbidity and suicide attempts were associated with poorer response to both. Study designs and data quality prevent definitive conclusions for most findings."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المراجعة بتدي تلميحات عملية للاختيار، مش قواعد، والجودة الضعيفة والتحيز المحتمل في النشر بيمنعوا توصية حاسمة.",
+       "en": "The review gives practical hints rather than rules, and weak quality with likely publication bias prevents a firm recommendation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي منطق اختيار أولي بدل التجربة العشوائية في العيادة.",
+     "en": "It gives a rationale for a first choice instead of random trial in clinic."
+    },
+    "source": {
+     "label": {
+      "ar": "Bipolar Disord",
+      "en": "Bipolar Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237485/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الليثيوم وكوفيد: مفيش فرق واضح في العدوى ولا في شدة الأعراض",
+     "en": "Lithium and COVID: no clear difference in infection or symptom severity"
+    },
+    "meta": {
+     "ar": "Bipolar Disord · فبراير ٢٠٢٧ · ٩٨ مريض",
+     "en": "Bipolar Disord · February 2027 · 98 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الليثيوم بيرفع كريات الدم البيضاء، ودراسات معملية قالت إنه ممكن يثبط الفيروس، والسؤال هل ده بيظهر في المرضى.",
+       "en": "Lithium raises white cell counts and laboratory work suggested it might inhibit the virus, and the question is whether that shows in patients."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة استبيان في عيادة خارجية للاضطراب الوجداني الثنائي عن الأدوية وتاريخ الإصابة بكوفيد وشدتها ومدة المرض والآثار الممتدة.",
+       "en": "A questionnaire study in a bipolar outpatient clinic on medications, COVID infection history, severity, illness duration and long-term sequelae."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ٩٨ مريض، نسبة الإصابة مافرقش بين اللي بياخدوا ليثيوم (١٦ من ٢٩، ٥٥٫٢٪) واللي ما بياخدوهوش (٣٠ من ٦٩، ٤٣٫٥٪، p=0.29). وفي اللي اتعدوا، شدة الأعراض مافرقش بين المجموعتين، ولا في التحليلات الاستكشافية مع أدوية تانية.",
+       "en": "In 98 patients, infection rates did not differ between those on lithium (16 of 29, 55.2%) and those not (30 of 69, 43.5%, p=0.29). Among those infected, symptom severity did not differ, nor in exploratory analyses with other psychotropics."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة سلبية على عينة صغيرة باستبيان، فبتقفل باب فكرة إن الليثيوم بيحمي من كوفيد من غير ما تنفي فايدة تانية له.",
+       "en": "This is a negative result in a small questionnaire sample, closing the door on lithium as COVID protection without denying its other benefits."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال على سؤال بيتبني على بيانات معملية وبينتهي في العيادة من غير أثر.",
+     "en": "An example of a question built on laboratory data that ends up with no clinical signal."
+    },
+    "source": {
+     "label": {
+      "ar": "Bipolar Disord",
+      "en": "Bipolar Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43237398/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: flashcards",
+   "en": "Today's tip · PPH: flashcards"
+  },
+  "paragraphs": [
+   {
+    "ar": "اعمل ٣ كروت صغيرة على ورق أو تطبيق، كل كرت فيه رقم واحد بتنساه كتير: جرعة دوا أو نسبة مضاعفة.",
+    "en": "Make three small cards on paper or in an app, each carrying one number you keep forgetting: a drug dose or a complication rate."
+   },
+   {
+    "ar": "حدد تراجعهم بكرة وبعد أسبوع، ولو غلطت في كرت انقله لآخر الطابور.",
+    "en": "Set them for review tomorrow and in a week, and if you miss a card, move it to the back of the queue."
+   }
+  ]
+ }
+}
