@@ -1,0 +1,856 @@
+{
+ "date": "2026-12-27",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "فطام الـ ECMO الشرياني الوريدي: طريقة السحب العكسي مش أفضل من الطريقة المعتادة",
+     "en": "Weaning VA-ECMO: pump-controlled retrograde trial-off is not better than the usual method"
+    },
+    "meta": {
+     "ar": "Perfusion · ٢٦ ديسمبر ٢٠٢٦ · ١٣٠ مريض",
+     "en": "Perfusion · 26 December 2026 · 130 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "طرق فطام ECMO الشرياني الوريدي بتختلف بين المراكز، وقيمة السحب العكسي المتحكم فيه بالمضخة مقابل تقليل التدفق المعتاد مش واضحة.",
+       "en": "Weaning strategies for venoarterial ECMO differ between centres, and the value of pump-controlled retrograde trial-off against conventional flow reduction is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركز واحد: بالغين استوفوا معايير الفطام الرسمي من أغسطس ٢٠١٩ لـنوفمبر ٢٠٢٢، مقسمين حسب استراتيجية القسم في الفترة (تقليل التدفق قبل مارس ٢٠٢١، والسحب العكسي بعده). النتيجة الأساسية نجاح الفطام بدون إعادة تشغيل ECMO في ٢٤ ساعة.",
+       "en": "A single-centre retrospective cohort: adults meeting formal trial-off criteria from August 2019 to November 2022, grouped by the unit's era-specific strategy (flow reduction before March 2021, retrograde trial-off after). The primary outcome was successful weaning without ECMO re-initiation within 24 hours."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣٠ مريض، ٦٤ بالطريقة المعتادة و٦٦ بالسحب العكسي، وأشيع الاستطبابات صدمة قلبية بعد جلطة. نجاح الفطام ٩٥٫٣٪ مقابل ٩٥٫٥٪ (p=0.548)، والبقاء داخل المستشفى ٨٢٫٨٪ مقابل ٧٧٫٣٪ (p=0.430)، والبقاء في ٣٠ و٩٠ و١٨٠ يوم مافرقش. مريض واحد في مجموعة السحب العكسي عمل تجلط في قسطرة ECMO أثناء التجربة واتضطر ينهي التجربة.",
+       "en": "There were 130 patients, 64 with the conventional method and 66 with retrograde trial-off, with post-infarction cardiogenic shock the commonest indication. Successful weaning was 95.3% versus 95.5% (p=0.548), in-hospital survival 82.8% versus 77.3% (p=0.430), and 30-, 90- and 180-day survival did not differ. One patient in the retrograde group developed ECMO arterial catheter thrombosis during the trial and had to stop it."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "في مرضى مستوفين شروط الفطام مسبقًا، الطريقة الجديدة ما زادتش النجاح ولا البقاء، ومحتاجة تجربة قبل ما تبقى معيار.",
+       "en": "In patients already meeting weaning criteria, the newer method improved neither success nor survival, and needs a trial before becoming a standard."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك ما تغيرش بروتوكول الفطام في وحدتك بناءً على طريقة جديدة من غير دليل.",
+     "en": "It keeps you from changing your unit's weaning protocol on the strength of a new method without evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "Perfusion",
+      "en": "Perfusion"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242446/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "أكواب الحوض ذات الأسطح المحسّنة للثبات: مرتبطة بإعادة جراحة أعلى من التقليدية",
+     "en": "Enhanced-fixation acetabular cups: associated with more revision than conventional cups"
+    },
+    "meta": {
+     "ar": "Clin Orthop Relat Res · ٢٢ ديسمبر ٢٠٢٦ · سجل مؤسسي، تحليل معدّل",
+     "en": "Clin Orthop Relat Res · 22 December 2026 · institutional registry, adjusted analysis"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أكواب الثبات المحسّن أغلى من التقليدية، وفيه قلق من خطوط شفافة مبكرة وارتخاء في تصاميم معينة، والسؤال هل بتدي بقاء أفضل فعلًا.",
+       "en": "Enhanced-fixation cups cost more than conventional ones, with concern about early radiolucent lines and loosening in some designs, and the question is whether they really last longer."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقارنة من سجل استبدال المفاصل في نظام صحي أمريكي، مع تغطية كاملة لكل عمليات الاستبدال الكلي، ومقارنة بقاء الكوب وإعادة الجراحة العقيمة، وتحليل تحت مجموعات لأكواب من نفس الشركة.",
+       "en": "A comparative study from a US health system joint replacement registry with complete coverage of total hip replacements, comparing cup survivorship and aseptic revision, with subgroup analyses of cups from the same manufacturer."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في التحليل المعدّل، الأكواب المحسّنة كان عندها خطر أعلى لإعادة الجراحة العقيمة (HR ١٫٥٨، 95% CI ١٫٢٨–١٫٩٥)، ومفيش فرق في إعادة الجراحة بسبب الارتخاء (HR ١٫٢٢، ٠٫٨٧–١٫٧٠). Pinnacle Gription كان أعلى من Pinnacle Porocoat (HR ١٫٥٨، ١٫١٩–٢٫١٠)، لكن Continuum كان أقل من Trilogy بعد ٦ سنين (HR ٠٫٢٢، ٠٫٠٦–٠٫٨٦) وأقل في إعادة الجراحة للارتخاء (٠٫٢٥، ٠٫١٢–٠٫٥١).",
+       "en": "In the adjusted analysis, enhanced cups had a higher hazard of aseptic revision (HR 1.58, 95% CI 1.28-1.95) with no difference in revision for loosening (HR 1.22, 0.87-1.70). Pinnacle Gription was higher than Pinnacle Porocoat (HR 1.58, 1.19-2.10), while Continuum was lower than Trilogy after six years (HR 0.22, 0.06-0.86) and lower for revision due to loosening (0.25, 0.12-0.51)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة بتدعم عدم الاستخدام الروتيني للأكواب المحسّنة، والاستثناء الوحيد كان تصميم مقابل كوب تقليدي مش مستخدم بكثرة.",
+       "en": "The result argues against routine use of enhanced cups, and the one exception compared against a conventional cup that is no longer widely used."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتكرر مع مندوب الشركة: هل الكوب الأغلى بيطول؟ الأرقام دي بتجاوب.",
+     "en": "A recurring question from the company rep: does the pricier cup last longer? These numbers answer it."
+    },
+    "source": {
+     "label": {
+      "ar": "Clin Orthop Relat Res",
+      "en": "Clin Orthop Relat Res"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242695/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تمزق الـ ramp في الغضروف الإنسي: بيزود الترجمة الأمامية والدوران الداخلي في الركبة المقطوعة الرباط",
+     "en": "Ramp lesions add anterior translation and internal rotation in the ACL-deficient knee"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٥ ديسمبر ٢٠٢٦ · ٦ دراسات، ٦٧ عينة جثة",
+     "en": "Arthroscopy · 25 December 2026 · 6 studies, 67 cadaveric specimens"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تمزق الـ ramp في الغضروف الإنسي بيتشاف مع قطع الرباط الصليبي، والسؤال عن حجم تأثيره الميكانيكي الحقيقي.",
+       "en": "Medial meniscal ramp lesions are seen with ACL rupture, and the question is the size of their real mechanical effect."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لدراسات ميكانيكية حيوية على ركب بشرية بالجثة، تقارن ركبة مقطوع رباطها مقابل ركبة مقطوعة الرباط ومعها تمزق ramp، بزوايا انثناء مختلفة.",
+       "en": "A systematic review and meta-analysis of cadaveric biomechanical studies comparing ACL-deficient knees with and without a ramp lesion at different flexion angles."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦ دراسات و٦٧ عينة. الترجمة الأمامية زادت عند ٢٥–٣٠ درجة (فرق متوسط ٣٫٠٥ مم، 95% CI ٠٫٤٣–٥٫٦٧) وعند ٩٠ درجة (٠٫٩٥ مم، ٠٫١١–١٫٧٨). الدوران الداخلي زاد عند ٠ درجة (٤٫٣٦ درجة) و٣٠ درجة (٤٫٠٣ درجة)، ومازادش عند ٦٠ ولا ٩٠. الدوران الخارجي واختبار pivot shift اتوصفوا نوعيًا وبيوروا ارتخاء دوراني أكبر مع التمزق.",
+       "en": "Six studies with 67 specimens. Anterior translation increased at 25 to 30 degrees (mean difference 3.05 mm, 95% CI 0.43-5.67) and at 90 degrees (0.95 mm, 0.11-1.78). Internal rotation increased at 0 degrees (4.36 degrees) and 30 degrees (4.03 degrees), and not at 60 or 90. External rotation and pivot shift were described qualitatively and showed more rotatory laxity with the tear."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق ميكانيكي حقيقي لكن مقاس على الجثة بزوايا محددة، فبيقول إن إصلاحه منطقي ومش بيثبت إنه بيحسن النتيجة السريرية.",
+       "en": "The mechanical difference is real but measured on cadavers at specific angles, so it supports repairing it without proving better clinical outcomes."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي حجة تشريحية لخطوة بتزود وقت العملية، والأرقام بتوضح حجمها.",
+     "en": "It gives an anatomical argument for a step that adds operative time, with numbers showing the size of its effect."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242243/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "ناسور شرياني وريدي جلدي بالعمود الفقري: تحسن في ٦٣٪ ومؤشرات على مين بيتحسن",
+     "en": "Spinal dural AV fistula: improvement in 63% and signals about who improves"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٤ ديسمبر ٢٠٢٦ · ٣٣ مريض، ٢٠ سنة",
+     "en": "World Neurosurg · 24 December 2026 · 33 patients over 20 years"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الناسور الشرياني الوريدي الجلدي أشيع تشوه وعائي في العمود الفقري، وتوقع النتيجة بعد العلاج لسه صعب.",
+       "en": "It is the commonest vascular malformation of the spine, and predicting outcome after treatment remains difficult."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة رجعية لكل المرضى المتتاليين في مستشفى جامعي فرنسي من ٢٠٠٥ لـ٢٠٢٤، مع بيانات سريرية وإشعاعية قبل العلاج وبعده وفي آخر متابعة، وتسجيل حالات الاستبعاد غير الكامل والرجوع.",
+       "en": "A retrospective review of all consecutive patients at a French university hospital from 2005 to 2024, with clinical and radiological data before treatment, after it and at last follow-up, recording incomplete exclusion and recurrence."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٣ مريض و٣٦ إجراء، والعلاج الأول كان قسطرة في ٥٤٪ وجراحة في ٤٥٪. درجة اضطراب المشي (ALS) نزلت من ٣٫٥ إلى ٢٫٨ (p=0.046). النتيجة: تحسن في ٦٣٪، وثبات في ٣١٪، وتدهور في ٦٪. التدهور كان مرتبط أساسًا بسوء وظيفة المثانة وبداية ألم عصبي. مدة الأعراض والسن الأكبر والحالة العصبية قبل العلاج أثروا على النتيجة.",
+       "en": "There were 33 patients and 36 interventions, with first treatment being embolisation in 54% and surgery in 45%. The Aminoff and Logue gait score fell from 3.5 to 2.8 (p=0.046). Outcomes were improvement in 63%, stabilisation in 31% and worsening in 6%. Deterioration related mainly to worse bladder function and new neuropathic pain. Symptom duration, older age and baseline neurological status influenced outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "العدد صغير من مركز واحد، والنتيجة بتدعم العلاج المبكر وتقول إن المثانة والألم العصبي هما اللي بيتحسنوش مع المشي.",
+       "en": "This is a small single-centre series, and it supports early treatment while showing bladder function and neuropathic pain are what do not recover with gait."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير توقعك في المتابعة: المشي بيتحسن أكتر من المثانة، ولازم تقول ده للمريض.",
+     "en": "It changes follow-up expectations: gait improves more than bladder function, and the patient should be told."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240749/"
+    }
+   },
+   {
+    "title": {
+     "ar": "التحفيز العميق تحت المهاد في باركنسون: تحسن في المسالك البولية وتدهور في القلب والأوعية",
+     "en": "Subthalamic deep brain stimulation in Parkinson: urinary symptoms improve while cardiovascular worsen"
+    },
+    "meta": {
+     "ar": "J Clin Neurosci · ٢٤ ديسمبر ٢٠٢٦ · ٣١ مريض",
+     "en": "J Clin Neurosci · 24 December 2026 · 31 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "خلل الجهاز العصبي الذاتي شائع في باركنسون، وتأثير التحفيز العميق على كل مجال من مجالاته مش متوضح.",
+       "en": "Autonomic dysfunction is common in Parkinson's disease, and the effect of deep brain stimulation on each autonomic domain is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مشاهدة رجعية لـ٣١ مريض اتعملهم تحفيز ثنائي في النواة تحت المهاد، مع مقارنة درجات SCOPA-AUT قبل الجراحة وبعد ١٢ شهر، وتصحيح FDR للتحليلات الفرعية.",
+       "en": "A retrospective observational study of 31 patients having bilateral subthalamic stimulation, comparing SCOPA-AUT scores before surgery and at 12 months, with FDR correction for secondary analyses."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الدرجة الكلية نزلت من ٢١٫٧٩ إلى ٢٠٫٩٥، يعني تغير −٠٫٨٤ (95% CI −١٫٩٠ لـ ٠٫٢١، p=0.111) مش دال. بعد تصحيح FDR، أعراض المسالك البولية والمجموع الفرعي ١–٢١ اتحسنوا، وأعراض القلب والأوعية ساءت، والجهاز الهضمي وتنظيم الحرارة مافضلوش دالين بعد التصحيح. التحسن الحركي كان ٤٥٪ ومفيش ارتباط بينه وبين تغير الدرجة الذاتية.",
+       "en": "The total score fell from 21.79 to 20.95, a change of -0.84 (95% CI -1.90 to 0.21, p=0.111), not significant. After FDR correction, urinary symptoms and the 1-21 subtotal improved while cardiovascular symptoms worsened, and gastrointestinal and thermoregulatory gains did not survive correction. Motor improvement was 45% with no association with the autonomic change."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التأثير على الجهاز الذاتي مش واحد لكل مجال: المسالك البولية بتتحسن والقلب والأوعية بتسوء، والدرجة الكلية مش بتلتقط الفرق ده.",
+       "en": "The autonomic effect is not uniform: urinary symptoms improve and cardiovascular ones worsen, and the total score does not capture that difference."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تسأل عن أعراض القلب والأوعية بعد تشغيل التحفيز، لأنها اللي بتسوء.",
+     "en": "It makes you ask about cardiovascular symptoms after switching on stimulation, because those are what worsen."
+    },
+    "source": {
+     "label": {
+      "ar": "J Clin Neurosci",
+      "en": "J Clin Neurosci"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240158/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "سجلات الإصابات في أفريقيا: ٢٢ دولة من ٥٤، وأغلبها مؤسسية وحيدة المركز",
+     "en": "Trauma registries in Africa: 22 of 54 countries, mostly single-centre institutional"
+    },
+    "meta": {
+     "ar": "World J Surg · ٢٥ ديسمبر ٢٠٢٦ · ٣٥١ مصدرًا، ٢٨٧ سجل",
+     "en": "World J Surg · 25 December 2026 · 351 sources, 287 registries"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "سجلات الإصابات أساس مراقبة الإصابات وبناء نظام صدمات، وحالة الأدبيات في أفريقيا مش موصوفة.",
+       "en": "Trauma registries are the foundation of injury surveillance and trauma system development, and the state of the literature in Africa is undescribed."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة نطاقية مسجلة مسبقًا على ٥ قواعد بيانات من ٢٠٠٠ لـيناير ٢٠٢٣، مع فرز واستخراج مستقل، وأداة تقييم مبنية على أطر تقييم السجلات، وتركيز خاص على إدراج الأطفال.",
+       "en": "A prospectively registered scoping review across five databases from 2000 to January 2023, with independent screening and extraction, an assessment tool built on registry frameworks, and a focus on inclusion of children."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٥١ مصدرًا بيوصفوا ٢٨٧ سجل في ٢٢ دولة من ٥٤، وخمس دول بتغطي ٧٠٫٩٪ من المصادر. أغلب السجلات مؤسسية (٩٩٫٣٪) وأحادية المركز (٨٤٫٢٪) وحضرية (٨٦٫٨٪) وفي مستشفيات تخصصية (٨٧٫١٪). ٢٧٫٥٪ بس من المصادر ذكرت إدراج الأطفال، وحدود العمر الأعلى من ١٢ لـ٢١ سنة. بيانات الطوارئ موجودة في كل السجلات تقريبًا، وباقي مراحل الرعاية أقل تمثيلًا.",
+       "en": "There were 351 sources describing 287 registries across 22 of 54 countries, with five countries accounting for 70.9% of sources. Most registries were institutional (99.3%), single-centre (84.2%), urban (86.8%) and in tertiary facilities (87.1%). Only 27.5% of sources mentioned including children, with upper age limits from 12 to 21. Emergency department data were near universal while other phases of care were underrepresented."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفجوة في التمثيل الجغرافي وإدراج الأطفال واضحة، وده بيحدد إن الأرقام اللي بتتاخد من السجلات دي مش قابلة للتعميم على القارة.",
+       "en": "The gaps in geography and in including children are clear, which means numbers from these registries cannot be generalised to the continent."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو بتستخدم أرقام إصابات من دراسة أفريقية، اعرف إنها من مركز واحد في الغالب.",
+     "en": "If you use injury numbers from an African study, know they most likely come from a single centre."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242310/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "أزمات الصفير عند الأطفال قبل المدرسة: الاستبيان الشهري بيلتقط أكتر من الملفات الطبية",
+     "en": "Preschool wheeze attacks: monthly questionnaires capture more than medical records"
+    },
+    "meta": {
+     "ar": "Arch Dis Child · ٢٥ ديسمبر ٢٠٢٦ · ٩٥ طفلًا، ١٢ شهر",
+     "en": "Arch Dis Child · 25 December 2026 · 95 children over 12 months"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قياس أزمات الصفير في الدراسات بيعتمد على الاستبيان أو الملفات، والسؤال أي طريقة بتلتقط الأزمات فعلًا.",
+       "en": "Measuring wheeze attacks in research relies on questionnaires or records, and the question is which actually captures them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل ثانوي لبيانات ١٢ شهر من ٩٥ طفلًا عندهم أزمة صفير مشخصة على الأقل في السنة السابقة، مع استبيان إلكتروني شهري و٣ مكالمات ومراجعة يدوية للملفات كمرجع سريري.",
+       "en": "A secondary analysis of 12-month data from 95 children with at least one doctor-diagnosed wheeze attack in the prior year, with monthly electronic questionnaires, three calls and manual record review as the clinical reference."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٧٩ أزمة اتسجلت بطريقة واحدة على الأقل. الاستبيان الشهري التقط ١٥٠ (٨٣٫٨٪)، والملفات ١٠٤ (٥٨٫١٪)، والمكالمات ٢٩ (١٦٫٢٪)، و١٤ بس اتفقوا عليهم التلاتة. الاتفاق بين الاستبيان والملفات κ=0.65. ١٤ من ٤٧ أزمة اتأكدت سريريًا واتعالجت بالكورتيزون (٢٩٫٨٪) ماسجلها الاستبيان. الالتزام بالاستبيان نزل مع الوقت، والوسيط كان ٥ استبيانات ناقصة من ١٢.",
+       "en": "179 attacks were recorded by at least one method. Monthly questionnaires detected 150 (83.8%), records 104 (58.1%) and calls 29 (16.2%), with only 14 identified by all three. Agreement between questionnaire and records was kappa 0.65. Fourteen of 47 clinically confirmed attacks treated with corticosteroids (29.8%) were missed by questionnaires. Completion fell over time, with a median of five missing questionnaires out of twelve."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستبيان لوحده بيقلل العدد الحقيقي، والملفات بتقلله أكتر، فالدراسات محتاجة أكتر من مصدر واحد.",
+       "en": "Questionnaires alone underestimate the true count and records underestimate it more, so studies need more than one source."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو بتقرا دراسة على الربو عند الأطفال، اسأل إزاي قاسوا الأزمات قبل ما تصدق الأرقام.",
+     "en": "If you read a paediatric asthma study, ask how attacks were measured before trusting the numbers."
+    },
+    "source": {
+     "label": {
+      "ar": "Arch Dis Child",
+      "en": "Arch Dis Child"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43241966/"
+    }
+   },
+   {
+    "title": {
+     "ar": "درجات تقييم الإنتان عند الأطفال: درجات خلل الأعضاء بتفرق أكتر لكن على مجموعة أصغر",
+     "en": "Paediatric sepsis scores: organ dysfunction scores discriminate better but on a smaller group"
+    },
+    "meta": {
+     "ar": "Arch Dis Child · ٢٥ ديسمبر ٢٠٢٦ · ٦٢٣٢ طفلًا في ١١ قسم طوارئ",
+     "en": "Arch Dis Child · 25 December 2026 · 6,232 children in 11 emergency departments"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "درجات تقييم خطر الإنتان عند الأطفال كتير، وقليل منها اتقارن في نفس السكان.",
+       "en": "Many paediatric sepsis risk scores exist, and few have been compared in the same population."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل بيانات دراسة SENTINEL متعددة المراكز في أستراليا ونيوزيلندا (٢٠٢١–٢٠٢٣): أطفال أقل من ١٨ سنة بإشتباه إنتان دخلوا المستشفى من ١١ قسم طوارئ، مع مقارنة AUROC والحساسية والقيمة التنبؤية للوفيات داخل المستشفى.",
+       "en": "An analysis of the multicentre SENTINEL study in Australia and New Zealand (2021-2023): children under 18 with suspected sepsis admitted from 11 emergency departments, comparing AUROC, sensitivity and positive predictive value for in-hospital mortality."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦٢٣٢ طفلًا. درجات الفرز السريري التقطت مجموعات أوسع بمعدلات وفيات أقل، ودرجات خلل الأعضاء التقطت مجموعات أصغر بمعدلات دخول للعناية ودعم أعضاء ووفاة أعلى. الوفيات من ١٫٣٪ في اللي حققوا معايير SIRS لـ١٢٫٢٪ في اللي حققوا معايير Phoenix. AUROC كان ٠٫٧٥ لـpSOFA و٠٫٧٣ لـPhoenix، ومفيش أداة واحدة كانت الأفضل في كل الخصائص.",
+       "en": "Of 6,232 children, bedside screening scores captured broader groups with lower mortality while organ dysfunction scores captured smaller groups with higher ICU admission, organ support and death. Mortality ranged from 1.3% among those meeting SIRS criteria to 12.2% among those meeting Phoenix criteria. AUROC was 0.75 for pSOFA and 0.73 for Phoenix, and no single tool was best on every characteristic."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاختيار بين الأدوات بيتحدد بلي عايزه: فرز سريع حساس ولا تصنيف أدق لمجموعة أصغر، ومفيش أداة بتحقق الاتنين.",
+       "en": "The choice between tools follows what you need: a sensitive screen or a sharper classification of a smaller group, and no tool does both."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي منطق اختيار الأداة في الطوارئ بدل استخدام اللي اتعودت عليه.",
+     "en": "It gives the logic for choosing a tool in the emergency department instead of the habitual one."
+    },
+    "source": {
+     "label": {
+      "ar": "Arch Dis Child",
+      "en": "Arch Dis Child"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43241964/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "الإنتان في الحمل والنفاس: ٤٣٪ بس حققوا معايير خلل الأعضاء، واللاكتات لوحدها مش كافية",
+     "en": "Sepsis in pregnancy and postpartum: only 43% met organ injury criteria, and lactate alone is not enough"
+    },
+    "meta": {
+     "ar": "Obstet Gynecol · ٢٢ ديسمبر ٢٠٢٦ · ٢٩٤٩ مريضة في ٧١ مستشفى",
+     "en": "Obstet Gynecol · 22 December 2026 · 2,949 patients in 71 hospitals"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تشخيص الإنتان في الحمل بيعتمد على معايير معمولة لغير الحوامل، والسؤال إيه اللي بيتحسب خلل أعضاء فعلًا في المجموعة دي.",
+       "en": "Sepsis diagnosis in pregnancy relies on criteria built for non-pregnant patients, and the question is what actually counts as organ injury in this group."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي على بيانات السجلات من ٧١ مستشفى في ١٢ ولاية أمريكية (٢٠١٦–٢٠٢١)، لمريضات حوامل أو في أول ٦ أسابيع بعد الولادة وعندهم كود إنتان، مع تطبيق معايير Sepsis-3 وSEP-1 وقياس اللاكتات.",
+       "en": "A retrospective cohort using records from 71 hospitals in 12 US states (2016-2021) for pregnant or postpartum patients within six weeks with a sepsis code, applying Sepsis-3 and SEP-1 criteria and lactate measurement."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٩٤٩ مريضة، ١٢٧١ (٤٣٫١٪) بس حققوا معايير خلل الأعضاء في Sepsis-3. ٧٧٠ (٢٦٫١٪) كان عندهم لاكتات أعلى من ٢ ممول/لتر كالمعيار الوحيد. اللي عندهم معايير سريرية أو أكواد خلل أعضاء كان عندهم دخول للعناية ١٣٫٧٪، مقابل أقل من ٥ حالات من ٧٧٠ في مجموعة اللاكتات لوحدها.",
+       "en": "Of 2,949 patients, only 1,271 (43.1%) met Sepsis-3 organ injury criteria. Another 770 (26.1%) had lactate above 2 mmol/L as the only criterion. Those with clinical or coded organ injury had 13.7% ICU admission, versus fewer than five cases among the 770 with lactate alone."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "اللاكتات لوحدها بتوسم مجموعة كبيرة من غير خلل أعضاء واضح، فمينفعش تبقى الأساس الوحيد لقرار الإنتان في الحمل.",
+       "en": "Lactate alone labels a large group without clear organ injury, so it cannot be the sole basis for a sepsis decision in pregnancy."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تطلب دليل خلل أعضاء قبل ما تسمي الحالة إنتان، وده بيغير العلاج والتصنيف.",
+     "en": "It makes you look for evidence of organ injury before calling it sepsis, which changes treatment and classification."
+    },
+    "source": {
+     "label": {
+      "ar": "Obstet Gynecol",
+      "en": "Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242687/"
+    }
+   },
+   {
+    "title": {
+     "ar": "السمنة وجراحة سلس البول: مرتبطة بفشل أعلى، ومضاعفات قصيرة المدى أقل",
+     "en": "Obesity and incontinence surgery: associated with more failure and fewer short-term complications"
+    },
+    "meta": {
+     "ar": "Obstet Gynecol · ٢٢ ديسمبر ٢٠٢٦ · ٤٤ دراسة",
+     "en": "Obstet Gynecol · 22 December 2026 · 44 studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جراحات سلس البول بتتعمل لمريضات بأوزان مختلفة، والسؤال عن أثر السمنة على النجاح والمضاعفات.",
+       "en": "Stress incontinence surgery is done across body sizes, and the question is how obesity affects success and complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية من أول النشأة لحد يناير ٢٠٢٥، شملت دراسات فيها تحليل متعدد لنتايج الفشل أو تحليل مضاعفات حسب فئة مؤشر كتلة الجسم، مع ميتا-أناليز داخل الفئات وتقييم جودة الدليل.",
+       "en": "A systematic review from inception to January 2025 of studies with multivariable analysis of failure or analysis of complications by BMI category, with meta-analysis within classes and quality appraisal."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣٢٦٣ ملخصًا اتفرزوا و٤٤ مقالة دخلت. السمنة (BMI ٣٠ أو أكتر) مرتبطة بفشل ذاتي أعلى (OR ١٫٦٣، 95% CI ١٫٢٥–٢٫١٢) وفشل موضوعي أعلى (OR ١٫٥٧، ١٫٠٩–٢٫٢٥) بعد عمليات الشريحة، والارتباط بيزيد مع الفئات الأعلى. السمنة ارتبطت بمضاعفات قصيرة المدى أقل زي إصابة المثانة ومضاعفات حول العملية وإعادة جراحة غير مخططة، لكن عدوى المسالك أعلى في الفئة الثالثة والإقامة الطويلة أعلى في الفئة الأولى. جودة الدليل من مقبولة لضعيفة.",
+       "en": "Of 13,263 abstracts screened, 44 articles were included. Obesity (BMI 30 or more) was associated with higher subjective failure (OR 1.63, 95% CI 1.25-2.12) and objective failure (OR 1.57, 1.09-2.25) after sling procedures, increasing with higher classes. Obesity was associated with fewer short-term complications such as bladder injury, perioperative events and unplanned reoperation, while urinary tract infection was higher in class III and prolonged stay in class I. Evidence quality was fair to poor."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرسالة للمريضة: فرصة النجاح أقل شوية، والمضاعفات القصيرة مش أكتر، والجودة ضعيفة في الفئات العليا.",
+       "en": "The message for the patient: success is somewhat lower, short-term complications are not higher, and quality is poor in the higher classes."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي أرقام للمشورة قبل العملية بدل التحفظ العام على مريضات السمنة.",
+     "en": "It gives numbers for preoperative counselling instead of a blanket reservation about operating on patients with obesity."
+    },
+    "source": {
+     "label": {
+      "ar": "Obstet Gynecol",
+      "en": "Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242656/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "استئصال كظر جزئي متكرر في VHL: ممكن بدون قصور كظري في ١٣ إجراء",
+     "en": "Repeat partial adrenalectomy in VHL: feasible with no adrenal insufficiency in 13 procedures"
+    },
+    "meta": {
+     "ar": "Urol Oncol · ٢٤ ديسمبر ٢٠٢٦ · ١٢ مريض، ١٣ إجراء",
+     "en": "Urol Oncol · 24 December 2026 · 12 patients, 13 procedures"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مرضى VHL بيتعملهم استئصال كظر جزئي متكرر لورم متكرر في نفس الناحية، والسؤال هل ممكن من غير ما يفقدوا وظيفة الكظر.",
+       "en": "Patients with VHL need repeat partial adrenalectomy for recurrent ipsilateral tumours, and the question is whether it can be done without losing adrenal function."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة قاعدة بيانات مؤسسية مستقبلية من ٢٠٠٨ لـ٢٠٢٦ لمريض VHL اتعملهم استئصال جزئي متكرر في نفس الناحية، مع تحليل كل إجراء لوحده للنتايج الجراحية والوظيفية والأورامية.",
+       "en": "A review of a prospective institutional database from 2008 to 2026 for VHL patients having repeat ipsilateral partial adrenalectomy, analysing each procedure independently for surgical, functional and oncological outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣ إجراء في ١٢ مريض، وسيط العمر عند إعادة العملية ١٧٫٦ سنة، و٧٦٫٩٪ بالروبوت. ٣ إجراءات اتعملوا في مريضين عندهم كظر واحد بس. ١٦ ورم اتشالوا بمتوسط حجم ٢٫٤ سم، ومفيش مضاعفات بعد العملية. بعد متابعة وسيطة سنتين، مريض واحد بس ظهر عنده pheochromocytoma نقيلي بعد ١٠ سنين من آخر جراحة، ومفيش حد احتاج ستيرويد.",
+       "en": "There were 13 procedures in 12 patients, with a median age at reoperation of 17.6 years and 76.9% robotic. Three procedures were in patients with a solitary adrenal gland. Sixteen tumours were removed at a median size of 2.4 cm, with no postoperative complications. After a median two-year follow-up, one patient developed metastatic pheochromocytoma ten years after the last operation, and no one needed steroid replacement."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة بتدعم إعادة الجراحة الحافظة للكظر كبديل عن الاستئصال الكامل، لكن العدد صغير والمتابعة قصيرة للأمان الأورامي.",
+       "en": "The result supports repeat adrenal-sparing surgery as an alternative to total removal, though the numbers are small and follow-up short for oncological safety."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي خيار تحفظ بيه المريض على وظيفة الكظر بدل ما يبقى على ستيرويد مدى الحياة.",
+     "en": "It gives an option that preserves adrenal function instead of lifelong steroids."
+    },
+    "source": {
+     "label": {
+      "ar": "Urol Oncol",
+      "en": "Urol Oncol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240264/"
+    }
+   },
+   {
+    "title": {
+     "ar": "قياس التبول بفيديو الموبايل وذكاء اصطناعي: دقة قريبة من جهاز الوزن",
+     "en": "Smartphone video uroflowmetry with AI: accuracy close to the weight-based machine"
+    },
+    "meta": {
+     "ar": "World J Urol · ٢٣ ديسمبر ٢٠٢٦ · ١٣٨ مريضًا في موجتين",
+     "en": "World J Urol · 23 December 2026 · 138 patients across two cohorts"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قياس التبول محتاج جهاز ومعمل، والسؤال هل فيديو موبايل مع خوارزمية يقدر يطلع الحجم وأقصى تدفق بدقة كافية.",
+       "en": "Uroflowmetry needs a machine and a clinic visit, and the question is whether a phone video with an algorithm can produce volume and peak flow accurately."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تطوير وتحقق لخوارزمية فيديو أوتوماتيكية بالكامل، على مجموعتين من الرجال بأعراض المسالك السفلية: ١٠٠ فيديو من دراسة SAVE-1 أُعيد تحليلهم، و٣٨ مريضًا جدد، مع تسجيل متزامن بجهاز وزن كمرجع.",
+       "en": "Development and validation of a fully automated video algorithm in two cohorts of men with lower urinary tract symptoms: 100 re-analysed SAVE-1 videos and 38 newly recruited patients, recorded simultaneously with a weight-based machine as reference."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "حجم البول: معامل توافق ٠٫٩٩٧ في المجموعة الأولى و٠٫٩٨٢ في الثانية، وخطأ نسبي وسيط ٣٫٥٪ و٦٫٣٪، وكل القياسات في حدود ±٢٠٪ من المرجع. أقصى تدفق في المجموعة الأولى كان ٠٫٩٩٨. في التدفق المتقطع، جهاز الوزن كان أدق إجمالًا (خطأ ٠٫٤٪ مقابل ٤٫٣٪)، لكن عند أحجام صغيرة جدًا (٤٠ مل) الخوارزمية كانت أدق.",
+       "en": "Voided volume had concordance coefficients of 0.997 in the first cohort and 0.982 in the second, with median absolute percentage errors of 3.5% and 6.3%, and all measurements within 20% of reference. Peak flow in the first cohort was 0.998. In intermittent flow the machine was more accurate overall (0.4% versus 4.3%), while at very low volumes of 40 mL the algorithm was more accurate."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدقة كويسة في التدفق الطبيعي وأقل في المتقطع والأحجام الصغيرة، فالتطبيق المنزلي ممكن مع تحفظ واضح.",
+       "en": "Accuracy is good in normal flow and lower in intermittent flow and small volumes, so home use is plausible with a clear caveat."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوري إن أداة رخيصة ممكن تقلل زيارات العيادة، مع حدود لازم تتعرف قبل الاعتماد.",
+     "en": "It shows a cheap tool may cut clinic visits, with limits to know before relying on it."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Urol",
+      "en": "World J Urol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234982/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "تصنيف الاضطراب الوجداني الثنائي بجهاز تصوير وظيفي رخيص وتعلم آلي: دقة عالية في عينة صغيرة",
+     "en": "Classifying bipolar disorder with a low-cost functional headset and machine learning: high accuracy in a small sample"
+    },
+    "meta": {
+     "ar": "Bipolar Disord · فبراير ٢٠٢٧ · ٧٤ مشاركًا",
+     "en": "Bipolar Disord · February 2027 · 74 participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "نماذج التعلم الآلي متعددة الوسائط بتصنف أدق بس محتاجة موارد، والسؤال هل جهاز تصوير وظيفي رخيص مع اختبار نفسي يقدر يوصل لدقة مقبولة.",
+       "en": "Multimodal machine-learning models classify better but need resources, and the question is whether a low-cost functional imaging headset with a psychological task can reach acceptable accuracy."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تدريب وتقييم ٩ تركيبات من نماذج وخصائص لتصنيف ٧٤ مشاركًا (مرضى واضحاء)، بثلاث خوارزميات، مع خصائص سلوكية (الاندفاعية والوظائف التنفيذية) وإشارات هيموديناميكية من القشرة الجبهية أثناء مهمة بمزاج إيجابي.",
+       "en": "Training and evaluating nine model and feature combinations to classify 74 participants (patients and controls) with three algorithms, using behavioural features (impulsivity and executive function) and haemodynamic signals from the prefrontal cortex during a positive mood task."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "بتحقق متقاطع خماسي، الغابة العشوائية كانت الأفضل لإشارات الأكسجين (دقة ٩٠٫٥٧٪ و٩١٫٧١٪)، وآلة الدعم المتجه كانت الأفضل لإشارة ديوكسي (٩٧٫٢٤٪). أهم الخصائص كانت الاندفاعية العاجلة والاندفاعية الكلية ونشاط غير طبيعي في القشرة الجبهية الحجاجية بعد نتيجة إيجابية وهمية، وأثناء التحكم المعرفي، وفي القشرة الجبهية الجانبية أثناء الذاكرة العاملة.",
+       "en": "With five-fold cross-validation, random forest was best for oxy-haemoglobin signals (90.57% and 91.71% accuracy) and the support vector machine for the deoxy signal (97.24%). Top features included positive urgency, global impulsivity and aberrant activity in the orbitofrontal cortex after a bogus positive outcome, during cognitive control and in the lateral prefrontal cortex during working memory."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدقة عالية لكن العينة ٧٤ ومن مركز واحد، وده تصنيف بحثي مش اختبار تشخيصي، والفرق بين النماذج كبير لدرجة تستاهل حذر.",
+       "en": "Accuracy is high but the sample is 74 from one centre, so this is a research classifier rather than a diagnostic test, and the spread between models calls for caution."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال على أرقام ذكاء اصطناعي مبهرة لازم تتقري بحجم العينة والتحقق الخارجي.",
+     "en": "An example of impressive AI numbers that must be read against sample size and external validation."
+    },
+    "source": {
+     "label": {
+      "ar": "Bipolar Disord",
+      "en": "Bipolar Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242423/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: calibration",
+   "en": "Today's tip · PPH: calibration"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح ورقة واحدة من ديجست النهاردة، اقرا العنوان والخلاصة بس، واكتب على ورقة توقعك للنتيجة الرئيسية قبل ما تشوف الأرقام.",
+    "en": "Open one paper from today's digest, read only the title and the summary, and write on paper what you expect the main result to be before looking at the numbers."
+   },
+   {
+    "ar": "بعدين اقرا الأرقام وقارن بتوقعك، ولو الفرق كبير اكتب سبب واحد محتمل إن توقعك طلع بعيد.",
+    "en": "Then read the numbers and compare with your guess, and if the gap is large write one likely reason your guess was off."
+   }
+  ]
+ }
+}
