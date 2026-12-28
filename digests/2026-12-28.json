@@ -1,0 +1,728 @@
+{
+ "date": "2026-12-28",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "جراحة الأورطي الكبيرة بيد مقيم تحت إشراف: نتايج قريبة من الاستشاري",
+     "en": "Major aortic surgery by supervised residents: outcomes close to consultant-led"
+    },
+    "meta": {
+     "ar": "Ann Thorac Surg · ٢٦ ديسمبر ٢٠٢٦ · ١٩٣٥ عملية، مطابقة بالـ propensity",
+     "en": "Ann Thorac Surg · 26 December 2026 · 1,935 operations, propensity matched"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "جراحة الأورطي من أصعب مجالات جراحة القلب، والمقيمين بيقولوا إن تعرضهم لها قليل، والسؤال هل التدريب بيأثر على المريض.",
+       "en": "Aortic surgery is among the hardest parts of cardiac surgery, residents report limited exposure, and the question is whether training affects patients."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل بيانات مؤسسية لكل عمليات القلب للبالغين من ٢٠١٥ لـ٢٠٢٤، مع بيانات وفيات من قاعدة وطنية، وتصنيف عمليات الأورطي الكبيرة كمقيم أول أو استشاري، ومطابقة ١:١ بمعايير EuroSCORE II وتحليل حساسية.",
+       "en": "An institutional database analysis of all adult cardiac operations from 2015 to 2024 with survival data from a national database, classifying major aortic operations as resident-first-operator or consultant-led, with 1:1 matching on EuroSCORE II covariates and a sensitivity analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥٣٩ من ١٩٣٥ عملية كان المقيم هو الجراح الأول. بعد المطابقة، أزمنة المجازة وتوقف القلب والدورة الدموية كانت متقاربة. الاستشاريين عملوا عمليات جذر أورطي أكتر (٣٥٫٨٪ مقابل ٢٨٫٩٪)، والمقيمين عمليات أورطي صاعد أكتر (٩١٫١٪ مقابل ٨٦٫٥٪). الوفيات داخل المستشفى ومعدلات المضاعفات والبقاء بعيد المدى كانت متقاربة.",
+       "en": "Of 1,935 operations, 539 were resident-led. After matching, bypass, cross-clamp and circulatory arrest times were comparable. Consultants did more aortic root procedures (35.8% versus 28.9%) and residents more ascending aortic procedures (91.1% versus 86.5%). In-hospital mortality, complications and long-term survival were comparable."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة بتدعم التعرض المنظم تحت إشراف مع استقلالية متدرجة، ومش بتقول إن كل مريض مناسب للمقيم.",
+       "en": "The result supports structured supervised exposure with graduated autonomy, without saying every patient is suitable for a resident."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي دليل تستخدمه لما تناقش حدود دورك في العمليات الكبيرة.",
+     "en": "It gives evidence to use when discussing the limits of your role in major operations."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Thorac Surg",
+      "en": "Ann Thorac Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243173/"
+    }
+   },
+   {
+    "title": {
+     "ar": "السيولة المبكرة بعد صمام حيوي: مرتبطة بوفيات أقل ونزف أكبر في الأورطي",
+     "en": "Early anticoagulation after a bioprosthetic valve: associated with lower mortality and more bleeding in aortic position"
+    },
+    "meta": {
+     "ar": "Ann Thorac Surg · ٢٦ ديسمبر ٢٠٢٦ · ٣٧٣٩٥ مريضًا",
+     "en": "Ann Thorac Surg · 26 December 2026 · 37,395 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "السيولة بعد تركيب صمام حيوي لمريض مش عنده رجفان أذيني بتختلف بين الإرشادات، والدليل على الفايدة والضرر محدود.",
+       "en": "Antithrombotic treatment after bioprosthetic valve replacement in patients without atrial fibrillation differs between guidelines, with limited evidence on benefit and harm."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort من منصة سجلات إلكترونية مجمعة تغطي ١١٣ مليون مريض أمريكي، لبالغين عملوا استبدال صمام أورطي أو مِترالي حيوي من ٢٠٠٤ لـ٢٠٢٤، مع استبعاد من كانوا على سيولة قبل الجراحة أو عندهم استطباب آخر، ومطابقة بالـ propensity لكل مجموعة.",
+       "en": "A cohort from an aggregated electronic health record platform covering 113 million US patients, for adults having isolated bioprosthetic aortic or mitral replacement from 2004 to 2024, excluding those anticoagulated preoperatively or with another indication, with propensity matching for each cohort."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٨٥٣٧ استبدال أورطي و٨٨٥٨ مِترالي، والسيولة المبكرة في ١٦٫٧٪ و٣٤٫٤٪. في الأورطي: وفيات سنة أقل (٣٫١٧٪ مقابل ٤٫٩٩٪، HR ٠٫٥٨، 95% CI ٠٫٤٦–٠٫٧٣) ووفيات ٩٠ يوم أقل (OR ٠٫٥١)، لكن نزف كبير أعلى (٣٫٩٩٪ مقابل ١٫٩٩٪، OR ٢٫٠٤). في المِترالي: وفيات سنة ٥٫٢١٪ مقابل ١٣٫٦٪ (HR ٠٫٣١)، ومفيش فرق دال في النزف (OR ١٫١٤، ٠٫٨٢–١٫٥٩).",
+       "en": "There were 28,537 aortic and 8,858 mitral replacements, with early anticoagulation in 16.7% and 34.4%. In the aortic group, one-year mortality was lower (3.17% versus 4.99%, HR 0.58, 95% CI 0.46-0.73) and 90-day mortality lower (OR 0.51), but major bleeding higher (3.99% versus 1.99%, OR 2.04). In the mitral group, one-year mortality was 5.21% versus 13.6% (HR 0.31) with no significant bleeding difference (OR 1.14, 0.82-1.59)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق في الوفيات كبير لدرجة إنه غالبًا فيه عوامل غير مقاسة، والنزف الأكبر في الأورطي هو التمن اللي لازم يتقال.",
+       "en": "The mortality gap is large enough that unmeasured factors are likely, and the extra bleeding in the aortic group is the price to state."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتكرر على السرير بعد كل صمام حيوي: نبدأ سيولة ولا لا، والأرقام دي بتحدد المقايضة.",
+     "en": "A question that comes up at every bioprosthetic valve: to anticoagulate or not, and these numbers set out the trade-off."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Thorac Surg",
+      "en": "Ann Thorac Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243174/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "السكر التراكمي قبل منظار المفصل: مضاعفات ٣٠ يوم بتزيد مع كل فئة أعلى",
+     "en": "Preoperative HbA1c before joint arthroscopy: 30-day complications rise with each higher band"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٧ ديسمبر ٢٠٢٦ · TriNetX، مرضى سكري",
+     "en": "Arthroscopy · 27 December 2026 · TriNetX, patients with diabetes"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مرضى السكري بيعملوا مناظر مفصل كتير، والسؤال هل التحكم في السكر قبل العملية بيتحول لفرق في المضاعفات.",
+       "en": "Patients with diabetes have many joint arthroscopies, and the question is whether preoperative glycaemic control translates into fewer complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي وصفي من شبكة TriNetX، لبالغين عملوا منظار ورك أو ركبة أو كتف، مع قياس HbA1c في ٦ شهور قبل العملية، وتقسيم ٨ فئات من أقل من ٦٪ لأكتر من ١٠٪، وتحليل مكرر حسب الجنس وداخل منظارات الركبة.",
+       "en": "A retrospective descriptive cohort from the TriNetX network of adults having hip, knee or shoulder arthroscopy, with HbA1c measured within six months before surgery, split into eight bands from under 6% to over 10%, and repeated by sex and within knee arthroscopy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "زيارات الطوارئ زادت من ٥٫٠٪ لـ٦٫١٪ في الفئات تحت ٨٪، وبعدها ٦٫٢٪ و٦٫٩٪ و٧٫٩٪ في الفئات الأعلى. الدخول للمستشفى زاد من ٢٫٤٪ عند ٧٫٥–٨٪ لـ٢٫٧٪ و٣٫٥٪ و٥٫٧٪. أي مضاعفة طبية زادت من ٣٫٧٪ لـ٣٫٩٪ و٥٫٠٪ و٧٫٣٪. الاتجاه نفسه في الرجال والنساء وفي منظار الركبة.",
+       "en": "Emergency visits rose from 5.0% to 6.1% across bands below 8%, then to 6.2%, 6.9% and 7.9% in the higher bands. Hospital admission rose from 2.4% at 7.5 to 8% to 2.7%, 3.5% and 5.7%. Any medical complication rose from 3.7% to 3.9%, 5.0% and 7.3%. The same direction appeared in men and women and in knee arthroscopy."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة تدريجية ووصفية من قاعدة بيانات، فمينفعش تبقى حد قطع لرفض العملية، لكنها بتدعم تحسين السكر قبل الجراحة الاختيارية.",
+       "en": "The rise is graded and descriptive from a database, so it cannot be a cutoff for refusing surgery, but it supports improving glucose before elective procedures."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم للمريض السكري قبل منظار بسيط، وده وقت الكلام مش وقت العملية.",
+     "en": "It gives a number for a patient with diabetes before a minor arthroscopy, which belongs in the preoperative conversation."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243565/"
+    }
+   },
+   {
+    "title": {
+     "ar": "مستشعرات التوازن أثناء تغيير الركبة: مرتبطة بتحريك أقل تحت التخدير في ٩٠ يوم",
+     "en": "Sensor monitoring during knee replacement: associated with fewer manipulations at 90 days"
+    },
+    "meta": {
+     "ar": "J Arthroplasty · ٢٦ ديسمبر ٢٠٢٦ · ٢٥٣٦٢ مريضًا، قاعدة تأمين",
+     "en": "J Arthroplasty · 26 December 2026 · 25,362 patients, claims database"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مستشعرات التوازن أثناء تغيير الركبة بتتكلف زيادة، والسؤال هل بتحسن المضاعفات والنتايج.",
+       "en": "Sensors for soft-tissue balance during knee replacement add cost, and the question is whether they improve complications and outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لقاعدة مطالبات تأمين وطنية، ٢٥٣٦٢ مريض تغيير ركبة أولي من ٢٠١٥ لـ٢٠٢١، مع تصنيف حسب أكواد المستشعر والروبوت، ومطابقة ١:٥ على السن والجنس والأمراض المصاحبة، ومتابعة ٩٠ يوم وسنتين.",
+       "en": "A retrospective analysis of a national insurance claims database, 25,362 primary knee replacements from 2015 to 2021, categorised by sensor and robotic codes, with 1:5 matching on age, sex and comorbidity, followed at 90 days and two years."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "في ٩٠ يوم: تحريك تحت التخدير ٢٫١٪ مقابل ٢٫٩٪ (OR ٠٫٧٤، 95% CI ٠٫٥٩–٠٫٩٣)، وإعادة جراحة لأي سبب ٠٫٢٪ مقابل ٠٫٥٪ (OR ٠٫٤٣، ٠٫٢١–٠٫٧٨) لكن الفرق ماحققش حد الدلالة اللي حددوه. في سنتين: إعادة جراحة ١٫٦٪ مقابل ٢٫١٪ (OR ٠٫٧٥).",
+       "en": "At 90 days, manipulation under anaesthesia was 2.1% versus 2.9% (OR 0.74, 95% CI 0.59-0.93) and all-cause revision 0.2% versus 0.5% (OR 0.43, 0.21-0.78), though that difference did not meet their predefined significance threshold. At two years, revision was 1.6% versus 2.1% (OR 0.75)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفروق صغيرة ومصدرها قاعدة مطالبات، فمينفعش تبرر تكلفة المستشعر لوحدها، ومحتاجة تجربة أو سجل بجراح واحد.",
+       "en": "The differences are small and come from claims data, so they cannot justify the sensor cost alone and need a trial or a single-surgeon registry."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي حجم الفرق الحقيقي في إجراء بيضيف تكلفة على كل ركبة.",
+     "en": "It gives the real size of the effect for a step that adds cost to every knee."
+    },
+    "source": {
+     "label": {
+      "ar": "J Arthroplasty",
+      "en": "J Arthroplasty"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243105/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "الورم الدموي فوق الجافية الكبير: فتح الجمجمة مرتبط بوفيات أقل ونفس النتيجة العصبية",
+     "en": "Craniotomy for large epidural haematoma: associated with lower mortality, same neurological outcome"
+    },
+    "meta": {
+     "ar": "J Clin Neurosci · ٢٦ ديسمبر ٢٠٢٦ · ١٠٦٤ مريضًا في ٩٤ مستشفى",
+     "en": "J Clin Neurosci · 26 December 2026 · 1,064 patients at 94 hospitals"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الإرشادات بتعتمد على الحجم في قرار جراحة الورم الدموي فوق الجافية، لكن الفايدة ومين بيستفيد منها مش واضحين.",
+       "en": "Guidelines base the decision for epidural haematoma surgery on size, but the benefit and who gains it are unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل من قاعدة بيانات الصدمات اليابانية من ٢٠١٩ لـ٢٠٢٤: بالغين عندهم ورم دموي فوق الجافية كبير (أكبر من ٥٠ سم³ أو أكبر من ١ سم سمك)، مع مطابقة ١:١ بالـ propensity لمقارنة من عمل فتح جمجمة ومن لم يعمل.",
+       "en": "An analysis of the Japanese trauma database from 2019 to 2024: adults with large supratentorial epidural haematoma (over 50 cm3 or over 1 cm thick), with 1:1 propensity matching comparing those who had craniotomy with those who did not."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٦٤ مريض، و٥٢٫٢٪ عملوا فتح جمجمة، والنسبة اختلفت بين المستشفيات من ٠٪ لـ١٠٠٪ (الوسيط ٥٢٪). بعد المطابقة (٣٩٠ زوجًا): الوفيات داخل المستشفى ٦٫٤٪ مقابل ١٦٫٧٪ (فرق داخل المستشفى −١٠٫٢٪، 95% CI −١٤٫٧ لـ −٥٫٨)، لكن النتيجة العصبية غير المواتية عند الخروج مافرقش (٣١٫٠٪ مقابل ٣١٫٣٪). الارتباط بالوفيات كان أقوى في درجات Glasgow الأقل وفي من ليس عندهم إصابة خارج قحفية شديدة.",
+       "en": "There were 1,064 patients, 52.2% had craniotomy, and rates ranged from 0% to 100% across hospitals (median 52%). After matching (390 pairs), in-hospital mortality was 6.4% versus 16.7% (within-hospital risk difference -10.2%, 95% CI -14.7 to -5.8), while unfavourable neurological outcome at discharge did not differ (31.0% versus 31.3%). The mortality association was stronger at lower Glasgow scores and in those without severe extracranial injury."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الجراحة مرتبطة بوفيات أقل بس مش بنتيجة عصبية أحسن، والتنوع الكبير بين المستشفيات بيفتح سؤال عن المعيار المستخدم.",
+       "en": "Surgery is associated with lower mortality but not better neurological outcome, and the wide variation between hospitals raises the question of the standard used."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيديك فرق مهم في النقاش مع أهل مريض: النجاة بتزيد، والوظيفة العصبية مش بالضرورة.",
+     "en": "It gives an important distinction for the family discussion: survival rises, neurological function may not."
+    },
+    "source": {
+     "label": {
+      "ar": "J Clin Neurosci",
+      "en": "J Clin Neurosci"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243065/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "استئصال الغدة الدرقية بالروبوت من الفم: رضا تجميلي أعلى مقابل وقت وإقامة وألم أكتر",
+     "en": "Transoral robotic thyroidectomy: better cosmetic satisfaction at the cost of time, stay and early pain"
+    },
+    "meta": {
+     "ar": "World J Surg · ٢٧ ديسمبر ٢٠٢٦ · ٦٠ مريضًا، مقارنة غير عشوائية",
+     "en": "World J Surg · 27 December 2026 · 60 patients, non-randomised comparison"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الجراحة التقليدية لسه المعيار في أورام الغدة الدرقية، والمنظار والروبوت بانتشار متزايد، والسؤال عن جودة الحياة والتجميل مش الأمان بس.",
+       "en": "Conventional surgery remains the standard for thyroid tumours, minimally invasive approaches are spreading, and the question is quality of life and cosmesis rather than safety alone."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقارنة مستقبلية في وحدة جراحة غدد في الهند: ٦٠ مريضًا استئصال نصفي لمرض حميد أو سرطان حلمي دقيق بدون انتشار، اختاروا بالشراكة مع الطبيب الجراحة الروبوتية من الفم أو التقليدية، مع ThyPRO-39 والألم والبلع والصوت والتجميل.",
+       "en": "A prospective comparative study at an Indian endocrine surgery unit: 60 patients having hemithyroidectomy for benign disease or papillary microcarcinoma without metastasis, choosing transoral robotic or conventional surgery through shared decision-making, with ThyPRO-39, pain, swallowing, voice and cosmesis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "وقت العملية ١٦٢٫٥ مقابل ١٠٠ دقيقة، والإقامة ٣ مقابل ٢ أيام، والألم في أول ٣ أيام أعلى (كلهم p<0.001). البلع كان متقارب في اليوم الأول وزال في الاتنين بعد ٦ شهور. الرضا التجميلي ٥ من ٥ مقابل ٤ من ٥ (p=0.004)، وتأثير جودة الحياة في المتابعة ١٢٫٥ مقابل ٣٧٫٥ (p<0.001) لصالح الروبوت. مفيش تغير في الصوت ولا تحويل لجراحة مفتوحة في المجموعتين.",
+       "en": "Operative time was 162.5 versus 100 minutes, stay 3 versus 2 days, and early pain higher on days 1 to 3 (all p<0.001). Swallowing was similar on day one and resolved in both by six months. Cosmetic satisfaction was 5 of 5 versus 4 of 5 (p=0.004) and follow-up quality-of-life impact 12.5 versus 37.5 (p<0.001) in favour of the robotic group. No voice change or conversion to open surgery occurred."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المقارنة غير عشوائية والعدد ٦٠، فالفايدة التجميلية واضحة والتمن واضح، ومحتاجة تجربة عشوائية قبل توصية عامة.",
+       "en": "The comparison is non-randomised with 60 patients, so the cosmetic gain and the cost are both clear, and a randomised trial is needed before a general recommendation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي مقايضة كاملة لمريض شاب بيسأل عن ندبة غير ظاهرة في الرقبة.",
+     "en": "It gives the full trade-off for a young patient asking about a hidden neck scar."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243645/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "التسمم المتعمد عند الأطفال في أمريكا: المعدل زاد ٦٠٪ والأعمار بتنزل",
+     "en": "Intentional ingestions in US children: the rate rose about 60% and ages are falling"
+    },
+    "meta": {
+     "ar": "J Pediatr · ٢٦ ديسمبر ٢٠٢٦ · ١٢٨١٤٨ حالة دخول",
+     "en": "J Pediatr · 26 December 2026 · 128,148 hospitalisations"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التسمم المتعمد مؤشر على خطر انتحار عند الأطفال، والسؤال عن الاتجاه والتوزيع العمري والاستهلاك الصحي.",
+       "en": "Intentional ingestion is a marker of suicide risk in children, and the question is the trend, age distribution and health service use."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل مقطعي رجعي من قاعدة دخول الأطفال في مشروع التكلفة والاستفادة الصحية لأعوام ٢٠٠٩ و٢٠١٢ و٢٠١٦ و٢٠١٩ و٢٠٢٢، مع أوزان المسح وحساب معدلات حسب العمر من تقديرات التعداد.",
+       "en": "A retrospective cross-sectional analysis of the Kids' Inpatient Database for 2009, 2012, 2016, 2019 and 2022, with survey weights and age-specific rates from census estimates."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٢٨١٤٨ حالة دخول (١٧٦١١٧ بالوزن). المعدل زاد من ٣١٫٩ لـ٥٠٫٩ لكل ١٠٠٠٠٠ طفل، ونسبة الحالات من كل دخول الأطفال زادت من ٠٫٣٨٪ لـ٠٫٧٨٪. البنات زادوا من ٦٧٫١٪ لـ٧٨٫٤٪، والوسيط العمري نزل من ١٧ لـ١٦ سنة. بين ٢٠١٦ و٢٠٢٢، أعلى معدل كان عند ١٦ سنة، لكن سرعة الزيادة كانت أعلى بفرق دال عند ١١ و١٢ و١٣ سنة. مدة الإقامة زادت من غير زيادة في الوفيات ولا في التكلفة اليومية المعدلة بالتضخم.",
+       "en": "There were 128,148 hospitalisations (176,117 weighted). The rate rose from 31.9 to 50.9 per 100,000 children and the share of all paediatric admissions from 0.38% to 0.78%. Girls rose from 67.1% to 78.4% and the median age fell from 17 to 16. Between 2016 and 2022 the highest rate was at 16 years, but the rate of increase was significantly faster at 11, 12 and 13. Length of stay rose without a rise in mortality or inflation-adjusted cost per day."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة الأسرع في الأعمار الأصغر، وده بيغير مكان البحث عن الحالات من قسم البالغين لعيادة الأطفال.",
+       "en": "The fastest rise is in younger children, which shifts where to look for these cases from adult to paediatric services."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير توقعك في طفل ١٢ سنة جاله تسمم، وده بيتشوف في الطوارئ أكتر من الأول.",
+     "en": "It changes your expectation for a 12-year-old presenting with ingestion, which is seen more often in emergency departments."
+    },
+    "source": {
+     "label": {
+      "ar": "J Pediatr",
+      "en": "J Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243147/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "أسبرين الحمل ونزف ما بعد الولادة: ١٦٢ مجم مرتبطة بزيادة في الولادة المهبلية",
+     "en": "Aspirin in pregnancy and postpartum haemorrhage: 162 mg associated with more bleeding in vaginal delivery"
+    },
+    "meta": {
+     "ar": "Obstet Gynecol · ٢٢ ديسمبر ٢٠٢٦ · ٢٣١٦٦ ولادة",
+     "en": "Obstet Gynecol · 22 December 2026 · 23,166 deliveries"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأسبرين بجرعات منخفضة بقى شائع للوقاية من مقدمات الارتعاج، والسؤال عن أثره على النزف بعد الولادة.",
+       "en": "Low-dose aspirin is now common for pre-eclampsia prevention, and the question is its effect on postpartum haemorrhage."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركز أكاديمي واحد من ٢٠١٧ لـ٢٠٢٤: ٢٣١٦٦ حمل فردي وصلوا ٢٤ أسبوع أو أكتر، مع مقارنة ٨١ مجم و١٦٢ مجم مقابل لا شيء، وتحليل لوجستي معدّل حسب طريقة الولادة وعوامل أخرى، ونتايج ثانوية للنزف الكلي ونقل الدم.",
+       "en": "A retrospective cohort at one academic centre from 2017 to 2024: 23,166 singleton pregnancies reaching 24 weeks or more, comparing 81 mg and 162 mg with no aspirin, with logistic models adjusted for delivery mode and other factors, and secondary outcomes of total blood loss and transfusion."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النزف بعد الولادة حصل في ١٢٫٠٪ و١٧٫٢٪ و١٦٫٨٪ على التوالي. بعد التعديل: OR ١٫١٠ (95% CI ٠٫٩٣–١٫٣٠) لـ٨١ مجم و١٫٠٨ (٠٫٩١–١٫٢٨) لـ١٦٢ مجم مقابل لا شيء، و٠٫٩٨ (٠٫٧٩–١٫٢٢) بين الجرعتين. الـ١٦٢ مجم كان مرتبط بزيادة في الولادة المهبلية والعملية المهبلية، ومفيش ارتباط في القيصرية. الوسيط للنزف ٣٧٥ و٤٧٥ و٤٨٥ مل.",
+       "en": "Postpartum haemorrhage occurred in 12.0%, 17.2% and 16.8% respectively. After adjustment the odds ratios were 1.10 (95% CI 0.93-1.30) for 81 mg and 1.08 (0.91-1.28) for 162 mg against no aspirin, and 0.98 (0.79-1.22) between doses. The 162 mg dose was associated with more haemorrhage in vaginal and operative vaginal delivery, with no association in caesarean delivery. Median blood loss was 375, 475 and 485 mL."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق الكلي مش دال، والزيادة في الولادة المهبلية بالجرعة الأعلى تستاهل مراقبة، والدراسة من مركز واحد ومش عشوائية.",
+       "en": "The overall difference is not significant, the vaginal-delivery signal at the higher dose warrants attention, and the study is single-centre and non-randomised."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال عملي في غرفة الولادة لمريضة على أسبرين ١٦٢، والرقم بيساعد في التحضير للنزف.",
+     "en": "A practical labour ward question for a patient on 162 mg aspirin, and the number helps in preparing for bleeding."
+    },
+    "source": {
+     "label": {
+      "ar": "Obstet Gynecol",
+      "en": "Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243519/"
+    }
+   },
+   {
+    "title": {
+     "ar": "فرط تنسج بطانة الرحم اللانمطي عند رفض العلاج: تقدّم لكل الحالات في المتابعة",
+     "en": "Atypical endometrial hyperplasia when treatment is declined: progression in every followed case"
+    },
+    "meta": {
+     "ar": "Obstet Gynecol · ٢٢ ديسمبر ٢٠٢٦ · ٤٩ مريضة بعد سن اليأس",
+     "en": "Obstet Gynecol · 22 December 2026 · 49 postmenopausal patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "بعض المريضات بعد سن اليأس بيرفضوا استئصال الرحم والبروجستين في فرط التنسج اللانمطي، والسؤال إيه اللي بيحصل لهم بعدين.",
+       "en": "Some postmenopausal patients decline hysterectomy and progestins for atypical hyperplasia, and the question is what happens to them."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي لـ٤٩ مريضة من ٢٠١٤ لـ٢٠٢٣، بعد رفض العلاج القياسي، اتعمل لهم رنين بالصبغة واستئصال كامل لبطانة الرحم بالمنظار لرسم الخريطة النسيجية، ثم متابعة كل ٦ شهور لسنتين وسنويًا بعدها.",
+       "en": "A retrospective cohort of 49 patients from 2014 to 2023 who declined standard treatment, given contrast MRI and complete transcervical endometrial resection for histopathological mapping, then followed every six months for two years and annually after."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الرنين مكشفش سرطان غازي في أي حالة عند البداية. استئصال البطانة كشف سرطان بطانة متزامن ومخفي في ١٩ من ٤٩ (٣٨٫٨٪). كل الـ٣٠ الباقيين تطوروا لسرطان غازي، والوسيط للوقت للتطور ٤٨ شهر. من اللي عملوا استئصال رحم بعدين، الوسيط للاكتشاف في مرحلة IB كان ٢٤ شهر مقابل ٦٠ شهر في مرحلة IA.",
+       "en": "MRI detected no invasive disease at baseline. Transcervical resection found synchronous occult endometrial cancer in 19 of 49 (38.8%). All 30 remaining patients progressed to invasive cancer, with a median time to progression of 48 months. Among those who later had hysterectomy, median time to detection was 24 months for stage IB versus 60 months for stage IA."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المتابعة لوحدها مش بديل آمن في المجموعة دي، والاختيار لازم يتسجل بمشورة واضحة عن نسبة التقدم.",
+       "en": "Surveillance alone is not a safe substitute in this group, and the choice must be documented with clear counselling about the progression rate."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي رقم واضح لمريضة بترفض الاستئصال، وده بيغير شكل المشورة.",
+     "en": "It gives a clear number for a patient declining hysterectomy, which changes the counselling."
+    },
+    "source": {
+     "label": {
+      "ar": "Obstet Gynecol",
+      "en": "Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243471/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "استئصال البروستاتا بالليزر قبل الإشعاع: تحسن في الأعراض بدون سمية إشعاعية شديدة",
+     "en": "Laser enucleation before radiotherapy: symptom improvement without severe radiation toxicity"
+    },
+    "meta": {
+     "ar": "Urology · ٢٦ ديسمبر ٢٠٢٦ · ٣٧ مريضًا",
+     "en": "Urology · 26 December 2026 · 37 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مريض سرطان بروستاتا بحجم كبير وأعراض انسداد بولي، والإشعاع لوحده مش كفاية، والسؤال هل التدخل بالليزر قبل الإشعاع آمن ومفيد.",
+       "en": "A prostate cancer patient with a large gland and obstructive symptoms is not served by radiotherapy alone, and the question is whether laser enucleation beforehand is safe and effective."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مستقبلية في مركز واحد: ٣٧ رجل بسرطان بروستاتا موضعي أو متقدم موضعيًا، حجم بروستاتا ٦٠ جرام أو أكتر، وأعراض انسداد، عملوا استئصال بالليزر الهولميوم ثم إشعاع خارجي. النتيجة الأساسية تغير IPSS بعد سنة، مع قياسات التدفق والتبول والسمية.",
+       "en": "A prospective single-centre study of 37 men with localised or locally advanced prostate cancer, prostate volume of 60 g or more and obstructive symptoms, who had holmium laser enucleation followed by external beam radiotherapy. The primary endpoint was change in IPSS at one year, with flow, continence and toxicity outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "متابعة ٢١٫٥ شهر. بعد سنة: IPSS من ٢٠٫٠ لـ٩٫٣، وأقصى تدفق من ٧٫٦ لـ١٧٫٧ مل/ث، والباقي بعد التبول من ١٠٠٫٧ لـ٢٠٫٣ مل، وحجم البروستاتا من ١١٨٫٤ لـ١٥٫١ جرام (كلهم P<0.001). التحكم في البول الاجتماعي في كل المرضى. سمية بولية حادة درجة ١ و٢ في ٢٤٫٣٪ و١٨٫٩٪، وهضمية في ١٦٫٢٪ و٥٫٤٪، ومفيش درجة ٣ أو أكتر.",
+       "en": "Follow-up was 21.5 months. At one year IPSS fell from 20.0 to 9.3, peak flow rose from 7.6 to 17.7 mL/s, residual fell from 100.7 to 20.3 mL and prostate volume from 118.4 to 15.1 g (all P<0.001). Social continence was preserved in all patients. Acute grade 1 and 2 urinary toxicity occurred in 24.3% and 18.9%, gastrointestinal in 16.2% and 5.4%, and no grade 3 or higher toxicity."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة من سلسلة صغيرة بدون مجموعة مقارنة، لكنها بتدعم فكرة تخلص المريض من الانسداد قبل الإشعاع بدون تأخير طويل.",
+       "en": "The result comes from a small single-arm series, but it supports relieving obstruction before radiotherapy without a long delay."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي مسار لمريض كبير البروستاتا محتاج إشعاع، بدل البداية بالقسطرة البولية الدائمة.",
+     "en": "It gives a pathway for a patient with a large prostate needing radiotherapy instead of starting with a permanent catheter."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243249/"
+    }
+   },
+   {
+    "title": {
+     "ar": "سبعة مناظير مثانة مرنة للاستخدام الواحد: كشف المرض متشابه والفرق في جودة الصورة",
+     "en": "Seven single-use flexible cystoscopes: similar lesion detection, different image quality"
+    },
+    "meta": {
+     "ar": "Urology · ٢٦ ديسمبر ٢٠٢٦ · ١٤ طبيبًا، نموذج حيواني",
+     "en": "Urology · 26 December 2026 · 14 urologists, animal model"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المناظير المرنة للاستخدام الواحد بتنتشر بسرعة، ومفيش مقارنة موحدة بينها في إعداد واحد.",
+       "en": "Single-use flexible cystoscopes are spreading fast, with no standardised comparison between them in one setting."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة عشوائية معتمة متقاطعة: ١٤ طبيب مسالك قارنوا ٧ مناظير على نموذج حالب ومثانة خنزير فيه آفات محددة، مع قياس كشف المرض وإتمام المهام والتحكم والإرغونوميا وجودة الصورة.",
+       "en": "A randomised blinded crossover study: 14 urologists compared seven scopes on porcine urethra and bladder models with predefined lesions, measuring lesion detection, task completion, manoeuvrability, ergonomics and image quality."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "كشف الآفات كان عالي في الكل (٨٦–١٠٠٪). إتمام مهام الخزعة من ٧١٪ لـ١٠٠٪، ونجاح تمرير الأداة كان أعلى في المنظار المستقيم (١٠٠٪) منه في المثني (٧٩٪). التحكم والإرغونوميا كانوا متقاربين، لكن جودة الصورة اختلفت بين الأجهزة بفرق دال في عدة نقاط.",
+       "en": "Lesion detection was high across devices (86-100%). Biopsy task completion ranged from 71% to 100%, and tool passage success was higher with a straight scope (100%) than a bent one (79%). Manoeuvrability and ergonomics were comparable, while image quality differed significantly between devices on several endpoints."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأجهزة متقاربة في الكشف ومختلفة في الصورة، والقرار لازم يكون على أساس الصورة والتحكم مش السعر لوحده.",
+       "en": "The devices are similar in detection and differ in image quality, so the choice should rest on image and handling rather than price alone."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو قسمك بيقارن عروض مناظير، دي طريقة عادلة للمقارنة وأرقامها.",
+     "en": "If your department is comparing scope offers, this is a fair method for comparison with numbers."
+    },
+    "source": {
+     "label": {
+      "ar": "Urology",
+      "en": "Urology"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243248/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: guidelines",
+   "en": "Today's tip · PPH: guidelines"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح دليل واحد بتستخدمه في الشيفت، زي ATLS أو دليل المضادات الحيوية في مستشفاك، واقرا صفحة واحدة بس عن حاجة بتعملها كل يوم.",
+    "en": "Open one guideline you use on shift, such as ATLS or your hospital's antibiotic guide, and read a single page about something you do every day."
+   },
+   {
+    "ar": "بعدين اكتب في نوتتك سطر واحد: إيه اللي كان مختلف عن اللي بتعمله فعلًا، ولو مفيش فرق اكتب إنك مطابق للدليل.",
+    "en": "Then write one line in your notes: what differed from what you actually do, and if nothing differed write that you match the guideline."
+   }
+  ]
+ }
+}
