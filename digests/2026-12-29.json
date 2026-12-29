@@ -1,0 +1,1047 @@
+{
+ "date": "2026-12-29",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "تأهيل القلب في البيت بعد الجلطة: تحسن في جودة الحياة بفارق متوسط إلى كبير",
+     "en": "Home-based cardiac rehabilitation after infarction: a moderate-to-large quality-of-life gain"
+    },
+    "meta": {
+     "ar": "Front Cardiovasc Med · ١٤ ديسمبر ٢٠٢٦ · ٥ تجارب عشوائية",
+     "en": "Front Cardiovasc Med · 14 December 2026 · 5 randomised trials"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التأهيل القلبي في المركز مش متاح لكل مريض، والتأهيل في البيت بديل محتمل، والدليل على أثره بعيد المدى محدود.",
+       "en": "Centre-based cardiac rehabilitation is not available to every patient and home-based programmes are a possible alternative, with limited long-term evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لتجارب عشوائية فقط قارنت التأهيل في البيت بعد جلطة قلبية بمتابعة ٦ شهور أو أكتر، والنتايج جودة الحياة والأحداث القلبية الكبرى، مع تحليل حساسية.",
+       "en": "A systematic review and meta-analysis of randomised trials only, comparing home-based rehabilitation after myocardial infarction with at least six months of follow-up, on quality of life and major adverse cardiovascular events, with sensitivity analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥ تجارب. تحليل ٤ دراسات (٣٩٣ مريضًا) لجودة الحياة كان فيه تغاير كبير جدًا I² ٩٧٪ بسبب دراسة واحدة متطرفة، ولما اتشالت بقى الفرق المتوسط الموحّد ٠٫٨٧ (95% CI ٠٫٤٧–١٫٢٦) بتغاير ٦٥٪، يعني تحسن متوسط إلى كبير. التحليل الأصلي بكل الدراسات كان ٢٫٥٧ (١٫١٠–٤٫٠٣) بسبب نفس الدراسة.",
+       "en": "Five trials. The quality-of-life analysis of four studies (393 patients) had extreme heterogeneity, I-squared 97%, driven by one outlying study; excluding it gave a standardised mean difference of 0.87 (95% CI 0.47-1.26) with heterogeneity of 65%, a moderate-to-large improvement. The original pooled estimate with all studies was 2.57 (1.10-4.03) because of that study."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفايدة على جودة الحياة موجودة لكن حجمها بيتحدد بالدراسة المتطرفة، والعدد صغير جدًا، فمينفعش تبني عليها برنامج كامل لوحده.",
+       "en": "The quality-of-life gain exists but its size depends on the outlier, and the evidence base is very small, so it cannot carry a whole programme on its own."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال مهم على إزاي دراسة واحدة بتضخم نتيجة ميتا-أناليز، وده بيتكرر في كل تخصص.",
+     "en": "A useful example of one study inflating a meta-analysis result, which recurs in every specialty."
+    },
+    "source": {
+     "label": {
+      "ar": "Front Cardiovasc Med",
+      "en": "Front Cardiovasc Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43249414/"
+    }
+   },
+   {
+    "title": {
+     "ar": "سيولة مزدوجة بعد استخراج الجلطة في سكتة خفيفة: مفيش فرق واضح في النتيجة الوظيفية",
+     "en": "Dual antiplatelet therapy after thrombectomy in mild stroke: no clear difference in function"
+    },
+    "meta": {
+     "ar": "Front Cardiovasc Med · ١٤ ديسمبر ٢٠٢٦ · ٢٧٣ مريضًا",
+     "en": "Front Cardiovasc Med · 14 December 2026 · 273 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "بعد استخراج الجلطة في سكتة خفيفة، مين محتاج سيولة مزدوجة ومين تكفيه واحدة، والدليل العشوائي لسه مش حاسم.",
+       "en": "After thrombectomy in a mild stroke, who needs dual antiplatelet therapy and who is fine with one drug is unclear, and randomised evidence is not settled."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "cohort رجعي في مركز واحد: ٢٧٣ مريض NIHSS عند الدخول ٥ أو أقل (١٧٣ سيولة مزدوجة و١٠٠ واحدة)، والنتيجة الأساسية درجة Rankin من ٠ لـ١ في ٩٠ يوم، مع أربع طرق تحليل بأوزان مختلفة لتفادي تحيّز الاختيار.",
+       "en": "A single-centre retrospective cohort of 273 patients with an admission NIHSS of 5 or less (173 on dual and 100 on single therapy), with the primary outcome of a 90-day Rankin score of 0 to 1, analysed four ways with different weighting to address selection."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "النتيجة حصلت في ١٣٠ من ١٧٣ (٧٥٫١٪) مع المزدوجة و٧٢ من ١٠٠ (٧٢٫٠٪) مع الواحدة. الأودز نسبت (odds ratios) اختلفت حسب التحليل: ١٫١٨ (0.67–2.05) غير معدّل، ٠٫٩٢ معدّل، ٠٫٧٣ بعد تعديل NIHSS بعد ٢٤ ساعة، و٠٫٥٥ في التحليل المقيّد بمن لم يتدهور. تدهور مبكر حصل في ١٧ و١٨ مريضًا، ونزف داخل القحف بعد ٢٤ ساعة في ٢ و١.",
+       "en": "The outcome occurred in 130 of 173 (75.1%) on dual therapy and 72 of 100 (72.0%) on single. Odds ratios varied by analysis: 1.18 (0.67-2.05) unadjusted, 0.92 adjusted, 0.73 after weighting on 24-hour NIHSS, and 0.55 in the analysis restricted to those who did not deteriorate. Early deterioration occurred in 17 and 18 patients, and intracranial haemorrhage after 24 hours in 2 and 1."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "فترات الثقة واسعة لدرجة إنها بتشمل فايدة وضرر مهمين، فالدراسة مش بتثبت تكافؤ ولا تفوق، والقرار لسه للتجارب.",
+       "en": "The confidence intervals are wide enough to include both important benefit and harm, so the study establishes neither equivalence nor superiority and the decision stays with trials."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إن اختيار طريقة التحليل بيغير اتجاه النتيجة، وده درس في قراءة الدراسات المشاهدة.",
+     "en": "It shows that the analytic choice flips the direction of the result, a lesson in reading observational work."
+    },
+    "source": {
+     "label": {
+      "ar": "Front Cardiovasc Med",
+      "en": "Front Cardiovasc Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43249507/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "إجماع أخيل الجزء التاني: إعادة التأهيل والعودة للرياضة، أغلب التوصيات بدرجة C أو D",
+     "en": "Achilles consensus part 2: rehabilitation and return to sport, most recommendations grade C or D"
+    },
+    "meta": {
+     "ar": "KSSTA · ٢٧ ديسمبر ٢٠٢٦ · إجماع ٣٥ خبيرًا",
+     "en": "KSSTA · 27 December 2026 · consensus of 35 experts"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "بعد قرار علاج قطع وتر أخيل، أسئلة إعادة التأهيل والعودة للرياضة والمضاعفات بتتكرر، والأدبيات متضاربة.",
+       "en": "After the treatment decision for Achilles rupture, questions about rehabilitation, return to sport and complications recur, and the literature conflicts."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "إجماع رسمي بمنهجية ESSKA: ٣٥ خبيرًا، لجنة توجيه صاغت الأسئلة وراجعت الأدبيات، ومجموعة تقييم صوتت بدرجات توصية على مقياس ليكرت، ثم مراجعة أقران للتطبيق الجغرافي.",
+       "en": "A formal consensus using ESSKA methodology: 35 experts, a steering group that framed questions and reviewed the literature, a rating group voting on statements with recommendation grades, then peer review for geographical adaptability."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الجزء التاني غطى ١٨ سؤالًا من ٣٢ في ٣ محاور، واتفقوا اتفاق قوي على ١٤ عبارة ونسبي على ٤، بوسيط ٩ من ١٠. ٤ عبارات بس بدرجة توصية A أو B، و١٥ بدرجة C أو D، يعني أغلب التوصيات مبنية على دليل ضعيف.",
+       "en": "Part two covered 18 of 32 questions across three themes, with strong agreement on 14 statements and relative on 4, at a median of 9 out of 10. Only four statements carried a grade A or B recommendation and fifteen grade C or D, meaning most guidance rests on weak evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الإجماع مفيد كإطار عملي، لكن درجة الدليل المنخفضة في أغلب العبارات لازم تتنقل للمريض، خصوصًا في توقيت العودة للرياضة.",
+       "en": "The consensus is useful as a practical frame, but the low evidence grade behind most statements must reach the patient, especially on return-to-sport timing."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيدي جدول عملي للمتابعة بعد القطع، مع معرفة إنه اتفاق خبراء مش دليل قوي.",
+     "en": "It gives a practical follow-up framework after rupture, while showing it is expert agreement rather than strong evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244467/"
+    }
+   },
+   {
+    "title": {
+     "ar": "منظار الورك: القيم الوظيفية قبل الجراحة بتتنبأ بتوقيت الوصول للنتيجة، والعلاقة غير خطية",
+     "en": "Hip arthroscopy: preoperative scores predict the timing of meaningful improvement, non-linearly"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٧ ديسمبر ٢٠٢٦ · ١٢٣١ مريضًا",
+     "en": "Arthroscopy · 27 December 2026 · 1,231 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "مريض بيسأل بعد منظار الورك: هتحسن إمتى؟ والتنبؤ المبني على القيم الأولية مش دقيق.",
+       "en": "A patient asks after hip arthroscopy when they will improve, and prediction from baseline scores is imprecise."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل لمرضى منظار ورك لتصادم الورك بمتابعة سنتين أو أكتر، مع نماذج بقاء عشوائية للغابة لبناء تنبؤ فردي لوقت الوصول للفرق الأدنى المهم والفايدة الجوهرية والحالة المقبولة، مع استبعاد حالات معينة.",
+       "en": "An analysis of patients having hip arthroscopy for femoroacetabular impingement with at least two years of follow-up, using random survival forests to model individual time to the minimal important difference, substantial clinical benefit and acceptable symptom state, with defined exclusions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٢٣١ مريضًا، متوسط العمر ٣٢٫٦ سنة، ومتوسط المتابعة ٥٫٧ سنة. الوصول للفرق المهم في ٨٧٪، والفايدة الجوهرية ٥٦٫٣٪، والحالة المقبولة ٦١٫١٪. متوسط الوقت ١٠٥ يوم للفرق المهم و١٣٧ للفايدة الجوهرية و١٢٩ للحالة المقبولة. قدرة التمييز كانت ممتازة للفرق المهم (٠٫٨٢) ومقبولة للفايدة الجوهرية (٠٫٧٢) والحالة المقبولة (٠٫٦٩).",
+       "en": "There were 1,231 patients, mean age 32.6 and mean follow-up 5.7 years. The minimal important difference was reached by 87%, substantial benefit by 56.3% and acceptable state by 61.1%. Mean times were 105 days for the important difference, 137 for substantial benefit and 129 for acceptable state. Discrimination was excellent for the important difference (0.82) and acceptable for substantial benefit (0.72) and acceptable state (0.69)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الرقم الواقعي اللي تقوله للمريض حوالي ٣–٤ شهور، والتنبؤ الفردي أدق في الفرق المهم وأضعف في الفايدة الجوهرية.",
+       "en": "The realistic number to tell the patient is about three to four months, and individual prediction is stronger for the important difference than for substantial benefit."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخلي كلامك مع المريض عن التوقيت مبني على أرقام مش تقدير.",
+     "en": "It puts your conversation about timing on numbers rather than a guess."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243596/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "كيس بروتيني بطني بعد شنت المخ: نادر، وبيظهر بعد سنين من التركيب",
+     "en": "Abdominal pseudocyst after a ventricular shunt: rare, and appears years after insertion"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٧ ديسمبر ٢٠٢٦ · ١٥٧٨ مريضًا",
+     "en": "World Neurosurg · 27 December 2026 · 1,578 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "كيس بروتيني بطني حول نهاية الشنت البطنية مضاعفة معروفة، لكن معدلها وعوامل الخطر وتوقيتها مش موثقين كفاية.",
+       "en": "An abdominal pseudocyst around the peritoneal end of a shunt is a known complication, but its rate, risk factors and timing are not well documented."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة حالات مؤسسية لكل المرضى اللي اتركبلهم شنت بطيني، مع متابعة، وتحليل وصفي للمعدل والتوقيت والحضانات والنتايج.",
+       "en": "An institutional case review of all patients who had a ventricular shunt, with follow-up, and a descriptive analysis of rate, timing, cultures and outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٥ حالة من ١٥٧٨ مريضًا، يعني ١٫٦٪. متوسط الوقت من تركيب الشنت للتشخيص ٣٦ شهرًا، ومتوسط زمن المتابعة ٦ سنين. ٦٨٪ من الحالات أطفال. المزرعة كانت موجبة في ٥ من ١٩ و٧ من ٢٥ حسب المجموعة، يعني نسبة كبيرة عقيمة.",
+       "en": "Twenty-five cases among 1,578 patients, or 1.6%. The median interval from shunt insertion to diagnosis was 36 months and median follow-up was 6 years. Sixty-eight percent of cases were children. Cultures were positive in 5 of 19 and 7 of 25 depending on the group, so a substantial share were sterile."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المضاعفة نادرة لكن مش بتحصل قريب من الجراحة، فمتابعة الطفل بعد سنين لسه مهمة، والنتيجة العقيمة بتغيّر القرار عن إعادة الشنت.",
+       "en": "The complication is uncommon but does not present close to surgery, so follow-up years later still matters, and a sterile result changes the decision about re-shunting."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيحبّ يخليك تفكر في الكيس البطني في أي طفل بشنت وعنده أعراض بطن متكررة، حتى لو بعد سنين.",
+     "en": "It keeps the abdominal pseudocyst in mind for any shunted child with recurrent abdominal symptoms, even years later."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243865/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "تجربة عشوائية: قطع البنكرياس بالموجات الراديوية قلل الناسور مقارنة بالستيبلر في استئصال الذيل",
+     "en": "Randomised trial: radiofrequency transection cut pancreatic fistula versus stapler in distal pancreatectomy"
+    },
+    "meta": {
+     "ar": "Ann Surg · ٢٧ ديسمبر ٢٠٢٦ · ٩٦ مريضًا محللًا",
+     "en": "Ann Surg · 27 December 2026 · 96 analysed"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الناسور البنكرياسي بعد استئصال الذيل أشهر مضاعفة، وأفضل طريقة لإغلاق البنكرياس لسه محل خلاف.",
+       "en": "Pancreatic fistula after distal pancreatectomy is the commonest complication, and the best way to close the gland is still debated."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية متعددة المراكز (TRANSPAIRE) قارنت القطع بالموجات الراديوية مع الستيبلر في استئصال البنكرياس الأيسر، والنتيجة الأساسية الناسور السريري حسب تعريف ISGPS.",
+       "en": "A multicentre randomised trial (TRANSPAIRE) comparing radiofrequency transection with stapler in left pancreatectomy, with clinically relevant fistula by ISGPS definition as the primary outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٩٦ مريضًا في التحليل. الناسور ١٧٫٤٪ مع الموجات الراديوية مقابل ٣٦٪ مع الستيبلر، OR ٢٫٦٧ (1.03–6.93) لصالح الموجات، P=0.044. الناسور درجة C حصل في ٣ حالات كلها في مجموعة الستيبلر. مفيش فرق في النزف ولا إعادة الجراحة.",
+       "en": "Ninety-six patients were analysed. Fistula occurred in 17.4% with radiofrequency versus 36.0% with stapler, odds ratio 2.67 (1.03-6.93) favouring radiofrequency, P=0.044. Grade C fistula occurred in three patients, all in the stapler arm. There was no difference in bleeding or reoperation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده دليل عشوائي، فممكن تقول إن الطريقة الجديدة بتقلل الناسور، بس الحد الأعلى لفترة الثقة قريب من ١ والعدد صغير، فالتأكيد محتاج تجربة أكبر.",
+       "en": "This is randomised evidence, so you can say the new method reduces fistula, but the upper confidence bound sits near one and the numbers are small, so confirmation needs a larger trial."
+      }
+     }
+    ],
+    "why": {
+     "ar": "درس في إزاي تقرا نتيجة عشوائية موجبة بحجم صغير من غير مبالغة.",
+     "en": "A lesson in reading a small positive randomised result without overselling it."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Surg",
+      "en": "Ann Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244158/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تسريب المفاغرة بيأثر نفسيًا على الجراح نفسه: مراجعة منهجية لخمس دراسات",
+     "en": "Anastomotic leak affects the surgeon psychologically: a systematic review of five studies"
+    },
+    "meta": {
+     "ar": "World J Surg · ٢٧ ديسمبر ٢٠٢٦ · ٥١١ جراحًا",
+     "en": "World J Surg · 27 December 2026 · 511 surgeons"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تسريب المفاغرة مضاعفة بتتكلم عنها دايما من ناحية المريض، وأثرها على الجراح اللي عمل العملية مش مدروس.",
+       "en": "Anastomotic leak is always discussed from the patient side, and its effect on the surgeon who operated is not well studied."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية للأدبيات عن الأثر النفسي لتسريب المفاغرة على جراحي القولون والمستقيم، مع تجميع النتايج الوصفية.",
+       "en": "A systematic review of the literature on the psychological impact of anastomotic leak on colorectal surgeons, pooling descriptive findings."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥ دراسات شملت ٥١١ جراحًا. النتايج المتكررة: شعور بالذنب والقلق والضغط، وتأثير على الثقة في القرار، ونداءات للتوجيه والدعم بعد الحدث.",
+       "en": "Five studies covering 511 surgeons. Recurring findings were guilt, anxiety and stress, an effect on confidence in decision-making, and calls for mentoring and support after the event."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المراجعة وصفية وصغيرة، فمفيش أرقام تقول نسبة الجراحين المتأثرين، لكنها بتفتح موضوع مش بيتكلم عنه حد في الجراند راند.",
+       "en": "The review is descriptive and small, so there are no numbers for how many surgeons are affected, but it opens a subject nobody raises at grand round."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو انت في جراحة، الموضوع ده هيقابلك، ومعرفته مقدمًا بتغير طريقة تعاملك مع نفسك بعد مضاعفة.",
+     "en": "If you go into surgery this will meet you, and knowing it in advance changes how you treat yourself after a complication."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244636/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "وخز إبر صيني مع سيرترالين في الاكتئاب المتوسط: تحسن بسيط إضافي في مقياس HAMD-17",
+     "en": "Acupuncture plus sertraline in moderate depression: a small added HAMD-17 improvement"
+    },
+    "meta": {
+     "ar": "JAMA Netw Open · ٢٨ ديسمبر ٢٠٢٦ · ٦١٣ مريضًا عشوائيًا",
+     "en": "JAMA Netw Open · 28 December 2026 · 613 randomised"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الوخز بالإبر منتشر في علاج الاكتئاب، والتجارب السابقة صغيرة أو مش عمياء كفاية.",
+       "en": "Acupuncture is widely used for depression, and earlier trials were small or not adequately blinded."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية عاملة بمُحاكاة، تصميم ٢×٢، في ٩ مستشفيات: وخز حقيقي أو وهمي مع سيرترالين أو دواء وهمي، ١٢ أسبوع، والنتيجة الأساسية تغير مقياس HAMD-17.",
+       "en": "A randomised, sham-controlled 2x2 factorial trial across nine hospitals: real or sham acupuncture with sertraline or placebo, over 12 weeks, with change in HAMD-17 as the primary outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦١٣ عشوائيًا و٥٣٩ في التحليل الأساسي. الانخفاض في HAMD-17 بعد ١٢ أسبوع: ١١٫٠ مع الوخز الحقيقي وسيرترالين، ١٠٫٧ مع الحقيقي ودواء وهمي، ١٠٫٠ مع الوهمي وسيرترالين، ٩٫٢ مع الوهمي والدواء الوهمي. الوخز الحقيقي أفضل من الوهمي بفرق ١٫٢٤ نقطة (0.50–1.99)، P=0.001. مفيش تفاعل بين الوخز والسيرترالين. أعراض جانبية في ١٠٫٧٪ ومتشابهة بين المجموعات.",
+       "en": "Of 613 randomised, 539 entered the primary analysis. HAMD-17 fell by 11.0 points with real acupuncture plus sertraline, 10.7 with real plus placebo, 10.0 with sham plus sertraline, and 9.2 with sham plus placebo. Real acupuncture beat sham by 1.24 points (0.50-1.99), P=0.001. There was no acupuncture-by-sertraline interaction. Adverse events occurred in 10.7% and were similar across arms."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "فرق نقطة وربع على مقياس من ٥٢ صغير جدًا سريريًا، والتجربة مش بتدعم إن الوخز يغني عن الدوا. الأهم إن التصميم العمياء كان سليم، فالنتيجة موثوقة في حجمها الصغير.",
+       "en": "A difference of about one and a quarter points on a 52-point scale is very small clinically, and the trial does not support acupuncture replacing medication. What matters is that the blinding held, so the small effect size is trustworthy."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال نضيف على إن نتيجة عشوائية موجبة ممكن تكون صغيرة لدرجة مش مهمة للمريض.",
+     "en": "A clean example of a positive randomised result that is too small to matter to the patient."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Netw Open",
+      "en": "JAMA Netw Open"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43245249/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الحرمان الاقتصادي بيعني مسافة أطول لمستشفى صدمات مؤهل: تحليل لـ٢٥٧٠٨ منطقة",
+     "en": "Economic deprivation means longer travel to a trauma centre: an analysis of 25,708 areas"
+    },
+    "meta": {
+     "ar": "JAMA Netw Open · ٢٨ ديسمبر ٢٠٢٦ · ٣٢٥ مليون أمريكي",
+     "en": "JAMA Netw Open · 28 December 2026 · 325 million residents"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الوصول لمستشفى صدمات من المستوى الأول أو التاني بيعتمد على المسافة، وسؤال العدالة في التوزيع مفتوح.",
+       "en": "Access to a level I or II trauma centre depends on distance, and the equity question is open."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل مكاني مقطعي لكل المناطق الإحصائية الأمريكية، بيربط مؤشر الحرمان الاقتصادي (ADI) بزمن السفر لأقرب مركز صدمات مؤهل، مع نماذج معدّلة.",
+       "en": "A cross-sectional geospatial analysis of US census areas, linking the area deprivation index to travel time to the nearest qualifying trauma centre, with adjusted models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٥٧٠٨ منطقة و٣٢٥ مليون نسمة. ٣٧٫١٪ من المناطق في أقل من ٣٠ دقيقة، و٣٠٫١٪ بين ٣٠ و٦٠ دقيقة، و٣٢٫٨٪ أكتر من ٦٠ دقيقة. متوسط الحرمان زاد مع المسافة: ٥١٫٥ في الريف القريب مقابل ٧١٫٢ في الريف البعيد. كل زيادة ١٠ نقاط مئوية في الحرمان كانت مرتبطة بأودز أقل للقرب من المركز: ٠٫٤٨ (0.46–0.49) في الريف و٠٫٧٣ (0.69–0.77) في الحضر.",
+       "en": "There were 25,708 areas and 325 million residents. Some 37.1% were under 30 minutes from a centre, 30.1% between 30 and 60 minutes, and 32.8% over 60 minutes. Mean deprivation rose with travel time, from 51.5 in nearby rural areas to 71.2 in remote rural ones. Each 10-percentile rise in deprivation was associated with lower odds of being close to a centre: 0.48 (0.46-0.49) in rural and 0.73 (0.69-0.77) in urban areas."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفقر والمسافة بيتحركوا مع بعض، فالوصول للصدمات مش قضية نقل بس. ده ارتباط في تحليل مقطعي، مش إثبات سببية.",
+       "en": "Poverty and distance move together, so trauma access is not only a transport problem. This is an association in cross-sectional data, not proof of cause."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوسّع نظرتك للصحة العامة: التخطيط الصحي لازم يشوف الخرايط الاجتماعية مش المستشفيات بس.",
+     "en": "It widens your view of public health: planning has to look at social maps, not just hospitals."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Netw Open",
+      "en": "JAMA Netw Open"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43245247/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "تلوث هواء البيت مرتبط بالربا والشعبية عند الأطفال: مراجعة لـ٢٨٧ دراسة",
+     "en": "Household air pollution is associated with childhood asthma and wheeze: 287 studies"
+    },
+    "meta": {
+     "ar": "JAMA Pediatr · ٢٨ ديسمبر ٢٠٢٦ · ٤٫٣٨ مليون مشارك",
+     "en": "JAMA Pediatr · 28 December 2026 · 4.38 million participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تلوث الهواء جوه البيت مصدر مهم للأعراض التنفسية عند الأطفال، لكن حجم الأثر لكل ملوث مش مجمّع.",
+       "en": "Indoor air pollution is an important source of respiratory symptoms in children, but the pooled effect for each pollutant had not been gathered."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لدراسات مشاهدة عن ملوثات البيت (غبار المنزل، التدخين السلبي، المركبات العضوية المتطايرة، الصراصير، العفن، السجاد) والربا والصفير في الأطفال، مع تحليل مجموعات.",
+       "en": "A systematic review and meta-analysis of observational studies on household pollutants (house dust mite, secondhand smoke, volatile organic compounds, cockroach, mould, carpet) and asthma or wheeze in children, with subgroup analysis."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٨٧ دراسة و٤٣٨٢٢٣٧ مشاركًا في ٣٠ دولة. معدل انتشار الربا من ١٫٩٪ لـ٢١٫٣٪ (وسيط ٧٫١٪). الأودز المجمّعة للربا: غبار المنزل ١٫٣٨ (1.32–1.45)، التدخين السلبي ١٫٢٩ (1.25–1.34)، المركبات العضوية ١٫٣٦ (1.22–1.51)، الصراصير ١٫٣٥ (1.20–1.51). للصفير: ١٫٥٥ و١٫٣٨ و١٫٣٦ و١٫٥٣ بنفس الترتيب. أقوى ارتباط كان لفترة ما قبل الولادة في غبار المنزل (١٫٥٣) والتدخين السلبي (١٫٤٢)، والارتباطات أقوى في الدول ذات الدخل المنخفض والمتوسط.",
+       "en": "The review covered 287 studies and 4,382,237 participants in 30 countries. Asthma prevalence ranged from 1.9% to 21.3% (median 7.1%). Pooled odds ratios for asthma were 1.38 (1.32-1.45) for house dust mite, 1.29 (1.25-1.34) for secondhand smoke, 1.36 (1.22-1.51) for volatile organic compounds and 1.35 (1.20-1.51) for cockroach. For wheeze the figures were 1.55, 1.38, 1.36 and 1.53 respectively. The strongest associations were for prenatal exposure to dust mite (1.53) and secondhand smoke (1.42), and associations were stronger in low- and middle-income regions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام كلها ارتباط، وحجمها صغير إلى متوسط، لكنها مجمّعة من ملايين الأطفال فبتدعم نصيحة تقليل التعرض في البيت، خصوصًا في الحمل.",
+       "en": "All of these are associations of small to moderate size, but they come from millions of children and support advice to reduce household exposure, especially in pregnancy."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تسأل عن البيت مش بس عن البخاخة، وده بيفرق في العيادة.",
+     "en": "It makes you ask about the home and not just the inhaler, which changes the clinic visit."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Pediatr",
+      "en": "JAMA Pediatr"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43245239/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "السمنة الأمومية الشديدة: المخاطر بتزيد مع كل درجة BMI، وأشدها فوق ٥٠",
+     "en": "Severe maternal obesity: risk rises with every BMI band, steepest above 50"
+    },
+    "meta": {
+     "ar": "BJOG · ٢٧ ديسمبر ٢٠٢٦ · ٣٠ مليون ولادة",
+     "en": "BJOG · 27 December 2026 · 30 million births"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "السمنة الشديدة بقت شائعة، لكن الفروق في المخاطر بين درجاتها المختلفة (٤٠ لـ٥٠ لـ٦٠ وأكتر) مش موصوفة بدقة.",
+       "en": "Severe obesity is now common, but how risk differs between its bands (40 to 50 to 60 and above) has not been described precisely."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل سكاني كبير لكل الولادات في فترة الدراسة، مع تقسيم الأمهات حسب فئة BMI، ونماذج معدّلة للنتايج الأمومية والوليدية.",
+       "en": "A large population analysis of all births in the study period, grouping mothers by BMI category with adjusted models for maternal and neonatal outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٩٩٨٤٢٦٩ ولادة، منها ١٧٧٨٧٦٥ (٥٫٩٪) لأمهات بسمنة شديدة. الأودز المعدّلة للتشنجات (eclampsia) زادت مع الدرجة: ٢٫٢٥ (2.19–2.30) عند BMI ٤٠–٤٩٫٩، و٢٫٦٣ (2.49–2.78) عند ٥٠–٥٩٫٩، و٢٫٧٧ (2.38–3.22) عند ٦٠ وأكتر. دخول العناية المركزة للأم زاد أساسًا فوق ٥٠: ١٫٨٤ (1.72–1.98) و٣٫١٢ (2.68–3.63). درجة أبغار منخفضة عند ٥ دقايق ١٫٥٤ و١٫٩١ و٢٫٤٤ بنفس الترتيب.",
+       "en": "There were 29,984,269 births, of which 1,778,765 (5.9%) were to women with severe obesity. Adjusted odds of eclampsia rose by band: 2.25 (2.19-2.30) at BMI 40-49.9, 2.63 (2.49-2.78) at 50-59.9, and 2.77 (2.38-3.22) at 60 or above. Maternal intensive care admission rose mainly above 50, at 1.84 (1.72-1.98) and 3.12 (2.68-3.63). Low five-minute Apgar scores were 1.54, 1.91 and 2.44 in the same order."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "العلاقة بالجرعة واضحة، والقفزة الحقيقية في خطر العناية عند ٥٠ وأكتر، فده بيستاهل تصنيف أعلى من مجرد سمنة.",
+       "en": "The dose relationship is clear and the real jump in critical-care risk comes at 50 and above, which deserves its own risk category."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغيّر طريقة كلامك عن الخطر مع مريضة BMI ٥٢ مقارنة بواحدة ٤٢، والفرق كبير.",
+     "en": "It changes how you discuss risk with a patient at BMI 52 compared with one at 42, and the gap is large."
+    },
+    "source": {
+     "label": {
+      "ar": "BJOG",
+      "en": "BJOG"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244423/"
+    }
+   },
+   {
+    "title": {
+     "ar": "تصلب الكيس بالكحول في بطانة الرحم المهاجرة بيحافظ على مخزون المبيض أكتر من الاستئصال",
+     "en": "Alcohol sclerotherapy of an endometrioma preserves ovarian reserve better than cystectomy"
+    },
+    "meta": {
+     "ar": "AJOG Glob Rep · ٢٨ نوفمبر ٢٠٢٦ · ١٦ دراسة، ١١٤١ مريضة",
+     "en": "AJOG Glob Rep · 28 November 2026 · 16 studies, 1,141 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "استئصال كيس بطانة الرحم بيقلل مخزون المبيض، والتصلب بالكحول بديل أرخص وأقل تدخلًا، ومقارنتهما غير محسومة.",
+       "en": "Excision of an endometrioma reduces ovarian reserve and alcohol sclerotherapy is a cheaper, less invasive alternative, with the comparison unsettled."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لـ١٦ دراسة (٣ عشوائية و١٣ مشاهدة) قارنت التصلب بالكحول مع الاستئصال، والنتيجة الأساسية هرمون AMH، ومعاها نتايج أطفال الأنابيب والمضاعفات والتكرار.",
+       "en": "A systematic review and meta-analysis of 16 studies (3 randomised, 13 observational) comparing alcohol sclerotherapy with cystectomy, with AMH as the main outcome and IVF results, complications and recurrence alongside."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١١٤١ مريضة (٥٥٥ تصلب و٥٨٦ استئصال). الانخفاض في AMH كان أكبر مع الاستئصال بفرق ٠٫٧٦ نانوغرام/مل (0.45–1.07)، وثابت في التحليلين العشوائي والمشاهد. في أفواج أطفال الأنابيب كان التصلب مرتبط بعدد أكبر من البويضات (فرق ٣٫٦٧) والبويضات الناضجة MII (٢٫٣٧) ومعدل حمل أعلى (RR ١٫٥٨، 1.06–2.34). المضاعفات والتكرار متقاربين. درجة اليقين متوسطة لـAMH في التجارب، ومنخفضة جدًا لنتايج البويضات والحمل.",
+       "en": "The analysis covered 1,141 patients (555 sclerotherapy, 586 cystectomy). The fall in AMH was larger with cystectomy by 0.76 ng/mL (0.45-1.07), consistent across randomised and observational subgroups. In IVF cohorts sclerotherapy was associated with more oocytes (difference 3.67), more mature MII oocytes (2.37) and a higher pregnancy rate (risk ratio 1.58, 1.06-2.34). Complications and recurrence were similar. Certainty was moderate for AMH in trials and very low for oocyte and pregnancy outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الحفاظ على المخزون دليل متوسط الجودة، لكن فوايد الحمل بتبقى فرضية مش حقيقة، والقرار بيتوقف على رغبة المريضة في الحمل وتقييم الكيس.",
+       "en": "Ovarian-reserve preservation has moderate-certainty support, but the pregnancy benefit stays a hypothesis rather than a fact, so the choice turns on the patient's fertility plans and cyst assessment."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تعرض بديل محافظ بمعلومات صحيحة، وتفرّق بين دليل متوسط ودليل ضعيف جدًا.",
+     "en": "It lets you offer a conservative option with accurate information, and separates moderate from very low certainty evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "AJOG Glob Rep",
+      "en": "AJOG Glob Rep"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43249222/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "درجة الخطر الجيني لسرطان البروستاتا مابتعملش ضيق نفسي: ٩٣٦ مشاركًا",
+     "en": "A polygenic risk score for prostate cancer causes no psychological distress: 936 participants"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٧ ديسمبر ٢٠٢٦ · ٩٣٦ مشاركًا",
+     "en": "BJU Int · 27 December 2026 · 936 participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "لو هتستخدم درجة خطر جينية لتحديد من يعمل فحص بروستاتا، لازم تتأكد إن معرفة الدرجة مش بتضر نفسيًا.",
+       "en": "If a polygenic risk score is going to decide who gets prostate screening, you need to know that learning the score does no psychological harm."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "برنامج BARCODE1: مشاركون استلموا درجة خطر جينية، وكمّلوا استبيانات عن الضيق العام والخاص بالسرطان وجودة الحياة والصحة النفسية ومعرفة الخطر، مع مقارنة بين مجموعات الخطر وعلى الوقت.",
+       "en": "Within the BARCODE1 programme, participants received a polygenic risk score and completed questionnaires on general and cancer-specific distress, quality of life, psychological health and risk perception, compared between risk groups and over time."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٩٣٦ مشاركًا كمّلوا الاستبيانات، منهم ٩٦ في مجموعة الخطر العالي. مفيش مستويات مقلقة من الضيق العام أو الخاص بالسرطان ولا جودة حياة سيئة على مستوى الفوج كله، ولا فروق مع الوقت أو بين المجموعات. الفرق الوحيد كان في إدراك الخطر، وده كان متوافق مع المعلومات اللي اتقالت لكل مجموعة.",
+       "en": "Nine hundred and thirty-six participants completed the questionnaires, 96 of them in the high-risk group. There were no clinically concerning levels of general or cancer-specific distress and no poor quality of life across the cohort, and no differences over time or between risk groups. The only difference was in risk perception, which matched the information given to each group."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة مطمّنة لتطبيق الدرجات الجينية، بس الفوج متطوعين في برنامج بحثي، فالتعميم على العيادة العادية محتاج حذر.",
+       "en": "The result supports using risk scores in practice, but the cohort volunteered for a research programme, so generalising to routine clinic needs care."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو حد سألك في العيادة: الدرجة الجينية مش هتقلق المريض، والدليل بدأ يتجمع.",
+     "en": "If a patient asks in clinic, the risk score does not appear to upset people, and the evidence is starting to build."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244430/"
+    }
+   },
+   {
+    "title": {
+     "ar": "عدم تحمّل BCG في سرطان المثانة: مفيش زيادة مؤكدة في الانتكاس، لكن الخطر مش مستبعد",
+     "en": "BCG intolerance in bladder cancer: no confirmed rise in recurrence, but risk is not excluded"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٧ ديسمبر ٢٠٢٦ · ١٧٤٩ مريضًا",
+     "en": "BJU Int · 27 December 2026 · 1,749 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ناس كتير بتوقف BCG بسبب الآثار الجانبية، والسؤال: هل ده بيزود خطر الانتكاس أو التقدم؟",
+       "en": "Many patients stop BCG because of side effects, and the question is whether that raises the risk of recurrence or progression."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج رجعية لمرضى سرطان المثانة غير العضلي اللي بدأوا BCG، مع نماذج خطر معدّلة ونماذج هامشية ونماذج لاند مارك للتعامل مع طبيعة عدم التحمل المتغيرة بالوقت.",
+       "en": "A retrospective cohort of patients with non-muscle-invasive bladder cancer starting BCG, with adjusted hazard models, marginal structural models and landmark analyses to handle the time-dependent nature of intolerance."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٧٤٩ مريضًا، عدم التحمل حصل في ١٧٨ (١٠٫٢٪) بعد وسيط ٦ شهور، و١١٩ منهم (٦٧٪) كانوا خدوا BCG كافي. بعد عدم التحمل حصل ٢٩ انتكاس عالي الدرجة و١٥ تقدم. الارتباط بالبقاء بلا انتكاس عالي الدرجة كان ١٫١٣ (0.76–1.67) وبالتقدم ١٫٤٢ (0.81–2.48)، يعني غير دال. فرق الخطر المعدّل للتقدم بعد ٥ سنين ٥٫٣ نقطة مئوية (−4.1 لـ16.5). في تحليل استكشافي لمن خدوا BCG كافي، عدم التحمل ارتبط ببقاء أسوأ بلا انتكاس (1.73، 1.01–2.96).",
+       "en": "Of 1,749 patients, 178 (10.2%) became intolerant after a median of six months and 119 of those (67%) had already had adequate BCG. After intolerance there were 29 high-grade recurrences and 15 progressions. The association with high-grade recurrence-free survival was 1.13 (0.76-1.67) and with progression 1.42 (0.81-2.48), neither significant. The standardised five-year risk difference for progression was 5.3 percentage points (-4.1 to 16.5). In an exploratory analysis of those who had adequate BCG, intolerance was associated with worse recurrence-free survival (1.73, 1.01-2.96)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش دليل قوي إن وقف BCG بيزود الانتكاس، لكن فترة الثقة مش بتستبعد زيادة مهمة، والمريض اللي وقفه بعد كورس كافي محتاج متابعة أقرب.",
+       "en": "There is no strong evidence that stopping BCG raises recurrence, but the interval does not exclude a meaningful increase, and the patient who stopped after an adequate course needs closer follow-up."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده القرار اللي بتاخده كل أسبوع في العيادة، والأرقام هنا بتوريك مساحة عدم اليقين.",
+     "en": "This is the decision you make weekly in clinic, and these numbers show the room for uncertainty."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244130/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "تحفيز الدماغ غير الجراحي مع مضاد الاكتئاب في الشباب: فرق كبير، لكن التقدير غير مباشر",
+     "en": "Non-invasive brain stimulation added to an antidepressant in youth: a large effect, indirectly estimated"
+    },
+    "meta": {
+     "ar": "Psychol Med · ٢٨ ديسمبر ٢٠٢٦ · ٣٦ تقريرًا، ٧٧٨٣ مشاركًا",
+     "en": "Psychol Med · 28 December 2026 · 36 reports, 7,783 participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الشباب المصابين باكتئاب متوسط أو شديد بيرفضوا أو مايستجيبوش للأدوية، والتحفيز غير الجراحي (TMS وtDCS) بديل، ومقارنته بالأدوية مش واضحة.",
+       "en": "Young people with moderate to severe depression often decline or do not respond to medication, and non-invasive brain stimulation (TMS, tDCS) is an alternative whose comparison with drugs is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "ميتا-أناليز شبكية لتجارب عشوائية قارنت مضادات الاكتئاب والتحفيز غير الجراحي ومزيجهما والدواء الوهمي في الشباب، والنتيجة شدة أعراض الاكتئاب.",
+       "en": "A network meta-analysis of randomised trials comparing antidepressants, non-invasive brain stimulation, their combination and placebo in young people, with depressive symptom severity as the outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٦ تقريرًا و٧٧٨٣ مشاركًا، و٢٧ وحدة تحليل دخلت الشبكة الأساسية. مضاد الاكتئاب أفضل من الدواء الوهمي بفرق معياري −٠٫١٥ (−0.23 لـ−0.08)، والتحفيز مع مضاد الاكتئاب أفضل من مضاد الاكتئاب لوحده بفرق −١٫٠٨ (−1.33 لـ−0.82). التحفيز لوحده مفيش فرق عن الدواء الوهمي، والتحفيز مع الدوا مقابل الوهمي −١٫٢٣ لكن التقدير غير مباشر بالكامل.",
+       "en": "Thirty-six reports covering 7,783 participants, with 27 analytic units in the primary network. Antidepressant beat placebo with a standardised difference of -0.15 (-0.23 to -0.08), and stimulation plus antidepressant beat antidepressant alone at -1.08 (-1.33 to -0.82). Stimulation alone did not differ from placebo, and stimulation plus drug versus placebo was -1.23 but that estimate was entirely indirect."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق الكبير جاي من المزيج، والأدلة عليه غير مباشرة، فمينفعش تعرضه كخطة مؤكدة. الرسالة العملية إن التحفيز لوحده مش بديل مثبت.",
+       "en": "The large effect comes from the combination and rests on indirect evidence, so it cannot be presented as a settled plan. The practical message is that stimulation alone is not an established substitute."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إزاي الميتا-أناليز الشبكية بتنتج أرقام قوية من دليل ضعيف، وده بيتكرر في الطب النفسي.",
+     "en": "It shows how network meta-analysis produces strong-looking numbers from weak evidence, a recurring pattern in psychiatry."
+    },
+    "source": {
+     "label": {
+      "ar": "Psychol Med",
+      "en": "Psychol Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244833/"
+    }
+   },
+   {
+    "title": {
+     "ar": "اللامبالاة (apathy) بتتوقع ضعف الاستمتاع بعدها بسنين، والعكس مش صحيح",
+     "en": "Apathy predicts lower capacity for pleasure years later, but not the reverse"
+    },
+    "meta": {
+     "ar": "Br J Psychiatry · ٢٨ ديسمبر ٢٠٢٦ · ٢٤٨٨ بالغًا",
+     "en": "Br J Psychiatry · 28 December 2026 · 2,488 adults"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اللامبالاة بتتخلط مع الاكتئاب والقلق في التقييم، وسؤال الاتجاه بينهم (مين بيسبق مين) مش محسوم.",
+       "en": "Apathy is conflated with depression and anxiety in assessment, and which comes first is unresolved."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل بيانات دراستين أفواج هولنديتين (NESDA وNESDO) على ٦ سنين، مع تحليل عاملي لللامبالاة والاكتئاب والقلق، ثم نماذج لتوقع كل عرض للآخر.",
+       "en": "An analysis of two Dutch cohort studies (NESDA and NESDO) over six years, with factor analysis of apathy, depression and anxiety, then models testing whether each symptom predicts the other over time."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣ عوامل للامبالاة (عدم الاكتراث والخمول، اللامبالاة المعرفية، اللامبالاة السلوكية) انفصلت عن عوامل الاكتئاب والقلق. بعد ضبط الاكتئاب، اللامبالاة مكنتش مرتبطة بالقلق (ρ = −٠٫٠١)، لكن ارتباطها بالاكتئاب فضل بعد ضبط القلق (ρ = ٠٫٣٧). اللامبالاة الأعلى توقعت قدرة أقل على الاستمتاع في الفترتين (β ٠٫٢٩ ثم ٠٫١٩) ومزاج مكتئب أسوأ من سنتين لـ٦ (β ٠٫١٧)، والعكس مش حصل. اللي عندهم لامبالاة عالية كانوا أكثر تسربًا من المتابعة.",
+       "en": "Three apathy factors (indifference and inertia, cognitive apathy, behavioural apathy) separated from depression and anxiety factors. After controlling for depression, apathy was not associated with anxiety (rho -0.01), while its link to depression survived controlling for anxiety (rho 0.37). Higher apathy predicted lower capacity for pleasure in both follow-up intervals (beta 0.29 then 0.19) and worse depressed mood from two to six years (beta 0.17), and the reverse did not hold. Those with high apathy dropped out of follow-up more often."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "اللامبالاة بُعد سريري مستقل، وسؤال المريض عنها بيكشف خطر بعد سنين. ده ارتباط في دراسة مشاهدة، مش سببية، والتسرب بيقلل قوة التقدير.",
+       "en": "Apathy is a separate clinical dimension and asking about it reveals risk years ahead. This is an association in observational data, not causation, and dropout weakens the estimate."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيضيف سؤال واحد للتقييم النفسي بتاعك، وهو سؤال محدش بيسأله عادة.",
+     "en": "It adds one question to your psychiatric assessment that almost nobody asks."
+    },
+    "source": {
+     "label": {
+      "ar": "Br J Psychiatry",
+      "en": "Br J Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244339/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: تعريف واحد مضبوط",
+   "en": "Today's tip · PPH: one precise definition"
+  },
+  "paragraphs": [
+   {
+    "ar": "اختار كلمة واحدة بتستخدمها كتير في الكلام الطبي وانت مش متأكد من تعريفها بالظبط، زي frailty أو sepsis-associated encephalopathy.",
+    "en": "Pick one word you use often in medical talk without being sure of its exact definition, such as frailty or sepsis-associated encephalopathy."
+   },
+   {
+    "ar": "افتح مرجع واحد، واكتب التعريف المضبوط في هامش نوتتك، ومعاه مثال واحد من مريض شفته بيطابقه.",
+    "en": "Open one reference and write the precise definition in the margin of your notes, with one example of a patient you saw who fits it."
+   }
+  ]
+ }
+}
