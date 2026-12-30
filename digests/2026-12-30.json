@@ -1,0 +1,984 @@
+{
+ "date": "2026-12-30",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "مسحوق موقف للنزف في جراحات منظم ضربات القلب: مفيش فرق واضح في الورم الدموي",
+     "en": "Haemostatic powder in device implant procedures: no clear difference in pocket haematoma"
+    },
+    "meta": {
+     "ar": "Circulation · ٢٩ ديسمبر ٢٠٢٦ · ١٠٣٩ مريضًا في تجربة عشوائية",
+     "en": "Circulation · 29 December 2026 · 1,039 patients in a randomised trial"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الورم الدموي حول جيب الجهاز من أشهر مضاعفات تركيب منظم ضربات القلب، والمساحيق الموقفة للنزف بتستخدم روتينيًا من غير دليل قوي.",
+       "en": "Pocket haematoma is among the commonest complications of pacemaker and ICD implantation, and haemostatic powders are used routinely without strong evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة POWDER-CIED: المرحلة الرابعة، متعددة المراكز، عشوائية، المريض ومقيّم النتيجة معمّيين، قارنت مسحوق متعدد السكريات دقيق المسام مع الرعاية القياسية، والنتيجة الأساسية ورم دموي درجة ٢ أو أكتر في ٦ أسابيع.",
+       "en": "The POWDER-CIED trial: phase 4, multicentre, randomised, with patients and endpoint assessors blinded, comparing a microporous polysaccharide haemostat with standard care, with a grade 2 or higher pocket haematoma within six weeks as the primary outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٣٩ مريضًا في تحليل النية للعلاج. الورم الدموي درجة ٢ أو أكتر حصل في ٢٧ من ٥١٨ (٥٫٢٪) مع المسحوق و٢٨ من ٥٢١ (٥٫٤٪) في المجموعة الضابطة، أودز نسبت ٠٫٩٨ (0.58–1.67)، P=0.947. مفيش فرق في أي درجة ورم دموي لوحدها ولا في مجموع أي ورم دموي. CRP وكرات الدم البيضاء كانوا أعلى شوية مع المسحوق (٧٫١ مقابل ٥٫٦ ملغ/ل، و٨٫٣ مقابل ٧٫٨ ×١٠⁹/ل).",
+       "en": "Of 1,039 patients in the intention-to-treat analysis, a grade 2 or higher haematoma occurred in 27 of 518 (5.2%) with the powder and 28 of 521 (5.4%) in the control group, odds ratio 0.98 (0.58-1.67), P=0.947. There was no difference for any individual grade or for any haematoma combined. CRP and white cell count were slightly higher with the powder (7.1 versus 5.6 mg/L, and 8.3 versus 7.8 x10^9/L)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستخدام الروتيني للمسحوق مقللش الورم الدموي في تجربة كبيرة كفاية عشان تلاقي فرق لو موجود، والزيادة الطفيفة في مؤشرات الالتهاب محتاجة متابعة مش قلق.",
+       "en": "Routine use of the powder did not reduce haematoma in a trial large enough to detect a difference if one existed, and the small rise in inflammatory markers calls for watching rather than worry."
+      }
+     }
+    ],
+    "why": {
+     "ar": "ده مثال نضيف لتجربة عشوائية كبيرة نتيجتها سلبية، وبيعلمك إن السعر والروتين مش دليل.",
+     "en": "A clean example of a large randomised trial with a negative result, teaching that price and habit are not evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "Circulation",
+      "en": "Circulation"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43252410/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الديجوكسين بجرعة صغيرة في فشل القلب: مفيش فرق واضح بين الرجال والنساء",
+     "en": "Low-dose digoxin in heart failure: no clear difference between men and women"
+    },
+    "meta": {
+     "ar": "Eur J Heart Fail · ٢٨ ديسمبر ٢٠٢٦ · ١٠٠١ مريض من تجربة DECISION",
+     "en": "Eur J Heart Fail · 28 December 2026 · 1,001 patients from DECISION"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الديجوكسين بيتستخدم في فشل القلب من عشرات السنين، والسؤال هل تأثيره مختلف في النساء، والنساء أقل تمثيلًا في التجارب.",
+       "en": "Digoxin has been used in heart failure for decades, and whether its effect differs in women is open, with women under-represented in trials."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل مسبق من تجربة DECISION العشوائية، قسم المرضى حسب الجنس، والنتيجة الأساسية تدهور فشل القلب أو الوفاة القلبية الوعائية، مع مراقبة مستوى الديجوكسين في الدم.",
+       "en": "A prespecified analysis of the randomised DECISION trial, splitting patients by sex, with worsening heart failure or cardiovascular death as the outcome and serum digoxin levels monitored."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٠١ مريض، ٢٨٤ (٢٨٪) نساء. النساء كانوا أصغر سنًا وأعلى في الكسر القذفي وأقل في الرجفة الأذينية. مستوى الديجوكسين في الدم كان في المدى المستهدف في المجموعتين (وسيط ٠٫٦٠ نانوغرام/مل)، لكن الجرعة كانت أقل في النساء. بعد ٣ سنين النتيجة الأساسية في النساء ١٤٫١ مقابل ١٩٫٧ حدث لكل ١٠٠ مريض-سنة، RR ٠٫٧١ (0.38–1.32)، وفي الرجال ١٦٫٣ مقابل ١٩٫٢، RR ٠٫٨٥ (0.63–1.14)، والتفاعل P=0.610. الإسهال كان أكثر في النساء على الديجوكسين.",
+       "en": "There were 1,001 patients, 284 (28%) of them women. Women were younger, had a higher ejection fraction and less atrial fibrillation. Serum digoxin was within the target range in both groups (median 0.60 ng/mL) but the dose was lower in women. At three years the primary outcome in women was 14.1 versus 19.7 events per 100 patient-years, RR 0.71 (0.38-1.32), and in men 16.3 versus 19.2, RR 0.85 (0.63-1.14), interaction P=0.610. Diarrhoea was more common in women on digoxin."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش دليل على فرق في الأثر بين الجنسين، والفرق الحقيقي في الجرعة، فالمرأة محتاجة جرعة أقل عشان توصل لنفس المستوى.",
+       "en": "There is no evidence of a difference in effect between the sexes, and the real difference is dosing, with women needing a lower dose to reach the same level."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إن فروق الجرعة بين الجنسين حقيقية حتى لما فرق الأثر مش موجود.",
+     "en": "It shows that sex differences in dosing are real even when differences in effect are not."
+    },
+    "source": {
+     "label": {
+      "ar": "Eur J Heart Fail",
+      "en": "Eur J Heart Fail"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244524/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "إعادة بناء الرباط الخارجي للكاحل بالمنظار مرتبطة بثبات أفضل من العلاج غير الجراحي في عدم الاستقرار المزمن",
+     "en": "Arthroscopic lateral ankle ligament reconstruction is associated with better stability than non-surgical care in chronic instability"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٢٩ ديسمبر ٢٠٢٦ · ١٢٧ رياضيًا",
+     "en": "Arthroscopy · 29 December 2026 · 127 athletes"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "عدم استقرار الكاحل المزمن عند الرياضيين بيتعالج بتأهيل أو بجراحة، والمقارنة بينهم في نفس الإعداد نادرة.",
+       "en": "Chronic ankle instability in athletes is treated with rehabilitation or surgery, and comparisons between them in one setting are rare."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقارنة بمطابقة: الرياضيين اللي رفضوا الجراحة شكلوا مجموعة غير جراحية، ومجموعة مطابقة عملت إعادة بناء تشريحي للرباط الخارجي بالمنظار برقعة عضلة رقيقة، والمتابعة ٢٤ شهر على الأقل.",
+       "en": "A matched comparative study: athletes who declined surgery formed the non-surgical group, and a matched group had arthroscopic anatomic lateral ligament reconstruction with a gracilis autograft, with at least 24 months of follow-up."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٢٧ مريضًا (٥٤ غير جراحي و٧٣ جراحي)، متوسط العمر ٣٤٫٧ سنة ومتوسط المتابعة ٢٥ شهرًا. الكاحل الثابت (درجة Cumberland ٢٤ أو أكتر) كان ٦٧٫١٪ مع الجراحة مقابل ٣١٫٥٪ بدونها، P<0.001. الالتواء المتكرر ١٣٫٧٪ مقابل ٣٨٫٩٪، والإحساس بالخيانة ٢٨٫٨٪ مقابل ٥٠٪. العودة للرياضة كانت أسرع بدون جراحة (وسيط ٤ مقابل ٦ شهور)، ومعدل العودة الكلي متقارب (٧٧٫٨٪ مقابل ٦٠٫٣٪، P=0.05). ٣ مرضى (٤٫١٪) احتاجوا شيل المثبتات و٢ (٢٫٧٪) إعادة تثبيت.",
+       "en": "There were 127 patients (54 non-surgical, 73 surgical), mean age 34.7 and mean follow-up 25 months. A stable ankle (Cumberland score of 24 or more) was found in 67.1% after surgery versus 31.5% without it, P<0.001. Recurrent sprain was 13.7% versus 38.9%, and giving way 28.8% versus 50%. Return to sport was faster without surgery (median 4 versus 6 months) and overall return was similar (77.8% versus 60.3%, P=0.05). Three patients (4.1%) needed hardware removal and two (2.7%) revision stabilisation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الجراحة مرتبطة بثبات أفضل، لكن ده مستوى دليل ثالث بلا عشوائية، واللي رفضوا الجراحة ممكن يكونوا مختلفين من الأساس، فالقرار بيتناقش مع الرياضي مش يتفرض عليه.",
+       "en": "Surgery is associated with better stability, but this is level III evidence without randomisation, and those who declined surgery may have differed at baseline, so the choice is discussed with the athlete rather than imposed."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تعرف إيه اللي تقوله للرياضي عن المقايضة: ثبات أعلى مقابل عودة أبطأ للرياضة.",
+     "en": "It tells you what to say to an athlete about the trade-off: better stability against a slower return to sport."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43252898/"
+    }
+   },
+   {
+    "title": {
+     "ar": "واقع افتراضي ١٥ دقيقة قبل التخدير قلل القلق قبل جراحة الركبة في تجربة عشوائية صغيرة",
+     "en": "A 15-minute virtual reality session before anaesthesia reduced pre-operative anxiety in a small randomised trial"
+    },
+    "meta": {
+     "ar": "J Arthroplasty · ٢٨ ديسمبر ٢٠٢٦ · ٦٨ مريضًا عشوائيًا",
+     "en": "J Arthroplasty · 28 December 2026 · 68 randomised"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "القلق قبل جراحة استبدال الركبة بيأثر على التجربة والألم بعدها، والتدخلات الدوائية بتعمل آثار جانبية.",
+       "en": "Anxiety before knee replacement affects the experience and later pain, and drug treatments carry side effects."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في مركز واحد، معمّمة مفتوحة، قارنت ١٥ دقيقة واقع افتراضي غامر (مشاهد طبيعة وتنفس واسترخاء) مع الرعاية المعتادة في غرفة ما قبل التخدير، والنتيجة الأساسية القلق الفوري بمقياس APAIS.",
+       "en": "A single-centre, open-label randomised trial comparing 15 minutes of immersive virtual reality (nature scenes, breathing and relaxation) with usual care in the pre-anaesthesia room, with immediate anxiety on the APAIS scale as the primary outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٦٨ مريضًا عشوائيًا و٦٠ في التحليل. درجة APAIS بعد التدخل ١٥٫٦ مقابل ٢١٫٤، فرق معدّل −٥٫٨٠ (−7.46 لـ−4.14)، P<0.001، وحجم الأثر كبير جدًا (d = −١٫٩٠). النتايج التانية زي الألم والاستشفاء وCRP كانت استكشافية، ومفيش فرق في استهلاك التخدير. التجربة سُجلت بأثر رجعي.",
+       "en": "Sixty-eight were randomised and 60 analysed. The post-intervention APAIS score was 15.6 versus 21.4, adjusted difference -5.80 (-7.46 to -4.14), P<0.001, with a very large effect size (d = -1.90). The other outcomes such as pain, recovery quality and CRP were exploratory, and anaesthetic consumption did not differ. The trial was registered retrospectively."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التدخل قلل القلق قبل العملية في تجربة عشوائية، بس العدد صغير والتجربة مفتوحة ومفيش تعمية، فحجم الأثر ده غالبًا مبالغ فيه.",
+       "en": "The intervention reduced pre-operative anxiety in a randomised trial, but the numbers are small and the trial was open-label with no blinding, so the effect size is likely inflated."
+      }
+     }
+    ],
+    "why": {
+     "ar": "حجم الأثر الكبير ده في تجربة صغيرة ومفتوحة هو الدرس: الأثر الحقيقي عادة أصغر.",
+     "en": "The very large effect in a small open-label trial is the lesson: the true effect is usually smaller."
+    },
+    "source": {
+     "label": {
+      "ar": "J Arthroplasty",
+      "en": "J Arthroplasty"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43250738/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "مستقلبات الحبل الشوكي مرتبطة بمراحل مختلفة من اعتلال النخاع الرقبي التنكسي",
+     "en": "Spinal cord metabolites are associated with different stages of degenerative cervical myelopathy"
+    },
+    "meta": {
+     "ar": "Neurosurgery · ٢٩ ديسمبر ٢٠٢٦ · ٥٤ مريضًا",
+     "en": "Neurosurgery · 29 December 2026 · 54 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اعتلال النخاع الرقبي التنكسي بيتدرج من ضغط بدون أعراض لحد ضعف شديد، ومفيش مؤشر بيولوجي بيحدد المرحلة.",
+       "en": "Degenerative cervical myelopathy ranges from asymptomatic compression to severe impairment, with no biomarker that marks the stage."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقطعية لـ٥٤ مريضًا، مع مطيافية رنين مغناطيسي أحادية البعد عند مستوى C2 لقياس NAA والكولين والميو-إينوزيتول والكرياتين، ومعاها رنين بنيوي ووظيفي وانتشار لتقييم إعادة التنظيم في المخ.",
+       "en": "A cross-sectional study of 54 patients, using single-voxel MR spectroscopy at C2 to measure NAA, choline, myo-inositol and creatine, alongside structural, functional and diffusion imaging to assess brain reorganisation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "نسبة Myo-I/NAA كانت أعلى في المرضى اللي عندهم أعراض مقارنة بغير المصحوبين بأعراض (P=0.007) وزادت مع شدة المرض (اتجاه P=0.006). الميو-إينوزيتول فسّر ٦٤٪ من التغير عند بداية الأعراض، بينما انخفاض NAA هو اللي سيطر مع تدهور الحالة. النسبة قدرت تفرّق بين الضغط بدون أعراض والمرض الخفيف، والكولين/NAA وNAA/Cr فرّقوا بين الخفيف والمتوسط أو الشديد. النسبة الأعلى ارتبطت بحجم أصغر للقشرة الحركية وباختلاف في الاتصال الوظيفي بين جذع المخ والقشرة والمخيخ.",
+       "en": "The myo-inositol to NAA ratio was higher in symptomatic than asymptomatic patients (P=0.007) and rose with severity (trend P=0.006). Myo-inositol accounted for 64% of the change at symptom onset, while NAA decline dominated as impairment worsened. The ratio separated asymptomatic compression from mild disease, and choline/NAA and NAA/Cr separated mild from moderate or severe disease. A higher ratio correlated with smaller motor cortex volume and altered functional connectivity between brainstem, cortex and cerebellum."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "ده ارتباط في دراسة مقطعية صغيرة، فمينفعش تستخدمه كمؤشر تشخيصي لسه، لكنه بيقترح إن الضرر بيمشي على مراحل مختلفة مش خط واحد.",
+       "en": "This is an association in a small cross-sectional study, so it is not a diagnostic marker yet, but it suggests the damage moves through distinct stages rather than one line."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوسّع فهمك لاعتلال النخاع الرقبي: الضغط مش دايمًا معناه ضرر، والتغير الكيميائي بيسبق الأعراض.",
+     "en": "It widens your understanding of cervical myelopathy: compression is not always damage, and chemical change precedes symptoms."
+    },
+    "source": {
+     "label": {
+      "ar": "Neurosurgery",
+      "en": "Neurosurgery"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43253019/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "NAC في إصابات الشرايين الطرفية: تجربة عشوائية تجريبية مقللتش فقدان الطرف بفارق دال",
+     "en": "NAC in peripheral arterial injury: a pilot randomised trial with no significant limb salvage gain"
+    },
+    "meta": {
+     "ar": "World J Surg · ٢٨ ديسمبر ٢٠٢٦ · ٣٧ مريضًا",
+     "en": "World J Surg · 28 December 2026 · 37 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "إصابات الشرايين في الطرف السفلي بتهدد الطرف، وإعادة التروية نفسها بتعمل ضرر تأكسدي، وNAC مضاد أكسدة رخيص ومتاح.",
+       "en": "Lower limb arterial injuries threaten the limb, and reperfusion itself causes oxidative damage, with NAC a cheap and available antioxidant."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية مزدوجة التعمية تجريبية: NAC وريديا ١٢٠٠ ملغ مرتين يوميًا أو دواء وهمي لمدة ٥ أيام بعد الجراحة، والنتيجة الأساسية الحفاظ على الطرف بعد ٣٠ يوم.",
+       "en": "A prospective double-blinded pilot randomised trial: intravenous NAC 1200 mg twice daily or placebo for up to five days after surgery, with limb salvage at 30 days as the primary outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٧ مريضًا (١٩ NAC و١٨ دواء وهمي). الحفاظ على الطرف ٧٨٫٩٪ مقابل ٥٥٫٦٪، لكن الفرق مش دال (P=0.13) والـRR ١٫٤٢ (0.88–2.28). في تحليل فرعي لـ١٨ مريضًا اتعمل لهم إعادة تروية كاملة، كان الفارق ٩١٪ مقابل ٤٣٪ (P=0.026) لكن RR ٢٫١٢ بفترة ثقة واسعة (0.88–5.09) ومؤشر هشاشة ١، يعني النتيجة ممكن تتقلب بحالة واحدة. العدوى والتنضير متقاربين.",
+       "en": "Thirty-seven patients were analysed (19 NAC, 18 placebo). Limb salvage was 78.9% versus 55.6%, but the difference was not significant (P=0.13) with a risk ratio of 1.42 (0.88-2.28). In a post-hoc subgroup of 18 patients who had full revascularisation the figures were 91% versus 43% (P=0.026), but the risk ratio was 2.12 with a wide interval (0.88-5.09) and a fragility index of 1, meaning one event could flip the result. Infection and debridement rates were similar."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش فرق واضح في الحفاظ على الطرف، والتحليل الفرعي بمؤشر هشاشة ١ مثال كلاسيكي على نتيجة بتبان قوية وهي هشة. التجربة التجريبية دي بتفتح الطريق لدراسة أكبر مش أكتر.",
+       "en": "There is no clear difference in limb salvage, and the subgroup with a fragility index of 1 is a classic example of a result that looks strong while being fragile. This pilot opens the way for a larger trial, nothing more."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مؤشر الهشاشة رقم مهم تقرا بيه أي نتيجة صغيرة، وده تطبيق مباشر.",
+     "en": "The fragility index is a number worth reading on any small result, and this is a direct application."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244554/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "العلاج الكيميائي المساعد في سرطان الرئة المبكر: زيادة الاستخدام فوق ٤ سم من غير فرق في البقاء",
+     "en": "Adjuvant chemotherapy in early lung cancer: more use above 4 cm with no survival difference"
+    },
+    "meta": {
+     "ar": "Ann Intern Med · ٢٩ ديسمبر ٢٠٢٦ · ٤٤٨٣٧ مريضًا",
+     "en": "Ann Intern Med · 29 December 2026 · 44,837 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "حد ٤ سم هو اللي بيفرق في قرار العلاج الكيميائي المساعد في سرطان الرئة غير صغير الخلايا سلبي العقد، والتأثير الحقيقي على البقاء لسه مش مقاس على طول.",
+       "en": "The 4 cm threshold drives the decision on adjuvant chemotherapy in node-negative non-small cell lung cancer, and its real effect on survival has not been measured directly."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة شبه تجريبية بتصميم انقطاع الانحدار: المرضى اللي حجم ورمهم قريب من ٤ سم من الناحيتين، ومقارنة احتمال البقاء عبر الحد اللي بيقفز عنده استخدام العلاج الكيميائي.",
+       "en": "A quasi-experimental regression discontinuity study: patients whose tumour size sits either side of 4 cm, comparing survival across the threshold where chemotherapy use jumps."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٤٨٣٧ مريضًا. استخدام العلاج الكيميائي زاد مع حجم الورم من ٤٫٢٪ تحت ٣ سم لـ١٢٫٧٪ عند ٣ لأقل من ٤، و٣٦٫٢٪ عند ٤ لأقل من ٥، و٤٧٫١٪ عند ٥ لـ٧ سم. رغم القفزة الواضحة عند ٤ سم، مفيش قفزة مقابلة في البقاء. الزيادة المطلقة في البقاء ٥ سنين تراوحت بين ١٪ (−3 لـ6) و٤٪ (−5 لـ13) حسب الطريقة، والفرق بعد ١٠ سنين بين −٣٪ و١٪.",
+       "en": "Among 44,837 patients, chemotherapy use rose with tumour size from 4.2% below 3 cm to 12.7% at 3 to under 4 cm, 36.2% at 4 to under 5 cm and 47.1% at 5 to 7 cm. Despite that clear jump at 4 cm, no corresponding jump in survival appeared. The absolute 5-year survival gain ranged from 1 (-3 to 6) to 4 (-5 to 13) percentage points depending on the method, and the 10-year difference ranged from -3 to 1 percentage points."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة في استخدام العلاج الكيميائي فوق ٤ سم مرتبطة بفرق مش مقاس في البقاء، يعني مفيش دليل إن الحد ده بيحقق فايدة. ده تصميم قوي لكنه مش عشوائي، والقراءة السببية محتاجة حذر.",
+       "en": "The rise in chemotherapy use above 4 cm is associated with no measurable survival difference, meaning the threshold has no demonstrated benefit. The design is strong but not randomised, so causal reading needs care."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إزاي دراسة شبه تجريبية بتختبر حد قرار شائع من غير تجربة عشوائية.",
+     "en": "It shows how a quasi-experimental design tests a common decision threshold without a randomised trial."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Intern Med",
+      "en": "Ann Intern Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43250284/"
+    }
+   },
+   {
+    "title": {
+     "ar": "أداء طبيب المنظار مرتبط بخطر سرطان القولون بعد المنظار في كل نتايج المنظار الأساسية",
+     "en": "Endoscopist performance is associated with colorectal cancer risk after colonoscopy across all baseline findings"
+    },
+    "meta": {
+     "ar": "Ann Intern Med · ٢٩ ديسمبر ٢٠٢٦ · ١٣٧٢٨٩ مريضًا",
+     "en": "Ann Intern Med · 29 December 2026 · 137,289 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "سرطان القولون بعد المنظار بيتفسر غالبًا كفشل في التنظير، والسؤال هل مهارة الطبيب بتفرق في كل مجموعات المرضى ولا في بعضها بس.",
+       "en": "Colorectal cancer after colonoscopy is often read as a missed lesion, and whether endoscopist skill matters in every patient group or only some is open."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج كبيرة بتربط معدل كشف الغدد الحميدة (ADR) للطبيب بخطر سرطان القولون بعد المنظار، مقسّمة حسب نتيجة المنظار الأساسية، مع نماذج خطر معدّلة.",
+       "en": "A large cohort linking each endoscopist's adenoma detection rate to the risk of colorectal cancer after colonoscopy, split by baseline colonoscopy finding, with adjusted hazard models."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣٧٢٨٩ مريضًا ومتوسط متابعة ٨٫٩ سنين. نسبة الإصابة التراكمية بعد ١٠ سنين للأطباء عالي الكشف مقابل منخفضه: ٠٫٢٪ مقابل ٠٫٤٪ في مجموعة بلا غدد حميدة (فرق ٠٫٢ نقطة مئوية)، ٠٫٣٪ مقابل ٠٫٦٪ في الغدد منخفضة الخطر، ٠٫٢٪ مقابل ١٫١٪ في المتوسطة الخطر (فرق ٠٫٩ نقطة، 0.1–1.8)، و٠٫٩٪ مقابل ١٫٣٪ في عالية الخطر (فرق ٠٫٤ نقطة، −0.1 لـ1.0).",
+       "en": "The cohort covered 137,289 patients with a median follow-up of 8.9 years. Ten-year cumulative incidence for high versus low detectors was 0.2% versus 0.4% in the no-adenoma group (0.2 percentage point difference), 0.3% versus 0.6% with low-risk adenomas, 0.2% versus 1.1% with intermediate-risk adenomas (0.9 point difference, 0.1-1.8), and 0.9% versus 1.3% with high-risk adenomas (0.4 point difference, -0.1 to 1.0)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "جودة المنظار مرتبطة بالخطر في كل المجموعات، والفارق الأكبر في المرضى متوسطي الخطر، يعني المتابعة مش بديل عن منظار كويس. ده ارتباط في أفواج وفيها إرباك غير مقاس.",
+       "en": "Scope quality is associated with risk in every group, with the widest gap in intermediate-risk patients, meaning surveillance is no substitute for a good colonoscopy. This is a cohort association with unmeasured confounding."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغيّر طريقة كلامك عن المتابعة: المنظار الأول هو اللي بيحدد الخطر الحقيقي.",
+     "en": "It changes how you discuss surveillance: the first colonoscopy sets the real risk."
+    },
+    "source": {
+     "label": {
+      "ar": "Ann Intern Med",
+      "en": "Ann Intern Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43250283/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "دليل عملي لطفل مشتبه في التهاب الدماغ: اختصار F.L.A.M.E.S لتقليل التشخيص الفايت",
+     "en": "A practical guide to the child with suspected encephalitis: the F.L.A.M.E.S acronym"
+    },
+    "meta": {
+     "ar": "Arch Dis Child · ٢٨ ديسمبر ٢٠٢٦ · مراجعة عملية",
+     "en": "Arch Dis Child · 28 December 2026 · practical review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التهاب الدماغ عند الأطفال حالة نادرة ومدمرة، وبيتأخر تشخيصها أو بتتفوت لأن المحاكيات بتلخبط الصورة.",
+       "en": "Encephalitis in children is a rare and devastating condition, often diagnosed late or missed because mimics confuse the picture."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة عملية لفريق متعدد التخصصات (أطفال، أمراض معدية، أعصاب، أشعة) بتقدم مسار عملي للتشخيص والعلاج، ومبنية على اختصار F.L.A.M.E.S للعلامات الحمراء.",
+       "en": "A practical review from a multidisciplinary group (paediatrics, infectious diseases, neurology, radiology) offering a practical pathway for diagnosis and treatment, built around the F.L.A.M.E.S red flags."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الاختصار بيقف على: Flu-like illness، Loss of consciousness، Acute headache، Memory problems، Emotional أو سلوكي متغير، Seizures. المراجعة بتغطي المحاكيات والتحاليل والتصوير وتوقيت مضاد الفيروسات، وبتشدد على إن التأخير في مضاد الأسيكلوفير بيسوأ النتيجة.",
+       "en": "The acronym stands for flu-like illness, loss of consciousness, acute headache, memory problems, emotional or behavioural change, and seizures. The review covers mimics, investigations, imaging and the timing of antivirals, and stresses that delay in aciclovir worsens outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "دي مراجعة مش دراسة، فمفيش أرقام جديدة، لكن الاختصار أداة سريرية سهلة الاستخدام في الطوارئ بتخليك تسأل عن العلامات اللي بتتفوت.",
+       "en": "This is a review rather than a study, so there are no new numbers, but the acronym is an easy clinical tool for the emergency department that makes you ask about the signs usually missed."
+      }
+     }
+    ],
+    "why": {
+     "ar": "أداة بسيطة تتطبق في الاستقبال، والعلامات اللي بتتفوت هي القيمة الحقيقية هنا.",
+     "en": "A simple tool for the emergency department, and the signs that get missed are the real value here."
+    },
+    "source": {
+     "label": {
+      "ar": "Arch Dis Child",
+      "en": "Arch Dis Child"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43251221/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "أطفال أطفال الأنابيب المجمد مقابل الطازج: مفيش فرق واضح في الذكاء في سن ما قبل المدرسة",
+     "en": "Children conceived from frozen versus fresh embryo transfer: no clear difference in preschool cognitive scores"
+    },
+    "meta": {
+     "ar": "BJOG · ٢٩ ديسمبر ٢٠٢٦ · ٣٣١٦ طفلًا",
+     "en": "BJOG · 29 December 2026 · 3,316 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "نقل الأجنة المجمدة بقى شائع أكتر من الطازج، وأسئلة الوالدين عن التطور العصبي للأطفال بتتكرر والأدبيات متضاربة.",
+       "en": "Frozen embryo transfer has become more common than fresh transfer, and parents' questions about neurodevelopment recur with conflicting literature."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج رجعية قارنت الأطفال المفردين المولودين في التمام بعد نقل أجنة مجمدة في مرحلة الانقسام مع نقل طازج، والنتيجة الأساسية معدل الذكاء الكلي، مع تعديل للمتغيرات وتصحيح للمقارنات المتعددة.",
+       "en": "A retrospective cohort comparing term singleton children born after frozen cleavage-stage transfer with those after fresh transfer, with full-scale IQ as the primary outcome, adjusted for confounders and corrected for multiple comparisons."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٣٧٧ طفلًا بعد نقل مجمد و١٩٣٩ بعد طازج. مفيش ارتباط بين التجميد ومعدل الذكاء الكلي (بيتا معدّلة ٠٫٠١، −0.83 لـ0.85)، ولا الذكاء اللفظي (٠٫١٤، −0.76 لـ1.04) ولا الأدائي (−٠٫١٢، −0.95 لـ0.71)، ولا الأداء المعرفي المنخفض (أودز نسبت معدّلة ٠٫٩٦، 0.64–1.43). النتايج فضلت زي ما هي بعد تصحيح FDR.",
+       "en": "There were 1,377 children after frozen and 1,939 after fresh transfer. Freezing was not associated with full-scale IQ (adjusted beta 0.01, -0.83 to 0.85), verbal IQ (0.14, -0.76 to 1.04), performance IQ (-0.12, -0.95 to 0.71) or low cognitive performance (adjusted odds ratio 0.96, 0.64-1.43). Findings were unchanged after FDR correction."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش فرق واضح في الذكاء، وده يطمّن الوالدين. الدراسة مشاهدة، فالنتيجة بتقول مفيش إشارة خطر مش إن التجميد آمن على طول.",
+       "en": "There is no clear difference in cognitive scores, which is reassuring for parents. The study is observational, so it shows no signal of harm rather than absolute safety."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال بيتكرر في العيادة كل أسبوع، والجواب بقى له رقم.",
+     "en": "A question that comes up every week in clinic now has a number behind the answer."
+    },
+    "source": {
+     "label": {
+      "ar": "BJOG",
+      "en": "BJOG"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43252417/"
+    }
+   },
+   {
+    "title": {
+     "ar": "ملوثات غير ثابتة في البول وفرصة الحمل: أغلب الارتباطات ضعيفة وغير دقيقة",
+     "en": "Non-persistent urinary chemicals and fecundability: most associations weak and imprecise"
+    },
+    "meta": {
+     "ar": "Hum Reprod · ٢٩ ديسمبر ٢٠٢٦ · فوجان لما قبل الحمل",
+     "en": "Hum Reprod · 29 December 2026 · two preconception cohorts"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التعرض اليومي لمواد كيميائية غير ثابتة (الفثالات والبارابين والفينولات) بيتشك إنه بيأثر على الخصوبة، والدراسات صغيرة.",
+       "en": "Daily exposure to non-persistent chemicals such as phthalates, parabens and phenols is suspected of affecting fertility, and studies are small."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل فوجين لما قبل الحمل، قاس الملوثات في البول مرة واحدة قبل الحمل وحسب نسب الخصوبة (fecundability ratios) مع تعديل للمتغيرات، وتحليل المزيج بطريقة g-computation.",
+       "en": "An analysis of two preconception cohorts that measured urinary biomarkers once before conception and estimated fecundability ratios with adjustment, plus a mixture analysis using quantile g-computation."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "أغلب الملوثات مكنتش مرتبطة بفارق ملحوظ. أقوى الارتباطات العكسية كانت لمونوإيثيل الفثالات (نسبة ٠٫٩٤ لكل زيادة ربعية، 0.87–1.02)، وبروبيل بارابين (٠٫٩٤، 0.87–1.01). التريكلوسان والبيوتيل بارابين فوق حد الكشف كانوا مرتبطين بخصوبة أقل في اللي سبق لهم الحمل (٠٫٦٧ و٠٫٦٦). المزيج ككل ٠٫٩٢ (0.73–1.15) وفترته واسعة.",
+       "en": "Most chemicals were not appreciably associated. The strongest inverse associations were for monoethyl phthalate (ratio 0.94 per quartile increase, 0.87-1.02) and propyl paraben (0.94, 0.87-1.01). Triclosan and butyl paraben above the limit of detection were associated with lower fecundability in parous participants (0.67 and 0.66). The overall mixture was 0.92 (0.73-1.15) with a wide interval."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام كلها قريبة من ١ وفتراتها واسعة، فالدراسة مش بتثبت تأثير واضح على الخصوبة. القياس مرة واحدة قبل الحمل بيقلل دقة التقدير.",
+       "en": "All the ratios sit close to one with wide intervals, so the study does not establish a clear effect on fertility. A single pre-conception measurement limits precision."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال كويس على إزاي دراسة كبيرة تفضل غير حاسمة لما القياس ضعيف.",
+     "en": "A good example of how a large study stays inconclusive when the measurement is weak."
+    },
+    "source": {
+     "label": {
+      "ar": "Hum Reprod",
+      "en": "Hum Reprod"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43253215/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "ترقيع الغشاء المخاطي الشدقي بالروبوت لضيق الحالب: ١٤ حالة ونجاح ٩٣٪",
+     "en": "Robot-assisted buccal mucosal graft ureteroplasty: 14 cases and 93% success"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٩ ديسمبر ٢٠٢٦ · ١٤ مريضًا",
+     "en": "BJU Int · 29 December 2026 · 14 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ضيق الحالب الطويل بيتعالج بتطعيمات مختلفة، واستخدام الغشاء المخاطي الشدقي بالروبوت تقنية جديدة والدليل عليها حالات قليلة.",
+       "en": "Long ureteric strictures are managed with various grafts, and robot-assisted buccal mucosal grafting is new with little evidence."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل رجعي لكل المرضى اللي عملوا ترقيع شدقي بالروبوت في أستراليا بين ٢٠٢٠ و٢٠٢٥، والنجاح معناه مفيش تدخل تاني للضيق في آخر متابعة، مع تسجيل المضاعفات والإعادة للمستشفى.",
+       "en": "A retrospective analysis of every robot-assisted buccal graft ureteroplasty in Australia between 2020 and 2025, with success defined as no further intervention for the stricture at last follow-up, recording complications and readmissions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٤ مريضًا، وطول الضيق الوسيط ٣٫٢٥ سم. كلهم عملوا ترقيع بطني مع لفافة شحم حول الكلية في ١١ (٧٩٪) أو فلاب ثربي دموي في ٣ (٢١٪). مفيش مضاعفات أثناء العملية ولا تحويل لجراحة مفتوحة. مضاعفتان بعد العملية وكلاهما بسيطتان (Clavien-Dindo ٢). النجاح ٩٣٪ بعد وسيط متابعة ١٠٫٢ شهر.",
+       "en": "Fourteen patients with a median stricture length of 3.25 cm. All had a ventral onlay graft, with perinephric fat wrap in 11 (79%) or a vascularised omental flap in three (21%). There were no intraoperative complications and no conversion to open surgery. Two postoperative complications occurred, both minor (Clavien-Dindo 2). Success was 93% at a median follow-up of 10.2 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج أولية من سلسلة حالات صغيرة ومتابعة قصيرة، فبتقول إن التقنية ممكنة وآمنة نسبيًا، مش إنها أفضل من غيرها.",
+       "en": "The results are preliminary from a small series with short follow-up, so they show the technique is feasible and reasonably safe, not that it beats alternatives."
+      }
+     }
+    ],
+    "why": {
+     "ar": "لو شفت حالة ضيق حالب طويل، ده خيار تعرفه وتقوله للاستشاري بمعلوماته الحقيقية.",
+     "en": "If you see a long ureteric stricture, this is an option you can name to your consultant with its real evidence."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43252891/"
+    }
+   },
+   {
+    "title": {
+     "ar": "مراقبة نشطة مع HIFU بؤري في سرطان البروستاتا المتوسط الخطر: ٢٥٪ عندهم درجة جليسون ٢ أو أكتر بعد سنة",
+     "en": "Active surveillance plus focal HIFU in intermediate-risk prostate cancer: 25% had grade group 2 or higher at one year"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٨ ديسمبر ٢٠٢٦ · ١٢٦ مريضًا",
+     "en": "BJU Int · 28 December 2026 · 126 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المرضى متوسطي الخطر اللي عايزين يقللوا العلاج الكلي محتاجين بديل، والعلاج البؤري مع المراقبة النشطة فكرة تحت الاختبار.",
+       "en": "Intermediate-risk patients who want to reduce whole-gland treatment need an alternative, and focal therapy alongside active surveillance is under test."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "فوج أحادي الذراع prospective: مرضى تحت ٨٠ سنة بورم موضعي وحيد الجانب ومتوسط الخطر وله آفة ظاهرة على الرنين، عولجوا بـHIFU بؤري للآفة، ومتابعة بـPSA ورنين وخزعات إلزامية.",
+       "en": "A prospective single-arm cohort: patients under 80 with localised, unilateral, intermediate-risk disease and an MRI-visible index lesion treated with focal HIFU, followed with PSA, MRI and protocol-mandated biopsies."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٢٦ مريضًا، ٩٤٪ منهم متوسط الخطر، ووسيط المتابعة ٣٣ شهرًا. الالتزام بالخزعة بعد سنة ٩٣٪. الخزعة أظهرت درجة جليسون ٢ أو أكتر في ٣٢ (٢٥٪)، منهم ١٣٪ داخل المنطقة المعالجة. ٢٧ من ٣٢ (٨٤٪) اتعاملوا من غير علاج للغدة كلها: ١٥ بالمراقبة و١٢ بإعادة علاج بؤري. البقاء بلا فشل ٩٥٪ (90–98) عند ٣٦ شهرًا، ومضاعفات أعلى من Clavien-Dindo ٢ في ١٫٦٪.",
+       "en": "Of 126 patients, 94% had intermediate-risk disease and median follow-up was 33 months. One-year biopsy compliance was 93%. Biopsy showed grade group 2 or higher in 32 (25%), 13% of them in-field. Twenty-seven of those 32 (84%) were managed without whole-gland treatment: 15 by observation and 12 by focal re-treatment. Failure-free survival was 95% (90-98) at 36 months, and Clavien-Dindo above 2 complications occurred in 1.6%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام مرتبطة بنتيجة مقبولة على المدى القصير في فوج أحادي الذراع، لكن ربع المرضى عندهم مرض متبقي بعد سنة، ومفيش مجموعة مقارنة.",
+       "en": "The numbers are associated with acceptable short-term control in a single-arm cohort, but a quarter still had disease at one year and there is no comparison group."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إن العلاج البؤري مش شفاء، والرقم ده لازم يتقال للمريض قبل ما يوافق.",
+     "en": "It shows that focal therapy is not cure, and that number has to be told to the patient before consent."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43251730/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "البروبيوتيك مع مضاد الاكتئاب: فرق متوسط في الأعراض، لكن فترة التنبؤ بتشمل انعدام الأثر",
+     "en": "Probiotics added to an antidepressant: a moderate symptom difference, but the prediction interval includes no effect"
+    },
+    "meta": {
+     "ar": "J Affect Disord · ٢٨ ديسمبر ٢٠٢٦ · ١٠ تجارب عشوائية، ٦٢١ مشاركًا",
+     "en": "J Affect Disord · 28 December 2026 · 10 randomised trials, 621 participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "محور الأمعاء-المخ بقى موضوع ساخن في الاكتئاب، والدراسات الصغيرة بتطلع نتايج متحمسة، والسؤال هل التجميع بيصمد.",
+       "en": "The gut-brain axis has become a hot topic in depression, small studies produce enthusiastic results, and the question is whether pooling holds up."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لتجارب عشوائية قارنت البروبيوتيك مع مضاد الاكتئاب مقابل مضاد الاكتئاب لوحده، مع تحليل التغاير وفترة تنبؤ.",
+       "en": "A systematic review and meta-analysis of randomised trials comparing probiotics plus an antidepressant with an antidepressant alone, with heterogeneity analysis and a prediction interval."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠ تجارب و٦٢١ مشاركًا. البروبيوتيك مع الدوا قلل الأعراض بفرق معياري ٠٫٥٣ (0.26–0.79)، P<0.0001، لكن التغاير عالي (I² ٦٢٫٦٪) وفترة التنبؤ من −٠٫٢٧ لـ١٫٣٢، يعني بتشمل انعدام الأثر. المراجعة ربطت النتيجة بانخفاض نسبة الكينورينين/التريبتوفان.",
+       "en": "Ten trials covering 621 participants. Probiotics with an antidepressant reduced symptoms by a standardised difference of 0.53 (0.26-0.79), P<0.0001, but heterogeneity was high (I-squared 62.6%) and the prediction interval ran from -0.27 to 1.32, including no effect. The review linked the finding to a lower kynurenine to tryptophan ratio."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق المتوسط موجود لكن فترة التنبؤ بتقول إن في دراسات جاية ممكن يطلع فيها مفيش فرق، فمينفعش تقدمه كعلاج مضاف مؤكد. الفرق بين فترة الثقة وفترة التنبؤ هو الدرس هنا.",
+       "en": "The average difference exists, but the prediction interval says a future study could show no effect, so it cannot be presented as an established add-on. The difference between a confidence interval and a prediction interval is the lesson."
+      }
+     }
+    ],
+    "why": {
+     "ar": "الفرق بين فترتين الثقة والتنبؤ بيمنعك من مبالغة بتتكرر في الطب النفسي.",
+     "en": "Knowing the difference between confidence and prediction intervals stops an exaggeration that recurs in psychiatry."
+    },
+    "source": {
+     "label": {
+      "ar": "J Affect Disord",
+      "en": "J Affect Disord"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43250914/"
+    }
+   },
+   {
+    "title": {
+     "ar": "ذهان منشط بالمواد: وفيات أعلى ١٠ مرات ومعاش عجز أعلى ١٣ مرة",
+     "en": "Substance-induced psychosis: tenfold mortality and thirteenfold disability pension"
+    },
+    "meta": {
+     "ar": "Psychol Med · ٢٨ ديسمبر ٢٠٢٦ · ٣٩٨٨٨ حالة من ٣ سجلات وطنية",
+     "en": "Psychol Med · 28 December 2026 · 39,888 cases from three national registries"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "ذهان منشط بالمواد بيتشخص في الطوارئ وبيتقال عنه إنه مؤقت، والسؤال إيه مساره بعيد المدى.",
+       "en": "Substance-induced psychosis is diagnosed in the emergency department and described as temporary, and its long-term course is the question."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج من سجلات وطنية في ٣ دول من ١٩٩٨ لـ٢٠٢١، مع مطابقة كل حالة بـ٥ أشخاص من نفس العمر والجنس من عامة السكان، وتحليل كل دولة لوحدها وتجميع بنموذج عشوائي.",
+       "en": "A registry cohort study from three countries between 1998 and 2021, matching each case with five people of the same age and sex from the general population, analysing each country separately and pooling with a random-effects model."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٩٨٨٨ حالة. الوفيات من أي سبب أعلى بفارق كبير، خطر نسبي ٩٫٨٢ (8.32–11.60). الأسباب الطبيعية ٦٫٨٠ وغير الطبيعية ٢٠٫٥١، والتسمم كان أقوى ارتباط (٣٧٫٥٩، 18.48–76.48). الانتحار كان ١٨٫٤٪ من الوفيات. خطر الحصول على معاش عجز ١٣٫١٥ (10.12–17.09).",
+       "en": "Among 39,888 cases, all-cause mortality was markedly higher, hazard ratio 9.82 (8.32-11.60). Natural causes gave 6.80 and unnatural causes 20.51, with poisoning the strongest association (37.59, 18.48-76.48). Suicide accounted for 18.4% of deaths. The hazard ratio for receiving a disability pension was 13.15 (10.12-17.09)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التشخيص ده مش حدث عابر، وارتباطه بوفيات ومعاش عجز قوي جدًا. ده ارتباط من سجلات، فبيقول حجم المشكلة مش بيشرح السبب.",
+       "en": "The diagnosis is not a passing event, and its association with mortality and disability pension is very strong. This is a registry association, so it shows the size of the problem, not the reason."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغيّر طريقة تعاملك مع مريض في الطوارئ: التشخيص مش نهاية القصة، والمتابعة هي اللي بتفرق.",
+     "en": "It changes how you treat a patient in the emergency department: the diagnosis is not the end of the story, and follow-up is what matters."
+    },
+    "source": {
+     "label": {
+      "ar": "Psychol Med",
+      "en": "Psychol Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244844/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: دواين في جدول واحد",
+   "en": "Today's tip · PPH: two drugs, one table"
+  },
+  "paragraphs": [
+   {
+    "ar": "اختار دواين من نفس الفئة بتستخدمهم كتير، واعمل في نوتتك جدول صغير بثلاث خانات: الجرعة، التعديل في القصور الكلوي، وأهم تفاعل دوائي.",
+    "en": "Pick two drugs from the same class that you use often, and make a small table in your notes with three columns: dose, renal adjustment, and the most important interaction."
+   },
+   {
+    "ar": "افتح المرجع الرسمي بتاع كل واحد، وصلّح أي خانة كانت غلط، وحدد بعلامة الخانة اللي كنت مش متأكد منها قبل ما تقرا.",
+    "en": "Open the official reference for each, fix any cell that was wrong, and mark the cell you were unsure about before reading."
+   }
+  ]
+ }
+}
