@@ -1,0 +1,1047 @@
+{
+ "date": "2026-12-31",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "توجيه القسطرة بضغط التدفق المحسوب من الصورة مقابل الموجات فوق الصوتية: مفيش فرق واضح بعد سنتين",
+     "en": "Angiography-derived FFR versus IVUS guidance for PCI: no clear difference at two years"
+    },
+    "meta": {
+     "ar": "JAMA Cardiol · ٣٠ ديسمبر ٢٠٢٦ · ١٨٣٩ مريضًا في تجربة FLAVOUR II",
+     "en": "JAMA Cardiol · 30 December 2026 · 1,839 patients in FLAVOUR II"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "توجيه القسطرة بقياس ضغط التدفق (FFR) المحسوب من صورة الأوعية بديل أسهل من الموجات فوق الصوتية داخل الأوعية (IVUS)، ومقارنة النتايج بعيدة المدى محدودة.",
+       "en": "Angiography-derived FFR is an easier alternative to intravascular ultrasound for guiding PCI, with limited long-term comparison."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل مسبق لسنتين من تجربة FLAVOUR II العشوائية، قارن التوجيه بالـFFR المحسوب من الصورة مع التوجيه بالـIVUS في مرضى مرض الشريان التاجي، والنتيجة الأساسية حدث مركب.",
+       "en": "A prespecified two-year analysis of the randomised FLAVOUR II trial comparing angiography-derived FFR guidance with IVUS guidance in coronary disease, with a composite outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٨٣٩ مريضًا. النتيجة الأساسية حصلت في ١١٦ مريضًا مع توجيه FFR و١٠٩ مع IVUS، يعني ١٢٫٧٪ مقابل ١٢٪، وخطر نسبي ١٫٠٦ (0.82–1.38)، P=0.64. نسبة اللي عملوا إعادة تروية كانت أقل مع توجيه FFR (٧٤٫٨٪ مقابل ٨٣٫٤٪). فشل الوعاء بعد سنتين في الأوعية اللي حققت معايير التحسين: ٤٫١٪ مقابل ٧٫٦٪ مع IVUS (خطر نسبي ٠٫٥٢، 0.28–0.97)، و٤٫٨٪ مقابل ٥٫٣٪ مع FFR (٠٫٩٠، 0.22–3.77).",
+       "en": "The trial covered 1,839 patients. The primary outcome occurred in 116 patients with FFR guidance and 109 with IVUS, 12.7% versus 12.0%, hazard ratio 1.06 (0.82-1.38), P=0.64. Revascularisation was performed less often with FFR guidance (74.8% versus 83.4%). Two-year vessel failure in vessels meeting optimisation criteria was 4.1% versus 7.6% with IVUS (hazard ratio 0.52, 0.28-0.97) and 4.8% versus 5.3% with FFR (0.90, 0.22-3.77)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مفيش فرق واضح في النتيجة السريرية بين الطريقتين، والفايدة الظاهرة في IVUS مرتبطة بتحقيق معايير التحسين مش بجهاز معين، والفرق في نسبة إعادة التروية يستاهل نقاش.",
+       "en": "There is no clear difference in clinical outcome between the two strategies, the apparent IVUS advantage tracks achieving optimisation criteria rather than the device itself, and the gap in revascularisation rates deserves discussion."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إن جودة النتيجة اللي تحققها أهم من الأداة اللي تستخدمها.",
+     "en": "It shows that the quality of the result you achieve matters more than the tool you use."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Cardiol",
+      "en": "JAMA Cardiol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257598/"
+    }
+   },
+   {
+    "title": {
+     "ar": "شكل الأنسجة المحتشية في الرنين بعد جلطة القلب مرتبط بأحداث قلبية أكبر بعدها",
+     "en": "Infarct tissue morphology on MRI is associated with later cardiac events after STEMI"
+    },
+    "meta": {
+     "ar": "JAMA Cardiol · ٣٠ ديسمبر ٢٠٢٦ · فوجان للاشتقاق والتحقق",
+     "en": "JAMA Cardiol · 30 December 2026 · derivation and validation cohorts"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "بعد جلطة القلب، عوامل الخطر المعروفة مش بتفسر كل الأحداث اللي بتحصل، والرنين القلبي بيحتوي تفاصيل مورفولوجية مش مستخدمة.",
+       "en": "After myocardial infarction, known risk factors do not explain every event, and cardiac MRI carries morphological detail that is not being used."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل صور الرنين القلبي بعد جلطة ST مرتفعة، مع استخراج ١٥ خاصية شكلية للأنسجة المحتشية، وربطها بالأحداث القلبية الكبرى في فوج اشتقاق وفوج تحقق مستقل.",
+       "en": "An analysis of cardiac MRI after ST-elevation infarction, extracting 15 morphological features of infarct tissue and linking them to major cardiac events in a derivation and an independent validation cohort."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الأحداث حصلت في ٢٣٣ (٢٠٫٨٪) في فوج الاشتقاق و١٧٩ (٢٠٪) في فوج التحقق. ٣ خصائص من ١٥ ارتبطت ارتباط مستقل بالحدث في الفوجين: إنتروبيا المنطقة المحتشية (خطر نسبي ١٫٨٣ لكل انحراف معياري)، والشكل الشعاعي للتعزيز المتأخر (١٫٥٥)، ومكونات نقص التروية الدقيقة (١٫٣٠). إضافتها للنموذج السريري والرنين التقليدي رفعت مؤشر C بمقدار ٠٫١٠٣ وزادت القدرة على إعادة التصنيف.",
+       "en": "Events occurred in 233 patients (20.8%) in the derivation cohort and 179 (20.0%) in validation. Three of 15 features were independently associated with events in both cohorts: peri-infarct zone entropy (hazard ratio 1.83 per standard deviation), late gadolinium enhancement radiality (1.55), and microvascular obstruction components (1.30). Adding them to the clinical and conventional MRI model raised the C index by 0.103 and improved reclassification."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الخصائص الشكلية أضافت معلومة تنبؤية فوق المعروف، وده ارتباط في دراسات متابعة مش قاعدة جاهزة للاستخدام، لكنه يفسر جزء من الأحداث اللي كانت بتحصل من غير تفسير.",
+       "en": "The morphological features added predictive information beyond the known variables, an association in follow-up cohorts rather than a ready rule, but it explains part of the events that previously had no explanation."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال على إن الصورة فيها بيانات أكتر من اللي بنقراه، وإن تحليلها بيفرق في التنبؤ.",
+     "en": "An example of images holding more data than we read, and of analysis changing prediction."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Cardiol",
+      "en": "JAMA Cardiol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257607/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "تركيز نخاع العظم مقابل حمض الهيالورونيك في خشونة الركبة: مفيش فرق واضح بعد ٥ سنين",
+     "en": "Bone marrow aspirate concentrate versus hyaluronic acid in knee osteoarthritis: no clear difference at five years"
+    },
+    "meta": {
+     "ar": "KSSTA · ٣٠ ديسمبر ٢٠٢٦ · تجربة عشوائية مزدوجة التعمية، ٩٨ ركبة",
+     "en": "KSSTA · 30 December 2026 · double-blind randomised trial, 98 knees"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الحقن داخل المفصل في خشونة الركبة بيتنوع بين حمض الهيالورونيك وتركيز نخاع العظم، والمقارنات بعيدة المدى قليلة.",
+       "en": "Intra-articular injections for knee osteoarthritis range from hyaluronic acid to bone marrow aspirate concentrate, and long-term comparisons are few."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية مزدوجة التعمية: حقنة واحدة من تركيز نخاع العظم من عظمة الساق في ركبة، وحمض هيالورونيك متوسط الوزن الجزيئي في الركبة التانية لنفس المريض، ومتابعة ٥ سنين بمقاييس IKDC وKOOS والألم، مع تحليل بقاء وتقييم الفرق الأدنى المهم.",
+       "en": "A double-blind randomised trial: a single bone marrow aspirate concentrate injection in one knee from the proximal tibia and medium molecular-weight hyaluronic acid in the contralateral knee of the same patient, followed for five years with IKDC, KOOS and pain scores, survival analysis and minimal important difference."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٩٨ ركبة ومتوسط متابعة ٦٥ شهرًا. بعد ٥ سنين فشل العلاج في ٢٦ ركبة (٥٣٫١٪) في مجموعة نخاع العظم و٣١ (٦٣٫٣٪) في الهيالورونيك، ومفيش فرق دال، و٦ ركب في كل مجموعة وصلوا لاستبدال الركبة. متوسط الوقت للفشل ٣٣ و٣٦ شهرًا. تحسن IKDC في مجموعة نخاع العظم فضل لحد ٢٤ شهر ورجع لقيم البداية عند ٥ سنين، والوصول للفرق المهم كان ٢٨٫٦٪ مقابل ٢٤٫٥٪.",
+       "en": "Ninety-eight knees with mean follow-up of 65 months. At five years treatment had failed in 26 knees (53.1%) in the bone marrow group and 31 (63.3%) in the hyaluronic acid group with no significant difference, and six knees in each group reached knee replacement. Mean time to failure was 33 and 36 months. The IKDC gain in the bone marrow group lasted to 24 months and returned to baseline by five years, and reaching the minimal important difference was 28.6% versus 24.5%."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التجربة مقللتش الفشل ولا فرقت في النتايج، وأكتر من نص الركب فشلت بعد ٥ سنين في المجموعتين، فالحقن حل مؤقت مش بديل عن الجراحة.",
+       "en": "The trial did not reduce failure or change outcomes, and more than half the knees failed by five years in both groups, so injection is a temporary measure rather than a substitute for surgery."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيصحح توقعات المريض اللي بيسأل عن الحقن كحل طويل المدى.",
+     "en": "It corrects expectations for the patient asking about injections as a long-term fix."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258099/"
+    }
+   },
+   {
+    "title": {
+     "ar": "إصلاح الكفة المدورة بالمنظار بيحسن القوة بقيمة دالة لكن بحد أدنى سريريًا",
+     "en": "Arthroscopic rotator cuff repair improves strength significantly but only minimally in clinical terms"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٣٠ ديسمبر ٢٠٢٦ · ١٠ تجارب عشوائية، ٨٥٦ مريضًا",
+     "en": "Arthroscopy · 30 December 2026 · 10 randomised trials, 856 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المرضى بيسألوا بعد إصلاح الكفة المدورة: هترجع قوتي زي الأول؟ والأرقام المجمعة مش واضحة.",
+       "en": "Patients ask after rotator cuff repair whether their strength will return to normal, and pooled numbers are unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز لتجارب عشوائية فقط، بحد أدنى سنة متابعة، وقوة مقاسة قبل وبعد، مع نموذج عشوائي متعدد المستويات لمراعاة تعدد الأذرع.",
+       "en": "A systematic review and meta-analysis of randomised trials only, with at least one year of follow-up and strength measured before and after, using multilevel random-effects models for clustering of arms."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠ تجارب و٨٥٦ مريضًا، متوسط العمر ٥٨٫١ سنة ومدة المتابعة من ١٢ لـ١٢٠ شهرًا. القوة زادت ٢٫٢٧ كغ في الإبعاد (1.45–3.09)، و٢٫٩٦ كغ في الدوران الخارجي (1.13–4.80)، و٢٫٩٨ كغ في الداخلي (0.58–5.37). التغاير عالي جدًا في كل التحليلات (I² من ٨٢٪ لـ٩٥٪)، والقوة فضلت أقل من القيم الطبيعية بفارق واضح. مفيش أثر ثابت لطريقة الإصلاح ولا الإضافات البيولوجية ولا بروتوكول التأهيل.",
+       "en": "Ten trials with 856 patients, mean age 58.1 and follow-up from 12 to 120 months. Strength improved by 2.27 kg in abduction (1.45-3.09), 2.96 kg in external rotation (1.13-4.80) and 2.98 kg in internal rotation (0.58-5.37). Heterogeneity was very high in every analysis (I-squared 82% to 95%), and strength stayed well below normative values. No consistent effect appeared for repair configuration, biologic adjuncts or rehabilitation protocol."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "القوة بتزيد لكن بمقدار صغير وبتفضل أقل من الطبيعي، فالمريض لازم يعرف ده من الأول. التغاير العالي معناه إن الأرقام دي مش دقيقة لكل حالة.",
+       "en": "Strength improves but by a small amount and stays below normal, and the patient should know this from the start. The high heterogeneity means these pooled numbers are not precise for any single case."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخلي كلامك مع المريض عن القوة واقعي، وده بيقلل الإحباط بعد التأهيل.",
+     "en": "It makes your conversation about strength realistic, which reduces frustration after rehabilitation."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257053/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "الورم السحائي: البقاء النسبي بعد ١٠ سنين ٠٫٩٠ في السجل السويدي، و٠٫٣٦ في الدرجة الثالثة",
+     "en": "Meningioma: ten-year relative survival 0.90 in the Swedish registry, and 0.36 in grade 3"
+    },
+    "meta": {
+     "ar": "World Neurosurg · ٢٩ ديسمبر ٢٠٢٦ · ٨٥٦٢ مريضًا",
+     "en": "World Neurosurg · 29 December 2026 · 8,562 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "معظم الأورام السحائية حميدة، لكن قرار الجراحة بيتاخد على إحساس مش على أرقام بقاء مفصلة حسب العوامل قبل العملية.",
+       "en": "Most meningiomas are benign, but the decision to operate rests on impression rather than detailed survival figures by pre-operative factor."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج سكانية من السجل السويدي لأورام الجهاز العصبي المركزي، لكل من اتعمل له جراحة ورم سحائي بين ١٩٩٩ و٢٠٢٣، مع تحليل بقاء متعدد المتغيرات وبقاء نسبي مقارنة بعامة السكان.",
+       "en": "A population-based cohort from the Swedish central nervous system tumour registry of everyone operated for intracranial meningioma between 1999 and 2023, with multivariable survival analysis and relative survival against the general population."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٨٥٦٢ مريضًا، متوسط العمر ٦٠ سنة، و٧١٪ نساء، و٨٨٪ من الأورام درجة أولى. العوامل المرتبطة ببقاء أقل: السن الكبير، والحالة الوظيفية السيئة، والجراحة غير الجذرية، وحجم الورم الكبير. البقاء النسبي بعد ١٠ سنين كان ٠٫٩٠ للفوج كله، ونزل لـ٠٫٥٨ في من حالته الوظيفية ٣–٤ و٠٫٣٦ في الدرجة الثالثة.",
+       "en": "Among 8,562 patients with a median age of 60 and 71% women, 88% of tumours were grade 1. Factors linked to lower survival were older age, poor performance status, non-radical surgery and larger tumour size. Ten-year relative survival was 0.90 for the whole cohort, falling to 0.58 for those with performance status 3 to 4 and 0.36 for grade 3 tumours."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام دي بتخلي مشاركة القرار مع المريض وكبار السن مبنية على توقع واضح، والدرجة الثالثة لسه محتاجة علاجات إضافية.",
+       "en": "These figures put shared decision-making with older patients on a clear expectation, and grade 3 disease still needs additional treatments."
+      }
+     }
+    ],
+    "why": {
+     "ar": "جدول بقاء جاهز للاستخدام في العيادة، وده اللي بيسأل عنه المريض فعلاً.",
+     "en": "A survival table ready for clinic, which is what patients actually ask about."
+    },
+    "source": {
+     "label": {
+      "ar": "World Neurosurg",
+      "en": "World Neurosurg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254228/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "الوصول الجراحي في أمريكا: ٩٩٪ قريبين من جراح عام، لكن ٢١٪ بعيدين أكتر من ساعة عن جراح أورام",
+     "en": "Surgical access in the US: 99% are near a general surgeon, but 21% are over an hour from a surgical oncologist"
+    },
+    "meta": {
+     "ar": "JAMA Surg · ٣٠ ديسمبر ٢٠٢٦ · ٨٣٨٤٨ منطقة و١٣٤٦٥٥ جراحًا",
+     "en": "JAMA Surg · 30 December 2026 · 83,848 tracts and 134,655 surgeons"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "كفاية الجراحين بتتقاس بنسبة الجراح للسكان أو عدد المقاطعات اللي مفيهاش جراح، وده مش بيقول إذا كان المريض يقدر يوصل فعلًا.",
+       "en": "Surgical workforce adequacy is measured by surgeon-to-population ratios or counties without a surgeon, which does not say whether a patient can actually reach care."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل مكاني مقطعي بيربط كل منطقة إحصائية أمريكية بزمن السواقة لأقرب جراح في ١٦ تخصص جراحي، مع ربطه بالحرمان الاقتصادي والريفية، وحساب الوقت على شبكة الطرق الفعلية.",
+       "en": "A cross-sectional geospatial analysis linking every US census tract to driving time to the nearest surgeon across 16 surgical specialties, related to deprivation and rurality, computed on the actual road network."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٨٣٨٤٨ منطقة و٣٣١٫٤ مليون نسمة و١٣٤٦٥٥ جراحًا. زمن السواقة الوسيط لجراح عام ٩٫٢ دقيقة، و٩٩٫٢٪ من السكان في أقل من ٦٠ دقيقة. العزلة بتزيد مع التخصص: ٢١٫٢٪ من السكان (٦٩٫٤ مليون) بعيدين أكتر من ساعة و٦٫٥٪ (٢١٫٢ مليون) أكتر من ساعتين عن جراح أورام. نسبة الخطر المعدلة للريف مقابل الحضر ٨٥٫٢ للجراحة العامة و٨ للجراحة الأورام. ٢١٫٢ مليون من ٢٣٫٢ مليون في مقاطعات بلا جراح عام في الحقيقة قريبين من جراح في مقاطعة مجاورة، فعدّ المقاطعات بينضخم ٨ مرات تقريبًا.",
+       "en": "The analysis covered 83,848 tracts, 331.4 million residents and 134,655 surgeons. Median driving time to a general surgeon was 9.2 minutes and 99.2% of residents were within 60 minutes. Isolation rose with specialisation: 21.2% of residents (69.4 million) were over an hour and 6.5% (21.2 million) over two hours from a surgical oncologist. The adjusted prevalence ratio for rural versus metropolitan residence was 85.2 for general surgery and 8.0 for surgical oncology. Of 23.2 million residents in counties with no general surgeon, 21.2 million were within 60 minutes of one across the county line, so county-based counts overstate isolation roughly eightfold."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المشكلة مش عدد الجراحين، المشكلة التخصصات الدقيقة والوصول في المناطق الريفية المحرومة. ده ارتباط في تحليل مقطعي بيوصف التوزيع مش بيشرح السبب.",
+       "en": "The problem is not the number of surgeons but subspecialty access in deprived rural areas. This is an association in cross-sectional data that describes the distribution, not the cause."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير طريقة تقييمك لأي خطة خدمة صحية: الوقت على الطريق أهم من عدد الأسرة.",
+     "en": "It changes how you judge any health service plan: time on the road matters more than bed counts."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Surg",
+      "en": "JAMA Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257593/"
+    }
+   },
+   {
+    "title": {
+     "ar": "حشو حول الكبد في إصابات الكبد: زيادة الوفيات محصورة في الإصابات بالرصاص",
+     "en": "Perihepatic packing in liver trauma: the mortality excess is confined to gunshot wounds"
+    },
+    "meta": {
+     "ar": "World J Surg · ٣٠ ديسمبر ٢٠٢٦ · ١٦٣ مريضًا",
+     "en": "World J Surg · 30 December 2026 · 163 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الحشو حول الكبد إجراء إنقاذ في نزف الكبد، وارتباطه بوفيات أعلى بيتفسر كأنه إجراء خطر، والسؤال هل الأثر واحد في كل أنواع الإصابة.",
+       "en": "Perihepatic packing is a damage-control manoeuvre in liver bleeding, and its link to higher mortality is read as the procedure being risky, with the question whether that holds across injury mechanisms."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل أفواج من سجل إلكتروني مستقبلي في مستشفى جنوب أفريقيا، لكل من اتعمل له حشو حول الكبد لإصابة كبدية بين ٢٠١٢ و٢٠٢٥، مقسمين لإصابة مغلقة وطعن ورصاص، والنتيجة الوفاة داخل المستشفى.",
+       "en": "A cohort analysis from a prospectively maintained registry at a South African hospital of everyone packed for liver injury between 2012 and 2025, split into blunt, stab and gunshot injuries, with in-hospital mortality as the outcome."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٦٣ مريضًا: ٥٩ إصابة مغلقة و١٠٤ إصابات مخترقة (٦٠ رصاص و٣٣ طعن). الوفاة ٢٠٫٤٪ بعد المغلقة و١٦٫١٪ بعد الطعن و٤٦٫٣٪ بعد الرصاص. بعد تعديل السن وصدمة الدخول، الرصاص مقابل المغلقة كان مرتبط بأودز أعلى للوفاة (٣٫٤٢، 1.36–9.17)، والطعن مش مرتبط (٠٫٩١). ارتباط الرصاص خف بعد تعديل إصابة الأمعاء. ٤٣ وفاة عندها تاريخ مسجل، ١١ منهم بس في أول ٤٨ ساعة، ووفيات الإنتان والفشل متعدد الأعضاء ٣١٫٥٪ في الرصاص مقابل ٥٫٦٪ في المغلقة.",
+       "en": "There were 163 patients: 59 blunt and 104 penetrating (60 gunshot, 33 stab). Mortality was 20.4% after blunt, 16.1% after stab and 46.3% after gunshot. After adjusting for age and admission shock, gunshot compared with blunt injury was associated with higher odds of death (3.42, 1.36-9.17), while stab was not (0.91). The gunshot association weakened after adjusting for hollow viscus injury. Of 43 deaths with a recorded date, only 11 occurred within 48 hours, and deaths from sepsis or multi-organ failure were 31.5% in gunshot versus 5.6% in blunt injury."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة في الوفيات مش من الحشو نفسه، لكن من نوع الإصابة وما معاها من إصابة أمعاء، وأغلب الوفيات متأخرة مش نزفية. ده ارتباط في أفواج رجعية من مركز واحد.",
+       "en": "The mortality excess comes from the injury pattern and accompanying bowel injury rather than from packing itself, and most deaths are late rather than haemorrhagic. This is an association in a single-centre retrospective cohort."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنعك من تفسير الوفيات على إنها فشل الإجراء بدل خطورة الإصابة.",
+     "en": "It stops you reading the deaths as the procedure failing rather than the injury being severe."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43255173/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "زيديسامتينيب في سرطان الرئة الموجب لـROS1 بعد فشل علاج سابق: استجابة في ٤٧٪",
+     "en": "Zidesamtinib in previously treated ROS1-positive lung cancer: a 47% response rate"
+    },
+    "meta": {
+     "ar": "N Engl J Med · ٣١ ديسمبر ٢٠٢٦ · ١١٨ مريضًا قابلًا للتقييم",
+     "en": "N Engl J Med · 31 December 2026 · 118 evaluable patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "سرطان الرئة الموجب لاندماج ROS1 بيستجيب لمثبطات التيروزين كيناز، لكن المقاومة وانتشار المخ بيحدوا من الفايدة، ومحتاجين خيار بعد فشل العلاج.",
+       "en": "ROS1 fusion-positive lung cancer responds to tyrosine kinase inhibitors, but resistance and brain spread limit the benefit, and an option after failure is needed."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مرحلة ١–٢ تسجيلية دولية لزيديسامتينيب في أورام صلبة موجبة لـROS1، والنتايج في سرطان الرئة بجرعة ١٠٠ ملغ يوميًا: الاستجابة الموضوعية، ومدة الاستجابة، والاستجابة داخل المخ، والبقاء بلا تقدم، والسلامة.",
+       "en": "A registrational international phase 1-2 study of zidesamtinib in ROS1-positive solid tumours, with lung cancer results at 100 mg daily: objective response, duration of response, intracranial response, progression-free survival and safety."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "متوسط المتابعة ١٦٫٨ شهرًا. من ١١٨ مريضًا سبق لهم مثبط ROS1 واحد على الأقل، حصلت استجابة في ٤٧٪ (37–56). في ٥٦ مريضًا سبق لهم كريزوتينيب أو إنتركتينيب: استجابة ٥٤٪، واستمرار الاستجابة عند ١٨ شهرًا ٨٣٪، والبقاء بلا تقدم ٢٣٫٨ شهرًا، واستجابة داخل المخ ٥٩٪ (استجابة كاملة ٣٤٪). في ٤٨١ مريضًا على ١٠٠ ملغ: تورم طرفي في ٤٠٪ (درجة ٣ أو أكتر في ١٪) وارتفاع كيناز الكرياتين في ٢١٪ (درجة ٣ أو أكتر في ٤٪)، و٢٪ وقفوا الدوا بسبب الآثار.",
+       "en": "Median follow-up was 16.8 months. Among 118 patients who had received at least one prior ROS1 inhibitor, 47% (37-56) responded. In 56 patients previously treated with crizotinib or entrectinib, response was 54%, continued response at 18 months was 83%, progression-free survival was 23.8 months and intracranial response was 59% (complete in 34%). Among 481 patients on 100 mg, peripheral oedema occurred in 40% (grade 3 or higher in 1%) and raised creatine kinase in 21% (grade 3 or higher in 4%), and 2% discontinued for adverse events."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "استجابة واضحة في مرض مقاوم ونشاط داخل المخ، لكنها دراسة أحادية الذراع بلا مجموعة مقارنة، فالمقارنة مع العلاجات التانية لسه مفتوحة.",
+       "en": "There is a clear response in resistant disease with intracranial activity, but this is a single-arm study without a comparator, so comparison with other agents remains open."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إزاي العلاج الموجه بيتطور في أورام صغيرة المجموعات، وإزاي تقرا نتيجة أحادية الذراع.",
+     "en": "It shows how targeted therapy advances in small tumour groups, and how to read a single-arm result."
+    },
+    "source": {
+     "label": {
+      "ar": "N Engl J Med",
+      "en": "N Engl J Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258102/"
+    }
+   },
+   {
+    "title": {
+     "ar": "التهاب التامور: مراجعة شاملة بتجمع التشخيص بالتصوير والعلاج الحديث",
+     "en": "Pericarditis: a review bringing together imaging diagnosis and modern treatment"
+    },
+    "meta": {
+     "ar": "N Engl J Med · ٣١ ديسمبر ٢٠٢٦ · مراجعة",
+     "en": "N Engl J Med · 31 December 2026 · review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "التهاب التامور بقى أشهر تشخيصًا، ومعه أسئلة عن التشخيص التفريقي والعلاج في الحالات المتكررة.",
+       "en": "Pericarditis is being diagnosed more often, with questions about differential diagnosis and treatment of recurrent cases."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة بتغطي معايير التشخيص الجديدة، والتصوير القلبي متعدد الوسائط (إيكو ورنين وأشعة مقطعية)، وخيارات العلاج اللي بتستهدف المسار المرضي، ومسار الحالات المتكررة.",
+       "en": "A review covering the newer diagnostic criteria, multimodality cardiac imaging (echo, MRI, CT), treatments targeting the underlying pathway, and the pathway for recurrent disease."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المراجعة مبنية على المعايير الإرشادية الحديثة، وبتقدم مسار تشخيصي وعلاجي متسلسل بدل أرقام جديدة، مع تركيز على التمييز بين التهاب التامور الحاد والمتلازمات المتكررة والانصباب.",
+       "en": "The review rests on current guideline criteria and offers a stepwise diagnostic and treatment pathway rather than new numbers, focusing on separating acute pericarditis from recurrent syndromes and effusion."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "دي مراجعة مش دراسة، فقيمتها في التنظيم والتحديث، وبتفيد كمرجع سريع لما تشك في التهاب تامور أو تشوف حالة متكررة.",
+       "en": "This is a review rather than a study, so its value is organisation and updating, and it serves as a quick reference when you suspect pericarditis or see a recurrent case."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مرجع سريع ومحدث لحالة بتتكرر في الاستقبال والباطنة.",
+     "en": "A quick, current reference for a presentation that recurs in the emergency department and internal medicine."
+    },
+    "source": {
+     "label": {
+      "ar": "N Engl J Med",
+      "en": "N Engl J Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258103/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "كورونا والتطعيم وسكري النوع الأول عند الأطفال: ارتباط في تحليل حساس بلا علاقة بالجرعة",
+     "en": "SARS-CoV-2, vaccination and type 1 diabetes in children: an association in a time-dependent analysis with no dose relationship"
+    },
+    "meta": {
+     "ar": "Pediatr Infect Dis J · ٢٩ ديسمبر ٢٠٢٦ · ٨٠٧٠٠١ طفل",
+     "en": "Pediatr Infect Dis J · 29 December 2026 · 807,001 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "دراسات كتير ربطت كورونا بزيادة سكري النوع الأول عند الأطفال، والاتهامات متبادلة بين الإصابة والتطعيم، والتصميم عادة بيغلط في التوقيت.",
+       "en": "Many studies have linked COVID-19 to a rise in type 1 diabetes in children, with blame pointed at both infection and vaccination, and designs often mishandle timing."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج رجعية لكل الأطفال من ٥ لـ١٦ سنة عندهم تحليل PCR موثق بين ٢٠٢٠ و٢٠٢٣، مع متابعة لحد يناير ٢٠٢٥، ونماذج خطر بمتغيرات متغيرة بالوقت للإصابة والتطعيم مع تعديل السن والجنس والوضع الاجتماعي ومؤشر كتلة الجسم.",
+       "en": "A retrospective cohort of all children aged 5 to 16 with a documented PCR test between 2020 and 2023, followed to January 2025, with Cox models using time-dependent infection and vaccination covariates adjusted for age, sex, socioeconomic position and BMI percentile."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٨٠٧٠٠١ طفل، ١٢٫٣٪ منهم عندهم نتيجة موجبة واحدة على الأقل. خلال متابعة ٣ سنين تقريبًا، ٦٩٤ طفل (٠٫٠٨٦٪) أصيبوا بسكري النوع الأول، يعني ٣١ لكل ١٠٠٠٠٠ شخص-سنة. معدل الإصابة مكنش مختلف بين المجموعات الأربع (P=0.808). نماذج المتغيرات المتغيرة بالوقت أظهرت ارتباط الإصابة (خطر نسبي ١٫٣٠–١٫٣٩) والتطعيم (١٫٢٧–١٫٣٧) بحدوث المرض، من غير علاقة بالجرعة.",
+       "en": "The cohort covered 807,001 children, 12.3% of whom had at least one positive result. Over about three years of follow-up, 694 children (0.086%) developed type 1 diabetes, or 31 per 100,000 person-years. Incidence did not differ across the four infection and vaccination groups (P=0.808). Time-dependent models showed associations of both infection (hazard ratio 1.30-1.39) and vaccination (1.27-1.37) with the outcome, without a dose relationship."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتيجة ارتباط مش سببية، والأهم إن مفيش علاقة بالجرعة، وده بيوجه إن السبب المحتمل إرباك متبقي مش التطعيم نفسه. معدل الحدوث الكلي صغير جدًا.",
+       "en": "The result is an association rather than causation, and the absence of a dose relationship points to residual confounding rather than the vaccine itself. The absolute incidence is very small."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مثال مهم على إن الارتباط في الاتجاهين ممكن يطلع من نفس البيانات، وإن غياب علاقة الجرعة علامة.",
+     "en": "An important example of associations in both directions emerging from the same data, and of an absent dose relationship as a signal."
+    },
+    "source": {
+     "label": {
+      "ar": "Pediatr Infect Dis J",
+      "en": "Pediatr Infect Dis J"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257070/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "بروتينات البلازما بتعكس بيئة البريتون في بطانة الرحم المهاجرة عند الشابات",
+     "en": "Plasma proteins reflect the peritoneal environment in endometriosis in young women"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol · ٢٩ ديسمبر ٢٠٢٦ · ١١٩٤ بروتينًا",
+     "en": "Am J Obstet Gynecol · 29 December 2026 · 1,194 proteins"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تشخيص بطانة الرحم المهاجرة لسه بيتأخر سنين، ولو تحليل دم بسيط يعكس ما يحدث داخل الحوض هيوفر تدخلات كتيرة.",
+       "en": "Diagnosis of endometriosis is still delayed for years, and a simple blood test reflecting what happens in the pelvis would spare many procedures."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل بروتيني مقارن بين البلازما وسائل البريتون في مراهقات وشابات مصابات ببطانة الرحم، مع حساب الارتباط لكل بروتين وفحص المسارات الالتهابية، وتحليل مجموعات فرعية حسب مسكنات الألم ومؤشر كتلة الجسم ونوع الجراحة والنزف المهبلي.",
+       "en": "A comparative proteomic analysis of plasma and peritoneal fluid in adolescents and young women with endometriosis, correlating each protein and examining inflammatory pathways, with subgroup analysis by analgesic use, body mass index, surgery type and vaginal bleeding."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من ١١٩٤ بروتينًا، ٦٦ (٦٪) كانوا مرتبطين بقوة بين البلازما والبريتون (معامل ارتباط أكبر من ٠٫٧)، و١٧٥ (١٥٪) ارتباط متوسط، و٩٥٣ (٨٠٪) بلا ارتباط. الارتباطات مكنتش بتتغير بفارق واضح حسب المسكنات أو مؤشر كتلة الجسم أو نوع الجراحة أو النزف. البروتينات المترابطة كانت غنية بمسارات التهابية، أهمها إشارات المناعة الفطرية الحادة.",
+       "en": "Of 1,194 proteins, 66 (6%) were strongly correlated between plasma and peritoneal fluid (correlation above 0.7), 175 (15%) moderately, and 953 (80%) not at all. Correlations did not change noticeably by analgesic use, body mass index, surgery type or bleeding. The correlated proteins were enriched for inflammatory pathways, especially acute innate immune signalling."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "في مجموعة بروتينات يمكن قياسها في الدم وتعكس الحوض، لكن الدراسة وصفية وما فيهاش مقارنة بأصحاء ولا قيمة تشخيصية محسوبة، فهي خطوة أولى مش اختبار جاهز.",
+       "en": "A subset of proteins measurable in blood reflects the pelvis, but the study is descriptive with no healthy comparison and no diagnostic performance, so it is a first step rather than a ready test."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوضح إن الدم ممكن يحمل معلومة عن الحوض، وده اتجاه تشخيصي مهم للسنين الجاية.",
+     "en": "It shows blood can carry information about the pelvis, an important diagnostic direction for coming years."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol",
+      "en": "Am J Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254350/"
+    }
+   },
+   {
+    "title": {
+     "ar": "متابعة ضغط الحمل عن بُعد للجميع ارتبطت بتقليل الفجوة العرقية في القياسات",
+     "en": "Universal remote blood pressure monitoring in pregnancy was associated with smaller racial gaps in readings"
+    },
+    "meta": {
+     "ar": "AJOG MFM · ٢٩ ديسمبر ٢٠٢٦ · ٤٨٢٢ مريضة",
+     "en": "AJOG MFM · 29 December 2026 · 4,822 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "قياسات الضغط في الحمل أقل عند بعض المجموعات العرقية، وده بيفرق في اكتشاف تسمم الحمل وعلاجه.",
+       "en": "Blood pressure measurement in pregnancy is lower in some racial groups, which affects detecting and treating pre-eclampsia."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل أفواج مقارن بين رعاية معتادة ومتابعة ضغط عن بُعد لكل المرضى، مع حساب معدلات القياسات والحضور لكل مجموعة عرقية واختبار التفاعل.",
+       "en": "A comparative cohort study of usual care versus universal remote blood pressure monitoring, computing measurement and attendance rates by racial group with interaction testing."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٨٢٢ مريضة، ٦٦٧ في مجموعة المتابعة عن بُعد و٤١٥٥ في الرعاية المعتادة. في الرعاية المعتادة، المرضى السود كان عندهم قياسات أقل من البيض (نسبة معدلات ٠٫٧٥)، والهسبانيك ٠٫٥٨، والآسيويين ٠٫٧٥. مع المتابعة عن بُعد الفجوات قلّت للسود والهسبانيك والمجموعات التانية، ومعدلاتهم مكنتش مختلفة عن البيض. الفجوة الآسيوية ما اتغيرتش والتقدير غير دقيق (١١ مريضة). حضور زيارات ما بعد الولادة كان أعلى من ٩٥٪ في كل المجموعات مع المتابعة عن بُعد مقابل أقل من ٧٥٪ في الرعاية المعتادة.",
+       "en": "The cohort had 4,822 patients, 667 on remote monitoring and 4,155 on usual care. Under usual care, Black patients had fewer readings than white patients (rate ratio 0.75), Hispanic patients 0.58 and Asian patients 0.75. With remote monitoring those gaps narrowed for Black, Hispanic and other groups, whose rates no longer differed from white patients. The Asian gap did not change and that estimate was imprecise (11 patients). Postpartum visit attendance exceeded 95% across all groups with remote monitoring against under 75% in usual care."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المتابعة عن بُعد مرتبطة بتقليل الفجوة في القياسات والحضور، لكن التصميم مش عشوائي والفروق ممكن تكون من المرضى اللي قبلوا الاشتراك.",
+       "en": "Remote monitoring is associated with smaller gaps in readings and attendance, but the design is not randomised and differences may come from who accepted enrolment."
+      }
+     }
+    ],
+    "why": {
+     "ar": "فكرة قابلة للتطبيق في أي عيادة حمل، وأثرها على العدالة الصحية واضح في الأرقام.",
+     "en": "An idea applicable in any antenatal clinic, with a clear equity effect in the numbers."
+    },
+    "source": {
+     "label": {
+      "ar": "AJOG MFM",
+      "en": "AJOG MFM"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254311/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "استئصال البروستاتا بالروبوت من غير خزعة، بتوجيه الرنين وPSMA: ٩٧ مريضًا في سلسلة حالات",
+     "en": "Biopsy-free robot-assisted prostatectomy guided by MRI and PSMA: a 97-patient case series"
+    },
+    "meta": {
+     "ar": "BJU Int · ٢٩ ديسمبر ٢٠٢٦ · ٩٧ مريضًا",
+     "en": "BJU Int · 29 December 2026 · 97 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الخزعة جزء من مسار تشخيص سرطان البروستاتا، وبتعمل مضاعفات وقلق، والسؤال هل التصوير المتقدم يقدر يستغنى عنها في حالات مختارة.",
+       "en": "Biopsy is part of the prostate cancer pathway and brings complications and anxiety, and the question is whether advanced imaging can replace it in selected cases."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "سلسلة حالات لمرضى اتعملهم استئصال بروستاتا بالروبوت من غير خزعة، بشرط وجود آفة عالية الخطورة على الرنين وتوافق مع صورة PSMA، مع متابعة الهوامش والنتايج الوظيفية.",
+       "en": "A case series of patients having robot-assisted prostatectomy without biopsy, selected for a high-risk lesion on multiparametric MRI concordant with PSMA imaging, with follow-up of margins and functional outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٩٧ مريضًا (٩٢٪) عندهم آفة PI-RADS ٤–٥ وكلهم عندهم نمط PSMA PRIMARY ٣–٥. كلهم كان عندهم سرطان ذو دلالة (ISUP ٢ أو أكتر)، و٧٩٪ منهم درجة ٣–٥. هوامش جراحية موجبة في ٩ (٨٫٦٪) ومكنتش موجودة في الأورام المحصورة داخل البروستاتا. غزو الحويصلات المنوية في ١٥٪. السيطرة على البول بدون حفاض ٧٨٪ و٨٨٪ و٩٩٪ عند ٣ و٦ و١٢ شهر.",
+       "en": "Of 97 patients, 92% had a PI-RADS 4 to 5 lesion and all had a PRIMARY PSMA pattern of 3 to 5. All had clinically significant cancer (ISUP 2 or higher) and 79% had grade 3 to 5. Positive surgical margins occurred in nine (8.6%) and were absent in organ-confined tumours. Seminal vesicle invasion was present in 15%. Pad-free continence was 78%, 88% and 99% at 3, 6 and 12 months."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "النتايج مرتبطة بنتايج جراحية مقبولة في مرضى مختارين بعناية، لكن دي سلسلة حالات بلا مجموعة مقارنة وبلا خزعة مرجعية، فمينفعش تتحول لبروتوكول.",
+       "en": "The results are associated with acceptable surgical outcomes in carefully selected patients, but this is a case series without a comparison group or reference biopsy, so it cannot become a protocol."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك حدود التصوير المتقدم: بيفيد في الاختيار، لكنه لسه مش بديل مثبت عن الخزعة.",
+     "en": "It shows the limits of advanced imaging: useful for selection, but not yet an established replacement for biopsy."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254060/"
+    }
+   },
+   {
+    "title": {
+     "ar": "قياس التبول بالفيديو من غير قسطرة عند الأطفال: بديل ألطف للفحص بالضغط والتدفق",
+     "en": "Video uroflowmetry without a catheter in children: a gentler alternative to pressure-flow study"
+    },
+    "meta": {
+     "ar": "Neurourol Urodyn · ٣٠ ديسمبر ٢٠٢٦ · ١٠٣ أطفال",
+     "en": "Neurourol Urodyn · 30 December 2026 · 103 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تقييم اضطراب التبول عند الأطفال بيفضل يعتمد على دراسة الضغط والتدفق، وهي محتاجة قسطرة وبتضايق الطفل وبتفشل كتير.",
+       "en": "Assessing voiding dysfunction in children still relies on pressure-flow study, which needs a catheter, upsets the child and often fails."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة مقارنة بين ثلاثة أساليب في نفس الأطفال: دراسة الضغط والتدفق بالقسطرة، وقياس التدفق الحر، وقياس التدفق بالفيديو من غير قسطرة، مع مقارنة معاملات التبول والنتايج التصويرية.",
+       "en": "A comparative study of three methods in the same children: catheterised pressure-flow study, free flowmetry, and video uroflowmetry without a catheter, comparing voiding parameters and imaging findings."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٣ أطفال بمتوسط عمر ٧٫٥ سنة: ٣٥ حالة مثانة عصبية، و٣٤ تبول ليلي معقد، و٢٧ مثانة غير عصبية. ١٢ طفل في مجموعة دراسة الضغط والتدفق فشلوا في إكمالها بسبب انزعاج القسطرة. كل الأطفال أكملوا قياس التدفق الحر وقياس التدفق بالفيديو. الأساليب التلاتة اختلفت اختلاف دال في أقصى معدل تدفق والمتوسط وزمن التبول والبقايا البولية، والنتايج التصويرية كانت متقاربة (٧٠٫٩٪ مقابل ٧٢٫٨٪).",
+       "en": "One hundred and three children with a mean age of 7.5 years: 35 with neurogenic bladder, 34 with complex enuresis and 27 with non-neurogenic bladder. Twelve children in the pressure-flow group could not complete the study because of catheter discomfort. All children completed free flowmetry and video uroflowmetry. The three methods differed significantly in peak flow, average flow, voiding time and post-void residual, while imaging findings were similar (70.9% versus 72.8%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "القياس بالفيديو من غير قسطرة أنجح في الإكمال ومقبول أكتر، لكنه مش بديل كامل لأنه بيدّي أرقام مختلفة عن دراسة الضغط والتدفق، ومكانه كمكمل خصوصًا في المراكز اللي مفيهاش أجهزة الضغط.",
+       "en": "Video measurement without a catheter is more often completed and better tolerated, but it is not a full substitute because its numbers differ from pressure-flow study, and its place is as a complement, especially where pressure-flow equipment is unavailable."
+      }
+     }
+    ],
+    "why": {
+     "ar": "حل عملي لمشكلة حقيقية في عيادة المسالك عند الأطفال، وخصوصًا في المستشفيات الصغيرة.",
+     "en": "A practical answer to a real problem in paediatric urology, especially in smaller hospitals."
+    },
+    "source": {
+     "label": {
+      "ar": "Neurourol Urodyn",
+      "en": "Neurourol Urodyn"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43256625/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "علاج أسري مركّز مقابل رعاية معتادة لشباب في خطر ذهان: مفيش فرق في الأعراض الموجبة، وتحسن في السالبة والأداء",
+     "en": "Family-focused therapy versus enhanced usual care for youth at risk of psychosis: no difference in positive symptoms, gains in negative symptoms and functioning"
+    },
+    "meta": {
+     "ar": "JAMA Psychiatry · ٣٠ ديسمبر ٢٠٢٦ · ١٩٨ مشاركًا في تجربة عشوائية",
+     "en": "JAMA Psychiatry · 30 December 2026 · 198 randomised participants"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الشباب في حالة خطر عالٍ للذهان عندهم أعراض وأداء متأثر، والتدخلات الأسرية مكلفة ومحتاجة دليل واضح على اللي بتغيّره.",
+       "en": "Youth at clinical high risk of psychosis have symptoms and impaired functioning, and family interventions are costly and need clear evidence of what they change."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية قارنت علاج أسري مركّز مصمم لحالة الخطر العالي مع رعاية معتادة معززة، لمدة ٦ شهور، والنتايج الأعراض الموجبة والسالبة والأداء النفسي-اجتماعي.",
+       "en": "A randomised trial comparing family-focused therapy tailored to the clinical high-risk state with enhanced usual care over six months, with positive and negative symptoms and psychosocial functioning as outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٩٨ مشاركًا بمتوسط عمر ١٦٫٣ سنة. البقاء في المتابعة كان ٦٦٫٧٪ في العلاج الأسري و٧٦٪ في الرعاية المعتادة. مفيش فرق دال في تغير الأعراض الموجبة (P=0.53، حجم أثر ٠٫٠٠٢). التحسن كان أكبر في الأعراض السالبة (P=0.03، حجم أثر ٠٫٠٣٣) والأداء النفسي-اجتماعي (P=0.008، حجم أثر ٠٫٠٥٤)، والفايدة كانت أكبر في اللي كانوا أشد تأثرًا في البداية.",
+       "en": "There were 198 participants with a mean age of 16.3 years. Retention was 66.7% in family therapy and 76.0% in usual care. There was no significant difference in change of positive symptoms (P=0.53, effect size 0.002). Improvement was greater for negative symptoms (P=0.03, effect size 0.033) and psychosocial functioning (P=0.008, effect size 0.054), with the largest benefit in those most impaired at baseline."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التدخل مش بيوقف الأعراض الذهانية، لكنه بيحسن الجانب الوظيفي والسلبي، وأحجام الأثر صغيرة. النتيجة عشوائية لكن فيها تسرب واضح من المتابعة.",
+       "en": "The intervention does not stop psychotic symptoms but improves the negative and functional side, with small effect sizes. The evidence is randomised but with notable attrition."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيحدد إيه اللي تتوقعه من التدخل الأسري وإيه اللي ميقولهوش، وده يمنع وعود مبالغ فيها للأهل.",
+     "en": "It sets what to expect from family intervention and what not to promise, preventing inflated claims to families."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Psychiatry",
+      "en": "JAMA Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257605/"
+    }
+   },
+   {
+    "title": {
+     "ar": "الوفيات بالانتحار: الحالات اللي من غير إفصاح عن النية هي اللي بتزيد، والفجوة اتسعت",
+     "en": "Suicide deaths: the rise is in cases without documented disclosure, and the gap has widened"
+    },
+    "meta": {
+     "ar": "JAMA Psychiatry · ٣٠ ديسمبر ٢٠٢٦ · ٤٣٨٥٧١ حالة",
+     "en": "JAMA Psychiatry · 30 December 2026 · 438,571 decedents"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الوقاية من الانتحار بتعتمد على اكتشاف النية، والتقديرات بتقول إن نسبة كبيرة من المتوفين مبيقولوش لحد، والسؤال هل النسبة دي بتتغير بالوقت.",
+       "en": "Suicide prevention depends on detecting intent, estimates suggest many who die never tell anyone, and the question is whether that share is changing."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل اتجاهات لكل حالات الانتحار المسجلة في فترة الدراسة، مقسمة حسب وجود إفصاح موثق عن نية انتحارية، مع حساب التغير السنوي المئوي لكل مجموعة ومن هم أكثر الفئات زيادة.",
+       "en": "A trend analysis of all recorded suicide deaths in the study period, split by whether suicidal intent was documented, computing annual percentage change for each group and identifying the groups rising fastest."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٣٨٥٧١ حالة، ٢١٪ منهم عندهم إفصاح موثق. المعدل العام زاد من ١١٫٦ لـ١٥٫٩ لكل ١٠٠٠٠٠ (تغير سنوي ١٫٠٥٪). الوفيات مع إفصاح مكنتش بتتغير تقريبًا (−٠٫٤١٪)، والوفيات من غير إفصاح زادت ١٫٦٩٪ سنويًا. الفجوة المطلقة بينهم اتسعت من ٦٫٢ لـ١٠٫٢ لكل ١٠٠٠٠٠. أسرع الزيادات في المراهقين ١٠–١٩ سنة (٢٫٩٤٪)، والمراهقات (٤٫٨٥٪)، والمراهقين السود (٤٫٦٠٪).",
+       "en": "Of 438,571 deaths, 21% had documented disclosure. The overall rate rose from 11.6 to 15.9 per 100,000 (annual change 1.05%). Deaths with disclosure showed almost no change (-0.41%), while deaths without disclosure rose 1.69% a year. The absolute gap between them widened from 6.2 to 10.2 per 100,000. The steepest rises were in adolescents aged 10 to 19 (2.94%), female adolescents (4.85%) and Black adolescents (4.60%)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة مش في اللي بيقولوا، فالاكتشاف لوحده مش كفاية، والمراهقين أولوية. ده تحليل اتجاهات من بيانات تسجيل، وبيعتمد على توثيق الإفصاح.",
+       "en": "The rise is not among those who disclose, so detection alone is not enough, and adolescents are the priority. This is a registry trend analysis that depends on how disclosure is documented."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير أولوياتك في التقييم: غياب الإفصاح مش علامة أمان، خصوصًا في المراهقين.",
+     "en": "It changes assessment priorities: absence of disclosure is not a sign of safety, especially in adolescents."
+    },
+    "source": {
+     "label": {
+      "ar": "JAMA Psychiatry",
+      "en": "JAMA Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257639/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: خمس أسباب من الذاكرة",
+   "en": "Today's tip · PPH: five causes from memory"
+  },
+  "paragraphs": [
+   {
+    "ar": "اختار عرض شائع زي ألم البطن العلوي، واكتب من الذاكرة على ورقة خمس أسباب محتملة قبل ما تفتح أي مرجع.",
+    "en": "Pick a common presentation such as upper abdominal pain and write five possible causes from memory on paper before opening any reference."
+   },
+   {
+    "ar": "بعدين افتح مرجع واحد وقارن، وحدد السبب اللي نسيته أو اللي كتبته في الترتيب الغلط، واكتبه في نوتتك.",
+    "en": "Then open one reference and compare, note the cause you forgot or ranked wrongly, and write it in your notes."
+   }
+  ]
+ }
+}
