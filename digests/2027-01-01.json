@@ -1,0 +1,730 @@
+{
+ "date": "2027-01-01",
+ "items": {
+  "cardiac": [
+   {
+    "title": {
+     "ar": "بيان علمي من جمعية نظم القلب عن الذكاء الاصطناعي في رحلة مريض الرجفة الأذينية",
+     "en": "A Heart Rhythm Society statement on artificial intelligence across the atrial fibrillation patient journey"
+    },
+    "meta": {
+     "ar": "Heart Rhythm · يناير ٢٠٢٧ · بيان علمي",
+     "en": "Heart Rhythm · January 2027 · scientific statement"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "أدوات الذكاء الاصطناعي بتدخل بسرعة في تشخيص ومتابعة الرجفة الأذينية، ومفيش إطار واضح لمكانها في مسار المريض.",
+       "en": "Artificial intelligence tools are entering atrial fibrillation diagnosis and follow-up quickly, with no clear framework for where they belong in the patient pathway."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "بيان علمي من جمعية نظم القلب بيرسم إطار متمحور حول المريض، وبيحدد مكان كل أداة في المسار السريري من المخاطرة والكشف لحد المتابعة طويلة المدى، مع الفرص والمخاطر.",
+       "en": "A scientific statement from the Heart Rhythm Society laying out a patient-centred framework, placing each tool along the clinical pathway from risk and detection through long-term management, with opportunities and risks."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "البيان مش دراسة، فمفيش أرقام جديدة. بيوصف ثلاث مراحل: تحليل تخطيط القلب بالذكاء الاصطناعي ومصادر بيانات متعددة لكشف المرض الكامن عند المعرضين للخطر، وأجهزة قابلة للارتداء لمراقبة النظم وتوصيف الحالة، وأدوات لغوية كبيرة للتوثيق والتواصل والتثقيف في العيادة.",
+       "en": "The statement is not a study, so there are no new numbers. It describes three stages: AI analysis of sinus rhythm ECGs and multimodal data to detect latent disease in those at risk, wearables for rhythm monitoring and phenotyping, and large language model tools for documentation, communication and education in clinic."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "القيمة هنا في التنظيم مش في النتيجة: بيقولك إيه الموجود فعلًا وإيه اللي لسه تجريبي، وده يمنعك من توقعات مبالغ فيها أو رفض كامل.",
+       "en": "The value is in the organisation rather than a result: it says what actually exists and what is still experimental, which guards against both inflated expectations and blanket rejection."
+      }
+     }
+    ],
+    "why": {
+     "ar": "خريطة عملية لتخصصك، وبتفرق في أي نقاش عن الذكاء الاصطناعي في القسم.",
+     "en": "A practical map for your specialty, useful in any departmental discussion of AI."
+    },
+    "source": {
+     "label": {
+      "ar": "Heart Rhythm",
+      "en": "Heart Rhythm"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43257538/"
+    }
+   }
+  ],
+  "ortho": [
+   {
+    "title": {
+     "ar": "العودة لرياضات الصيد والرماية بعد إصلاح الكفة المدورة: ٩٨٪ رجعوا",
+     "en": "Return to hunting, fishing and shooting sports after rotator cuff repair: 98% returned"
+    },
+    "meta": {
+     "ar": "Arthroscopy · ٣١ ديسمبر ٢٠٢٦ · ٩٧ مريضًا",
+     "en": "Arthroscopy · 31 December 2026 · 97 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المرضى الرياضيين بيسألوا عن العودة لأنشطة بتحتاج الكتف والذراع، زي الصيد والرماية والتجديف، والأرقام في الأنشطة دي قليلة.",
+       "en": "Active patients ask about returning to activities that load the shoulder and arm, such as hunting, shooting and rowing, and numbers for these sports are scarce."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة حالات رجعية لمرضى عملوا إصلاح كفة مدورة أولي بالمنظار، مع استبيان خاص بالرياضة، ومقاييس ألم ووظيفة، ومتابعة ٢٤ شهر على الأقل، وتحليل قدرة المقاييس على تمييز رضا المريض.",
+       "en": "A retrospective case series of patients after primary arthroscopic rotator cuff repair, with a sport-specific questionnaire, pain and function scores, at least 24 months of follow-up, and analysis of how well the scores discriminated patient-perceived success."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٩٧ مريضًا بمتوسط عمر ٦٠ سنة، و١٩٥ إجابة خاصة بالرياضة، ومتوسط متابعة ٥٥ شهرًا. ٩٨٪ رجعوا للرياضات دي: ٩٩٪ للصيد بالصنارة، و١٠٠٪ لاستخدام السلاح، و٩٤٪ للرماية بالقوس، و٩٦٪ للتجديف. الرضا عن الأداء ٨٦٪، و٧٠٪ رجعوا لمستواهم السابق. متوسط وقت العودة ٦٫٥ شهر. درجة الألم نزلت من ٥ لـ١، ومقياس الكتف الذاتي من ٤١ لـ٩٠، ومقياس ASES من ٥٢ لـ٩٢.",
+       "en": "There were 97 patients with a mean age of 60, 195 sport-specific responses, and mean follow-up of 55 months. Ninety-eight percent returned to these sports: 99% to fishing, 100% to firearm use, 94% to archery and 96% to rowing. Satisfaction with performance was 86% and 70% returned to their previous level. Mean return time was 6.5 months. Pain fell from 5 to 1, the Subjective Shoulder Value rose from 41 to 90, and the ASES score from 52 to 92."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "العودة للأنشطة دي عالية جدًا في سلسلة حالات بمستوى دليل رابع، والرضا مرتبط بدرجة الألم ومقياس الكتف الذاتي أكتر من مقياس ASES.",
+       "en": "Return to these activities is very high in a level IV case series, and satisfaction tracks pain and the Subjective Shoulder Value more than the ASES score."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تجاوب على سؤال عملي بيتكرر عند المرضى الأكبر سنًا اللي بيصطادوا أو يرموا.",
+     "en": "It answers a practical question that recurs in older patients who hunt or shoot."
+    },
+    "source": {
+     "label": {
+      "ar": "Arthroscopy",
+      "en": "Arthroscopy"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43261960/"
+    }
+   },
+   {
+    "title": {
+     "ar": "إجراءات الغضروف المصاحبة لتصحيح تقوس الساق: مفيش فايدة وظيفية مثبتة في التجارب العشوائية",
+     "en": "Cartilage procedures added to high tibial osteotomy: no proven functional benefit in randomised trials"
+    },
+    "meta": {
+     "ar": "KSSTA · ٣١ ديسمبر ٢٠٢٦ · ٣٤ تقريرًا",
+     "en": "KSSTA · 31 December 2026 · 34 reports"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "في خشونة الجزء الداخلي من الركبة، بيتعمل تصحيح تقوس الساق لوحده أو مع إجراء غضروفي، والسؤال هل الإضافة بتفرق.",
+       "en": "In medial knee osteoarthritis, high tibial osteotomy is done alone or with a cartilage procedure, and whether the addition helps is the question."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية وميتا-أناليز جمعت تقارير مقارنة بين تصحيح التقوس لوحده ومع إجراء غضروفي إضافي، وفصلت بين التجارب العشوائية والدراسات غير العشوائية، وقيّمت درجة الدليل.",
+       "en": "A systematic review and meta-analysis of reports comparing osteotomy alone with osteotomy plus a cartilage procedure, separating randomised trials from non-randomised studies and grading the certainty."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٣٤ تقريرًا: ٩ تجارب عشوائية (٤٣٤ ركبة) و٢٥ دراسة غير عشوائية (١٩٦٣ ركبة)، و٣٣ منها في خشونة داخلية أغلبها درجة ثالثة أو رابعة. في التجارب العشوائية، الإضافة (حقن خلايا جذعية أو بلازما أو تحفيز نخاع العظم) مقللتش ولا فرقت في حالة الغضروف (نسبة خطر ١٫٤٤، 0.75–2.78) ولا في الوظيفة (فرق معياري ٠٫٦٥، −0.83 لـ2.13). الدراسات غير العشوائية قالت بتحسن في حالة الغضروف (٢٫٢٧، 1.84–2.81) من غير فايدة وظيفية دالة.",
+       "en": "The review pooled 34 reports: 9 randomised trials (434 knees) and 25 non-randomised studies (1,963 knees), 33 of them in medial osteoarthritis mostly grade III or IV. In the randomised trials the added procedure (stem cell or plasma injection, or marrow stimulation) did not improve cartilage status (risk ratio 1.44, 0.75-2.78) or function (standardised mean difference 0.65, -0.83 to 2.13). Non-randomised studies reported better cartilage status (2.27, 1.84-2.81) without a significant functional gain."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدليل العشوائي مش بيدعم الإضافة، والفايدة الهيكلية اللي بتظهر في الدراسات غير العشوائية درجة يقينها منخفضة جدًا، فالقرار بيتاخد على تكلفة ومخاطر الإضافة.",
+       "en": "Randomised evidence does not support the addition, and the structural benefit seen in non-randomised studies is of very low certainty, so the decision turns on the cost and risk of the extra procedure."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيمنعك من إضافة إجراء بيفرق في التكلفة والوقت من غير دليل عشوائي.",
+     "en": "It stops you adding a procedure that costs time and money without randomised support."
+    },
+    "source": {
+     "label": {
+      "ar": "KSSTA",
+      "en": "KSSTA"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43259543/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "بعد دمج فقرة رقبية واحدة: الاندماج الكاذب هو اللي بيرتبط بالنتيجة، والهبوط إنذار مبكر",
+     "en": "After single-level cervical fusion: pseudarthrosis carries the outcome link, and subsidence is an early warning"
+    },
+    "meta": {
+     "ar": "Brain Spine · ١٨ ديسمبر ٢٠٢٦ · ٥١٢ مريضًا",
+     "en": "Brain Spine · 18 December 2026 · 512 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الفشل الشعاعي بعد دمج الفقرات بيتعامل كأنه حاجة واحدة، والسؤال أي نوع منه بيفرق فعلًا على المريض.",
+       "en": "Radiographic failure after cervical fusion is treated as one entity, and the question is which type actually affects the patient."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل لمرضى دمج فقرة رقبية واحدة بأسلوب الوقوف الحر أو بصفيحة، مع ربط الهبوط والاندماج الكاذب بنتيجة ١٢ شهر، ونماذج معدّلة لموضع الصندوق.",
+       "en": "An analysis of patients having single-level anterior cervical fusion with a stand-alone cage or with a plate, linking subsidence and pseudarthrosis to 12-month outcome, with models adjusted for cage position."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٥١٢ مريضًا (٤٠٤ وقوف حر و١٠٨ بصفيحة). الاندماج الكاذب ارتبط بنتيجة أسوأ بعد ١٢ شهر (أودز معدّلة ٣٫٢٠، 1.65–6.21)، والهبوط أثر بس عند حد الجيد إلى المقبول (٢٫٢٤). الهبوط المبكر سبق الاندماج الكاذب (٣٩٫٤٪ مقابل ١٣٫٤٪، أودز ٤٫٠٥). من غير هبوط، ٨٦٫٦٪ اندمجوا بعد ١٢ شهر. التثبيت بصفيحة ارتبط بهبوط أقل (٠٫٢٩) واندماج كاذب أقل (٠٫١٧)، وجزء من الفايدة جاي من وضع الصندوق الأمامي.",
+       "en": "Among 512 patients (404 stand-alone, 108 plated), pseudarthrosis was associated with a worse 12-month outcome (adjusted odds ratio 3.20, 1.65-6.21), while subsidence mattered only at the good-to-fair threshold (2.24). Early subsidence preceded pseudarthrosis (39.4% versus 13.4%, odds ratio 4.05). Without subsidence, 86.6% had fused by 12 months. Plating was associated with less subsidence (0.29) and less pseudarthrosis (0.17), partly through more ventral cage placement."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاندماج الكاذب هو المشكلة السريرية، والهبوط قيمته كإنذار، وغيابه بيطمّن. ده ارتباط في تحليل أفواج، والفايدة المنسوبة للصفيحة جزئيًا موضعية.",
+       "en": "Pseudarthrosis is the clinical problem, subsidence matters as a warning, and its absence is reassuring. This is a cohort association, and the plate benefit is partly positional."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغيّر قراءتك لأشعة المتابعة: مش كل فشل شعاعي معناه فشل سريري.",
+     "en": "It changes how you read follow-up imaging: not every radiographic failure means clinical failure."
+    },
+    "source": {
+     "label": {
+      "ar": "Brain Spine",
+      "en": "Brain Spine"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43261437/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "تقدير مساحة الحرق قبل التحويل: خطأ وسيط ٤٪ وسوائل زيادة في ٥٧٪ من الحالات",
+     "en": "Burn size estimation before referral: a median 4% error and over-resuscitation in 57%"
+    },
+    "meta": {
+     "ar": "World J Surg · ٣١ ديسمبر ٢٠٢٦ · ١٠٠ طفل",
+     "en": "World J Surg · 31 December 2026 · 100 children"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تقدير مساحة الحرق هو اللي بيحدد سوائل الإنعاش، والخطأ في التقدير بيتضاعف في مسار التحويل بين المستشفيات.",
+       "en": "Burn size estimation drives resuscitation fluids, and estimation error compounds along the referral pathway between hospitals."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تدقيق على ١٠٠ طفل محوّلين بحروق، بمقارنة تقدير المساحة قبل التحويل بالتقدير المرجعي، ومراجعة وصفات سوائل الإنعاش والصيانة، مع تحليل ارتباط الخطأ بمستوى المنشأة وخبرة الطبيب.",
+       "en": "An audit of 100 children referred with burns, comparing the pre-referral size estimate with a reference estimate, reviewing resuscitation and maintenance fluid prescriptions, and analysing how error related to facility level and clinician seniority."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٠٠ طفل، متوسط العمر ٢٫١ سنة، و٩٣٪ إصاباتهم بماء ساخن. الخطأ المطلق الوسيط في نسبة مساحة الحرق ٤٪ (المدى بين الربيعين ٢–٨٪)، والخطأ ارتبط بمنشآت أقل مستوى وأطباء أقل خبرة. من ٨٤ مريضًا كانوا محتاجين إنعاش، ٦٧ بس (٧٩٫٨٪) اتوصفلهم سوائل إنعاش قبل التحويل، و٥٦٫٧٪ منهم كانت الجرعة زيادة بخطأ نسبي وسيط ٢٠٪. خطأ المساحة ارتبط بخطأ السوائل (معامل ارتباط ٠٫٣٧٤).",
+       "en": "The audit covered 100 children with a median age of 2.1 years, 93% injured by hot water. The median absolute error in burn surface area was 4% (interquartile range 2% to 8%), and error was associated with lower-level facilities and junior clinicians. Of 84 patients who needed resuscitation, only 67 (79.8%) were prescribed resuscitation fluids before transfer, and 56.7% of those were over-prescribed with a median relative error of 20%. Size error correlated with fluid error (correlation coefficient 0.374)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المشكلة في المسار مش في الحالة: التقدير بيتحسن مع الخبرة، والسوائل الزيادة خطرها حقيقي. ده تدقيق وصفى في مركز واحد، فالأرقام بتوصف مشكلة مش بتثبت حل.",
+       "en": "The problem sits in the pathway rather than the injury: estimation improves with seniority, and over-resuscitation is a real hazard. This is a descriptive single-centre audit, so the numbers describe a problem rather than prove a solution."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تسأل عن تقدير المساحة مين عمله قبل ما تحسب السوائل.",
+     "en": "It makes you ask who estimated the burn size before you calculate fluids."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43261741/"
+    }
+   },
+   {
+    "title": {
+     "ar": "إرشاد مشترك من جمعيتين عن ECMO في مرضى الصدمات: توصيات بدرجات دليل",
+     "en": "A joint guideline on ECMO in trauma patients: recommendations with evidence grades"
+    },
+    "meta": {
+     "ar": "J Trauma Acute Care Surg · يناير ٢٠٢٧ · إرشاد GRADE مشترك",
+     "en": "J Trauma Acute Care Surg · January 2027 · joint GRADE guideline"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "استخدام ECMO في الصدمات كان بيتجنب بسبب خطر النزف، والاستخدام اتوسع في السنوات الأخيرة من غير إطار موحد.",
+       "en": "ECMO was long avoided in trauma because of bleeding risk, and use has expanded in recent years without a unified framework."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "إرشاد مشترك بين جمعية ECMO العالمية وجمعية جراحة الصدمات الأمريكية، بمنهجية GRADE، بيراجع الأدبيات ويصدر توصيات عن الاختيار والتوقيت والإدارة والمضاعفات.",
+       "en": "A joint guideline from the Extracorporeal Life Support Organization and the American Association for the Surgery of Trauma, using GRADE methodology, reviewing the literature and issuing recommendations on selection, timing, management and complications."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الإرشاد مبني على مراجعة منهجية ودرجات يقين، وبيحدد التوصيات بدرجة قوة الدليل، مع تنبيه صريح إن القرار النهائي للفريق المعالج حسب حالة المريض، وإن التوصيات بتعكس البيانات وقت الإعداد.",
+       "en": "The guideline rests on a systematic review and certainty grading, states the strength of each recommendation, and notes explicitly that the final decision belongs to the treating team for the individual patient and that recommendations reflect the data at the time of writing."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "مرجع عملي لأي مناقشة عن ECMO في مريض صدمة، وقوته في منهجيته وصراحته عن حدود الدليل مش في أرقام جديدة.",
+       "en": "A practical reference for any discussion of ECMO in a trauma patient, whose strength is its method and its honesty about evidence limits rather than new numbers."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوفر عليك جدال في القسم ويحدد من يناسبهم ECMO ومن لأ.",
+     "en": "It saves a departmental argument and defines who is and is not a candidate for ECMO."
+    },
+    "source": {
+     "label": {
+      "ar": "J Trauma Acute Care Surg",
+      "en": "J Trauma Acute Care Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/"
+    }
+   }
+  ],
+  "pediatrics": [
+   {
+    "title": {
+     "ar": "المسار الطبيعي للإنفلونزا عند الأطفال الأصحاء من غير مضاد فيروسي: الكحة بتفضل أكتر من أسبوعين",
+     "en": "The natural course of influenza in healthy children without antivirals: cough lasts over two weeks"
+    },
+    "meta": {
+     "ar": "J Paediatr Child Health · ٣١ ديسمبر ٢٠٢٦ · ٧ تجارب و٥ دراسات مشاهدة",
+     "en": "J Paediatr Child Health · 31 December 2026 · 7 trials and 5 observational studies"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأهل بيسألوا: الحرارة هتفضل كام يوم والكحة هتخلص إمتى؟ والإجابة غالبًا تقديرية.",
+       "en": "Parents ask how long the fever will last and when the cough will settle, and the answer is usually a guess."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة منهجية لدراسات الإنفلونزا المؤكدة عند الأطفال الأصحاء من غير مضاد فيروسي، شملت تجارب عشوائية ودراسات مشاهدة، وجمعت مدة الأعراض.",
+       "en": "A systematic review of confirmed influenza in healthy children without antiviral treatment, including randomised trials and observational studies, pooling symptom duration."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧ تجارب عشوائية (٩٨٣ مريضًا) و٥ دراسات مشاهدة (٩٢٦ مريضًا). الحرارة استمرت من ٢ لـ٥ أيام، وأغلب الأعراض التانية خفت في خلال أسبوع، لكن الكحة كملت أكتر من أسبوعين في نسبة كبيرة.",
+       "en": "Seven randomised trials (983 patients) and five observational studies (926 patients). Fever lasted 2 to 5 days and most other symptoms resolved within a week, while cough persisted beyond two weeks in a substantial share."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "أرقام بسيطة تنفع في شرح المسار للأهل، وبتقلل الزيارات المتكررة والقلق من الكحة المستمرة. المراجعة وصفية، والتقدير بيختلف حسب شدة الإصابة.",
+       "en": "Simple numbers that help explain the course to parents and reduce repeat visits and worry about a lingering cough. The review is descriptive, and timing varies with severity."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بتديك جواب مبني على دليل لسؤال بتسمعه كل شيفت في الاستقبال.",
+     "en": "It gives you an evidence-based answer to a question you hear every shift in the emergency department."
+    },
+    "source": {
+     "label": {
+      "ar": "J Paediatr Child Health",
+      "en": "J Paediatr Child Health"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43261883/"
+    }
+   },
+   {
+    "title": {
+     "ar": "توقيت إعادة المزرعة بعد تبراميسين المستنشق في التليف الكيسي: المبكر مرتبط بمزارع موجبة أكتر بعد سنة",
+     "en": "Reculture timing after inhaled tobramycin in cystic fibrosis: earlier sampling linked to more positive cultures at one year"
+    },
+    "meta": {
+     "ar": "Pediatr Pulmonol · يناير ٢٠٢٧ · ٨٩ مريضًا",
+     "en": "Pediatr Pulmonol · January 2027 · 89 patients"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "متابعة القضاء على الزائفة في التليف الكيسي بتعتمد على مزرعة بعد كورس التبراميسين المستنشق، وتوقيت المزرعة مش موحد بين المراكز.",
+       "en": "Eradication monitoring in cystic fibrosis relies on a culture after inhaled tobramycin, and the timing of that culture is not standardised across centres."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج مقارنة لمرضى تليف كيسي بعد كورس تبراميسين، قسمتهم حسب توقيت أول مزرعة إعادة (مبكر أو قياسي)، وقارنت المزارع الموجبة عند الإعادة وبعد ٦ و١٢ شهر والنتايج السريرية.",
+       "en": "A comparative cohort of patients with cystic fibrosis after an inhaled tobramycin course, split by early versus standard timing of the first reculture, comparing positive cultures at that point, at 6 and 12 months, and clinical outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٨٩ مريضًا: ٢٥ في المجموعة المبكرة (وسيط ٢١ يومًا) و٦٤ في القياسية (٤١ يومًا). المزارع الموجبة للزائفة مكنتش مختلفة عند الإعادة الأولى (٢٠٪ مقابل ٢٢٪) ولا بعد ٦ شهور (٢١٪ مقابل ١٨٪)، لكن بعد ١٢ شهر كانت أعلى في المجموعة المبكرة (٢٦٪ مقابل ٧٫٧٪، P=0.04). مفيش فروق في النتايج السريرية.",
+       "en": "Eighty-nine patients were included, 25 in the early group (median 21 days) and 64 in the standard group (41 days). Positive Pseudomonas cultures did not differ at the first reculture (20% versus 22%) or at 6 months (21% versus 18%), but were higher in the early group at 12 months (26% versus 7.7%, P=0.04). Clinical outcomes did not differ."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الإشارة إن التوقيت المبكر ممكن يأثر على القضاء طويل المدى، لكن الفرق عند ١٢ شهر مبني على أعداد صغيرة، فالأفضل الالتزام بالتوقيت القياسي لحد ما يجي دليل أقوى.",
+       "en": "The signal is that early sampling may affect long-term eradication, but the 12-month difference rests on small numbers, so sticking to the standard timing until stronger evidence arrives is reasonable."
+      }
+     }
+    ],
+    "why": {
+     "ar": "سؤال تنظيمي بيتكرر في عيادة التليف الكيسي، والفرق هنا صغير لكنه يفيد في القرار اليومي.",
+     "en": "An organisational question that recurs in cystic fibrosis clinic, and the difference here is small but practice-guiding."
+    },
+    "source": {
+     "label": {
+      "ar": "Pediatr Pulmonol",
+      "en": "Pediatr Pulmonol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43261834/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "قرار مبني على بزل السائل الأمنيوسي في الولادة المبكرة قلل تعرض الجنين للكورتيزون ونزول المستشفى",
+     "en": "An amniocentesis-informed strategy in preterm labour reduced antenatal steroid exposure and hospital stay"
+    },
+    "meta": {
+     "ar": "Am J Obstet Gynecol · يناير ٢٠٢٧ · تجربة عشوائية، ٢٧٨ مريضة",
+     "en": "Am J Obstet Gynecol · January 2027 · randomised trial, 278 women"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الولادة المبكرة المهددة بتتعالج بكورتيزون وسوائل وأحيانًا مضادات حيوية، وكثير من الحالات مش ولادة حقيقية، فالتعرض للكورتيزون بيزيد من غير فايدة.",
+       "en": "Threatened preterm labour is treated with steroids, fluids and sometimes antibiotics, while many cases do not deliver, so steroid exposure accumulates without benefit."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية عملية متعددة المراكز قارنت إدارة موجهة بنتيجة بزل السائل الأمنيوسي (فحص الالتهاب) مع الإدارة القياسية في الولادة المبكرة المهددة، والنتايج إكمال كورس الكورتيزون ومدة الإقامة والمضادات الحيوية.",
+       "en": "A pragmatic multicentre randomised trial comparing management informed by amniocentesis results (testing for inflammation) with standard management in threatened preterm labour, with completion of the steroid course, length of stay and antibiotic use as outcomes."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٢٧٨ مريضة عشوائيًا و٢٦١ في التحليل الأساسي. إكمال كورس الكورتيزون نزل من ٩٦٫٣٪ لـ٤٤٫٩٪ (نسبة خطر ٠٫٤٧، 0.39–0.57، فرق خطر −٥١٫٤ نقطة، P<0.0001)، ومدة الإقامة نزلت من ٥٫١ لـ٣٫٥ يوم، والمضادات الحيوية زادت من ٣٤٫٣٪ لـ٥٥٫٦٪. التهاب المشيمة والسلى كان ٥٪ مقابل ٣٪، ومفيش فرق في عمر الحمل عند الولادة ولا في زمن التأخير.",
+       "en": "Of 278 randomised women, 261 entered the primary analysis. Completion of the steroid course fell from 96.3% to 44.9% (risk ratio 0.47, 0.39-0.57, risk difference -51.4 points, P<0.0001), hospital stay fell from 5.1 to 3.5 days, and antibiotic use rose from 34.3% to 55.6%. Chorioamnionitis occurred in 5% versus 3%, and gestational age at delivery and latency did not differ."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستراتيجية قللت التعرض للكورتيزون وقصرت الإقامة في تجربة عشوائية، لكن التجربة مش مصممة لتقييم سلامة الأم أو الجنين، فمينفعش تستنتج إنها آمنة على طول.",
+       "en": "The strategy reduced steroid exposure and shortened stay in a randomised trial, but the trial was not powered for maternal or neonatal safety, so it cannot be read as proven safe."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بتوفر تعرض متكرر للكورتيزون وأيام مستشفى، وده بيفرق في القرار اليومي في قسم الولادة.",
+     "en": "It spares repeated steroid exposure and hospital days, which matters in the daily decision on the labour ward."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Obstet Gynecol",
+      "en": "Am J Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228462/"
+    }
+   }
+  ],
+  "urology": [
+   {
+    "title": {
+     "ar": "استخدام المعينات الجنسية بعد استئصال البروستاتا: ٥٧٪ لسه بيستخدموها بعد ٨ سنين",
+     "en": "Use of sexual aids after radical prostatectomy: 57% still using them at eight years"
+    },
+    "meta": {
+     "ar": "BJU Int · ٣١ ديسمبر ٢٠٢٦ · ٢٩٣٨ مريضًا",
+     "en": "BJU Int · 31 December 2026 · 2,938 men"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الضعف الجنسي بعد استئصال البروستاتا مشكلة شائعة، والبيانات طويلة المدى عن استخدام المعينات وفعاليته قليلة.",
+       "en": "Erectile dysfunction after radical prostatectomy is common, and long-term data on aid use and effectiveness are scarce."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل وصفي لبيانات استخدام المعينات الجنسية عند مرضى استئصال البروتستاتا، عند سنة وسنتين و٨ سنين، مع ربط الفاعلية بالسن وبالحفاظ على الأعصاب ونوع الجراحة.",
+       "en": "A descriptive analysis of sexual-aid use after radical prostatectomy at one, two and eight years, relating reported effectiveness to age, nerve sparing and surgical approach."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "من المرضى اللي عندهم بيانات، ١٦٨٦ من ٢٩٣٨ (٥٧٪) استخدموا معين واحد على الأقل بعد سنة، و١٥٢٨ من ٢٨٦٩ (٥٣٪) بعد سنتين، و١٣٥٣ من ٢٣٥٤ (٥٧٪) بعد ٨ سنين. مثبطات الفوسفودايستراز كانت الأكثر استخدامًا. من مستخدمي المعينات عند سنة، ٤٦٪ قالوا إن الانتصاب كافي للجماع أكتر من نص المرات. الفاعلية الكافية ٥٦٪ و٤٤٪ و٣٦٪ في الأعمار أقل من ٦٠ و٦٠–٦٤ و٦٥ وأكتر، و٦٨٪ و٥٨٪ و٤٩٪ حسب الحفاظ الكامل أو الجزئي أو عدم الحفاظ على الأعصاب.",
+       "en": "Among men with evaluable data, 1,686 of 2,938 (57%) used at least one aid at one year, 1,528 of 2,869 (53%) at two years and 1,353 of 2,354 (57%) at eight years. Phosphodiesterase inhibitors were the commonest. Of aid users with effect data at one year, 46% reported erections sufficient for intercourse more than half the time. Sufficient effect was reported by 56%, 44% and 36% of users aged under 60, 60 to 64 and 65 or older, and by 68%, 58% and 49% with full, partial or no nerve sparing."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الاستخدام شائع وبيستمر سنين، والفاعلية مرتبطة بالسن والحفاظ على الأعصاب. التحليل وصفي بلا مجموعة مقارنة، فالأرقام تنفع في الكلام مع المريض مش كوعد.",
+       "en": "Use is common and persists for years, with effectiveness tied to age and nerve sparing. The analysis is descriptive without a comparator, so the numbers serve counselling rather than promise."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخلي كلامك مع المريض قبل الجراحة عن الوظيفة الجنسية مبني على أرقام طويلة المدى.",
+     "en": "It puts your pre-operative conversation about sexual function on long-term numbers."
+    },
+    "source": {
+     "label": {
+      "ar": "BJU Int",
+      "en": "BJU Int"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43259582/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "أدوية فرط الحركة عند من هم فوق ٥٠ سنة: الاستخدام زاد ٥ أضعاف في ١٢ سنة والنساء سبقن الرجال",
+     "en": "ADHD medicines in people over 50: fivefold rise in 12 years and women overtaking men"
+    },
+    "meta": {
+     "ar": "Aust N Z J Psychiatry · ٣١ ديسمبر ٢٠٢٦ · ٦٠٨٦ شخصًا",
+     "en": "Aust N Z J Psychiatry · 31 December 2026 · 6,086 individuals"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "تشخيص فرط الحركة عند الكبار بقى شائع، والعلاج الدوائي في الأعمار الأكبر بيزيد من غير بيانات واضحة عن الأنماط.",
+       "en": "Adult ADHD diagnosis has become common, and medication use in older age groups is rising without clear data on patterns."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل وبائي لبيانات صرف أدوية فرط الحركة عند البالغين ٥٠ سنة أو أكتر على ١٢ سنة، مع حساب معدلات الانتشار والبدء والاستمرارية وصرف مضادات الاكتئاب المصاحب، وتحليل الاتجاه حسب الجنس.",
+       "en": "An epidemiological analysis of ADHD medicine dispensing in adults aged 50 or older over 12 years, computing prevalence, initiation, persistence and antidepressant co-dispensing, with trends by sex."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "الانتشار زاد من ٠٫٨٦ لـ٤٫٣٦ لكل ١٠٠٠، يعني ٥ أضعاف، والزيادة اتسارعت بعد توسيع تغطية ليسديكسامفيتامين سنة ٢٠٢١. معدل البدء زاد ٦ أضعاف من ٠٫٢١ لـ١٫٣٢ لكل ١٠٠٠. انتشار النساء سبق الرجال من ٢٠٢٣ (٤٫٦١ مقابل ٤٫٠٨ لكل ١٠٠٠). الاستمرارية ١٢ شهر تراوحت من ١١٫١٪ للجوانفاسين لـ٥٢٫٣٪ للليسديكسامفيتامين، و٤٧٫٢٪ وقفوا الدوا خلال سنة. صرف مضادات الاكتئاب كان أعلى بفارق ثابت في مجموعة أدوية فرط الحركة (٤٧٫١٪ مقابل ١٥٫٨٪ للرجال سنة ٢٠١٣).",
+       "en": "Prevalence rose from 0.86 to 4.36 per 1,000, a fivefold increase, accelerating after the 2021 coverage expansion for lisdexamfetamine. Initiation rose sixfold from 0.21 to 1.32 per 1,000. Female prevalence exceeded male from 2023 (4.61 versus 4.08 per 1,000). Twelve-month persistence ranged from 11.1% for guanfacine to 52.3% for lisdexamfetamine, and 47.2% of initiators stopped within a year. Antidepressant co-dispensing was consistently higher in the ADHD-medicine group (47.1% versus 15.8% for men in 2013)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الزيادة حقيقية ومصحوبة باستمرارية ضعيفة وصرف مضاد اكتئاب عالي، وده بيثير سؤال التداخل مع أعراض سن اليأس والقلق. ده تحليل صرف مش تشخيص مؤكد.",
+       "en": "The rise is real and comes with weak persistence and high antidepressant co-dispensing, which raises the question of overlap with menopausal symptoms and anxiety. This is dispensing data, not confirmed diagnosis."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تسأل عن فرط الحركة عند مريضة فوق ٥٠ بطريقة مختلفة، وبتعرف حجم الظاهرة.",
+     "en": "It changes how you ask about ADHD in a woman over 50, and shows the size of the phenomenon."
+    },
+    "source": {
+     "label": {
+      "ar": "Aust N Z J Psychiatry",
+      "en": "Aust N Z J Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43259455/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: تلات غلطات وتلات أسباب",
+   "en": "Today's tip · PPH: three mistakes, three reasons"
+  },
+  "paragraphs": [
+   {
+    "ar": "افتح آخر كويز أو امتحان عملته، واختار تلات أسئلة غلطت فيها بس.",
+    "en": "Open the last quiz or exam you took and pick just three questions you got wrong."
+   },
+   {
+    "ar": "اكتب جنب كل واحد سبب الغلطة في سطر: مش عارف المعلومة، أو عارفها وقرأت السؤال غلط، أو اخترت إجابة قريبة.",
+    "en": "Next to each one write the reason in a line: you did not know it, you knew it but misread the question, or you picked a near-miss answer."
+   }
+  ]
+ }
+}
