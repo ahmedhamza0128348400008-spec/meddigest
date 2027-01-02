@@ -1,0 +1,537 @@
+{
+ "date": "2027-01-02",
+ "items": {
+  "ortho": [
+   {
+    "title": {
+     "ar": "أفيونات للألم بعد إصلاح الرباط الصليبي: مفيش فرق واضح عن الدواء الوهمي في تجربة عشوائية",
+     "en": "Opioids for breakthrough pain after ACL reconstruction: no clear difference from placebo in a randomised trial"
+    },
+    "meta": {
+     "ar": "Am J Sports Med · يناير ٢٠٢٧ · ٩٨ مريضًا عشوائيًا",
+     "en": "Am J Sports Med · January 2027 · 98 randomised"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الأفيونات بتتوصف على نطاق واسع للألم بعد جراحات الرباط الصليبي، مع أزمة الأفيونات وسؤال عن فايدة حقيقية.",
+       "en": "Opioids are widely prescribed for pain after ACL surgery, against the background of the opioid crisis and a question about real benefit."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية معمّمة مقابل دواء وهمي: ٩٨ مريضًا عملوا إصلاح رباط صليبي بترقيع وتر نظام متعدد الوسائط، وأضيف لهم أفيون أو دواء وهمي للألم الاختراقي، ومتابعة الألم أول ٦ أيام بعد العملية.",
+       "en": "A randomised, placebo-controlled trial: 98 patients had ACL reconstruction with a hamstring autograft under a standardised multimodal regimen, with an opioid or placebo added for breakthrough pain, and pain followed over the first six postoperative days."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٤٩ في كل مجموعة، ومتوسط العمر ٢١٫٦ سنة. متوسط درجة الألم من يوم العملية لليوم السادس ٣٫٦ مع الأفيون و٣٫٥ مع الوهمي، فرق ٠٫١ (−0.5 لـ0.8) وغير دال (P=0.185). اليوم الواحد مكانش فيه فرق دال في أي يوم (P≥0.28). عدد الأقراص المستخدمة ١ مقابل ٠٫٥ (P=0.075)، ومفيش فرق في الحاجة لدوا إنقاذ.",
+       "en": "There were 49 in each group with a mean age of 21.6 years. Mean pain score from the day of surgery to day six was 3.6 with the opioid and 3.5 with placebo, a difference of 0.1 (-0.5 to 0.8) that was not significant (P=0.185). No single day showed a significant difference (P at least 0.28). Tablet use was 1 versus 0.5 (P=0.075), and rescue medication need did not differ."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "إضافة الأفيون للألم الاختراقي مقللتش الألم ولا الحاجة لدوا إنقاذ في تجربة عشوائية، وده يدعم تقليل الوصف بعد الجراحات دي. العدد صغير ومتابعة ٦ أيام بس.",
+       "en": "Adding an opioid for breakthrough pain did not reduce pain or rescue-medication need in a randomised trial, which supports cutting back on prescribing after this surgery. The numbers are small and follow-up is six days only."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير عادة منتشرة في القسم بدليل عشوائي، وممكن تناقشه مع الفريق.",
+     "en": "It changes a common departmental habit with randomised evidence you can raise with the team."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Sports Med",
+      "en": "Am J Sports Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263932/"
+    }
+   },
+   {
+    "title": {
+     "ar": "إعادة بناء الرباط الصليبي للمرة التانية: بقاء الترقيع اتحسن على ٢٠ سنة، والعمر الصغير لسه خطر",
+     "en": "Revision ACL reconstruction: graft survival improved over 20 years, and young age remains a risk"
+    },
+    "meta": {
+     "ar": "Am J Sports Med · يناير ٢٠٢٧ · ٩٥٨ حالة",
+     "en": "Am J Sports Med · January 2027 · 958 cases"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "إعادة بناء الرباط الصليبي عملية بترقيع جديد، وفشل الترقيع بيحصل، والسؤال هل النتايج بتتحسن مع الوقت وتغيير التقنية.",
+       "en": "Revision ACL reconstruction uses a new graft, failure happens, and the question is whether results improve over time with changing technique."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة أفواج لكل عمليات إعادة بناء الرباط الصليبي في سلسلة جراح واحد على ٢٠ سنة، مع تحليل بقاء الترقيع وربطه بالاستراتيجية الجراحية والعمر ونوع الترقيع.",
+       "en": "A cohort of all revision ACL reconstructions in a single-surgeon series over 20 years, with graft survival analysis related to surgical strategy, age and graft type."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٩٥٨ حالة، متوسط العمر عند الإعادة ٢٨٫٧ سنة، و٧٨٫٤٪ رجال. معدل فشل الترقيع بعد ١٠ سنين ٤٫٨٪، ونزل من ٦٫٩٪ قبل أكتوبر ٢٠١٢ لـ٣٫٩٪ بعده. الإعادة لوحدها كان خطرها ٣ أضعاف الإعادة مع إجراء LEAP وإدارة منظمة للغضروف الخلفي الإنسي (خطر نسبي ٣٫٠٢، 1.22–8.17). العمر ٢٥ سنة أو أقل عند الإعادة كان عامل خطر مستقل (٢٫٨٣، 1.44–5.88).",
+       "en": "Among 958 cases with a mean age at revision of 28.7 years and 78.4% men, the 10-year graft failure rate was 4.8%, falling from 6.9% before October 2012 to 3.9% after. Isolated revision carried a threefold higher risk than revision combined with a LEAP procedure and systematic posteromedial meniscus management (hazard ratio 3.02, 1.22-8.17). Age 25 or younger at revision was an independent risk factor (2.83, 1.44-5.88)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "التحسن مرتبط بالاستراتيجية الجراحية مش بمضي الوقت، والعمر الصغير لسه أقوى عامل خطر. ده ارتباط في أفواج من جراح واحد، فالنتايج محتاجة تأكيد في سلسلة أوسع.",
+       "en": "The improvement tracks the surgical strategy rather than time passing, and young age remains the strongest risk factor. This is a cohort association from a single surgeon, so confirmation in wider series is needed."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيغير كلامك مع المريض الشاب عن خطر الإعادة التانية والتوقعات.",
+     "en": "It changes what you tell a young patient about second-revision risk and expectations."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Sports Med",
+      "en": "Am J Sports Med"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263934/"
+    }
+   }
+  ],
+  "neurosurgery": [
+   {
+    "title": {
+     "ar": "السل الفقاري: تأخير تشخيصي ٢٤ شهرًا، وأطول فترة جوه النظام الصحي نفسه",
+     "en": "Spinal tuberculosis: a 24-month delay, most of it inside the health system"
+    },
+    "meta": {
+     "ar": "Brain Spine · ١٢ ديسمبر ٢٠٢٦ · دراسة متعددة المراكز في أفريقيا",
+     "en": "Brain Spine · 12 December 2026 · multicentre African study"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "السل الفقاري بيتشخص متأخر وبيوصل بضعف عصبي، ومش واضح فين بالظبط بيحصل التأخير.",
+       "en": "Spinal tuberculosis is diagnosed late and presents with neurological deficit, and where exactly the delay occurs is unclear."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "دراسة متعددة المراكز في أفريقيا لمرضى السل الفقاري، قاست فترات التأخير من أول عرض لحد العلاج، وقسمتها لتأخير المريض والإحالة والتشخيص، وربطتها بدرجة الضعف العصبي ومسار الرعاية.",
+       "en": "A multicentre African study of patients with spinal tuberculosis measuring intervals from first symptom to treatment, splitting delay into patient, referral and diagnostic components, and relating it to neurological deficit and care pathway."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "متوسط التأخير الكلي ٢٤ شهرًا (المدى بين الربيعين ١٢–٤٨). أكبر جزء كان التأخير التشخيصي (١٠ شهور)، بعده تأخير المريض (٨) ثم الإحالة (٦). ٧٠٫٥٪ وصلوا بمسارات غير مباشرة، و٣٩٫٨٪ شافوا ٣ مقدمي خدمة أو أكتر. التأخير ارتبط باللجوء الأول لمعالج تقليدي (أودز معدّلة ١٫٨٤)، وبزيارة ٣ مقدمين أو أكتر (٢٫١٦)، وبمسافة السفر (١٫١٨ لكل ٥٠ كم). الوصول المتأخر ارتبط بضعف عصبي (٨٦٫٧٪ مقابل ٥٨٫٢٪)، وكل شهر زيادة بيرفع أودز الضعف (١٫٠٤).",
+       "en": "Median total delay was 24 months (interquartile range 12 to 48). The largest component was diagnostic delay (10 months), then patient delay (8) and referral delay (6). Indirect pathways were used by 70.5% and 39.8% saw three or more providers. Delay was associated with first contact with a traditional provider (adjusted odds ratio 1.84), seeing three or more providers (2.16) and travel distance (1.18 per 50 km). Late presentation was associated with neurological deficit (86.7% versus 58.2%), and each additional month raised the odds of deficit (1.04)."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "المشكلة في التعرف المبكر والإحالة المباشرة، مش في بحث المريض عن علاج. ده ارتباط في دراسة مقطعية متعددة المراكز، وبيحدد نقطة تدخل واضحة في الرعاية الأولية.",
+       "en": "The problem sits in early recognition and direct referral rather than in patients seeking care. This is an association in a multicentre cross-sectional study that points to a clear primary-care target."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إن التأخير مش دايمًا من المريض، وده بيغير طريقة سؤالك في العيادة.",
+     "en": "It shows the delay is not always the patient's, which changes how you ask in clinic."
+    },
+    "source": {
+     "label": {
+      "ar": "Brain Spine",
+      "en": "Brain Spine"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43264846/"
+    }
+   }
+  ],
+  "general-surgery": [
+   {
+    "title": {
+     "ar": "بعد استئصال رأس البنكرياس: ٣١٫٥٪ من الناجين على المدى الطويل عندهم مضاعفة متأخرة",
+     "en": "After pancreaticoduodenectomy: 31.5% of long-term survivors have a late complication"
+    },
+    "meta": {
+     "ar": "World J Surg · ٣١ ديسمبر ٢٠٢٦ · مراجعة سردية",
+     "en": "World J Surg · 31 December 2026 · narrative review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "المضاعفات المبكرة بعد استئصال رأس البنكرياس معروفة ومدارة، والمضاعفات المتأخرة اللي بتحتاج تدخل تاني أقل انتباهًا.",
+       "en": "Early complications after pancreaticoduodenectomy are well known and managed, while late complications needing reintervention get less attention."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة سردية بتجمع بيانات حدوث وتشخيص وإدارة المضاعفات المتأخرة غير السرطانية بعد الاستئصال، واللي بتحتاج تدخل جراحي أو بالمنظار أو بالأشعة.",
+       "en": "A narrative review gathering incidence, diagnosis and management of late non-oncologic complications after resection that need surgical, endoscopic or radiological reintervention."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "حتى ٣١٫٥٪ من الناجين على المدى الطويل بيتعرضوا لمضاعفة متأخرة واحدة على الأقل، و١٧٫٢٪ بيحتاجوا تدخل تاني. أهم المضاعفات: مشاكل المفاغرة الصفراوية (التهاب قنوات متكرر غير انسدادي، وضيق المفاغرة الكبدية الصائمية)، وخراج الكبد، وضيق المفاغرة البنكرياسية، والقرحة الهامشية، وتأخر إفراغ المعدة، وانسداد الوريد البابي المساريقي، والمضاعفات الميكانيكية زي الفتق والحوائل.",
+       "en": "Up to 31.5% of long-term survivors have at least one late complication and 17.2% need reintervention. The main ones are biliary anastomotic problems (recurrent non-obstructive cholangitis, hepaticojejunostomy stricture), hepatic abscess, pancreatic anastomotic stricture, marginal ulcer, gastroparesis, portomesenteric venous obstruction and mechanical issues such as hernia and adhesions."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الأرقام دي بتبرر متابعة منظمة لسنين بعد العملية، مش زيارة واحدة بعد الجراحة. المراجعة سردية، فمفيش تقدير دقيق لكل مضاعفة على حدة.",
+       "en": "These numbers justify structured follow-up for years after surgery rather than a single postoperative visit. The review is narrative, so there is no precise estimate for each complication separately."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيخليك تعرف إيه اللي تدور عليه في متابعة مريض بعد استئصال رأس البنكرياس.",
+     "en": "It tells you what to look for when following a patient after pancreaticoduodenectomy."
+    },
+    "source": {
+     "label": {
+      "ar": "World J Surg",
+      "en": "World J Surg"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43261751/"
+    }
+   }
+  ],
+  "internal-medicine": [
+   {
+    "title": {
+     "ar": "مراجعة لانسيت عن إدارة اضطرابات الدهون: مسار عملي من التقييم للعلاج",
+     "en": "A Lancet seminar on managing lipid disorders: a practical pathway from assessment to treatment"
+    },
+    "meta": {
+     "ar": "Lancet · ٢ يناير ٢٠٢٧ · مراجعة",
+     "en": "Lancet · 2 January 2027 · review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "اضطرابات الدهون من أكتر الحاجات اللي بتتقابل في العيادة، والخيارات الدوائية اتوسعت بسرعة في السنوات الأخيرة.",
+       "en": "Lipid disorders are among the commonest problems in clinic, and drug options have expanded quickly in recent years."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة بتغطي تقييم اضطرابات الدهون وتصنيفها، وتحديد مين محتاج علاج مكثف، وخيارات العلاج المتاحة بأدلتها، مع التركيز على الحالات الوراثية والعالية الخطورة.",
+       "en": "A review covering assessment and classification of lipid disorders, who needs intensive treatment, and the available treatments with their evidence, focusing on inherited and high-risk presentations."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المراجعة مبنية على الأدبيات الحالية وبتقدم توصيات عملية بدل أرقام جديدة، مع تنبيه على تعارض مصالح واضح لمؤلفين كتير في المجال، وده مهم تقرا في سياقه.",
+       "en": "The review rests on current literature and offers practical recommendations rather than new numbers, with an explicit statement of the authors' competing interests, which matters when reading it."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "قيمتها إنها تجمع المسار كله في مكان واحد، مش إنها بتقدم دليل جديد. اقرا التوصيات مع الانتباه لمصادر تمويل المؤلفين.",
+       "en": "Its value is gathering the whole pathway in one place rather than presenting new evidence. Read the recommendations alongside the authors' funding disclosures."
+      }
+     }
+    ],
+    "why": {
+     "ar": "مرجع سريع ومحدث لحالة بتشوفها كل يوم في العيادة.",
+     "en": "A quick, current reference for a presentation you see every day in clinic."
+    },
+    "source": {
+     "label": {
+      "ar": "Lancet",
+      "en": "Lancet"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263183/"
+    }
+   }
+  ],
+  "obgyn": [
+   {
+    "title": {
+     "ar": "كاربيتوسين مقابل أوكسيتوسين لمنع نزف ما بعد الولادة: تكافؤ في تحليل بيانات فردية، ونص التجارب مش موثوق",
+     "en": "Carbetocin versus oxytocin for postpartum haemorrhage: equivalence in an individual-participant analysis, with most trials untrustworthy"
+    },
+    "meta": {
+     "ar": "Ultrasound Obstet Gynecol · ١ يناير ٢٠٢٧ · ٦٤ تجربة عشوائية",
+     "en": "Ultrasound Obstet Gynecol · 1 January 2027 · 64 randomised trials"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "كاربيتوسين بديل لأوكسيتوسين في منع نزف ما بعد الولادة، وأدبيته كبيرة لكن جودتها موضع شك.",
+       "en": "Carbetocin is an alternative to oxytocin for preventing postpartum haemorrhage, with a large literature of questionable quality."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تحليل بيانات فردية للمشاركين، جمع ٦٤ تجربة عشوائية مؤهلة، وطلب البيانات الفردية، وفحص موثوقية التجارب بأداة TRACT، واستبعد التجارب اللي فشلت في المعايير.",
+       "en": "An individual-participant data meta-analysis that identified 64 eligible randomised trials, requested individual data, screened trustworthiness with the TRACT tool, and excluded trials that failed the criteria."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "١٧ تجربة (٢٦٫٦٪) قدمت بيانات فردية، و١٤ دخلت التحليل بعد استبعاد ٣. من ٣٤ تجربة منشورة اتفحصت، ٩ بس (٢٦٫٥٪) كانت خطر منخفض و٢٤ (٧٠٫٦٪) خطر عالي لمشاكل سلامة البيانات. التحليل أظهر إن كاربيتوسين مش مرتبط بانخفاض دال في نزف ما بعد الولادة (أودز نسبت ٠٫٥٢، 0.22–1.23) ولا في النزف الشديد (٠٫٩١، 0.78–1.07)، لكنه مرتبط بانخفاض أقل في الهيموغلوبين والهيماتوكريت.",
+       "en": "Seventeen trials (26.6%) provided individual data and 14 entered the analysis after three were excluded. Of 34 published trials screened, only nine (26.5%) were at low risk and 24 (70.6%) at high risk of data-integrity concerns. The analysis showed carbetocin was not associated with a significant reduction in postpartum haemorrhage (odds ratio 0.52, 0.22-1.23) or severe haemorrhage (0.91, 0.78-1.07), while it was associated with a smaller fall in haemoglobin and haematocrit."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الدواين متكافئين في المنع حسب التجارب الموثوقة، والدرس الأهم إن أغلب التجارب المنشورة في الموضوع مش موثوقة، وده بيغير ثقتك في الميتا-أناليز القديمة.",
+       "en": "The two drugs are equivalent for prevention according to the trustworthy trials, and the bigger lesson is that most published trials here are untrustworthy, which changes your trust in older meta-analyses."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوريك إزاي فحص موثوقية البيانات بيغير نتيجة ميتا-أناليز كاملة.",
+     "en": "It shows how screening data integrity changes the conclusion of a whole meta-analysis."
+    },
+    "source": {
+     "label": {
+      "ar": "Ultrasound Obstet Gynecol",
+      "en": "Ultrasound Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43265369/"
+    }
+   },
+   {
+    "title": {
+     "ar": "شَق العجان الروتيني مقابل المقيد: مفيش فرق في التمزق الشرجي الخفي في تجربة عشوائية",
+     "en": "Routine versus restrictive episiotomy: no difference in occult anal sphincter injury in a randomised trial"
+    },
+    "meta": {
+     "ar": "Ultrasound Obstet Gynecol · ١ يناير ٢٠٢٧ · ٧٣٦ امرأة عشوائيًا",
+     "en": "Ultrasound Obstet Gynecol · 1 January 2027 · 736 randomised"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "سياسة شَق العجان الروتيني مقابل المقيد بتتغير بين المستشفيات، وأثرها على تمزق العضلة الشرجية محل خلاف.",
+       "en": "Routine versus restrictive episiotomy policy varies between hospitals, and its effect on anal sphincter injury is debated."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "تجربة عشوائية في بكريات بولادة مهبلية تلقائية: ٣٦١ لسياسة الشق الروتيني و٣٧٥ للسياسة المقيدة، مع تقييم التمزق الشرجي سريريًا بعد الولادة وبالموجات فوق الصوتية الشرجية في المتابعة.",
+       "en": "A randomised trial in nulliparous women having spontaneous vaginal delivery: 361 assigned to routine episiotomy and 375 to restrictive policy, with clinical assessment of sphincter injury after delivery and endoanal ultrasound at follow-up."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "٧٣٦ امرأة عشوائيًا، وبعد استبعاد الولادات بالتدخل أو القيصرية الطارئة بقى ٣٠٨ و٣١٤ في التحليل. الشق اتعمل في ٩٥٪ من مجموعة الروتيني و٤٦٪ من المقيد. بالتحليل حسب المعالجة المعينة، ٦ حالات تمزق شرجي سريري كلهم في المجموعة المقيدة (٠٪ مقابل ١٫٩٪، P=0.03). الموجات الشرجية اتعملت لـ٢٩٧ و٣٠٧، والتمزق الخفي ٤٫٧٪ مقابل ٣٫٦٪ بدون فرق. بالتحليل حسب اللي اتعمل فعلًا، مفيش فرق في التمزق السريري.",
+       "en": "Of 736 randomised women, 308 and 314 remained after excluding operative or emergency caesarean deliveries. Episiotomy was performed in 95% of the routine group and 46% of the restrictive group. By intention to treat, six clinical sphincter injuries occurred, all in the restrictive group (0% versus 1.9%, P=0.03). Endoanal ultrasound was done in 297 and 307 women, with occult injury in 4.7% versus 3.6% and no difference. Per-protocol analysis showed no difference in clinical injury."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "الفرق السريري اختفى في تحليل اللي اتعمل فعلًا، ومفيش فرق في التمزق الخفي، فالتوصية بالسياسة المقيدة منطقية مع ترك المعدل مفتوح حسب الحالة.",
+       "en": "The clinical difference disappeared in the per-protocol analysis and occult injury did not differ, so a restrictive policy is reasonable while leaving the rate open to individual judgement."
+      }
+     }
+    ],
+    "why": {
+     "ar": "قرار يومي في غرفة الولادة، والتفريق بين تحليل النية والتحليل الفعلي هو الدرس.",
+     "en": "A daily decision on the labour ward, and the split between intention-to-treat and per-protocol is the lesson."
+    },
+    "source": {
+     "label": {
+      "ar": "Ultrasound Obstet Gynecol",
+      "en": "Ultrasound Obstet Gynecol"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43265367/"
+    }
+   }
+  ],
+  "psychiatry": [
+   {
+    "title": {
+     "ar": "الكاتاتونيا: مراجعة بتفصلها عن الأعراض الحركية النفسية وبتوسع التشخيص التفريقي",
+     "en": "Catatonia: a review separating it from psychomotor symptoms and widening the differential"
+    },
+    "meta": {
+     "ar": "Am J Psychiatry · ١ يناير ٢٠٢٧ · مراجعة",
+     "en": "Am J Psychiatry · 1 January 2027 · review"
+    },
+    "blocks": [
+     {
+      "label": {
+       "ar": "المشكلة",
+       "en": "The problem"
+      },
+      "text": {
+       "ar": "الكاتاتونيا بتتشخص متأخر أو بتتخلط مع أعراض حركية نفسية تانية، وده بيأخر العلاج.",
+       "en": "Catatonia is diagnosed late or confused with other psychomotor symptoms, which delays treatment."
+      }
+     },
+     {
+      "label": {
+       "ar": "اللي عملوا",
+       "en": "What they did"
+      },
+      "text": {
+       "ar": "مراجعة بتراجع التعريف والتشخيص التفريقي والعلاج، وبتفرق بين الكاتاتونيا من ناحية والأعراض الحركية النفسية والخمول ونقص الإرادة من ناحية تانية، مع تركيز على الحالات اللي بتتفوت.",
+       "en": "A review of definition, differential diagnosis and treatment, separating catatonia from psychomotor symptoms, avolition and psychomotor slowing, with attention to cases that get missed."
+      }
+     },
+     {
+      "label": {
+       "ar": "الأرقام",
+       "en": "The numbers"
+      },
+      "text": {
+       "ar": "المراجعة مبنية على الأدبيات المنشورة وبتقدم إطار تشخيصي بدل أرقام جديدة، وبتشدد على إن الكاتاتونيا في اضطرابات النمو العصبي، خصوصًا طيف التوحد، بتتحسن نتايجها بالتعرف المبكر، وإن حالات طبية زي الهذيان والتهاب الدماغ المناعي بتظهر بأعراض كاتاتونية ومحتاجة علاجها الخاص.",
+       "en": "The review rests on published literature and offers a diagnostic frame rather than new numbers, stressing that catatonia in neurodevelopmental disorders, especially autism spectrum disorder, improves with earlier recognition, and that medical conditions such as delirium and autoantibody encephalitis present with catatonic features and need their own treatment."
+      }
+     },
+     {
+      "label": {
+       "ar": "الخلاصة",
+       "en": "The takeaway"
+      },
+      "text": {
+       "ar": "قيمتها في التفريق والتوسع في التشخيص التفريقي، وده بيقلل التأخير في العلاج، لكنها مراجعة مش دراسة، فمفيش أرقام جديدة.",
+       "en": "Its value is in separation and a wider differential, which reduces treatment delay, but it is a review rather than a study, so there are no new numbers."
+      }
+     }
+    ],
+    "why": {
+     "ar": "بيوسع قائمة الأسباب اللي تفكر فيها قبل ما تشخص كاتاتونيا نفسية بحتة.",
+     "en": "It widens the list of causes to consider before labelling catatonia as purely psychiatric."
+    },
+    "source": {
+     "label": {
+      "ar": "Am J Psychiatry",
+      "en": "Am J Psychiatry"
+     },
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263788/"
+    }
+   }
+  ]
+ },
+ "tip": {
+  "title": {
+   "ar": "نصيحة اليوم · PPH: خمس كلمات ونطقهم",
+   "en": "Today's tip · PPH: five words and how to say them"
+  },
+  "paragraphs": [
+   {
+    "ar": "اختار خمس كلمات طبية بتتردد في نطقها، زي eosinophilia أو anosognosia.",
+    "en": "Pick five medical words whose pronunciation you hesitate over, such as eosinophilia or anosognosia."
+   },
+   {
+    "ar": "اسمع نطقها من قاموس فيه صوت، واكتب النطق بالحروف العربي جنب كل كلمة في نوتتك.",
+    "en": "Listen to each one in a dictionary with audio, and write the pronunciation in Arabic letters next to each word in your notes."
+   }
+  ]
+ }
+}
